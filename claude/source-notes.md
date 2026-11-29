@@ -13319,3 +13319,69 @@ two-record rate implies — the point of recording rather than quoting.**
    INSPECT-SR concerns, reported as sensitivity only.** **A field of 35 studies reduces to one 52-patient
    trial and one 20-patient abstract.** **The value of a trustworthiness instrument over counting studies:
    the map's honest conclusion is about the STATE OF THE EVIDENCE, not about what works.**
+
+### 2026-11-29 GUIDELINES WATCH — EMPTY DAY, AND THE THREE JAMA TRIALS EXPLAINED
+
+**pubType route** over `FIRST_IDATE:[2026-11-20 TO 2026-11-29]`: **32 records, filter kept 4, dedupe 0 new.**
+All four already held. **All 28 discards read individually — all out of scope.** **Empty day; `items: []`.**
+
+### THE OPEN QUESTION SINCE MID-NOVEMBER IS CLOSED
+
+**The three trials, found by querying `JOURNAL:"JAMA" AND FIRST_IDATE:2026-10-19` (45 records, 3 in core
+scope):**
+
+| Trial | DOI | chars | In archive |
+| --- | --- | --- | --- |
+| **SAVE-ICU**, isoflurane inhaled sedation in AHRF | `10.1001/jama.2026.18471` | 2,994 | `_briefs/2026-11-13` and `-14` |
+| **Intraoperative dobutamine + noradrenaline** vs postoperative AKI in septic shock | `10.1001/jama.2026.21322` | 2,796 | `_briefs/2026-11-13` and `-14` |
+| **VASSPR**, vasopressin initiation threshold, cluster crossover | `10.1001/jama.2026.21333` | 3,531 | `_briefs/2026-11-13` |
+
+**All three ARE in the archive — reported 13–14 Nov by the publication-date pass. The loss was of
+TIMELINESS, not coverage.**
+
+**THE QUERY TERMS WERE NEVER THE PROBLEM.** SAVE-ICU carries `sedation` AND `ventilated`; the dobutamine
+trial carries `postoperative` AND `septic`; VASSPR carries `septic`. **`JOURNAL:"JAMA"` has been in the
+journal route from the start**, so the journal arm covered all three independently.
+
+**That rules out the explanation this archive reaches for first:** four of the last six instrument findings
+were a missing term or journal (`airway`, `j heart lung transplant`, `rev esp anestesiol reanim`, the
+backtick and the parenthesis). **This is not one of those.**
+
+**THE TEST THAT SETTLES IT.** 19 October re-swept today through the CURRENT per-day tooling, **unchanged**:
+**title 1,117 · journal 284, both SHORTFALL 0, 1,314 unique.** **ALL FIVE relevant records present.**
+
+**SAME QUERIES + DIFFERENT PAGER = EVERYTHING RECOVERED.** The only change is collection: that era issued
+**window queries over a date range paged with `cursorMark`**, which on **20 November was demonstrated to
+drop records silently** (`hitCount=462 pages=461`, final page `+0` while short). **Remedy then: split the
+window into single-day queries — exactly what today's test used.**
+
+**DIAGNOSIS: a COLLECTION fault, not a query fault, and the specific fault is one already found, measured
+and fixed by other means.** **Labelled PROBABLE, not proved** — October's sweep logs do not survive and the
+drop cannot be reproduced on the original run. **PROVED is the negative half: the terms and journals of that
+era would have matched all three, so NO change to either list would have prevented the miss.**
+
+**CONSEQUENCE WORTH KEEPING: the cursorMark fault was found 20 Nov by noticing an arithmetic impossibility
+in ONE day's output. It had been losing records for AT LEAST A MONTH, and these three trials are the first
+NAMED casualties.** **The shortfall check that exposed it (unique vs `hitCount`) was added after an
+unexplained 5 November discrepancy and reported then as CAUSE-AGNOSTIC. It was the right check to add before
+the cause was known.**
+
+### BYPRODUCT — JAMA TRIALS COME AS TWO RECORDS
+
+| Record | Title ends | chars |
+| --- | --- | --- |
+| `10.1001/jama.2026.18471` | "...The SAVE-ICU Randomized Clinical Trial" | 2,994 |
+| `10.1001/jama.2026.18609` | "...**Research Summary**" | **0** |
+| `10.1001/jama.2026.21322` | "...A Randomized Clinical Trial" | 2,796 |
+| `10.1001/jama.2026.21373` | "...**Research Summary**" | **0** |
+
+**JAMA publishes a Research Summary companion per trial: own DOI, own index record, ZERO abstract.** The
+archive holds the trial of each pair and not the summary — **correct**: a zero-character stub of a paper
+already reported is not a document to report.
+
+**BUT IT IS A TWO-RECORD WORK OF A NEW SHAPE.** Every `--alias` case so far has been a DOI paired with a PMC
+id. **This is TWO DISTINCT PUBLISHER DOIs for one trial, in MEDLINE, where `--alias` would see them as
+SEPARATE works** because a `DOI:` query on one does not return the other. **So the gate links records that
+the INDEX links, not records that only a human comparing two titles would link.** **Recorded, not fixed:**
+the failure it guards against is a paper reappearing under a different identifier, and a zero-character
+summary stub would be filtered on length long before reaching a page.

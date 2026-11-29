@@ -7669,3 +7669,38 @@ title-stem check against the remaining named gaps; the twelve revised/reaffirmed
 regional anaesthesia RFE gap (SFAR, 11 Sep 2026); why the three JAMA trials indexed 19 October were missed;
 NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
 source. Pre-coverage backlog five.**
+
+### 2026-11-29, guidelines watch
+
+**No new guidelines from tracked societies.** Entry published with `items: []`.
+
+**CLOSED — "why were the three JAMA trials indexed 19 October missed", open since mid-November.**
+The trials are SAVE-ICU (`10.1001/jama.2026.18471`), intraoperative dobutamine + noradrenaline
+(`10.1001/jama.2026.21322`) and VASSPR (`10.1001/jama.2026.21333`); **all three are in the archive**,
+reported 13–14 November by the publication-date pass, so the loss was timeliness and not coverage.
+**The query terms were never the problem** — each matches the title route and JAMA has always been on the
+journal list. **Re-sweeping 19 October through the current per-day tooling returns 1,314 unique records at
+shortfall zero and recovers all of them**, so the fault was the era's `cursorMark` window paging, proved on
+20 November to drop records silently and fixed by per-day splitting. **Probable, not proved** — October's
+logs do not survive — **but the negative half is proved: no change to the term or journal lists would have
+prevented it.**
+
+**NEW, RECORDED NOT FIXED: `--alias` links records the INDEX links, not records only a human would link.**
+JAMA publishes a zero-character "Research Summary" companion per trial with its own DOI
+(`10.1001/jama.2026.18609`, `10.1001/jama.2026.21373`), and a `DOI:` query on one does not return the other.
+**Acceptable: a zero-character stub is filtered on length long before it could reach a page.**
+
+**KEPT FOR THE MONTH AUDIT:** the cursorMark fault was losing records for **at least a month** before
+20 November, and these three trials are its first named casualties. **Consider whether other October and
+early-November dates deserve a per-day re-sweep** — 19 October has now been done and yielded nothing new,
+since all three were already recovered by other means.
+
+**STILL OUTSTANDING:** **November month audit — DUE AT THE START OF DECEMBER, two days away**, classifier
+fixes scored OUT-OF-SAMPLE, **Delphi false negative first, then the secondary-pubType fault**; **lagged
+window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC re-check 11 December; SCCM
+paediatric/neonatal end-of-life 2026; how many SCARTD recommendations came from Delphi rather than evidence;
+title-stem check against the remaining named gaps; the twelve revised/reaffirmed ASA statements of
+20 October; ASA perioperative regional analgesia practice guideline not held (backlog 51); paediatric
+regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output
+wording; PMC re-dating demonstrable only by tracking identifiers across dates. **ESPEN website-only; IACTS
+no readable source. Pre-coverage backlog five.**
