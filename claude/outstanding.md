@@ -7635,3 +7635,37 @@ revised/reaffirmed ASA statements of 20 October; ASA perioperative regional anal
 held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); why the three JAMA trials
 indexed 19 October were missed; NCT07309393 expected ~2028; `--alias --record` output wording.
 **ESPEN website-only; IACTS no readable source. Pre-coverage backlog five.**
+
+---
+
+## 2026-11-29
+
+**CLOSED — THE ATTRIBUTION.** Per-date shrinkage is **PMC**, measured: 26 Nov −213 of which PMC −200 (94%)
+with MED and PPR bit-identical; 27 Nov −651 of which PMC −586 (90%) with MED identical. **`PMC` on 27 Nov
+fell 643 → 57, a 91% collapse of one date's component in a day.**
+
+**CORRECTION 22:** the 28 November claim that an ~8,973 → 692 collapse "would be a completely different
+regime from anything observed since" is **false** — it is the same regime, an order of magnitude larger.
+**The association withdrawn on 27 November is RE-ESTABLISHED on direct per-source evidence.** The 8,281
+itself stays **unmeasured for its own transition**; no longer unexplained in principle is not explained.
+
+**HYPOTHESIS, NOT DEMONSTRATED — RE-DATING RATHER THAN DELETION.** PMC whole bucket −234 while per-date
+losses on two dates sum to −786, and the newest date holds the largest PMC component (29 Nov: 682).
+**To demonstrate it, track individual PMC identifiers across dates day to day.** That is the next step if
+the question matters enough; it needs storing the id lists, not just the counts.
+
+**STANDING:** a sweep is a snapshot, not an inventory — now supported twice over, and a second independent
+reason the two-day window is necessary.
+
+**NOTED:** `--alias --record` wrote a pair for all five shortlisted papers though none was a two-record
+work, because each record carries a `pmcid` field. **Map 27 → 32 pairs in one day.**
+
+**STILL OUTSTANDING:** **November month audit at the start of December — DUE NOW, two days away**, classifier
+fixes scored OUT-OF-SAMPLE, **Delphi false negative first, then the secondary-pubType fault**; **lagged
+window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC re-check 11 December; SCCM
+paediatric/neonatal end-of-life 2026; how many SCARTD recommendations came from Delphi rather than evidence;
+title-stem check against the remaining named gaps; the twelve revised/reaffirmed ASA statements of
+20 October; ASA perioperative regional analgesia practice guideline not held (backlog 51); paediatric
+regional anaesthesia RFE gap (SFAR, 11 Sep 2026); why the three JAMA trials indexed 19 October were missed;
+NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
+source. Pre-coverage backlog five.**

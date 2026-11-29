@@ -13188,3 +13188,134 @@ document can be unambiguously in scope by content and invisible to BOTH filter r
 badly, since a passing mention of sedation or ventilation is not scope. **Record it as the reason the
 NON-FILTER routes (society pages, manual discard read) are not redundant.** **Today's audit says the term
 list is sound; it does NOT say the filter sees everything.**
+
+---
+
+## 2026-11-29 — THE SHRINKAGE IS PMC, MEASURED; AND A PROTECTIVE CLASS THAT WAS ITS OWN ADJUSTMENT
+
+**SWEEP** over `FIRST_IDATE` 28 and 29 Nov: **162 · 18 · 74 · 2, all SHORTFALL 0.** 256 collected, 246
+unique, **246 after the scope filter (nothing removed), 241 not previously reported.** The 5 deduped are
+yesterday's 5 items, **all by identifier.**
+
+### THE ATTRIBUTION, ANSWERED ON THE FIRST MORNING THE NEW INSTRUMENT RAN
+
+| Date | Total | `MED` | `PMC` | `PPR` |
+| --- | --- | --- | --- | --- |
+| 26 Nov yesterday | 10,277 | 8,265 | 692 | 1,306 |
+| 26 Nov today | 10,064 | **8,265** | **492** | **1,306** |
+| change | **−213** | **0** | **−200 (94%)** | **0** |
+| 27 Nov yesterday | 13,123 | 11,372 | 643 | not captured |
+| 27 Nov today | 12,472 | **11,372** | **57** | 1,042 |
+| change | **−651** | **0** | **−586 (90%)** | — |
+
+**THE PER-DATE SHRINKAGE IS A PMC PHENOMENON. MEASURED, not inferred from bucket totals. `MED` is
+BIT-IDENTICAL on both dates.**
+
+**`PMC` on 27 Nov fell 643 → 57: a 91% COLLAPSE OF ONE DATE'S COMPONENT IN A DAY.**
+
+**CORRECTION 22.** The 28 November entry argued that an ~8,973 → 692 collapse "would be a completely
+different regime from anything observed since." **IT WOULD NOT. It is the SAME regime, an order of magnitude
+larger.** That sentence was written when only bucket totals existed; **the first per-date measurement
+falsifies it.**
+
+**THE ASSOCIATION HAS NOW TURNED TWICE AND IS RE-ESTABLISHED ON BETTER EVIDENCE:** 26 Nov recorded the
+match (totals) → 27 Nov WITHDRAWN (`PMC` gained while days lost) → **29 Nov RE-ESTABLISHED on direct
+per-source evidence.** **The 8,281 itself remains UNMEASURED for its own transition** (no split existed two
+days ago). **No longer unexplained in principle ≠ explained.**
+
+### DELETION IS THE WRONG WORD — THE NUMBERS FIT RE-DATING
+
+- **`PMC` whole bucket fell only 234** while **per-date `PMC` losses on TWO dates sum to 786.**
+- **Today's own date carries the LARGEST `PMC` component of the four: 29 Nov 682, vs 492 · 57 · 432.**
+
+**A source that loses 786 from two old dates, ends the day down only 234, and holds its biggest single-date
+component on the newest date, is MOVING records, not deleting them.** **HYPOTHESIS the numbers fit: PMC
+deposits reprocessed and acquiring new index dates, so old dates drain while recent dates fill.** **NOT
+demonstrated — nothing here follows an individual identifier across dates. That would take tracking ids
+day to day.**
+
+**PRACTICAL CONSEQUENCE, unchanged from 26 Nov and now doubly supported: A SWEEP IS A SNAPSHOT, NOT AN
+INVENTORY.** A record collected under a date today may be filed under another tomorrow — a second,
+independent reason the two-day window is necessary.
+
+### INDEX READING — FOURTH EXACT DECOMPOSITION, SECOND NEAR-STALL
+
+**Whole 49,333,651 @ 14:04:26; eleven buckets summing to 49,333,651; RESIDUAL 0.**
+`MED` 41,445,717 · `PMC` 1,004,741 · `PAT` 4,229,296 · `PPR` 1,300,734 · `AGR` 1,026,549 · `ETH` 176,799 ·
+`CBA` 142,377 · `CTX` 3,941 · `HIR` 2,868 · `NBK` 5 · `CIT` 624.
+
+**+907 day over day; decomposition EXACT for the FOURTH consecutive day: `MED` +948 · `PMC` −234 ·
+`PPR` +193, nothing else moved.** **Second-smallest gain recorded** (after +92 on 22 Nov, ahead of
+yesterday's +1,386). **TWO CONSECUTIVE NEAR-STALLS after five days of +5,592 to +10,149.**
+Gains: 92 · **907** · 1,386 · 2,314 · 5,592 · 7,493 · 8,042 · 8,275 · 10,149 · 15,011.
+**`PMC` shed → bound unavailable, second day** (234, two orders smaller than yesterday's 7,445). **One pass.**
+
+### PARTIAL DAY — FIFTH MEASUREMENT
+
+**28 Nov: 145 yesterday → 162 today = 89.5% at ~14:04.** Series: 10.7% · 92.9% · 96.1% · 66.9% · **89.5%.**
+**Five measurements spanning 10.7–96.1%. The 26 November conclusion holds; yesterday's withdrawn gloss stays
+withdrawn.**
+
+### ALIAS GATE
+
+**`--record` on all five shortlisted papers. NONE a two-record work, yet ALL FIVE wrote a new pair** (each
+returned record carries a `pmcid` field). **Map 27 → 32 pairs in a day. Accumulating faster than the
+two-record rate implies — the point of recording rather than quoting.**
+
+### ITEMS
+
+1. **Digital twin / prone positioning** (`10.1186/s40635-026-01004-1`, Intensive Care Med Exp, 27 Nov).
+   AmsterdamUMCdb, **4,935 patients (469 proned, 4,466 never)**. RNN encoder learns latent representations
+   from pre-intervention data; synthetic twin = sparse weighted mixture of controls; placebo testing for
+   fidelity. **THE DESIGN CHOICE IS THE POINT: proning was chosen BECAUSE its oxygenation effect is already
+   known — the method is tested against a KNOWN answer.** **ATT PaO2/FiO2 +51.2 mmHg (41.6–60.9), p<0.001,
+   largest at PF<100 and 100–200, NONE at PF≥200 — it recovered the established GRADIENT, a stronger
+   validation than the average alone.** **Mechanics go the OTHER way: mechanical power +12.6 J/min
+   (11.2–14.1), dynamic compliance −26.4 mL/cmH2O (−28.9 to −23.8), ventilatory ratio +0.11 (0.04–0.18),
+   cardiac output NS.** **Proning improves gas exchange while making mechanics measurably worse — and
+   mechanical power, the usual VILI surrogate, moves the wrong way.** Limit: proning is not random; a
+   mixture of never-proned patients models what would have happened.
+2. **Remimazolam non-inferiority, time to extubation** (`10.2147/dddt.s634505`, 23 Nov). Single-centre,
+   open-label, 3 arms, RASS −5 to −4. **Margin: 15% relative = ratio of medians 1.15.** **117 randomised
+   (36/43/38), 85 in PPS.** Medians **3.2 h (1.4–6.8) vs propofol 1.0 h (0.5–2.0) vs midazolam 2.2 h
+   (1.2–6.2)**. **NON-INFERIORITY NOT DEMONSTRATED: vs propofol RoM 3.2 (97.5% CI 1.4–8.3); vs midazolam
+   1.5 (0.4–3.9).** ITT same. **THE TWO FAILURES DIFFER: vs propofol the WHOLE interval is above the margin
+   — a demonstration of INFERIORITY, threefold longer median. vs midazolam 0.4–3.9 excludes NOTHING —
+   UNINFORMATIVE, not negative; n=38 could never resolve a 15% margin.** **32 of 117 (27%) absent from the
+   PPS — direction that matters for non-inferiority, and the experimental arm failed anyway, so the
+   conclusion is MORE robust.** **Beside yesterday's liver-transplant trial: the haemodynamic case for
+   remimazolam keeps surviving and the recovery-time case keeps not.**
+3. **GLP-1 RA continuation before thyroidectomy** (`10.1186/s12902-026-02537-y`, TriNetX 2017–2025, THREE
+   active-comparator target trials, 1:1 PS matched, **722 / 736 / 611 per arm**). **THE PRIMARY SAFETY
+   QUESTION IS UNANSWERABLE IN ITS OWN DATA: aspiration-specific events BELOW THE MINIMUM REPORTABLE CELL
+   SIZE in EVERY comparison and window.** Broader respiratory composite no excess; no excess RLN injury.
+   **A BOUND, NOT A REASSURANCE.** **Significant findings are furthest from the question:** DKA vs DPP-4i
+   HR 0.56 (0.34–0.91); 24-month all-cause mortality vs DPP-4i 0.49 (0.26–0.92) and vs SGLT2i 0.39
+   (0.19–0.78). **All nominal only; NONE survived multiplicity correction; mortality NOT reproduced in
+   exposure-window or new-user designs, DKA WAS.** **STRUCTURAL: the PRIMARY outcome of a PERIOPERATIVE
+   safety study is 24-month all-cause mortality, and days 1–30 and 1–90 mortality were themselves below
+   reportable cell size.** **Halving two-year mortality by continuing a diabetes drug through one operation
+   is confounding by indication, not a perioperative effect.** Negative controls null — argues against
+   gross residual confounding, does not rule out that selection. **Hypocalcaemia is the one harm signal:
+   HR 1.43 (0.96–2.12) primary, nominally significant in exposure-window and new-user designs; weak, but
+   the right KIND of outcome.**
+4. **Joint lactate + VIS trajectories** (`10.1186/s12872-026-06588-w`, MIMIC-IV v3.1, **6,820** alive and in
+   ICU at a 48-h landmark; four 12-h summaries of each as two processes with shared latent classes).
+   Classes: low lactate/minimal support **51.5%**; resolving/declining **30.0%**; slowly resolving
+   hyperlactataemia with sustained high dose **18.5%**. Standardised 28-day mortality **18.9 / 15.5 /
+   24.7%**. Fully adjusted HRs vs C1: **C3 1.39 (1.20–1.62), C2 apparently PROTECTIVE 0.79 (0.69–0.91).**
+   **AND THEN: replacing total SOFA with NON-CARDIOVASCULAR SOFA attenuates C2 to 0.99 (0.86–1.13) and
+   STRENGTHENS C3 to 1.83 (1.60–2.09).** **A CLEAN DEMONSTRATION OF ADJUSTING FOR THE EXPOSURE: total SOFA
+   contains a cardiovascular component scored on vasoactive support, which is HALF of what defines these
+   classes.** **The protective phenotype was substantially an artefact of controlling for the thing being
+   studied; removing the overlap abolished it AND unmasked a larger effect in the sickest class.** Also ran
+   posterior pseudo-class sampling, 2017–2019 temporal validation, 2020–2022 drift stress test.
+5. **Non-pharmacological dyspnoea during IMV, evidence map** (`10.3389/fmed.2026.1962911`, four databases to
+   30 Jun 2026, PubMed re-run Oct 2026 found nothing further; **INSPECT-SR** trustworthiness; SWiM).
+   **35 studies in 37 reports — 10 clinician-delivered, 25 ventilator titration.** **RANDOMISED BETWEEN-ARM
+   EVIDENCE WITHOUT SERIOUS TRUSTWORTHINESS CONCERNS = TWO TRIALS:** acupressure vs massage, **52** COPD
+   patients on prolonged ventilation (P=0.009); exhalation-port comparison, **20** tracheostomy patients,
+   **CONGRESS ABSTRACT ONLY**, no clear difference. A 136-patient single-session music trial had **serious
+   INSPECT-SR concerns, reported as sensitivity only.** **A field of 35 studies reduces to one 52-patient
+   trial and one 20-patient abstract.** **The value of a trustworthiness instrument over counting studies:
+   the map's honest conclusion is about the STATE OF THE EVIDENCE, not about what works.**
