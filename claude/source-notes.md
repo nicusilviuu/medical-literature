@@ -13385,3 +13385,167 @@ SEPARATE works** because a `DOI:` query on one does not return the other. **So t
 the INDEX links, not records that only a human comparing two titles would link.** **Recorded, not fixed:**
 the failure it guards against is a paper reappearing under a different identifier, and a zero-character
 summary stub would be filtered on length long before reaching a page.
+
+---
+
+## 2026-11-30 — EUROPE PMC WENT DOWN MID-RUN; A THIRD DAY OF SPLITS; AN ALIAS FLAG THAT WAS MY OWN PAGE
+
+**SWEEP** over `FIRST_IDATE` 29 and 30 Nov: **76 · 3 · 94 · 1, all SHORTFALL 0.** 174 collected, 171 unique,
+**171 after the scope filter (NOTHING removed), 170 not previously reported.** **THE THINNEST SWEEP THIS
+ARCHIVE HAS RUN**, consistent with a weekend into a Monday and with the index near-stall.
+
+### THE OUTAGE, AND THE DIAGNOSIS IT CORRECTED
+
+**Europe PMC unreachable mid-run: two probes TIMED OUT at 30 s and 25 s with ZERO BYTES, while
+`api.github.com` answered in 0.10 s and this archive's site in 0.32 s in the same minute.** One host down,
+network fine. **Returned slowly: 200 in 8.8 s.**
+
+**CORRECTION 23 — A DIAGNOSIS I WAS ONE STEP FROM PUBLISHING.** The first index reading stopped after its
+bucket loop with no error, no `idx` line and no live process, and **I reasoned it had been killed like the
+24 November `nohup` job.** **WRONG.** The second attempt reproduced the SAME stopping point, and the probes
+explained both: **the per-day queries were hanging inside the retry loop with nothing to print.** **External
+failure, nothing to do with background jobs.** **Had I not checked process state AND probed the host, the
+notes would carry the wrong cause for the second time this week.**
+
+**THREE attempts: two stalled in the per-day section during the outage, the third completed after it
+returned.** Lost: the first attempt's timestamps. Not lost: the measurement.
+
+### THIRD CONSECUTIVE DAY OF PER-DATE SPLITS — AND THE CLEAREST RESULT YET
+
+| Date | Total | `MED` | `PMC` | `PPR` |
+| --- | --- | --- | --- | --- |
+| 27 Nov | 12,472 → 12,469 (**−3**) | **IDENTICAL** | 57 → 54 (**−3**) | **IDENTICAL** |
+| 28 Nov | 6,056 → 5,662 (**−394**) | **IDENTICAL** | 432 → 54 (**−378**) | **IDENTICAL** |
+| 29 Nov | 1,826 → 1,864 (**+38**) | **IDENTICAL** | 682 → 720 (**+38**) | **IDENTICAL** |
+
+**EVERY record of movement on EVERY settled date is PMC. MED and PPR bit-identical. Third day running.**
+27 Nov 100% PMC · 28 Nov 96% · 29 Nov 100%.
+
+**NEW: 29 Nov is a per-date PMC GAIN of +38 — THE FIRST OBSERVED.** Until today every per-date PMC movement
+was a loss. **A date can GAIN PMC records as well as lose them — which re-dating predicts and deletion does
+not.**
+
+**AND TODAY'S OWN DATE SETTLES THE DIRECTION: 30 Nov holds MED 2,972 · PPR 134 · `PMC` ZERO** at 14:39,
+against 720 on 29 Nov. **PMC INDEXES NOTHING ON THE SAME DAY.**
+
+**LIFECYCLE NOW OBSERVED ON THREE DATES: a date's PMC component is EMPTY on the day, FILLS over the next
+day or two, THEN COLLAPSES BY ~90%.** 27 Nov 643 → 57 → 54. 28 Nov 432 → 54. **29 Nov is at 720 and should
+be near fifty within two days — a prediction to check tomorrow.**
+
+**Still a HYPOTHESIS: nothing follows an individual identifier between dates. That needs the id LISTS
+stored, not the counts.**
+
+### A GENUINE STALL, WITH POWER
+
+**Whole database read THREE times — 14:05:04, 14:23:01, 14:26:17 — 49,336,390 EVERY time**, `MED` and `PMC`
+identical in all three. **Day gain +2,739 = 1.90/min; over 21 min predicts ~40 records. Forty predicted,
+none observed → the comparison HAS POWER (rule of 22–23 Nov) and this is a REAL stall.**
+
+**CAVEAT, not small: readings 2 and 3 were taken DURING and just after the outage.** The helper verifies
+`hitCount` is present before accepting a body, so these were valid responses — **but a degraded service
+returning a cached count cannot be excluded from outside.** **Recorded as a stall WITH that qualification.**
+
+### INDEX — FIFTH EXACT DECOMPOSITION
+
+**Whole 49,336,390; eleven buckets summing to 49,336,390; RESIDUAL 0.** `MED` 41,448,689 · `PMC` 1,004,374 ·
+`PAT` 4,229,296 · `PPR` 1,300,868 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,941 ·
+`HIR` 2,868 · `NBK` 5 · `CIT` 624.
+**+2,739 day over day; decomposition EXACT for the FIFTH consecutive day: `MED` +2,972 · `PMC` −367 ·
+`PPR` +134, nothing else moved.** Gains: 92 · 907 · 1,386 · **2,739** · 2,314 · 5,592 · 7,493 · 8,042 ·
+8,275 · 10,149 · 15,011. **`PMC` shed → bound unavailable, third day.**
+
+### PARTIAL DAY — SIXTH MEASUREMENT, THE HIGHEST
+
+**29 Nov: 74 yesterday → 76 today = 97.4% at ~14:04.** Series: 10.7 · 92.9 · 96.1 · 66.9 · 89.5 · **97.4%.**
+
+### THE ALIAS GATE FLAGGED AN ITEM AND THE FLAG WAS MY OWN PAGE
+
+**Gate reported `10.5812/aapm-175260` (item 2) ALREADY REPORTED**, on both its DOI and `PMC13815926`.
+**IT IS NOT PREVIOUSLY REPORTED.**
+
+**Verified against the COMMITTED archive, which is the only way to answer it:** `git grep` at `HEAD` for the
+DOI across briefs, guidelines and notes → **nothing**; same for the PMC id → **nothing**. Working tree: the
+PMC id appears in **exactly one place, `claude/pmc-doi-map.txt`, in a line this run wrote itself.**
+
+**CAUSE IS MINE AND OPERATIONAL, NOT A TOOL FAULT.** `aliases()` calls `harvest()` ONCE at the start and
+holds that snapshot, so it cannot see its own writes. **I launched the gate and then wrote the page while it
+was still running**, so by the time it sampled, the page carrying these five DOIs existed and it correctly
+found one of them — in the file I had just created.
+
+**RULE — previous days followed it by accident, not design: RUN THE GATE TO COMPLETION BEFORE THE PAGE IS
+WRITTEN, and treat any flag raised after the page exists as UNINTERPRETABLE.** A gate whose input includes
+its own output cannot answer the question it is asked. **Other four clean; three new pairs recorded; map 35.**
+
+### A PRECISION GAP IN THE SCOPE FILTER — SECOND INSTANCE
+
+**The sweep kept a VETERINARY paper** (end-tidal alveolar dead space, J Vet Emerg Crit Care). **Filter
+removed NOTHING today — 171 in, 171 out — and no term or journal excludes non-human studies.** **Second
+instance: 24 Nov returned perioperative serum zinc in Thoroughbred racehorses.** **Both caught by eye,
+neither reached a page.** **The 24–28 Nov audits tested RECALL and never PRECISION, and this is precision:
+`critical care`, `perioperative`, `ventilation` are as true of animals as of people.** **NOT FIXED
+DELIBERATELY** — the right fix is probably journal-level exclusion (a species term in a title is
+unreliable), and the measured cost is two records in a week that the manual read caught both times.
+**Recorded WITH ITS FREQUENCY so the decision rests on a number.**
+
+### ITEMS
+
+1. **AEF on preoperative CT and mortality after lung cancer surgery** (`10.1093/annalsats/aaoag263`, Ann Am
+   Thorac Soc, 30 Nov). **720 consecutive resections** 2018–19 (lobectomy/bilobectomy 62.5%,
+   segmentectomy/wedge 30.4%, pneumonectomy 7.1%); CT variables incl. coronary calcium, PA and aortic
+   diameters, emphysema, ILA/ILD, **airspace enlargement with fibrosis**. **AEF in 8.2% of the cohort but
+   45.5% of 30-day deaths. aOR 10.42 (2.77–39.23) 30-day; 6.46 (2.22–18.85) 90-day.**
+   **THE DENOMINATOR UNDOES MOST OF IT: 30-day mortality 1.5% = ELEVEN deaths in 720, so "45.5% of those who
+   died" is FIVE PATIENTS.** A multivariable model on 11 events is far past any events-per-variable rule;
+   **a CI of 2.77–39.23 is the model saying so.** 90-day has 21 events — better, still few.
+   **THE TRUSTWORTHY FINDING IS THE ONE LEAST FEATURED: long-term survival HR 1.58 (1.04–2.41) over a median
+   68 months**, a modest effect on far more events. **The IDEA deserves to survive the statistics: staging
+   CT is already done, read for tumour and not for the lung around it.**
+2. **ML for post-induction hypotension, SR + MA** (`10.5812/aapm-175260`, four databases to 4 Oct 2025,
+   PROBAST, best model + most independent validation per study). **10 reports, 8 independent cohorts,
+   238,123 participants incl. overlap.** **Pooled AUC 0.78 (0.70–0.84), I² 97.7%, 95% PREDICTION INTERVAL
+   0.52–0.92.** Sens 0.72 (0.67–0.77), spec 0.76 (0.68–0.82). **THE PREDICTION INTERVAL IS THE RESULT AND
+   THE POOLED ESTIMATE IS THE DISTRACTION: 0.70–0.84 says where the average sits; 0.52–0.92 says what the
+   NEXT model might achieve, and its lower end is a coin toss.** **NO model had geographic external
+   validation; calibration reported for THREE.** **Not deployable, and the review says so rather than
+   closing on promise.**
+3. **Meningeal CXCL10-CXCR3 and POCD** (`10.1186/s12974-026-04042-4`). Aged mice: surgery impaired meningeal
+   lymphatic drainage (cisterna magna tracer) and caused deficits; **intracisternal VEGFC reduced
+   neuroinflammation, p-tau217, neuronal/synaptic injury and impairment; VEGFR3 decoy made all worse —
+   BIDIRECTIONAL manipulation.** scRNA-seq found CXCL10-CXCR3 as the macrophage↔lymphatic-endothelial route;
+   neutralising CXCL10 or blocking CXCR3 improved drainage and cognition. **Human part EXPLICITLY exploratory
+   with NO n in the abstract** — contrast-enhanced MRI drainage reduced in early postoperative decline;
+   **carries none of the weight.** **Pairs with the 28 Nov dexmedetomidine study: two mechanistic accounts of
+   one syndrome pointing at neuroinflammation from different directions, one pharmacological and
+   underpowered, one anatomical and preclinical.**
+4. **Lactate kinetics + PCT clearance, 28-day mortality** (`10.7759/cureus.118754`, Noida, 18 months,
+   **100 consecutive** adults, sepsis = SOFA rise ≥2; lactate at 0/6/12/24 h, PCT at 0 and day 3).
+   **21 deaths (21%).** Admission lactate **8.6 (6.4–12.4) vs 3.7 (2.6–4.4) mmol/L**. **That separation is
+   large and the least surprising thing in sepsis**; the question is whether CLEARANCE adds, and with 21
+   deaths the ROC cutoffs are **explicitly EXPLORATORY** — right label, and the reason not to carry a
+   threshold derived once in 100 patients to another unit.
+5. **PCT-guided stewardship budget impact, UAE** (`10.36469/001c.175278`, decision tree, ICU suspected
+   sepsis and hospitalised LRTI). Per year: **10,038 and 50,331 fewer antibiotic days; 38 and 263 resistant
+   cases avoided; 108 and 288 fewer _C. difficile_ cases; savings 494.4 and 806.9 AED per patient per year.**
+   **AS PRINTED: point estimates are positive quantities avoided while every interval is NEGATIVE** — 10,038
+   with an interval of −17,732 to −4,747 — **so the estimate does not lie inside its own interval as
+   written, though it does in absolute value.** Sign convention changes between estimate and interval.
+   **THE JUXTAPOSITION IS THE POINT: item 4 is still establishing whether PCT clearance predicts death in
+   100 patients while item 5 prices a national programme built on PCT guidance. The model is only as good as
+   the effect estimates fed in, which come from the trial literature rather than either paper — but seeing
+   both on one day shows how far ahead of the prognostic evidence implementation economics can run.**
+
+**ALSO SWEPT, NAMED NOT SLOTTED:** Spanish national SPN survey (`10.3389/fnut.2026.1947991`, 179
+professionals), read 29 Nov and unused. **88.8% familiar · 41.9% have a protocol · only 39.1% initiate per
+guideline timing.** With a protocol: timing 58.7% vs 25.0%, indirect calorimetry 34.7% vs 10.6%,
+documentation 25.3% vs 9.7%. **ALL SELF-REPORTED, including the "self-perceived updating" that predicts the
+better practices — part of the association is a single-rater artefact.**
+
+### GITHUB ACCESS CHANGED
+
+**The built-in GitHub tooling used to diagnose the 25 November Pages deployment failure has been RETIRED for
+this organisation.** `gh` is the route now — **checked, not assumed: version 2.89.0 at `/usr/local/bin/gh`.**
+**REST ONLY.** Replacements: runs `gh api repos/nicusilviuu/medical-literature/actions/runs?per_page=100&page=N` ·
+jobs `.../actions/runs/{id}/jobs` · the single permitted re-run
+`gh api -X POST .../actions/runs/{id}/rerun-failed-jobs`. **No GraphQL, so no `gh run` or `gh pr`; every
+write under `check-runs`/`check-suites` refused; `--paginate` can stop silently after one page.**
+**Recorded so the next deployment failure does not begin by reaching for a tool that no longer exists.**

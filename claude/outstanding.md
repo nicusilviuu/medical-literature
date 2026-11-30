@@ -7704,3 +7704,38 @@ title-stem check against the remaining named gaps; the twelve revised/reaffirmed
 regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output
 wording; PMC re-dating demonstrable only by tracking identifiers across dates. **ESPEN website-only; IACTS
 no readable source. Pre-coverage backlog five.**
+
+---
+
+## 2026-11-30
+
+**PREDICTION TO CHECK TOMORROW:** 29 November's PMC component is at **720**. On the lifecycle observed on
+three dates (empty on the day, fills for a day or two, then collapses ~90%) **it should be near fifty within
+two days.** If it is not, the lifecycle is wrong.
+
+**TO DEMONSTRATE RE-DATING rather than infer it: store the PMC IDENTIFIER LISTS per date, not just the
+counts,** and follow individual ids between dates. Three days of splits have made the hypothesis strong and
+cannot make it proved.
+
+**CORRECTION 23:** I attributed a stalled index reading to a killed background job, as on 24 November. It
+was **Europe PMC being unreachable** — two probes timing out at 30 s and 25 s with zero bytes while GitHub
+answered in 0.10 s. **Check process state AND probe the host before attributing a silent stop.**
+
+**RULE ADDED — THE ALIAS GATE MUST FINISH BEFORE THE PAGE IS WRITTEN.** The gate samples the archive once at
+start and cannot see its own writes; running it concurrently with writing the page made it flag item 2 as
+already reported, matching the page I had just created. **A flag raised after the page exists is
+uninterpretable.** Verify any such flag against `HEAD`, not the working tree.
+
+**PRECISION GAP, SECOND INSTANCE, NOT FIXED:** the scope filter keeps **veterinary** papers (30 Nov: J Vet
+Emerg Crit Care; 24 Nov: Thoroughbred racehorses). **The 24–28 November audits tested recall only.** Likely
+fix is journal-level exclusion rather than a species term. **Cost so far: two records in a week, both caught
+by eye.** Decide on the number, not on irritation.
+
+**STILL OUTSTANDING:** **NOVEMBER MONTH AUDIT — DUE TOMORROW**, classifier fixes scored OUT-OF-SAMPLE,
+**Delphi false negative first, then the secondary-pubType fault**; **lagged window 6 Nov – 5 Dec due
+~10 December, DO NOT DEFER**; AHA/ACC re-check 11 December; SCCM paediatric/neonatal end-of-life 2026; how
+many SCARTD recommendations came from Delphi rather than evidence; title-stem check against the remaining
+named gaps; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia
+practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
+source. Pre-coverage backlog five.**
