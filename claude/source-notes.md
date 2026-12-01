@@ -13712,3 +13712,124 @@ mortality difference — **exposure is a choice made for reasons that also predi
 dose-response is what a confounder must work harder to produce**) · pre-induction echo clustering and
 post-induction hypotension (`10.1097/eja.0000000000002557`, **no abstract in the index, not in EPMC full
 text — named, not read**).
+
+### 2026-12-01, guidelines watch
+
+**ONE NEW DOCUMENT: AHA scientific statement on virtual, remote and hybrid cardiac rehabilitation**
+(`10.1161/cir.0000000000001494`, *Circulation*, indexed 1 Dec). Replaces the 2019 **home-based** category
+with three defined by interaction: **virtual** = synchronous audio+video, **remote** = asynchronous data
+exchange with independent exercise, **hybrid** = a mixture. **Audio-only telephone filed as REMOTE though
+synchronous — the document says so itself.** Evidence order: comparable to in-person on functional capacity
+and QoL · **superior to no CR** · safe **when delivered as part of a medically supervised programme** —
+that clause is load-bearing. **What is new since 2019 is the POPULATION, not the conclusion** (higher-risk
+incl. heart failure, more diverse patients, longer outcomes — the three 2019 gaps). **"Few used telemetry"
+should temper extension to the highest-risk groups.** Gaps named: long-term efficacy per model,
+cost-effectiveness, who benefits from which model, sessions/duration/staffing, RCTs of emerging tech. **No
+dose and no allocation recommendation — what a service planner actually needs.**
+
+**IT REACHED THE ENTRY BY THE BRIEF'S DISCARD LIST, NOT BY EITHER GUIDANCE ROUTE.** pubType is
+`['Review','Journal Article']` so the pubType route could never return it, and **`Circulation` was in
+`JOURNALS_BRIEF` and not `JOURNALS_GUIDANCE`.** Both now fixed. **A hand-read discard list is not a routine
+to rely on.**
+
+### NOVEMBER MONTH AUDIT — IT FOUND A FAULT UPSTREAM OF WHAT IT WAS QUEUED TO SCORE
+
+**Queued: two classifier fixes scored OUT OF SAMPLE (Delphi false negative, then secondary-pubType).
+NEITHER WAS SCORED.** **A classifier cannot classify what the collection query never collected.**
+
+#### THE GUIDANCE QUERY HAS NEVER ASKED FOR `Consensus Statement`
+
+**Asked for three: Practice Guideline, Guideline, Consensus Development Conference. Europe PMC also has
+`Consensus Statement`.** **17 Aug – 1 Dec: 352 records carry it and NONE of the three. In guidance scope:
+23. Held by other routes: 11. NOT IN THE ARCHIVE: TWELVE.**
+
+**The four that matter:**
+1. **`10.1016/j.bjane.2026.844814`** — **Brazilian Society of Anesthesiology evidence-based GRADE guideline
+   on perioperative mechanical ventilation**, indexed **19 Aug, TWO DAYS INTO COVERAGE.** 17 PICO questions,
+   searches to Jul 2025, modified Delphi, 17 chapters. **Vt 6–8 mL/kg PBW without ARDS, 4–8 with; PEEP
+   titrated to physiology; ΔP ≤ 15; Pplat ≤ 30**; individualised in high risk; avoid unnecessary high FiO₂;
+   selective recruitment. **Core perioperative guidance, missing since day two.**
+2. **`10.1186/s13054-026-06200-9`** — **landiolol for NOAF in septic shock, European Delphi** (Crit Care,
+   15 Sep). RAND/UCLA modified, **9 experts, 55 statements, consensus at 80% and ONLY 70.9% reached it.**
+   Reversible triggers first, haemodynamics before rate control, **no bolus, low dose titrated, initial
+   target < 110 bpm** under echo. **NO consensus on duration or on severe ventricular dysfunction — the two
+   questions asked first at the bedside.**
+3. **`10.1186/s12879-026-14157-x`** — **fungal pneumonia in non-neutropenic critically ill, Delphi, Fungal
+   Infection Study Forum India** (3 Nov). 3 rounds, 20→19 experts, consensus 70% with a 60–69% "suggest"
+   band. **Liposomal amphotericin B empiric where mucormycosis is prevalent**; vori/posa/isavuconazole
+   first-line for proven IPA; **BAL galactomannan ≥ 1.0**; TDM for azoles; 6–12 weeks. **Authors label their
+   own diagnostic criteria PROVISIONAL pending prospective validation — the right posture.**
+4. **`10.1093/eurheartj/ehag678`** — ESC/EACVI clinical consensus on **cardiac MRI in everyday practice**
+   (1 Oct), incl. patients with cardiac implantable electronic devices.
+
+**The other eight:** `10.62675/2965-2774.20260058` (labs/blood counts for early ICU mobilisation) ·
+`10.1007/s00063-026-01494-7` (digitalisation and AI in ICU/EM) · `10.1007/s00508-026-02813-w` (Austrian lung
+cancer screening position paper) · `10.1016/j.pedneo.2026.06.006` (procalcitonin in paediatric
+emergency/critical care) · four Chinese-language expert consensus documents (CGM in adults; radionuclide
+pulmonary ventilation imaging; co-ablation for perioperative bone tumour management; targeted biologics for
+inflammatory airway disease).
+
+**FIXED in `claude/tools/guidance_sweep.sh` (a committed instrument, not typed into a run).** **Cost
+measured: the corrected route returns 34 over 22 Nov – 1 Dec against 14 — more than double — and after the
+scope filter the SAME TWO in-scope records, both held. Adds nothing on this window; would have added twelve
+over the period.**
+
+#### THE ARCHIVE HOLDS THREE CORRECTIONS TO TWO GUIDELINES IT DOES NOT HOLD
+
+**WORSE THAN THE pubType GAP, BECAUSE THE LEADS WERE ALREADY HERE.** Title route over the guidance journals,
+pubType-independent: **114 records 17 Aug – 1 Dec, 55 held.** Among the rest:
+
+| Document | Indexed | Held |
+| --- | --- | --- |
+| **2026 ESC Guidelines on cardiac rehabilitation** (`ehag099`, `zwag417`) | 30 Aug | **NO** |
+| Corrections to them (`ehag887`, `zwag550`) | 23–25 Oct | **YES, BOTH** |
+| **2026 ESC Guidelines, CVD and chronic kidney disease** (`ehag098`) | 30 Aug | **NO** |
+| Correction to it (`ehag884`) | 25–26 Oct | **YES** |
+| 2026 ESC Guidelines, heart failure (`ehag100`) | 30 Aug | yes |
+
+**`_guidelines/2026-10-26.md` records all three corrections, NOTES THEY ARE ABSTRACT-FREE, and never asks
+whether the corrected guidelines are held.** Both from **ESC — a TRACKED society** — in **Eur Heart J, on the
+guidance journal list from the start**, indexed **INSIDE coverage**, both typed `['Journal Article']` with
+**ZERO-character abstracts**: invisible to the pubType route, nothing to read if it had seen them.
+
+**THE 25 NOVEMBER RULE ("for a secondary record, search for the underlying document by title") WAS NOT SWEPT
+BACK OVER THE LEADS ALREADY IN THE ARCHIVE.** On 28 Oct the archive logged the Italian editorial "First ESC
+guidelines on cardiac rehabilitation: a milestone for cardiology" and named the primary as a gap. **THREE
+shadows are held — that editorial, the two corrections, a Chinese interpretation of 23 Nov — and the
+guideline is not.**
+
+**THIRD OCCURRENCE OF ONE PATTERN: a rule written and applied only to what was in view.** 17 Nov tools rule →
+`idx.sh` lost 24 Nov. 24 Nov journal-list fix → the query feeding the filter unchanged until 25 Nov. Now the
+25 Nov secondary-record rule → two ESC guidelines still unrecorded. **Writing the rule is not the work;
+sweeping everything already running against it is.**
+
+**ESC CR GUIDELINE CONTENT COULD NOT BE READ. `academic.oup.com` returns 403 to automated requests; DOI
+resolves to Eur Heart J 47(39):5631; no abstract in the index; `inEPMC=N`.** From SEARCH-RESULT FRAGMENTS
+ONLY, flagged as such: indications span acute and chronic coronary syndromes, HFrEF and HFpEF, advanced HF,
+LVAD and transplant recipients; delivery chosen per patient among centre-based, home-based,
+telerehabilitation and hybrid; uptake globally under-used. **CLASSES AND LEVELS NOT REPORTED — could not be
+verified.**
+
+#### ADDED TODAY
+`PUB_TYPE:"Consensus Statement"` to the pubType route · `circulation` and `chest` to `JOURNALS_GUIDANCE` ·
+**`claude/tools/guidance_title.sh`, a SECOND route** (guidance words in title × guidance journals,
+pubType-independent, ~1 record/day, **deliberately imprecise** — errata, replies, adherence studies are the
+price of seeing an untyped document).
+
+#### CORRECTION TO MY OWN TRIAGE, MID-AUDIT
+**I provisionally listed `10.1016/j.bja.2026.07.072` as a missing Difficult Airway Society guideline. It is a
+LETTER.** The **DAS 2025 guidelines** (`10.1016/j.bja.2025.10.006`, indexed 9 Nov 2025, pre-coverage) **ARE
+HELD.** **This is why the 59 unheld title-route records are NOT published as a list of misses and must be
+triaged record by record.**
+
+#### THE 30 NOVEMBER WATCH NEVER RAN — BACKFILLED, NOT BACK-DATED
+`_guidelines/2026-11-30.md` written today, **stating on the page that the check was made a day late.** Window
+22–30 Nov: two in-scope records, **both already held** (SEDAR paediatric anaesthesia 25 Nov, SCARTD obstetric
+difficult airway 26 Nov). **An archive whose claim is a daily record must distinguish "nothing was found"
+from "nobody looked".**
+
+#### SOCIETY CHECKS
+**SFAR / SPILF / SRLF / ESAIC / ESC / ESPEN / ESICM / SCCM / IACTS / EACTS / STS / ASA — nothing new in the
+window.** **NEW CALENDAR ITEM: HAS note de cadrage on acute aortic syndromes (SAA) with SFAR, SFCTCV and
+SFMU — NOT mentioned anywhere in the archive. Cardiothoracic, core scope, a guideline in preparation.** The
+UVIH and perioperative clinical nutrition notes de cadrage are already held (30 Sep).

@@ -7781,3 +7781,39 @@ revised/reaffirmed ASA statements of 20 October; ASA perioperative regional anal
 held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028;
 `--alias --record` output wording. **ESPEN website-only; IACTS no readable source. Pre-coverage backlog
 five.**
+
+### 2026-12-01, guidelines watch
+
+**ONE NEW:** AHA statement on virtual/remote/hybrid cardiac rehabilitation (`10.1161/cir.0000000000001494`).
+**Found by the BRIEF's discard list, not by either guidance route** — pubType `['Review','Journal Article']`
+and `Circulation` absent from `JOURNALS_GUIDANCE`. Both fixed.
+
+**MONTH AUDIT — DONE, AND IT FOUND SOMETHING UPSTREAM OF WHAT IT WAS QUEUED FOR.**
+**CLOSED: the guidance pubType query never asked for `Consensus Statement` — 352 records, 23 in scope,
+TWELVE NOT IN THE ARCHIVE**, incl. the Brazilian Society of Anesthesiology GRADE guideline on perioperative
+mechanical ventilation (indexed two days into coverage), the European landiolol/NOAF Delphi consensus, the
+Indian fungal-pneumonia Delphi consensus, and the ESC/EACVI cardiac MRI consensus. **Fixed in
+`claude/tools/guidance_sweep.sh`.**
+**CLOSED: the archive holds three corrections to two ESC guidelines it does not hold** (`ehag099`/`zwag417`
+and `ehag098`, both indexed 30 Aug, both `['Journal Article']` with zero-char abstracts). **Second route
+added: `claude/tools/guidance_title.sh`.**
+
+**STILL OWED FROM THE AUDIT:** the two classifier fixes scored OUT OF SAMPLE (Delphi false negative, then
+secondary-pubType) — **still not scored**; **triage of the remaining unheld title-route records (59 minus
+those identified), RECORD BY RECORD** — one provisional entry of mine was a letter about a guideline held
+since Nov 2025, which is why no list is published; **decide whether the twelve recovered documents get
+retrospective dated entries or are recorded as recoveries.**
+
+**NEW:** **HAS note de cadrage on acute aortic syndromes (SAA) with SFAR, SFCTCV, SFMU — not in the archive
+at all. Cardiothoracic, core scope, guideline in preparation. Watch for publication.**
+
+**ESC cardiac rehabilitation guideline text UNREAD: `academic.oup.com` 403, no abstract, `inEPMC=N`.**
+Eur Heart J 47(39):5631. **Classes and levels unverified and therefore unreported.** User can send the PDF.
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC re-check
+11 December — **extend it to ESC, on today's evidence**; store PMC identifier lists per date; SCCM
+paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; title-stem check against remaining named
+gaps; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia
+practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
+source.**
