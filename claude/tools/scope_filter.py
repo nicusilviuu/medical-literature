@@ -92,6 +92,24 @@ JOURNALS_GUIDANCE = [
     # records in the years before. The holes were real and latent; no document
     # was lost to them.
     "infect dis now", "eur j anaesthesiol", "med intensiva",
+    # Added 1 December after the journal-to-journal audit the 27 November one
+    # did not do. That audit went SOCIETY -> JOURNAL and closed. Nothing had
+    # asked the converse question: is every journal the BRIEF trusts also
+    # trusted by the GUIDANCE filter? Eight journals were in JOURNALS_BRIEF and
+    # not here, which is the exact asymmetry the Eur J Anaesthesiol finding was
+    # about -- a guidance document swept for the brief and dropped by the
+    # guidance filter.
+    #
+    # EXPOSURE MEASURED FOR ALL EIGHT, and unlike 27 November it is NOT zero.
+    # Six have no guidance-typed record since coverage began on 17 August 2026
+    # (Anesth Analg, Can J Anaesth, J Cardiothorac Vasc Anesth, JAMA, N Engl J
+    # Med, Lancet, Am J Respir Crit Care Med all 0). Chest has 2. Circulation
+    # has 1 guidance-typed record AND 15 AHA scientific statements that the
+    # index does not type as guidance at all -- and four of those are not in
+    # this archive, among them the 24 October multidisciplinary aortic surgery
+    # statement, which is cardiothoracic surgery and squarely in scope.
+    # THE FIRST JOURNAL-LIST HOLE WITH A DOCUMENT ACTUALLY IN IT.
+    "circulation", "chest",
 ]
 
 JOURNALS_BRIEF = JOURNALS_GUIDANCE + [
@@ -99,6 +117,40 @@ JOURNALS_BRIEF = JOURNALS_GUIDANCE + [
     "j cardiothorac vasc anesth", "circulation", "jama", "n engl j med",
     "lancet", "am j respir crit care med", "chest",
 ]
+
+# The one EXCLUSION in this filter, added 2026-12-01. Everything else here
+# decides what to KEEP; this decides what to drop before any keep rule runs.
+#
+# WHY A JOURNAL RULE AND NOT A SPECIES TERM. Measured on 3,068 sweep records
+# (24 November - 1 December) before it was written. A journal rule removes 26
+# distinct works across eleven journal strings, every one of them veterinary or
+# animal-science, and touches nothing this archive has ever reported. A rule on
+# SPECIES WORDS IN THE TITLE would have removed 50 distinct works, among them
+# ventilation-induced cognitive dysfunction in J Neuroinflammation, graft
+# preservation in J Heart Lung Transplant, dapagliflozin in Intensive Care Med
+# Exp -- preclinical papers this archive publishes on purpose, one of them the
+# same shape as the 30 November meningeal-lymphatics item -- and two HUMAN
+# Pasteurella multocida case reports that name the animal they came from.
+# Animal MODELS of human disease are in scope; animal PATIENTS are not, and only
+# the journal separates them.
+#
+# IT MUST BE TESTED AGAINST BOTH JOURNAL STRINGS. record_fields prefers the
+# MEDLINE abbreviation, and the abbreviation of "Veterinary sciences" is
+# "Vet Sci", which no "veterinar" stem matches. A stem measured against the full
+# title and then applied to the abbreviation would have removed nothing at all
+# while reporting 22 works removed -- the same class of mistake as computing a
+# shortfall from one number and printing another.
+JOURNALS_EXCLUDE = re.compile(r"(?i)(veterinar|\bvet\b|^animals\b)")
+
+def journal_strings(r):
+    """Every spelling of the journal this record carries, abbreviation included."""
+    info = (r.get("journalInfo") or {}).get("journal") or {}
+    out = [r.get("journalTitle") or "", info.get("medlineAbbreviation") or "",
+           info.get("title") or ""]
+    return [x.strip() for x in out if x and x.strip()]
+
+def out_of_scope_journal(r):
+    return any(JOURNALS_EXCLUDE.search(s) for s in journal_strings(r))
 
 def record_fields(r):
     title = r.get("title") or ""
@@ -109,6 +161,8 @@ def record_fields(r):
     return title, j
 
 def in_scope(r, journals):
+    if out_of_scope_journal(r):
+        return False
     title, journal = record_fields(r)
     t = title.lower()
     for term in TERMS:

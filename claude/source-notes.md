@@ -13549,3 +13549,166 @@ jobs `.../actions/runs/{id}/jobs` · the single permitted re-run
 `gh api -X POST .../actions/runs/{id}/rerun-failed-jobs`. **No GraphQL, so no `gh run` or `gh pr`; every
 write under `check-runs`/`check-suites` refused; `--paginate` can stop silently after one page.**
 **Recorded so the next deployment failure does not begin by reaching for a tool that no longer exists.**
+
+---
+
+## 2026-12-01
+
+### MY PREDICTION OF YESTERDAY IS FALSIFIED, AND IT TAKES THE HEADLINE WITH IT
+
+**Predicted 30 Nov: 29 November's `PMC` at 720 "should be near fifty within two days".** **It is 720 —
+UNMOVED.** And **30 November's `PMC` is STILL EXACTLY ZERO two days after its own date**, so the "fills over
+a day or two" half fails too. **The lifecycle was generalised from TWO dates (27, 28 Nov) and the next two
+break it.**
+
+**WORSE — CORRECTION 24.** Yesterday's headline, published as the third consecutive day of it: "on every
+settled date MEDLINE and preprints are bit-identical and every record of movement is PMC." **Today the
+inverse: 28 Nov −2 ALL `MED`, 30 Nov −2 ALL `MED`, 29 Nov zero movement, every `PMC` component frozen, whole
+`PMC` bucket 1,004,374 identical digit for digit.** **I published a description of three days as a
+mechanism.** What survives: on a settled date the count moves by a handful and **which component it comes
+from is NOT stable across days.**
+
+**ONE THING IN COMMON AND IT IS NOT EVIDENCE YET: `PMC` has never gained in six whole-bucket readings.**
+Possible that PMC ingestion was static for the 24 h after the 30 Nov outage. **Checkable tomorrow.**
+
+### VETERINARY GAP FIXED — AND THE MEASUREMENT CORRECTED ME BY ELEVEN TIMES
+
+**Yesterday I wrote "two records in a week, both caught by eye" and declined to fix it "so the decision rests
+on a number rather than on irritation."** **THE NUMBER WAS WRONG AND WRONG IN THE FLATTERING DIRECTION.**
+Measured over **3,068 stored sweep records (24 Nov – 1 Dec): 42 record-instances, 26 DISTINCT WORKS, in
+ELEVEN journals.** **Two was the count of instances I NOTICED. I had measured my own attention.**
+
+**THIRD INSTANCE TODAY:** postoperative antibiotics in *BMC Vet Res*.
+
+**BOTH CANDIDATE RULES MEASURED BEFORE EITHER WAS WRITTEN.** Journal rule → 26 works, all eleven journals
+veterinary. **Title species-word rule → 50 works, INCLUDING papers this archive publishes on purpose**
+(hydrogen inhalation + ventilation-induced POCD in *J Neuroinflammation*; HCAR2 in *Exp Neurol*; IV
+dapagliflozin in *Intensive Care Med Exp*; hypothermic oxygenated graft preservation in *J Heart Lung
+Transplant*; fluid tonicity in mice — **the same shape as yesterday's lead item**) **and TWO HUMAN
+*Pasteurella multocida* case reports.** **Animal MODELS of human disease are in scope; animal PATIENTS are
+not, and only the JOURNAL separates them.**
+
+**THE DETAIL THAT WOULD HAVE MADE IT A NO-OP: `record_fields` prefers the MEDLINE abbreviation, and
+*Veterinary sciences* abbreviates to `Vet Sci`, which no `veterinar` stem matches — 18 of the 42 instances
+are in that one journal.** A stem measured on the full title and applied to the abbreviation would have
+**removed nothing while reporting 22 works removed** — same class as the shortfall computed from one number
+and printed from another. **The rule now tests EVERY journal string the record carries.** Recall test 6/6;
+all eight stored sweeps lose exactly the 42 predicted; no published item is in a veterinary journal.
+
+### A JOURNAL-LIST HOLE WITH A DOCUMENT ACTUALLY IN IT
+
+**The 27 November audit went SOCIETY → JOURNAL and closed. Nobody asked the converse: is every journal the
+BRIEF trusts also trusted by the GUIDANCE filter? EIGHT WERE NOT** — the exact asymmetry that audit was
+written about.
+
+**EXPOSURE MEASURED FOR ALL EIGHT AND IT IS NOT ZERO THIS TIME.** Six at zero guidance-typed records since
+17 Aug (*Anesth Analg*, *Can J Anaesth*, *J Cardiothorac Vasc Anesth*, *JAMA*, *N Engl J Med*, *Lancet*,
+*AJRCCM*). ***Chest* 2 — BOTH HELD.** **`Circulation`: 1 guidance-typed PLUS 15 AHA scientific statements
+the index does not type as guidance at all.** Of the in-scope ones, **FOUR NOT HELD**: multidisciplinary
+aortic surgery (24 Oct, **cardiothoracic — core scope**), antiplatelet in coronary syndromes (19 Oct), PAD in
+acute care (17 Nov), cardiac rehab (today). **FIVE HELD**, incl. the 2026 AHA/ACC perioperative CV guideline,
+which arrived 30 Sep **by the society-page route — a fourth demonstration the society pages are not
+redundant.**
+
+**LIMIT ON THE COUNT:** "not held" = title absent from the committed archive; a document seen and declined
+leaves no trace (22 Nov). **Only the aortic surgery statement is one I would expect to have been published
+had it been seen.** **`circulation` and `chest` ADDED to `JOURNALS_GUIDANCE`.** **Cardiac rehab statement
+HANDED TO TODAY'S GUIDELINES WATCH.**
+
+### PARTIAL DAY — SEVENTH MEASUREMENT, 100.0%, AND CHECKED AS A SET
+
+**30 Nov: 94 + 1 yesterday, 94 + 1 today. Intersection 94, nothing only-yesterday, nothing only-today.**
+**First time verified as a SET and not a count** — matching totals can hide equal and opposite movement.
+Series: 10.7 · 92.9 · 96.1 · 66.9 · 89.5 · 97.4 · **100.0%.**
+
+**WHY IT SITS BESIDE A MOVING PER-DATE COUNT: all 94 records are `MED`. The brief sweep's routes barely
+touch `PMC`, and `PMC` is where the per-date churn has been.** Different components of the same date.
+
+### INDEX — SIXTH EXACT DECOMPOSITION
+
+**Whole 49,343,422; eleven buckets summing to 49,343,422; RESIDUAL 0.** `MED` 41,454,778 · `PMC` 1,004,374 ·
+`PAT` 4,229,296 · `PPR` 1,301,811 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,941 ·
+`HIR` 2,868 · `NBK` 5 · `CIT` 624. **+7,032: `MED` +6,089, `PPR` +943, EVERY other bucket identical.**
+Gains: 92 · 907 · 1,386 · 2,739 · **7,032** · 2,314 · 5,592 · 7,493 · 8,042 · 8,275 · 10,149 · 15,011.
+**`PMC` did NOT shed → subtraction bound available for the first time in four days.**
+
+### DEDUPE GATE — YESTERDAY'S RULE, FIRST APPLICATION
+
+**Gate finished BEFORE a line of the page was written.** 318 records, **314 not previously reported**; the
+four flagged are **yesterday's own items** — the gate working, and the proof that yesterday's flag was
+self-reference. **JAMA two-record shape (29 Nov) seen in the wild two days later:
+`10.1001/jama.2026.22754`, the trial's title, zero characters. Filtered on length as predicted.**
+
+### SWEEP
+
+**94 + 1 + 185 + 56 = 336 collected, 320 unique, 318 after the filter (one titleless, one veterinary),
+314 new.** All four collections shortfall zero. **About double yesterday's, which was the thinnest ever run.**
+
+### ITEMS
+
+1. **Extended failure-to-rescue** (`10.1016/j.bja.2026.09.027`, BJA, 30 Nov). PQIP, **30,604 adults,
+   151 hospitals**, morbidity = Clavien-Dindo ≥ II. **Complications 7,749 (25.3%), 239 in-hospital deaths →
+   traditional FTR 3.1%, in-hospital mortality 0.8%.** Additive hazards, time-varying: hazard rises sharply
+   in month 1, declines after **4 months** → new window. **Extended FTR 356/7,749 (4.6%), capturing
+   356/502 (70.9%) of 4-month deaths.** 12-predictor model, **adjusted C 0.7281**.
+   **SOLID PART IS THE EPIDEMIOLOGY** — excess hazard persisting ~4 months, measured not assumed; 30 days
+   was never argued physiologically. **AGAINST: (a) the 4-month cut-off is chosen from the cohort it is then
+   applied to — an IN-SAMPLE choice in a metric built for between-hospital comparison; (b) the measured rate
+   rises BY HALF, 3.1% → 4.6%, so every FTR league table moves with the definition; (c) the 146 missed
+   deaths (29.1%) are missed for want of a DOCUMENTED inpatient complication — FTR has always partly measured
+   documentation and a longer window does nothing about the denominator.** Authors state the 146 plainly.
+   **C 0.7281 is modest and four decimals on 356 events is false precision; no calibration, no external
+   validation — and calibration is the property a "targeted intervention" metric needs.**
+2. **Cefepime-zidebactam vs meropenem, cUTI/pyelonephritis** (`10.1001/jama.2026.22301`, JAMA, 30 Nov,
+   NCT04979806). Phase 3 DB, **44 centres / 9 countries**, Aug 2022 – Nov 2024, **2:1** (353 vs 177), 7–10 d,
+   primary = clinical cure + microbiologic eradication at TOC **17 ± 3 d**, NI margin −15.
+   **530 randomised, 529 treated, 417 in primary efficacy population. 89.0% (250/281) vs 68.4% (93/136),
+   difference 20.6 (12.3–29.5), NI met.** TEAEs 31.8% vs 28.2%.
+   **THE COMPOSITE'S HALVES MOVE OPPOSITE WAYS: clinical cure 96.8% vs 94.9% — A TIE. Microbiologic
+   eradication 91.1% vs 70.6%. The ENTIRE 20.6-point win is microbiological.** **MEROPENEM'S NUMBER IS THE
+   ONE NEEDING EXPLANATION AND THE ABSTRACT DOES NOT CONTAIN IT:** enrolment was NOT restricted to resistant
+   organisms, so 70.6% is low for unselected cUTI; **no pathogen distribution, no susceptibility data**, so
+   carbapenem resistance vs asymptomatic persistence at a 17-day TOC vs reinfection **cannot be
+   determined.** **113/530 (21.3%) outside the primary population → per-protocol in character, which favours
+   the cleaner-microbiology arm.** 2:1 leaves **136 evaluable comparators, 93 successes.** **The stated
+   conclusion is MORE CONSERVATIVE than the data would license (NI claimed where superiority was available)
+   — right call given the composite, and worth noting as the rarer direction of error.** Two same-day
+   companions, no abstract: `10.1001/jama.2026.22754` (trial title) and the editorial
+   `10.1001/jama.2026.22623`, "Durability of Clinical Response… The Missing Patient-Centered Outcome".
+3. **ACRONOS, AECOPD cardiovascular events** (`10.1016/j.chest.2026.11.029`, Chest, 28 Nov).
+   Derivation **642** consecutive AECOPD admissions, 2 tertiary centres, **122 (19.0%) events**; six routine
+   admission variables — **age, HF history, AF history, arterial pH, urea, lactate.** Internal AUC **0.831**
+   (0.755–0.897); **MIMIC-IV n=716 0.868** (0.839–0.895); **eICU n=4,210 0.701** (0.685–0.718); **pilot n=33
+   0.932 (0.778–1.000).**
+   **THE COUNTER-EXAMPLE TO YESTERDAY'S REVIEW** (no geographic external validation anywhere, calibration in
+   3 of 10) — two external cohorts in another country plus a prospective pilot. **BUT THE EXTERNALS SPLIT AND
+   THE BIGGER COHORT GIVES THE LOWER NUMBER: eICU 0.701 is the generalisation estimate, MIMIC 0.868 the
+   optimistic one.** Both externals are **ICU** databases while derivation is **respiratory ward** — sicker
+   mix, wider risk spread, inflated discrimination. **THE 33-PATIENT PILOT CARRIES NO INFORMATION: ~6 events,
+   and an upper bound of EXACTLY 1.000 is the arithmetic saying so. "Maintained excellent discrimination" is
+   the one overclaim, and 0.932 is what will be quoted.** **NO CALIBRATION ANYWHERE — and "risk-guided
+   surveillance" means acting at a threshold, which needs calibration, not discrimination.**
+4. **Benzodiazepine premedication SR+MA** (`10.1213/ane.0000000000008425`, Anesth Analg, 30 Nov). MEDLINE /
+   Embase / CENTRAL to 5 Nov 2024, updated 5 Oct 2025, + registries + conference abstracts; RoB 2;
+   **40 trials**; primary = satisfaction within 24 h. **Binary vs placebo/none: 15 trials, RR 1.25
+   (1.09–1.43), I² 91%, small-study effects, VERY LOW certainty. Continuous: 11 trials, SMD −0.10
+   (−0.40–0.21), I² 90%.** No advantage vs active comparators. **Amnesia RR 2.99 (1.45–6.15); recovery
+   +2.16 min (0.15–4.16).**
+   **THE TWO ANALYSES OF ONE CONSTRUCT DISAGREE IN DIRECTION — when dichotomising reverses the result, the
+   THRESHOLD is doing the work.** **THE FINDING UNDER THE FINDING: satisfaction was primary in 7/40 (18%) and
+   a validated multidimensional instrument (EVAN-G) used in 2 (5%). A meta-analysis cannot settle an outcome
+   82% of its trials measured as an afterthought.** **+2.16 min is a CI excluding zero around nothing
+   clinically.** **Amnesia tripling is the interesting one because for some patients amnesia is the POINT** —
+   and the closing line says so. **CONTEXT, VERIFIED BY AN AUTHOR QUERY NOT FROM MEMORY: senior author
+   A. Maurice-Szamburski was FIRST author of the 2015 JAMA trial finding sedative premedication did not
+   improve patient experience. The index trial's author leading the review of its own question is a
+   NON-FINANCIAL conflict reviews rarely declare — and it cuts both ways.**
+
+**ALSO SWEPT, NAMED NOT SLOTTED:** OLV desaturation ML (`10.1213/ane.0000000000008371`, 604 cases, **F1 0.58
+/ AUC 0.72** at SpO₂ ≤93%, **no threshold best on both F1 and AUC and the authors say so**; BMI OR 1.23,
+right lung collapse OR 3.61; honest about external validation) · remifentanil and AKI
+(`10.1213/ane.0000000000008410`, **98,146** patients, aOR **0.83** (0.78–0.89), RCS dose-response, no
+mortality difference — **exposure is a choice made for reasons that also predict kidney outcomes; the
+dose-response is what a confounder must work harder to produce**) · pre-induction echo clustering and
+post-induction hypotension (`10.1097/eja.0000000000002557`, **no abstract in the index, not in EPMC full
+text — named, not read**).

@@ -7739,3 +7739,45 @@ named gaps; the twelve revised/reaffirmed ASA statements of 20 October; ASA peri
 practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
 NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
 source. Pre-coverage backlog five.**
+
+---
+
+## 2026-12-01
+
+**FALSIFIED — the PMC lifecycle.** Predicted yesterday: 29 Nov's `PMC` at 720 near fifty within two days.
+**It is 720, unmoved; 30 Nov's is still exactly zero.** Generalised from two dates; the next two break it.
+**CORRECTION 24:** yesterday's "every record of movement is PMC, third consecutive day" is reversed — today
+all movement is `MED` (−2 on 28 Nov, −2 on 30 Nov) with every `PMC` component and the whole bucket frozen.
+
+**WATCH TOMORROW, NOT EVIDENCE YET:** `PMC` has never gained in six whole-bucket readings and was wholly
+static for the 24 h after the 30 Nov outage. **Did the outage stop PMC ingestion? Checkable tomorrow.**
+
+**CLOSED — the veterinary precision gap. FIXED at journal level, both candidate rules measured first.**
+Journal rule 26 distinct works / 42 instances over 3,068 records; **title species rule 50 works including
+preclinical papers this archive publishes on purpose and two human case reports.** **My own figure of "two
+in a week" was out by eleven times — it measured my attention, not the filter.**
+
+**CLOSED — the journal-to-journal audit the 27 November one never did.** Eight journals in `JOURNALS_BRIEF`
+and not `JOURNALS_GUIDANCE`. **Exposure NOT zero: `Chest` 2 (both held); `Circulation` 1 guidance-typed +
+15 AHA scientific statements, FOUR of the in-scope ones NOT HELD — the 24 Oct multidisciplinary aortic
+surgery statement is cardiothoracic and core.** **First journal-list hole with a document actually in it.**
+`circulation` and `chest` added.
+
+**HANDED TO TODAY'S GUIDELINES WATCH:** AHA scientific statement on virtual, remote and hybrid cardiac
+rehabilitation (`10.1161/cir.0000000000001494`, 1 Dec). **Also feeds the 11 December AHA/ACC re-check.**
+**Consider whether the three unheld AHA statements should be written up retrospectively.**
+
+**MY OWN FAILURE, RECORDED:** **the 30 November guidelines watch NEVER RAN.** `_guidelines/2026-11-30.md`
+does not exist — the brief was delivered and the session went idle before the watch that had already fired
+was started. **Today's watch must cover it and say the check was a day late rather than back-date it.**
+
+**STILL OUTSTANDING:** **NOVEMBER MONTH AUDIT — DUE TODAY**, classifier fixes scored OUT-OF-SAMPLE,
+**Delphi false negative first, then the secondary-pubType fault** (the journal-to-journal piece above is
+done); **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC re-check 11 December;
+**store the PMC identifier lists per date** — the only way to demonstrate re-dating, and now the only way to
+explain two frozen dates; SCCM paediatric/neonatal end-of-life 2026; how many SCARTD recommendations came
+from Delphi rather than evidence; title-stem check against the remaining named gaps; the twelve
+revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia practice guideline not
+held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028;
+`--alias --record` output wording. **ESPEN website-only; IACTS no readable source. Pre-coverage backlog
+five.**
