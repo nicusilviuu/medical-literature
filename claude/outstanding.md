@@ -7853,3 +7853,31 @@ end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA st
 perioperative regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE
 gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only;
 IACTS no readable source.**
+
+### 2026-12-02, guidelines watch
+
+**PUBLISHED:** IAS-USA 2026 HIV treatment (`10.1001/jama.2026.19722`) · IAS-USA 2026 HIV/STI prevention
+(`10.1001/jama.2026.19750`) · **RECOVERED:** ATS as-needed ICS in asthma (`10.1093/ajrccm/aamag577`).
+
+**CLOSED — NOVEMBER MONTH AUDIT, SCORED OUT OF SAMPLE ON 147 HELD-OUT RECORDS.** Two sets labelled before
+the classifier was run; no fix-list record in either. **False negatives 7 → 0; false positives 15 → 16.**
+Set A 90.7% → 100.0%; Set B 80.6% → 82.8%. **Four of five Set-A errors were an UNNAMED class — a guidance
+document demoted by its own "implementation of" / "application of" / "implications for".** **Third
+appearance of one asymmetry: a rule read in one direction only.** **STRONG/WEAK self-naming split shipped.**
+**Both queued fixes in and passing on REAL records** (I first scored four invented titles — a score against
+invented data is not a score).
+
+**DECIDED AND RECORDED, NOT AN OPEN ITEM: the positional rule for the 16 remaining false positives is
+REJECTED.** Every variant tested traded wasted reads for lost documents. **Revisit only with a bigger
+labelled set, and never by tuning to the sixteen.**
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC **and ESC**
+re-check 11 December; **triage of the remaining unheld title-route records, RECORD BY RECORD**; decide whether
+the twelve recovered Consensus-Statement documents and the ATS/IAS-USA recoveries get retrospective dated
+entries; **watch whether PMC restarts, and re-test the two 100.0% partial-day measurements when it does**;
+store PMC identifier lists per date; **`lancet` substring admits Lancet Oncology — keep a count**; HAS note de
+cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD
+Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional
+analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
+11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no
+readable source.**

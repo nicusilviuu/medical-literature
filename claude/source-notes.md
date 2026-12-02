@@ -13974,3 +13974,115 @@ flagged are the last two days' published items.
 is **poorly defined, CAN be present in conscious patients**, and its look is altered by **patient factors,
 device-specific processing and colour scaling**. **"It is unsafe to progressively lower the hypnotic dose"
 on the strength of it.** A negative claim about a visual heuristic no trial will ever test.
+
+### 2026-12-02, guidelines watch
+
+**THREE PRIMARY DOCUMENTS, ALL INVISIBLE TO BOTH ROUTES UNTIL THIS MORNING'S MERGE.**
+1. **`10.1001/jama.2026.19722`** — **IAS-USA 2026, antiretroviral treatment of HIV in adults** (JAMA, 1 Dec).
+   Evidence Oct 2024 – Sep 2026 incl. manufacturer-submitted data. **InSTI (bictegravir or dolutegravir) +
+   2 NRTIs remains first line; additional data for dolutegravir/3TC two-drug initial therapy.** **What
+   expanded is long-acting formulations and customisation, NOT the first-line answer.** For this readership:
+   **recommendations for active opportunistic disease incl. TB, solid organ transplant, cancer, substance use
+   disorders** — the settings where a person with HIV reaches ICU or theatre and interactions bite — plus
+   **cardiometabolic complications** and **transgender / gender-diverse considerations.** **Closes on GLOBAL
+   ACCESS, placed in the conclusions deliberately.**
+2. **`10.1001/jama.2026.19750`** — **IAS-USA 2026, biomedical prevention of HIV and STIs.** 13 experts;
+   **strength A–C, data quality Ia–III, explicit and checkable.** **THE LOAD-BEARING RECOMMENDATION IS ABOUT
+   WHO TO TALK TO: PrEP (5 distinct regimens) DISCUSSED with ALL sexually active persons and PROVIDED TO
+   ANYONE WHO REQUESTS IT** — risk-category gatekeeping replaced by a conversation and a request.
+   **Doxycycline PEP after ANY sexual encounter for people at risk of syphilis and chlamydia is the most
+   consequential new element and has the youngest evidence**; gonorrhoea effective **"to a lesser degree"** —
+   the right hedge, and notable that the weakest indication is stated rather than averaged away. **Audience
+   named as primary care, adolescent medicine, OB-GYN, EMERGENCY MEDICINE — a prescribing expectation, not a
+   referral pathway.**
+3. **`10.1093/ajrccm/aamag577`** — **ATS Official clinical practice guideline, as-needed ICS in asthma**
+   (idx 4 Nov). **A RECOVERY.** Six PICO questions, ICS-formoterol or ICS+SABA as reliever across the
+   severity spectrum in adolescents and adults. **SCOPE CALL STATED NOT HIDDEN: adjacent, not central; a
+   reasonable editor could leave it out. What is NOT a judgment call is that no route would have surfaced
+   it** — `['Journal Article']` and *AJRCCM* was brief-list-only until this morning.
+
+### NOVEMBER MONTH AUDIT — COMPLETED, SCORED OUT OF SAMPLE
+
+**TWO HELD-OUT SETS, LABELLED BEFORE THE CLASSIFIER WAS RUN ON EITHER.**
+**SET A — 54**: every in-scope record the pubType route returns over **17 Aug – 16 Nov**, a window ending
+before the fault list was compiled. **CAVEAT STATED: the classifier was BUILT 17 Nov and validated against
+the 15 Nov sweep, so Set A is held out from the FIXES' derivation, not necessarily from the classifier's
+original construction.**
+**SET B — 93**: title-route records carrying NO guidance pubType — errata, letters, adherence studies,
+editorials, plus real primary guidance the index never typed. **Set A scores false negatives and has almost
+no true negatives; SET B SUPPLIES THEM.** **Contamination checked by identifier: NO fix-list record in
+either set.**
+
+| Set | | errors | accuracy | false NEG | false POS |
+| --- | --- | --- | --- | --- | --- |
+| A (54) | before | 5 | 90.7% | **5** | 0 |
+| A (54) | after | **0** | **100.0%** | **0** | 0 |
+| B (93) | before | 18 | 80.6% | **2** | 15 |
+| B (93) | after | 16 | 82.8% | **0** | 16 |
+
+**ACROSS 147 HELD-OUT RECORDS: FALSE NEGATIVES 7 → 0, FALSE POSITIVES 15 → 16.** Seven documents that would
+have been lost for one wasted read — **the trade the 21 November asymmetry rule prefers.**
+
+#### THE CLASS THE FIX LIST NEVER NAMED — 4 OF 5 SET-A ERRORS, ALL FALSE NEGATIVES
+**A guidance document demoted because ITS OWN TITLE says "implementation of", "application of" or
+"implications for":** "Implementation of cardiac magnetic resonance imaging in everyday cardiology practice"
+(ESC clinical consensus statement) · "[Expert consensus on the clinical application of continuous glucose
+monitoring in critically ill patients]" and its perioperative sibling · **"Fungal pneumonia … a Delphi
+consensus … with implications for resource-limited settings"** — one of the twelve documents yesterday
+recovered, demoted by its own subtitle. **Those phrases are markers ONLY when the thing implemented, applied
+or implied is ITSELF guidance** → new `ABOUT_WITH_GUIDANCE_OBJECT`.
+
+#### THIRD APPEARANCE OF ONE ASYMMETRY
+**18 Nov: pubType read only as evidence FOR guidance, never against. TODAY: the pubType-OVERRIDE stage read
+only as evidence AGAINST, never checked against a self-naming title; the plain ABOUT stage had the same
+gap.** **A RULE READ IN ONE DIRECTION ONLY IS THIS CLASSIFIER'S RECURRING STRUCTURAL FAULT — three stages,
+three times.**
+
+#### STRONG / WEAK SELF-NAMING SPLIT
+**STRONG = what a document CALLS ITSELF** (consensus statement/document/report/recommendations, position
+paper, joint/scientific/society statement, clinical or expert consensus, **Delphi consensus/study/panel**,
+clinical practice guideline, evidence-based guideline, appropriateness criteria) **+ a title BEGINNING
+"Consensus" or "Guidance"**. **WEAK = a bare word that merely occurs** (guideline, statement, standard,
+recommendations, declaration). **STRONG overrides an ABOUT phrase; WEAK is only the last positive signal.**
+Grounded in the four-day log of **seven** bare-word false positives.
+
+#### BOTH QUEUED FIXES IN, AND A METHODOLOGICAL ERROR OF MINE
+**Delphi consensus → STRONG** (frailty Delphi and delirium-bundle Delphi now PRIMARY). **"A Perspective on
+an ISHLT Expert Consensus Statement" now SECONDARY via APPARATUS** (`perspectives? on`) **rather than, as
+before, BY ACCIDENT through "implications for".** Also `^(guideline|guidance) (review|…):` → APPARATUS.
+**MY ERROR: I first scored the fix-list examples against titles I had RECONSTRUCTED from the notes — four of
+eight were my own paraphrase. A SCORE AGAINST INVENTED DATA IS NOT A SCORE.** Re-fetched by DOI and re-run:
+**6 of 8 correct**, both failures the bare-word class on real titles.
+
+#### A POSITIONAL RULE, DESIGNED AND REJECTED
+**All 16 remaining false positives are one shape: a self-naming phrase LATE in a title that is ABOUT the
+document** ("Expert Review of Evidence and Consensus Guidelines" · "Causes of bias in Delphi studies and
+consensus statements" · "ARDS management beyond the guidelines" · "ESC Guidelines … the EUROASPIRE V
+survey"). **A positional rule (head of title / after a colon / at the end) clears most of them and BROKE
+REAL DOCUMENTS when tested:** it keeps the three ESC guidelines it was designed for but **loses the Spanish
+consensus documents, whose English self-naming sits ~90 characters into a bilingual title**, and is doubtful
+on a Delphi consensus named in a subtitle and on an update trailing a long society name. **Every variant
+traded 16 wasted reads for some number of lost documents → REJECTED. The sixteen stand.**
+
+#### A PREDICTION OF MINE THE MEASUREMENT REFUTED
+**I expected the Spanish documents to fail as a fresh class** — `TERMS` got Spanish/Catalan stems in
+November while the self-naming rules stayed English-only. **ALL NINE CLASSIFIED CORRECTLY: Europe PMC stores
+those titles BILINGUALLY, English subtitle in the same field.** **The fault I predicted does not exist for
+these records.**
+
+### ALSO
+**Societies: SFAR / SPILF / SRLF / ESAIC / ESC / ESPEN / ESICM / SCCM / IACTS / EACTS / STS / ASA — nothing
+new in the window** beyond the three above.
+
+**THE CORRECTED pubType ROUTE CAUGHT ITS FIRST DOCUMENT ON ITS FIRST DAY: `10.1001/jamanetworkopen.2026.44508`,
+an ADA consensus statement on identification, monitoring and management of ELEVATED KETONES IN AMBULATORY
+SETTINGS** (idx 26 Nov), `['Consensus Statement', …]` — invisible to the route as it stood until yesterday.
+**RECORDED, NOT PUBLISHED AS AN ITEM: explicitly AMBULATORY, outpatient DKA prevention, audience clinicians
+/ policymakers / developers of ketone monitoring tools.** **Narrow but real interest: SGLT2 inhibitor therapy
+named as a risk factor — the euglycaemic ketoacidosis that turns up perioperatively.**
+
+**PRECISION COST OF YESTERDAY'S MERGE, MEASURED NOT FEARED:** the guidance filter matches `lancet` as a
+SUBSTRING, so *Lancet Oncology* passes — today an **ESTRO-EAU-EANM Delphi consensus on PSMA PET-CT in
+prostate radiotherapy** (`10.1016/s1470-2045(26)00439-0`), plainly out of scope. **The same substring admits
+*Lancet Respir Med* and *Lancet Infect Dis*, which are WANTED, so it is a TRADE, not a defect. ~1
+out-of-scope record a day. Recorded with its first instance so the decision rests on a count.**

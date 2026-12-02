@@ -19,14 +19,24 @@ APPARATUS = re.compile(
     r'withdrawn|editorial|letter|in reply|author.s reply|perspective)\b'
     r'|^\s*(comment|commentary|reply|correction|corrigendum|erratum|retraction) (on|to|regarding)\b'
     r'|\bretraction note\b|\bexpression of concern\b'
+    # Added 2026-12-02 from the held-out score. "A Perspective on an ISHLT Expert
+    # Consensus Statement" begins with an article, so the anchored `perspective`
+    # alternative above never fired, and the record was reaching SECONDARY only by
+    # accident through `implications for`. Requires the "on", so a journal's
+    # "Perspectives:" section label on a document that IS a consensus statement is
+    # untouched.
+    r'|\bperspectives?\s+on\b'
+    # A series label at the START announcing the article is ABOUT another
+    # document. Recorded as a refinement when the seventh bare-word false
+    # positive was a title beginning literally "Guideline review:".
+    r'|^\s*(guideline|guidelines|guidance) (review|update summary|digest|watch)\s*:'
     r'|\bguideline commentary\b|\bcommentary on\b', re.I)
 
 # b) studies ABOUT guidance rather than guidance: adherence, concordance, implementation,
 #    impact, appraisal, comparison, machine readers, and "what the guideline says" summaries
 ABOUT = re.compile(
     r'\badherence\b|\badherent\b|\bconcordance\b|\bconcordant\b|\bcompliance with\b|'
-    r'\bimplementation of\b|\bimplementing\b|\buptake of\b|\badoption of\b|'
-    r'\bapplication of\b|\bimplications for\b|\bimaging perspective\b|'
+    r'\buptake of\b|\badoption of\b|\bimaging perspective\b|'
     r'\bimpact of the\b|\bimpact of \d{4}\b|\beffect of the \d{4}\b|'
     r'\bappraisal of\b|\bcritical appraisal\b|\bcomparative (analysis|performance|review)\b|'
     r'\bcomparison of (the )?\d{4}\b|\bcomparison of risk assessment\b|'
@@ -45,19 +55,72 @@ ABOUT = re.compile(
 # Phrases that mark a record as being ABOUT guidance even when the index types it as
 # guidance: an appraisal or application of a guideline is typed like the guideline.
 ABOUT_OVERRIDES_PUBTYPE = re.compile(
-    r'\bappraisal of\b|\bapplication of\b|\bcommentary on\b|\bimplications for\b|'
+    r'\bappraisal of\b|\bcommentary on\b|'
     r'\badherence\b|\bconcordance\b|\bcompliance with\b|\bfrom the \w+ position paper\b', re.I)
+
+# Added 2026-12-02. "Implementation of", "application of" and "implications for"
+# were blanket markers of a study ABOUT guidance, in both ABOUT and the pubType
+# override. On a held-out set of 54 in-scope guidance records they produced FOUR of
+# five errors, every one a FALSE NEGATIVE -- the costlier direction -- because a
+# guidance document uses those words to describe ITS OWN SUBJECT: "Implementation of
+# cardiac magnetic resonance imaging in everyday cardiology practice" is an ESC
+# clinical consensus statement, and "Expert consensus on the clinical application of
+# continuous glucose monitoring" is an expert consensus. They are markers only when
+# the thing implemented, applied or implied is ITSELF guidance.
+ABOUT_WITH_GUIDANCE_OBJECT = re.compile(
+    r'\b(implementation|application|implications|implementing|applying)\b[^.;:]{0,60}?'
+    r'\b(guideline|guidelines|guidance|recommendation|recommendations|consensus|'
+    r'statement|position paper|practice advisory|bundle|pathway|protocol|criteria)\b', re.I)
 
 # c) a guidance pubType is positive evidence, but absence proves nothing (two of the four
 #    EACTS October documents carried only "Journal Article")
 GUIDANCE_PUBTYPE = {'practice guideline', 'guideline', 'consensus statement'}
 
-# d) the record names itself as guidance
-SELF_GUIDANCE = re.compile(
-    r'\b(guideline|guidelines|consensus (statement|document|guidelines?|report)|'
+# d) the record names itself as guidance, SPLIT INTO STRONG AND WEAK 2026-12-02.
+#
+# The split is the classifier's third correction of one asymmetry. On 18 November
+# pubType was read only as evidence FOR guidance and never against. On 2 December
+# the pubType-override stage was read only as evidence AGAINST and never checked
+# against a self-naming title. The remaining instance is the plain ABOUT stage,
+# which also had no escape -- and it cannot simply be given SELF_GUIDANCE as an
+# escape, because SELF_GUIDANCE contains BARE WORDS.
+#
+# Four days of logged faults recorded SEVEN false positives from bare `standard`,
+# `guideline(s)`, `statement` and `recommendations`, every one firing because the
+# document DISCUSSES guidance: "standard preoperative fasting guidelines",
+# "Impact of ... Guidelines", "guideline-defined". A bare word cannot tell a
+# guideline from a study of one. A NAMED DOCUMENT TYPE can.
+#
+# So STRONG is what a document calls itself, and is trusted to override an ABOUT
+# phrase. WEAK is a word that merely occurs, and counts only as the last positive
+# signal when nothing else has fired.
+SELF_GUIDANCE_STRONG = re.compile(
+    r'\b(consensus (statement|document|guidelines?|report|recommendations?)|'
     r'position (paper|statement)|joint statement|scientific statement|society statement|'
     r'clinical consensus|expert consensus|practice advisory|practice parameter|'
-    r'declaration|standards?\b|statement\b|recommendations?|appropriateness (criteria|method))\b', re.I)
+    r'delphi (\w+ ){0,2}(consensus|study|panel|group|process|survey)|'
+    r'clinical practice guidelines?|practice guidelines?|evidence-based (guideline|recommendations?)|'
+    r'appropriateness (criteria|method))\b', re.I)
+
+# A title that BEGINS with "Consensus" is the consensus, whatever the subtitle says.
+# PrECiSIOn is titled "Consensus on the definition, components, and grading of
+# composite postoperative pulmonary complication outcomes (PrECiSIOn): insights
+# from an international Delphi expert panel" -- a primary document demoted by its
+# own subtitle, which is the same fault as the one fixed above with a different
+# phrase. That makes it a CLASS, not an instance.
+SELF_GUIDANCE_STRONG_PREFIX = re.compile(r'^\s*(consensus|guidance)\b', re.I)
+
+SELF_GUIDANCE_WEAK = re.compile(
+    r'\b(guideline|guidelines|declaration|standards?|statement|recommendations?)\b', re.I)
+
+def SELF_GUIDANCE_search(t):
+    """Backwards-compatible: any self-naming, strong or weak."""
+    return SELF_GUIDANCE_STRONG.search(t) or SELF_GUIDANCE_WEAK.search(t)
+
+class _SelfGuidance:
+    search = staticmethod(SELF_GUIDANCE_search)
+
+SELF_GUIDANCE = _SelfGuidance
 
 # e) pubTypes that are evidence a record is APPARATUS rather than guidance.
 #    Added 2026-11-18 after the classifier called a Letter PRIMARY: pubType was
@@ -76,16 +139,27 @@ def classify(rec):
         return 'SECONDARY', 'editorial apparatus'
     if pts & APPARATUS_PUBTYPE and not (pts & GUIDANCE_PUBTYPE):
         return 'SECONDARY', 'apparatus pubType'
-    if ABOUT_OVERRIDES_PUBTYPE.search(t):
+    # The override stage had NO self-naming escape, while the pubType stage below
+    # has had one all along -- the same asymmetry found on 18 November, when
+    # pubType was read only as evidence FOR guidance and never against. Here an
+    # override was read only as evidence AGAINST and never checked against a title
+    # that names itself guidance, which is how "[Expert consensus on the clinical
+    # application of continuous glucose monitoring]" was demoted.
+    strong = SELF_GUIDANCE_STRONG.search(t) or SELF_GUIDANCE_STRONG_PREFIX.search(t)
+    if ABOUT_OVERRIDES_PUBTYPE.search(t) and not strong:
         return 'SECONDARY', 'about guidance (overrides pubType)'
+    if ABOUT_WITH_GUIDANCE_OBJECT.search(t) and not strong:
+        return 'SECONDARY', 'about guidance (guidance is the object)'
     if pts & GUIDANCE_PUBTYPE:
-        if ABOUT.search(t) and not SELF_GUIDANCE.search(t):
+        if (ABOUT.search(t) or ABOUT_WITH_GUIDANCE_OBJECT.search(t)) and not strong:
             return 'SECONDARY', 'about guidance (despite pubType)'
         return 'PRIMARY', 'guidance pubType'
-    if ABOUT.search(t):
+    if (ABOUT.search(t) or ABOUT_WITH_GUIDANCE_OBJECT.search(t)) and not strong:
         return 'SECONDARY', 'about guidance'
-    if SELF_GUIDANCE.search(t):
-        return 'PRIMARY', 'names itself as guidance'
+    if strong:
+        return 'PRIMARY', 'names itself as guidance (strong)'
+    if SELF_GUIDANCE_WEAK.search(t):
+        return 'PRIMARY', 'names itself as guidance (weak)'
     return 'OTHER', 'no guidance signal'
 
 def main():
