@@ -13833,3 +13833,144 @@ from "nobody looked".**
 window.** **NEW CALENDAR ITEM: HAS note de cadrage on acute aortic syndromes (SAA) with SFAR, SFCTCV and
 SFMU — NOT mentioned anywhere in the archive. Cardiothoracic, core scope, a guideline in preparation.** The
 UVIH and perioperative clinical nutrition notes de cadrage are already held (30 Sep).
+
+---
+
+## 2026-12-02
+
+### THE LIFECYCLE IS NOT A HYPOTHESIS — PMC HAS ADDED NOTHING ANYWHERE FOR 48 HOURS
+
+| Date | `PMC` 30 Nov | `PMC` 1 Dec | `PMC` 2 Dec |
+| --- | --- | --- | --- |
+| 29 Nov | 720 | 720 | **720** |
+| 30 Nov | 0 | 0 | **0** |
+| 1 Dec | — | 0 | **0** |
+| 2 Dec | — | — | **0** |
+
+**30 Nov has gone THREE FULL DAYS at exactly zero and NEVER FILLED.** **Whole `PMC` bucket 1,004,374 on
+30 Nov, 1 Dec AND 2 Dec — same seven digits three times, not one record added or removed in 48 h.** Last date
+with any PMC records is 29 Nov, also frozen. **PMC stopped indexing anything, for any date, on or about
+30 November — the day of the outage. TIMING, NOT CAUSE:** an outage of minutes does not explain a freeze of
+days, and nothing distinguishes halted ingestion from a deliberate pause from an artefact in the `SRC:PMC`
+facet.
+
+**WHAT THIS RETIRES: three days of my own interpretation.** 27–29 Nov "all movement is PMC"; 1 Dec and 2 Dec
+"all movement is MED". **That is not alternation — it is ONE COMPONENT BEING SWITCHED OFF.** **I was reading
+daily variation in one pipeline's activity as a property of how dates settle.**
+
+### CORRECTION 25 — A HOLE MEASURED WITH THE INSTRUMENT THAT HAS THE HOLE
+
+**Yesterday I found eight journals in `JOURNALS_BRIEF` and not `JOURNALS_GUIDANCE`, then measured each one's
+exposure BY QUERYING GUIDANCE pubTypes.** Six came back zero; I called them latent and added only
+`circulation` and `chest`. **THE SAME PAGE'S CENTRAL FINDING WAS THAT A pubType QUERY CANNOT SEE AN UNTYPED
+DOCUMENT.** I had just shown two full ESC guidelines invisible for that reason and then used that query as
+the test of whether the rest mattered.
+
+**SETTLED WITHIN A DAY BY TODAY'S SWEEP.** *JAMA* published the **2026 IAS-USA recommendations** in two
+parts — antiretroviral treatment of HIV in adults (`10.1001/jama.2026.19722`) and biomedical prevention of
+HIV and STIs (`10.1001/jama.2026.19750`) — **both typed `['Journal Article']`.** Invisible to pubType and so
+invisible to the measurement that cleared *JAMA*.
+
+**RE-MEASURED WITH THE TITLE ROUTE: the seven journals carry 23 in-scope records 17 Aug – 2 Dec, 18 NOT
+HELD.** **AND THE COUNT MUST BE CHASED, NOT QUOTED** (yesterday's other lesson): most are secondary —
+*AJRCCM* on preoxygenation in the 2026 ATS guideline, *AJRCCM* on diastolic pressure in the 2026 Surviving
+Sepsis Campaign guidelines, *JCVA* on the 2025 ESC/EACTS and 2026 ACC documents, *JAMA* news items — **and
+chased by title the primaries ARE HELD** (SSC 2026 across four briefs and both notes; ATS preoxygenation in
+two guidelines entries).
+
+**THREE GENUINELY UNRECORDED PRIMARIES, ALL HANDED TO THE GUIDELINES WATCH:** the two IAS-USA 2026
+recommendations, and **"As-needed inhaled corticosteroids in asthma: an Official American Thoracic Society
+clinical practice guideline"** (`10.1093/ajrccm/aamag577`, 4 Nov, 1,990 chars) — asthma reliever therapy is
+ADJACENT not central, a judgment call either way; **what is not a judgment call is that no route would have
+surfaced it.**
+
+**RULE ADDED: MEASURE A ROUTE'S BLIND SPOT WITH A DIFFERENT ROUTE. A hole measured with the instrument that
+has the hole measures zero.**
+
+**FIXED: `JOURNALS_GUIDANCE` IS NOW `JOURNALS_BRIEF`** — no journal read for research and refused for
+guidance — and the seven are in `guidance_title.sh` too. **Verified: recall 6/6, veterinary exclusion still
+fires, today's brief sweep filters to the SAME 444** (it must, the guidance list was a subset).
+
+### PARTIAL DAY — EIGHTH MEASUREMENT, 100.0% AGAIN, SET-CHECKED
+
+**1 Dec: 185 + 56 yesterday, 185 + 56 today, SET-IDENTICAL** (inter 185 and 56, nothing either way).
+Series: 10.7 · 92.9 · 96.1 · 66.9 · 89.5 · 97.4 · 100.0 · **100.0%.**
+**CAUTION ADDED: all these records are `MED` and `PMC` has been FROZEN throughout both measurements, so these
+two days CANNOT distinguish "the scoped routes are stable" from "nothing was moving in the component that
+moves". The test comes when PMC restarts.**
+
+### INDEX — SEVENTH EXACT DECOMPOSITION
+
+**Whole 49,350,556; eleven buckets summing to 49,350,556; RESIDUAL 0.** `MED` 41,460,663 · `PMC` 1,004,374 ·
+`PAT` 4,229,296 · `PPR` 1,303,060 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,941 ·
+`HIR` 2,868 · `NBK` 5 · `CIT` 624. **+7,134: `MED` +5,885, `PPR` +1,249, every other bucket identical.**
+Gains: 92 · 907 · 1,386 · 2,739 · 7,032 · **7,134** · 2,314 · 5,592 · 7,493 · 8,042 · 8,275 · 10,149 · 15,011.
+**Per-date movement is `MED` on every date that moved (29 Nov −1, 1 Dec −10, 30 Nov unchanged); `PMC` frozen
+on all four.**
+
+### SWEEP
+**185 + 56 + 198 + 32 = 471 collected, 446 unique, 444 after the filter (one veterinary — removed
+AUTOMATICALLY by yesterday's rule — and one informatics artefacts paper), 434 new.** All shortfall zero.
+**Richest sweep in a week, ~2.5× Sunday's.** Gate run to completion before the page, second day: the ten
+flagged are the last two days' published items.
+
+### ITEMS
+
+1. **PEEP-test ΔSV for preload responsiveness** (`10.1053/j.jvca.2026.11.015`, JCVA, pub 13 Nov).
+   **39 adults** pre-incision for cardiovascular surgery, AF/flutter excluded, **Vt 6 mL/kg IBW**; PEEP 10 →
+   0 (the test), then 15° head-down tilt; responder = ΔSV ≥ 10% on tilt. **22/39 responders.**
+   **ΔSV_PEEP AUC 0.92, gray zone 41% · SVV 0.65 / 69% · PPV 0.64 / 64%.** ρ = 0.70 with ΔSV_tilt; 17.8% vs
+   3.5%; cutoff **10.7%** (sens 86.4, spec 88.2).
+   **MECHANISM SOUND, COMPARISON LOADED: SVV and PPV are KNOWN to fail at low Vt and this ran at 6 mL/kg —
+   0.65 and 0.64 are not a discovery, they are the expected performance of indices used outside their
+   validity conditions.** Honest framing: **the PEEP test works where SVV/PPV have already stopped working,
+   which is most of a modern theatre — a reason to use it, not evidence it is three times better.**
+   **LIMITS: AUC AND CUTOFF DERIVED IN THE SAME 39 PATIENTS, no validation set; reference standard is a tilt,
+   itself a surrogate for the bolus anyone cares about; 41% still in the gray zone.**
+2. **RRT and long-term survival after ICU sepsis** (`10.1016/j.ccrj.2026.100233`, Crit Care Resusc, pub
+   21 Nov). **ANZ registry, Jan 2018 – Jun 2023, 80,170 ICU sepsis admissions, 5,588 (7.0%) RRT.**
+   **1-yr 49.7% vs 24.7%; to 5 yr 62.9% vs 43.9%; excess concentrated in the FIRST THREE MONTHS.** Among
+   **69,069 hospital survivors: 1-yr 15.8% vs 14.6% (p = 0.055), 5-yr 38.0% vs 36.3% (p = 0.054), NO
+   increased adjusted risk to five years.**
+   **THE SECOND HALF IS THE INTERESTING ONE AND NEEDS CARE: conditioning on hospital survival IS A COLLIDER**
+   — half the RRT group is dead by one year and the survivors are selected for resilience. **"No excess among
+   survivors" ≠ "RRT causes no long-term harm", and the design cannot make the second claim.**
+   **TWO p VALUES AT 0.055 AND 0.054 REPORTED AS SIMILARITY: fair with 69,069 patients (not an underpowered
+   null), but the numbers are 1.2 and 1.7 POINTS ABSOLUTE, in the direction of worse** — small, consistent in
+   sign, compatible with a real residual too small for this design. **NOTHING on dialysis dependence, CKD
+   progression, or RRT timing / modality / dose — survival is not what AKI is mostly feared for.**
+3. **Interscalene perineural catheter vs single shot, SR+MA+TSA** (`10.1111/anae.70458`, Anaesthesia, 1 Dec).
+   **16 trials, 1,191 patients**, shoulder surgery. **Rest pain 24 h MD −0.8 (−1.4 to −0.1), I² 84%; WITH
+   multimodal MD −0.4 (−1.6 to 0.9), I² 89%; 48 h −0.4 (−1.2 to 0.3); 72 h +0.3 (−0.4 to 0.9). VERY LOW
+   certainty.**
+   **RIGHT ON THE CLINICAL QUESTION FOR THE SIMPLEST REASON: −0.8 on 0–10 is BELOW any accepted MCID
+   (conventionally 1–1.3)** — statistically positive, under the threshold of noticeability.
+   **BUT THE MULTIMODAL CLAIM IS WEAKER THAN THE SENTENCE: subgroup difference p = 0.30 at 24 h — NO evidence
+   of interaction.** "Absent when multimodal was prescribed" **describes what the subgroup estimate looks
+   like, not something the data establish.** Interaction reaches p = 0.03 only at 72 h, **where both subgroups
+   are null — an interaction between two nulls.** **Conclusion survives: no clinically meaningful advantage
+   in contemporary practice; multimodal absorbing the catheter's ground is a plausible ACCOUNT of that, not a
+   measured finding.**
+4. **AI-assisted POCUS training in novices, SR** (`10.1186/s13054-026-06296-z`, Crit Care, pub 11 Sep, idx
+   2 Dec). PROSPERO **CRD42025267700** registered before extraction; 1 Jan 2020 – 20 May 2026; RoB 2 and
+   ROBINS-I; GRADE. **6,871 records → 28 full texts → SIX studies (4 RCT, 2 non-randomised), 293
+   participants.**
+   **THE SINGLE LOW-RISK TRIAL POINTS BOTH WAYS AND THIS IS THE MOST IMPORTANT THING IN THE REVIEW:**
+   non-inferiority met on the **5-point RACE margin** (AI 13.39 ± 2.79 vs traditional 15.77 ± 1.89, upper
+   one-sided 95% limit 3.60) **with traditional numerically higher at EVERY time point** — and
+   **SIGNIFICANTLY FEWER AI-trained participants produced images adequate to interpret LV/RV function,
+   pericardial effusion and volume status: 50.0% vs 81.8%, p = 0.026.** **A margin met on a scored scale
+   while usable scans fell by a third: the scale and the purpose came apart and only the scale was
+   pre-specified.**
+   Second RCT **withdrew AI before assessment** (apical 4-chamber 57 s vs 85 s; quality 4.5 vs 2); the
+   superiority trial has **40% post-allocation exclusions**, presented as exploratory. Benefit concentrates in
+   **apical views**; retention at 3 months comparable. **Reviewers NAME the construct problem: trials differ
+   in whether AI remained available at assessment and therefore estimate DIFFERENT THINGS.** **Nothing on
+   clinical decision-making, nothing on cost-effectiveness, all cardiac, healthy/standardised subjects;
+   GRADE low and very low.** Conclusion — complement, not replacement — is what the evidence supports.
+
+**ALSO SWEPT, NAMED NOT SLOTTED:** **"Sailing too close to the rocks"** (`10.1016/j.bja.2026.10.022`, BJA,
+1 Dec) — **an EDITORIAL, no new data, safety message worth carrying.** The alpha-delta spectrogram appearance
+is **poorly defined, CAN be present in conscious patients**, and its look is altered by **patient factors,
+device-specific processing and colour scaling**. **"It is unsafe to progressively lower the hypnotic dose"
+on the strength of it.** A negative claim about a visual heuristic no trial will ever test.

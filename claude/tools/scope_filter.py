@@ -110,13 +110,34 @@ JOURNALS_GUIDANCE = [
     # statement, which is cardiothoracic surgery and squarely in scope.
     # THE FIRST JOURNAL-LIST HOLE WITH A DOCUMENT ACTUALLY IN IT.
     "circulation", "chest",
+    # 2 DECEMBER: THE REST OF THEM, AND A CORRECTION TO HOW YESTERDAY MEASURED.
+    # Yesterday I measured the exposure of each brief-only journal by querying
+    # guidance pubTypes, found six at zero, called their holes latent and added
+    # only Circulation and Chest. THE MEASUREMENT USED THE VERY ROUTE WHOSE
+    # BLINDNESS THE SAME DAY'S FINDING WAS ABOUT. One day later JAMA published
+    # two IAS-USA 2026 recommendations -- HIV treatment and HIV/STI prevention
+    # -- both typed ['Journal Article'], invisible to pubType and therefore
+    # invisible to the measurement that said JAMA was safe to leave out.
+    #
+    # RE-MEASURED WITH THE TITLE ROUTE, which is the instrument that can see an
+    # untyped document: over 17 August to 2 December these seven journals carry
+    # 23 in-scope records, 18 of them not in the archive. Chased one by one,
+    # most are secondaries whose primary documents the archive does hold -- the
+    # 2026 Surviving Sepsis Campaign guidelines and the 2026 ATS preoxygenation
+    # guideline among them. The genuinely unrecorded primaries are the two
+    # IAS-USA recommendations and an Official ATS clinical practice guideline on
+    # as-needed inhaled corticosteroids in asthma (10.1093/ajrccm/aamag577).
+    #
+    # MEASURE A ROUTE'S BLIND SPOT WITH A DIFFERENT ROUTE. A hole measured with
+    # the instrument that has the hole measures zero.
+    #
+    # The guidance list is now the brief list. There is no longer a journal this
+    # archive will read for research and refuse to read for guidance.
+    "anesth analg", "can j anaesth", "j cardiothorac vasc anesth", "jama",
+    "n engl j med", "lancet", "am j respir crit care med",
 ]
 
-JOURNALS_BRIEF = JOURNALS_GUIDANCE + [
-    "anesth analg", "can j anaesth", "eur j anaesthesiol",
-    "j cardiothorac vasc anesth", "circulation", "jama", "n engl j med",
-    "lancet", "am j respir crit care med", "chest",
-]
+JOURNALS_BRIEF = JOURNALS_GUIDANCE
 
 # The one EXCLUSION in this filter, added 2026-12-01. Everything else here
 # decides what to KEEP; this decides what to drop before any keep rule runs.

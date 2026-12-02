@@ -7817,3 +7817,39 @@ gaps; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperat
 practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
 NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no readable
 source.**
+
+---
+
+## 2026-12-02
+
+**THE PMC LIFECYCLE IS DEAD, NOT PENDING.** 30 Nov at exactly zero for THREE DAYS, never filled; whole `PMC`
+bucket 1,004,374 on three consecutive readings — **nothing added or removed anywhere in 48 h.** **Three days
+of my own per-source interpretation retired: PMC-only then MED-only movement is ONE COMPONENT SWITCHED OFF,
+not a pattern.** **WATCH: when PMC restarts, (a) does per-date churn return, and (b) do the two 100.0%
+partial-day measurements survive? They cannot distinguish stable routes from a frozen component.**
+
+**CORRECTION 25 — I MEASURED A ROUTE'S BLIND SPOT WITH THE ROUTE THAT HAS IT.** Yesterday's journal-list fix
+cleared six journals on a pubType exposure query, on the same page that proved pubType cannot see untyped
+documents. **JAMA published two IAS-USA 2026 recommendations the next day, both `['Journal Article']`.**
+**RULE: measure a route's blind spot with a DIFFERENT route.** **`JOURNALS_GUIDANCE` is now `JOURNALS_BRIEF`;
+the seven journals added to `guidance_title.sh` too.**
+
+**HANDED TO THE GUIDELINES WATCH — three unrecorded primaries:**
+- `10.1001/jama.2026.19722` — Antiretroviral Drugs for Treatment of HIV Infection in Adults, 2026 IAS-USA
+- `10.1001/jama.2026.19750` — Biomedical Prevention of HIV and STIs, 2026 IAS-USA
+- `10.1093/ajrccm/aamag577` — As-needed inhaled corticosteroids in asthma, **Official ATS clinical practice
+  guideline**, 4 Nov (adjacent not central — a judgment call, but no route surfaced it)
+
+**CHASED AND CLOSED — not misses after all:** the 2026 Surviving Sepsis Campaign guidelines (held across four
+briefs and both notes) and the 2026 ATS preoxygenation guideline (held in two guidelines entries). **The
+secondaries pointing at them were in the unheld list; the primaries are held. CHASE, DO NOT COUNT.**
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC **and ESC**
+re-check 11 December; **the two classifier fixes scored OUT OF SAMPLE — still not done, displaced twice now**;
+**triage of the remaining unheld title-route records, RECORD BY RECORD**; decide whether the twelve recovered
+Consensus-Statement documents get retrospective dated entries; store PMC identifier lists per date; HAS note
+de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) — watch for publication; SCCM paediatric/neonatal
+end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; ASA
+perioperative regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE
+gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only;
+IACTS no readable source.**
