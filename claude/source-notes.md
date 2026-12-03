@@ -14086,3 +14086,148 @@ SUBSTRING, so *Lancet Oncology* passes — today an **ESTRO-EAU-EANM Delphi cons
 prostate radiotherapy** (`10.1016/s1470-2045(26)00439-0`), plainly out of scope. **The same substring admits
 *Lancet Respir Med* and *Lancet Infect Dis*, which are WANTED, so it is a TRADE, not a defect. ~1
 out-of-scope record a day. Recorded with its first instance so the decision rests on a count.**
+
+---
+
+## 2026-12-03
+
+### SEVEN RECORDS LEFT THE INDEX AND THEY HAVE NAMES — REMOVAL, NOT RE-DATING
+
+**2 Dec re-swept: title 198 → 193 (GONE 5, new 0), journal 32 → 30 (GONE 2, new 0).** **NOT scattered
+attrition — TWO BLOCKS.** Five are a contiguous *Acta Orthop Belg* run (`10.56126/77.4.40`, `.43`, `.44`,
+`.46`, `.48` — carbohydrate preloading/core temp; aprotinin+TXA on ROTEM; regional techniques; intrathecal
+morphine; mild hypothermia vs normothermia in paediatric cardiac surgery). Two are a *JAMA* pair
+(`10.1001/jama.2026.15067`, `.15064` — a poem and its companion).
+
+**THE IDENTIFIER LISTS EXISTED ALL ALONG IN THE STORED SWEEP FILES. The standing action "store PMC id lists
+per date" was asking for something the brief sweep already keeps.**
+
+**CHECKED TWO WAYS, because one way has failed before (24 Nov):** `DOI:` query → nothing for all five
+tested; **title route** → `hitCount` 0 for the carbohydrate-preloading, aprotinin-ROTEM and mild-hypothermia
+papers, and `TITLE:"The White Room"` returns four unrelated 2008 records. **TWO INDEPENDENT ROUTES, BOTH
+EMPTY → REMOVAL. THE RE-DATING HYPOTHESIS (standing since 26 Nov) IS REFUTED FOR THESE RECORDS.** May still
+describe PMC, a different component. **Cause not established; the block structure is the only clue — a
+contiguous issue and a publisher pair, the shape of a deposit withdrawn wholesale.**
+
+**NONE OF THE SEVEN WAS EVER PUBLISHED HERE (checked by identifier).** **Had the mild-hypothermia paper
+reached a page, the archive would carry a citation the index cannot resolve. A REAL HAZARD OF REPORTING FROM
+A SAME-DAY SWEEP, measured today rather than imagined.**
+
+### CORRECTION 26 — THE COLLAPSE I CALLED FALSIFIED ARRIVED ON DAY FOUR
+
+| Date | 30 Nov | 1 Dec | 2 Dec | 3 Dec |
+| --- | --- | --- | --- | --- |
+| 29 Nov `PMC` | 720 | 720 | 720 | **81** |
+| 30 Nov `PMC` | 0 | 0 | 0 | **0** |
+
+**720 → 81 = −88.75%, which IS the "~90%" the lifecycle predicted. SHAPE RIGHT, TIMING WRONG (day 4, not
+day 2).** **My 2 December escalation — "the lifecycle is not a hypothesis at all" — was an OVERCORRECTION
+made on two days of a frozen component.** **Stated separately: the COLLAPSE half is now supported on a third
+date; the FILLING half remains FALSE — 30 Nov has held exactly zero for FOUR days and never filled.**
+
+### CORRECTION 27 — "PMC INDEXES NOTHING SAME-DAY" IS FALSIFIED BY TODAY
+
+Published 30 Nov on ONE day's zero and repeated twice. **Today's own date holds SIX PMC records.** Six
+against 6,536 `MED` is almost nothing, **and it is not zero, which is what the claim said.** **A claim that
+something NEVER happens needs more than three days of it not happening — above all when those three days
+were a frozen pipeline.**
+
+**THE FREEZE ENDED DOWNWARD: whole `PMC` 1,004,374 on 30 Nov, 1 Dec AND 2 Dec → 1,003,130 today, −1,244.**
+First movement in 48 h is a REMOVAL, which fits the day's other finding and not re-dating.
+
+### THE PARTIAL-DAY METRIC BREAKS — THE NAME WAS THE PROBLEM
+
+**Today's 2 Dec reading is SMALLER than yesterday's: 198+32 → 193+30 = 102.6% "complete".** **A fraction
+above 100% is the metric telling you its name is wrong.** It was never a completeness fraction — it is a
+**day-over-day delta on the same query**, interpretable as completeness only while the index filled
+monotonically. Series: 10.7 · 92.9 · 96.1 · 66.9 · 89.5 · 97.4 · 100.0 · 100.0 · **102.6%.** **RECORDED AS
+DELTAS FROM TODAY.**
+
+**AND IT SETTLES YESTERDAY'S CAUTION.** I wrote that the two 100.0% days could not distinguish stable scoped
+routes from a frozen component and the test would come when PMC restarted. **PMC restarted and the sweep
+moved too — but the sweep's movement is entirely `MED`.** **The scoped routes are NOT intrinsically stable.
+The two 100.0% days were a property of those days.**
+
+### INDEX — EIGHTH EXACT DECOMPOSITION, AND TWO FIRSTS
+
+**Whole 49,357,053; eleven buckets summing to 49,357,053; RESIDUAL 0.** `MED` 41,467,171 · `PMC` 1,003,130 ·
+`PAT` 4,229,296 · `PPR` 1,304,292 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,942 ·
+`HIR` 2,868 · `NBK` 5 · `CIT` 624. **+6,497: `MED` +6,508, `PPR` +1,232, `CTX` +1, `PMC` −1,244.**
+Gains: 92 · 907 · 1,386 · 2,739 · 7,032 · 7,134 · **6,497** · 2,314 · 5,592 · 7,493 · 8,042 · 8,275 ·
+10,149 · 15,011. **`CTX` MOVED FOR THE FIRST TIME IN THE SERIES (+1) after reading 3,941 every previous
+day.**
+**Per-date: 2 Dec −26 all `MED`; 29 Nov −639 all `PMC`; 30 Nov and 1 Dec UNCHANGED. Today: 6,536 `MED`,
+1,244 `PPR`, 6 `PMC`.**
+
+### SWEEP
+**193 + 30 + 150 + 53 = 426 collected, 404 unique, 402 after the filter, 395 new.** All shortfall zero.
+Gate run to completion before the page, third day.
+
+### ITEMS
+
+1. **Preoperative SGLT2i and postoperative cardiorenal outcomes** (`10.1016/j.bja.2026.10.017`, BJA, pub
+   2 Dec). TriNetX Apr 2013 – Jan 2020, PS-matched on age/sex/procedure/comorbidity/socioeconomic status.
+   **2,148,498 T2DM without HF IDENTIFIED, 11,416 MATCHED**; 224,944 with HF.
+   **PRIMARY (30-day MACE) NEGATIVE: OR 0.69 (0.47–1.03), adjusted p = 0.16.** Secondaries: **AKI RR 0.48
+   (0.37–0.62) · stroke 0.62 (0.45–0.85) · ICU admission 0.54 (0.40–0.73)**; with HF, MACE RR 0.41
+   (0.20–0.82), AKI 0.63 (0.47–0.85).
+   **THE CONCLUSION IS WRITTEN FROM THE SECONDARIES** — "was be associated" (typo as printed) — **without
+   noting that the nominated primary crossed 1.0.**
+   **THE EFFECT SIZES ARGUE AGAINST THEMSELVES: halved AKI and −46% ICU admission exceed what SGLT2i achieve
+   for renal endpoints in their own RCTs over YEARS, in a 30-DAY window in a claims database.** **The
+   2013–2020 era is the worst case for healthy-user bias** — newer costly agents, engaged specialists,
+   adherent patients; **PS matching on comorbidity and socioeconomic status does not match on
+   conscientiousness**, and the comparator "other T2DM medications" includes people switched OFF newer agents
+   for reasons that predict bad outcomes. **Primary as OR, every secondary as RR → headline and support
+   non-comparable. 11,416 of >2 million = 0.5% matched.**
+   **THE REASON TO PUBLISH: DIRECT TENSION WITH YESTERDAY'S ADA KETONES CONSENSUS**, which names SGLT2i as a
+   risk factor for elevated ketones — the euglycaemic DKA for which these drugs are withheld preoperatively.
+   **One document calls the drug a perioperative hazard worth stopping; this reports that those who took it
+   did better. Both hold if the benefit is confounded and the hazard real.**
+2. **4F-PCC dosing in cardiac surgery on CPB** (`10.1053/j.jvca.2026.10.039`, JCVA, pub 24 Oct, idx 3 Dec).
+   Single centre, **PRE-POST**, Apr 2024 – Oct 2025, **341 of 936 screened: 154 at 1,000 IU, 187 at
+   1,500 IU.** Primary = successful haemostatic response (no reexploration, no repeat 4F-PCC, no non-RBC
+   allogeneic transfusion 1–24 h); NI margin **10%**.
+   **74.68% vs 74.87%; adjusted ARD −0.24% (−8.98 to 8.49); chest tube output no different at 6 or 24 h;
+   adjusted cost −$885/patient (−$1,262 to −$509).**
+   **THE COST SAVING IS THE DELIVERABLE AND IS WELL ESTIMATED.** **The equivalence claim is weaker: PRE-POST
+   confounds dose with every secular change; the CI runs to 8.49% against a 10% margin — met with little
+   room, and 10 points of haemostatic failure is a GENEROUS margin for bleeding; the composite includes
+   non-RBC allogeneic transfusion, A CLINICIAN'S DECISION, so it partly measures transfusion culture.**
+   **READ 74.7% FIRST: a quarter failed on BOTH doses.** Authors call for RCTs — right.
+3. **GDF15 in sepsis and ARDS** (`10.1186/s13054-026-06314-0`, Crit Care, pub 11 Sep, idx 3 Dec). Four
+   cohorts, **N = 1,247**: FACTT 400, ROSE 160, CLOVERS 595, **EARLI 92**. Hyperinflammatory phenotype →
+   higher GDF15 in all four (p < 0.001). **Independently associated with mortality in the THREE TRIAL
+   COHORTS and NOT in EARLI.** Of eight biomarkers, **highest random-forest importance in EVERY trial cohort
+   and SEVENTH OF EIGHT in EARLI**, where IL-8 came first. Multi-omics → integrated stress response, OXPHOS,
+   **impaired fatty acid β-oxidation**, r = 0.69 with a prior mortality-associated metabolic signature.
+   **THE DISCORDANCE IS THE FINDING AND IT IS IN THE ABSTRACT, NOT THE LIMITATIONS: trial populations are
+   enrolled against criteria and managed to protocol, and that selection is part of what the biomarker
+   predicts.** EARLI is also smallest (92) so the ranking is unstable — **but the direction should make
+   anyone cautious carrying a trial-derived biomarker to the bedside.** Discrimination gain **"modest"**;
+   fluid-strategy interactions **not significant**; prognosis **did not differ between phenotypes**.
+   **Conclusion distinguishes PROGNOSTIC from PREDICTIVE enrichment — the distinction most biomarker papers
+   blur.**
+4. **Innate Immunity Score** (`10.1186/s13054-026-06467-y`, Crit Care, pub 18 Nov, idx 3 Dec, NCT06801873).
+   **110 healthy volunteers given 1 ng/kg IV LPS**, cytokine response + monocyte RNA-seq → **46 weighted
+   genes → a CONTINUOUS score**; applied to **five cohorts, n = 1,267**; intersected with Mars, SRS, CTS,
+   ARDS phenotypes, SRSq and myeloid/lymphoid scores. Tracks immune activation, severity, organ dysfunction,
+   mortality. **Distinct pathways (innate up; downstream TCR signalling, second messengers, CD28-family
+   T-cell regulation down) → NOT a relabelling of hyperinflammatory.** **Three-gene ratio
+   log2[(GPR84, PIM1):SLC27A1] reproduces it at r = 0.91.**
+   **THE QUOTABLE RESULT: HTE for hydrocortisone — harm below 0.66 (69% of patients), benefit above (31%),
+   p = 0.039**; no interaction with SRSq (0.660), myeloid (0.648) or lymphoid (0.385).
+   **THAT p VALUE IS DOING FAR TOO MUCH WORK: a single interaction test at 0.039, secondary, pooled, for a
+   claim that corticosteroids HARM two-thirds of septic patients. "Suggesting harm" is the authors' verb and
+   will not survive the first slide deck.** Three negative comparator tests and one positive is offered as
+   support and is equally consistent with chance. **Anchoring in a known perturbation rather than clustering
+   IS a real advance — the score means something before it is fitted to outcomes — BUT endotoxin challenge in
+   110 healthy young volunteers is not sepsis**, and the score may index constitutional responsiveness.
+   **AND THE IN-SILICO DRUG PREDICTION RETURNING CORTICOSTEROIDS, FOLLOWED BY A CORTICOSTEROID HTE ANALYSIS,
+   IS CLOSE TO CIRCULAR — not independent support.**
+
+**ALSO SWEPT:** procedural sedation review (`10.1001/jamasurg.2026.5768`, JAMA Surg, 2 Dec) — for surgeons
+and proceduralists. **Framing is the useful part: sedation as a FLUID CONTINUUM not discrete states; safety
+as a property of SYSTEMS not drugs; success = ability to RESCUE from a depth deeper than intended.** Names
+**universal capnography**, **dexmedetomidine and remimazolam**, **GLP-1 RAs** (gastric emptying, aspiration)
+and **PeRLS** — the same document the guidance-route audit met two days ago.

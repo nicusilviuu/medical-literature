@@ -7881,3 +7881,38 @@ Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; A
 analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **ESPEN website-only; IACTS no
 readable source.**
+
+---
+
+## 2026-12-03
+
+**CLOSED — PER-DATE SHRINKAGE IN `MED` IS REMOVAL, NOT RE-DATING.** Seven records named and gone from 2 Dec:
+five a contiguous *Acta Orthop Belg* issue run, two a *JAMA* pair. **Absent on BOTH the DOI and the title
+route.** **The identifier lists the standing action asked for were already in the stored sweep files —
+comparing two of them is the test.** **Re-dating may still describe PMC; it does not describe this.**
+**NEW HAZARD, MEASURED: a same-day sweep can report a record the index later removes. None of the seven had
+been published, but the mild-hypothermia paper would have been publishable.**
+
+**CORRECTION 26: the 29 Nov PMC collapse ARRIVED — 720 → 81 (−88.75%) on DAY FOUR.** Lifecycle **shape right,
+timing wrong**; my 2 Dec escalation ("not a hypothesis at all") was an **overcorrection on two days of a
+frozen component.** **Filling half still FALSE: 30 Nov zero for four days.**
+**CORRECTION 27: "PMC indexes nothing same-day" FALSIFIED — today's date holds SIX.**
+**PMC freeze ended DOWNWARD: 1,004,374 ×3 readings → 1,003,130 (−1,244).**
+
+**METRIC RENAMED: the partial-day figure is a DAY-OVER-DAY DELTA, not a completeness fraction** — today's
+2 Dec reading is SMALLER than yesterday's (102.6%). **A fraction above 100% is the metric telling you its
+name is wrong.** **And the scoped routes are NOT intrinsically stable: they lost 7 records, all `MED`, while
+PMC moved.**
+
+**WATCH TOMORROW:** does 29 Nov fall further from 81 (the lifecycle's floor was ~54 on two earlier dates)?
+Does 30 Nov EVER fill? Does `CTX` move again after its first change in the series (+1)?
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC **and ESC**
+re-check 11 December; **triage of the remaining unheld title-route records, RECORD BY RECORD**; decide whether
+the twelve recovered Consensus-Statement documents and the ATS/IAS-USA recoveries get retrospective dated
+entries; **`lancet` substring admits Lancet Oncology — keep a count (1 so far)**; HAS note de cadrage on acute
+aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the
+twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia practice
+guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393
+expected ~2028; `--alias --record` output wording. **The positional classifier rule stays REJECTED — revisit
+only with a bigger labelled set. ESPEN website-only; IACTS no readable source.**
