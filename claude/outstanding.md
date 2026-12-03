@@ -7916,3 +7916,29 @@ twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative region
 guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393
 expected ~2028; `--alias --record` output wording. **The positional classifier rule stays REJECTED — revisit
 only with a bigger labelled set. ESPEN website-only; IACTS no readable source.**
+
+### 2026-12-03, guidelines watch
+
+**PUBLISHED:** ASIPP 2026 sedation/fasting in interventional pain management (PMID 43123757, **no DOI**) ·
+**RECOVERED:** day surgery consensus (`10.1111/anae.70408`, Association of Anaesthetists + BADS + APAGBI) and
+tandem ECMO/CRRT nutrition practice points (`10.1016/j.jcrc.2026.155711`).
+
+**CLOSED — THE STANDING TRIAGE.** Nine candidates: **5 HELD under a different identifier · 3 are 2020 PMC
+back-deposits · 2 genuinely missing.** **RULE: an identifier check can only say "found"; only a title check
+can say "absent"** (third instance this week). **RULE: on the title route read `pubYear` before treating a
+record as new** — `PMC72…` ids are 2020 deposits. **NEW: the two-record shape now has copies that DISAGREE
+ON THE DATE** (AF-in-ICU: MED 14 Sep 2026 vs PMC 1 Jan 2026) — **name which record a date came from.**
+
+**NOTED, NOT AN ACTION:** ASIPP declines to mandate capnography for moderate sedation one day after the
+*JAMA Surg* review called universal capnography the standard. **Not reconcilable by averaging; different
+settings. Watch whether a society resolves it.**
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC **and ESC**
+re-check 11 December; decide whether the recovered documents (twelve Consensus-Statement ones, ATS, IAS-USA,
+day surgery, ECMO/CRRT) get retrospective dated entries; **watch whether 29 Nov PMC falls further from 81,
+whether 30 Nov ever fills, whether `CTX` moves again**; **`lancet` substring admits Lancet Oncology — count
+is 1**; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal
+end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; ASA
+perioperative regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia
+RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional
+classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**

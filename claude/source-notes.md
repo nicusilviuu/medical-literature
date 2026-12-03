@@ -14231,3 +14231,94 @@ and proceduralists. **Framing is the useful part: sedation as a FLUID CONTINUUM 
 as a property of SYSTEMS not drugs; success = ability to RESCUE from a depth deeper than intended.** Names
 **universal capnography**, **dexmedetomidine and remimazolam**, **GLP-1 RAs** (gastric emptying, aspiration)
 and **PeRLS** — the same document the guidance-route audit met two days ago.
+
+### 2026-12-03, guidelines watch
+
+**ONE NEW, TWO RECOVERED.**
+
+**NEW — ASIPP 2026 sedation and fasting in interventional pain management** (*Pain Physician* 29, Nov 2026,
+idx 3 Dec, **PMID 43123757, NO DOI IN THE INDEX**, 5,128-char abstract, types `['IM','Guideline','Review',
+'Journal Article']`). **THE CLINICAL ARGUMENT IS A MECHANISM, NOT COST: deep sedation during needle placement
+MASKS NEURAL INJURY** — the patient cannot report the paraesthesia that would stop the needle. **For most
+interventional pain procedures LOCAL ALONE OR MINIMAL SEDATION is sufficient and preferred**; moderate
+sedation / MAC reserved for documented medical necessity. **Monitoring: continuous pulse oximetry, BP and
+rhythm standardised when sedated; quantitative capnography FOR deep sedation / MAC / GA, "MAY BE CONSIDERED"
+for moderate, NOT MANDATORY for local or minimal.**
+**METHODS THOROUGH, EVIDENCE THIN AND IT SAYS SO:** IOM trustworthy-guideline criteria, PRISMA-2020-informed
+scoping search, modified GRADE/AHRQ, multi-round Delphi. **Evidence "dominated by observational studies,
+extrapolated evidence from procedural sedation in other specialties, and expert consensus, with few
+procedure-specific RCTs" — graded PREDOMINANTLY LEVEL III/IV TO V**, isolated I/II only for some
+pharmacologic comparisons, monitoring modalities and ASIPP's own 2026 facet joint recommendations.
+**TWO THINGS TO WEIGH. (1) THE UNANIMITY: 15 statements, 40 authors, 100% ACCEPTANCE AFTER 3 ROUNDS.** A
+Delphi reaching complete agreement on every statement has either found settled ground or pitched its
+statements where agreement was assured; **with Level III–V evidence the second is worth considering, and the
+number that would resolve it — how many statements failed a round before rewriting — is NOT REPORTED.**
+**(2) THE COVERAGE FRAMEWORK: the guideline situates itself within the Medicare Administrative Contractor
+LOCAL COVERAGE DETERMINATION framework, described as "GOVERNING", and the LCDs and the guideline CONVERGE on
+the same restriction.** **When a clinical recommendation and a payment rule coincide a reader should see
+which leads.** To its credit it NAMES the framework and notes that for SCS, PNS, vertebral augmentation,
+basivertebral ablation and MISS **"coverage policy and clinical practice diverge more"**.
+**AND IT ARGUES WITH YESTERDAY'S BRIEF, ONE DAY LATER:** the 2 Dec *JAMA Surg* review named "a shift toward
+UNIVERSAL CAPNOGRAPHY as a monitoring standard"; **ASIPP declines to mandate it for moderate sedation.**
+**Both defensible and not reconcilable by averaging** — the review addresses settings where depth achieved
+exceeds depth intended; ASIPP addresses procedures whose aim is a patient who can speak. **ASIPP's
+"requirements remain genuinely contested among authorities" is the most useful sentence either document has
+on it, because it is the only one that tells the reader there is a disagreement.**
+
+**RECOVERED — day surgery consensus statement** (`10.1111/anae.70408`, *Anaesthesia*, 15 Sep, idx 16 Sep;
+**Association of Anaesthetists + BADS + APAGBI**). UK day surgery rates **> 85%** with wide variation.
+Two-round modified Delphi on a targeted review. Covers selection, pre-assessment and optimisation;
+**comorbidities incl. frailty, obesity, OSA**; urgent and emergency surgery; logistics; anaesthetic
+techniques; discharge. **A MAINSTREAM SOCIETY DOCUMENT COVERING 85% OF ELECTIVE SURGERY THAT SAT UNRECORDED
+FOR ELEVEN WEEKS — the clearest single justification for the triage.** **A two-round Delphi on a targeted
+review is a modest base for recommendations about who may safely go home; the statement calls itself
+"pragmatic", the right word.**
+
+**RECOVERED — tandem ECMO/CRRT nutrition practice points** (`10.1016/j.jcrc.2026.155711`, *J Crit Care*,
+24 Aug, PROSPERO CRD420250651962). **THE REAL CONTRIBUTION IS NEGATIVE: "none were found to specifically
+examine nutritional strategies in patients receiving both therapies simultaneously."** Everything following
+is extrapolation and the authors label it **"provisional, consensus-informed clinical practice points"**, not
+recommendations. Eight points: **malnutrition assessment within 48 h**; early enteral preferred, parenteral a
+safe alternative; **protein 2–2.5 g/kg/day adults, 3–3.5 paediatric**; cautious carbohydrate and lipid;
+**proactive replacement of vitamins and trace elements lost through CRRT**. **THE PROTEIN TARGETS WILL BE
+QUOTED AND HAVE LEAST BEHIND THEM** — above the range of general adult critical care nutrition guidance
+(my reading, not their claim), derived by reasoning about losses across two circuits because no trial exists.
+**CONSENSUS BAR IS LOW FOR A DOSING RECOMMENDATION: ">70% assigning ≥3 on a 5-point Likert" — a 3 of 5 is
+indifference, not agreement.** **The trace-element point is the one to act on: mechanistic, measurable,
+cheap, and independent of the missing trials.**
+
+### THE STANDING TRIAGE — DONE, AND IT INDICTS THE METHOD NOT THE ARCHIVE
+
+**Nine title-route records labelled PRIMARY and absent on an IDENTIFIER check. Triaged one by one:**
+
+| Group | n | What |
+| --- | --- | --- |
+| **HELD ALL ALONG** | **5** | present under a DIFFERENT identifier |
+| **NOT NEW** | **3** | 2020 documents back-deposited into PMC with a 2026 index date |
+| **GENUINELY MISSING** | **2** | day surgery consensus · ECMO/CRRT practice points |
+
+**THE FIVE:** PUMA airway foundation AND PUMA tracheal extubation (`_guidelines/2026-08-28.md`) · ARDS
+low-resource consensus (THREE entries) · AF-in-ICU guidelines (`_guidelines/2026-10-20.md`) · PROSPECT hallux
+valgus (`_guidelines/2026-11-01.md`). **THIRD TIME IN A WEEK AN IDENTIFIER ROUTE UNDER-REPORTED COVERAGE.**
+**RULE IN ITS STRONGEST FORM: AN IDENTIFIER CHECK CAN ONLY EVER SAY "FOUND". ONLY A TITLE CHECK CAN SAY
+"ABSENT".**
+
+**THREE RECORDS SIX YEARS OLD THAT ARRIVED LAST MONTH:** `PMC7270576` · `PMC7245242` · `PMC7351396` — Spanish
+COVID-19 consensus documents, **`pubYear` 2020, first publication March / January / July 2020, `FIRST_IDATE`
+20 November 2026.** **The aggregator's old-paper-under-today's-date habit IN PMC FORM, and worse: six years
+old. THE ACCESSION NUMBER GIVES IT AWAY — a `PMC72…` id is a 2020 deposit.** **RULE: on the title route, READ
+`pubYear` BEFORE TREATING A RECORD AS NEW.** The pubType route has never shown this because guidance-typed
+back-deposits are rarer; **the title route is broad by design and will show it again.**
+
+**NEW VARIANT OF THE TWO-RECORD SHAPE — THE COPIES DISAGREE ABOUT THE DATE.** AF-in-ICU guidelines exist as
+MED PMID 42894798 (firstPub **14 Sep 2026**) and `PMC13676918` (firstPub **1 Jan 2026**). **Same document,
+two records, EIGHT MONTHS APART.** Until now the two-record problem was that a `DOI:` query does not link
+them; **now it is that their METADATA DISAGREES.** **RULE: any claim about a document's publication date
+should name WHICH RECORD it came from.**
+
+### ROUTES
+**pubType: 54 records, 5 in scope — 4 held, 1 new (ASIPP). Title: 7 records, all 7 in scope** — two Spanish
+anaesthesiology documents already published, the two IAS-USA recommendations published yesterday, and
+**three secondaries the classifier CORRECTLY demoted** (*Resuscitation* letter, *BJA* letter, *Eur Heart J*
+erratum, all via the apparatus stage). **FIRST DAY OF THE REVISED CLASSIFIER IN LIVE USE: NO ERROR ON EITHER
+ROUTE'S OUTPUT.**
