@@ -14453,3 +14453,74 @@ one the brief had to rescue.**
 admission** (`10.62675/2965-2774.20260186`) and **oral care for ventilated patients**
 (`10.62675/2965-2774.20260397`). **The archive's bias is towards trials; documentation and mouth care are
 where VAP and prognostic scoring actually live.**
+
+### 2026-12-04, guidelines watch
+
+**ONE NEW — AATS/STS 2026 expert consensus, SURGICAL MANAGEMENT OF THE SMALL AORTIC ROOT AND ANNULUS**
+(`10.1016/j.athoracsur.2026.11.001` AND `10.1016/j.jtcvs.2026.04.057`, published SIMULTANEOUSLY, idx 3 Dec,
+both typed `Practice Guideline`). **13 statements across 8 topics** by modified Delphi: definition of SAR and
+prosthesis-patient mismatch · incidence and natural history · imaging · prosthesis selection ·
+root-enlargement · root-replacement · **transcatheter procedures** · **reoperation**.
+**THE PROBLEM IS REAL AND COMMON:** a small annulus forces a choice between a residual gradient, enlargement,
+replacement or transcatheter, and the cost of choosing wrongly is prosthesis-patient mismatch, tied here to
+haemodynamics, LV mass regression and long-term outcome. **"No consensus on the ideal management strategy"
+before starting is the honest premise.**
+**TRANSPARENCY GOOD: a MEDICAL LIBRARIAN performed the review with the panel** (a detail most consensus
+documents omit and which matters for reproducibility); transcatheter options explicitly in scope, so not a
+surgical society defending territory; **reoperation gets its own topic — where the small root bites hardest.**
+**BUT: 13 Delphi statements, and the closing sentence says consensus was reached "despite the complexity and
+heterogenicity of strategies" — AN ACKNOWLEDGEMENT THAT THE PANEL WAS HARMONISING DIVERGENT PRACTICE RATHER
+THAN FOLLOWING EVIDENCE.** No grading framework named in the abstract. **Honest status: guidance about what
+experienced surgeons agree on, not a demonstration the agreed approach is better.**
+
+**FIRST HANDOVER THAT DID NOT NEED RESCUING.** Yesterday's brief handed it over and **BOTH routes found it
+independently.** The ATS asthma guideline (2 Dec), the two IAS-USA recommendations (2 Dec) and the three
+recoveries (3 Dec) were all invisible to the routes as they then stood. **The difference is the two fixes of
+1–2 December — the `Consensus Statement` pubType and the merged journal list. THIS IS WHAT THEY LOOK LIKE
+WORKING.**
+
+### THE RECOVERY BACKLOG — DECIDED AFTER THREE DEFERRALS
+
+**BACK-DATING REFUSED.** An entry dated 19 August written in December would claim a check that never
+happened — **the same thing declined on 2 December for the missed 30 November watch.** **The dates mean "the
+day this archive recorded it" and that is the only meaning they can bear.** **So: recoveries published DATED
+TODAY, each carrying its own original index date and labelled a recovery.** Three of today's four items are
+recoveries (two ESC guidelines + the Brazilian SBA GRADE ventilation guideline); the remaining eleven are
+listed with FULL DOIs and **recorded, not re-described.**
+
+### AND AN AUDIT OF MY OWN WRITING FOUND THREE IDENTIFIERS THE DEDUPE LOG CANNOT SEE
+
+**CHECKED, NOT ASSUMED:** prose mentions normally DO protect a document — the Brazilian ventilation guideline,
+the ICU-mobilisation safety recommendations and the Austrian screening position paper are all in the log from
+prose alone. **THREE ARE NOT, all on the 1 December page, all ESC guidelines I wrote BY DOI SUFFIX ALONE:
+`ehag099`, `zwag417`, `ehag098`.** **The log's pattern requires `10.` + registrant + suffix, so a bare
+`ehag099` matches NOTHING.** I abbreviated them in a comparison table where full DOIs would have been
+unwieldy — **and the abbreviation is exactly what the instrument cannot read.**
+**THE CONSEQUENCE IS THE ONE THE LOG EXISTS TO PREVENT: the two most consequential documents this archive
+recovered this week were the two it could have REDISCOVERED AS NEW.**
+**AUDITED ACROSS EVERY PUBLISHED PAGE — the problem is EXACTLY these three.** A scan for backticked
+DOI-suffix-shaped tokens (excluding full DOIs and the eleven bucket codes) found no other invisible
+identifier. **Fixed; log rebuilt; re-audited: ZERO identifiers the log cannot see.**
+**FIXED ON THE SECOND ATTEMPT, RECORDED AS SUCH: the first version of the page named `zwag417` only in the
+table column criticising the abbreviation, so the rebuilt log STILL could not see it. WRITING ABOUT A FAULT
+IS NOT THE SAME AS FIXING IT.** The page also failed `verify_page.py` on the 344-character line that
+correction added, and was rewrapped before commit.
+**THE RULE IS ABOUT WRITING, NOT TOOLING.** Teaching the harvester to match bare suffixes is the WRONG fix —
+`ehag099` is a shape that would match a great deal of ordinary text and the log's value is its precision.
+**WRITE THE FULL DOI IN THE ARCHIVE EVERY TIME, HOWEVER UNWIELDY THE TABLE. An instrument that reads the
+archive can only be as good as what the archive writes down.**
+
+### STILL GENUINELY UNREAD, NOT MERELY UNRECORDED
+**ESC cardiac rehabilitation guideline: `academic.oup.com` 403, no abstract in the index, `inEPMC=N`.**
+Published today as a recovery **with its citation (Eur Heart J 47(39):5631) and WITHOUT a summary of its
+recommendations**, because classes and levels could not be verified. **The one place this archive knows a
+document exists, knows it matters, and cannot read it.**
+
+### ROUTES AND A NOTE ON "HELD"
+**pubType: 53 records, 7 in scope, all 7 PRIMARY and correct. Title: 9 records, all in scope, the same three
+secondaries correctly demoted** (*Resuscitation* letter, *BJA* letter, *Eur Heart J* erratum). **SECOND
+CONSECUTIVE DAY WITH NO CLASSIFIER ERROR IN LIVE USE.**
+**NOTE: both routes reported the AATS/STS consensus as HELD, and the only reason was THIS ARCHIVE'S OWN
+BRIEF, published forty minutes earlier, naming both DOIs in a handover sentence.** Same self-reference as the
+30 November spurious flag; **benign only because I knew to look for it.** **A held-or-not check against an
+archive that includes today's own output answers a slightly different question than it appears to.**

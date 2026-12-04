@@ -7975,3 +7975,33 @@ twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative region
 guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393
 expected ~2028; `--alias --record` output wording. **Positional classifier rule stays REJECTED. ESPEN
 website-only; IACTS no readable source.**
+
+### 2026-12-04, guidelines watch
+
+**PUBLISHED:** AATS/STS 2026 expert consensus, small aortic root (`10.1016/j.athoracsur.2026.11.001`).
+**FIRST HANDOVER THAT BOTH ROUTES FOUND INDEPENDENTLY — the 1–2 December fixes working.**
+
+**CLOSED — THE RECOVERY BACKLOG DECISION (deferred three times).** **Back-dating REFUSED** (an entry dated
+19 August written in December claims a check that never happened). **Recoveries published DATED TODAY with
+their own original dates and labelled as recoveries.** Three of four items today are recoveries; the
+remaining eleven listed with full DOIs, recorded not re-described.
+
+**CLOSED — AND A NEW FAULT FOUND IN MY OWN WRITING: three identifiers the dedupe log could not see**
+(`ehag099`, `zwag417`, `ehag098`, all 1 Dec page, all written as bare DOI suffixes; the log needs a full
+DOI). **The two most consequential recoveries of the week were the two the archive could have rediscovered as
+new.** **Archive-wide audit: exactly those three. Fixed, log rebuilt, re-audited → ZERO invisible
+identifiers.** **Fixed on the SECOND attempt — the first version named `zwag417` only in the column
+criticising the abbreviation.** **RULE: write the FULL DOI every time; do not teach the harvester to match
+bare suffixes (it would lose its precision).**
+
+**STILL UNREAD (not unrecorded): ESC cardiac rehabilitation guideline — OUP 403, no abstract, not in EPMC
+full text.** Published with citation and no recommendation summary. **Ask the user for the PDF if it matters.**
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER — now five days away**;
+AHA/ACC **and ESC** re-check 11 December; **watch whether 30 Nov PMC ever fills (five readings at zero) and
+whether 3 Dec's 4,237 collapses ~90%**; **`lancet` substring admits Lancet Oncology — count 1**; HAS note de
+cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD
+Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional
+analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
+11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional classifier rule
+stays REJECTED. ESPEN website-only; IACTS no readable source.**
