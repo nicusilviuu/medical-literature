@@ -14322,3 +14322,134 @@ anaesthesiology documents already published, the two IAS-USA recommendations pub
 **three secondaries the classifier CORRECTLY demoted** (*Resuscitation* letter, *BJA* letter, *Eur Heart J*
 erratum, all via the apparatus stage). **FIRST DAY OF THE REVISED CLASSIFIER IN LIVE USE: NO ERROR ON EITHER
 ROUTE'S OUTPUT.**
+
+---
+
+## 2026-12-04
+
+### PMC RESTARTED IN BULK — AND IT TOOK AN EXPLANATION OF MINE WITH IT
+
+| Reading | 30 Nov | 1 Dec | 2 Dec | 3 Dec | 4 Dec |
+| --- | --- | --- | --- | --- | --- |
+| Whole `PMC` | 1,004,374 | 1,004,374 | 1,004,374 | 1,003,130 | **1,008,050** |
+| 3 Dec `PMC` component | — | — | — | 0 | **4,237** |
+| Same-day `PMC` | 0 | 0 | 0 | 6 | **1,675** |
+| Same-day `MED` | 2,972 | 6,502 | 5,899 | 6,536 | **2** |
+
+**Three identical readings → −1,244 → +4,920, the FIRST whole-bucket PMC GAIN in the series.** 3 Dec's PMC
+component went **0 → 4,237 overnight** and the date nearly doubled (7,787 → 15,382). **Today's own date holds
+1,675 PMC against TWO `MED` records — the inverse of every previous same-day reading.** **Four days now
+contain both extremes; no generalisation about which component populates a fresh date is safe.**
+
+### CORRECTION 28 — THE MECHANISM I OFFERED FOR THE TWO 100.0% DAYS WAS FALSE
+
+**1 and 2 December: "every one of the 94 records is `MED`. The brief sweep's routes barely touch `PMC`."**
+**Today 208 of 509 swept records are PMC (41%), and 141 of the 232 records 3 Dec gained overnight on the
+title route are PMC.** **The routes touch PMC HEAVILY.** They looked otherwise because PMC was depositing
+nothing.
+**THE CAUTION WAS RIGHT AND THE MECHANISM WAS WRONG, AND THOSE ARE DIFFERENT MISTAKES.** I said the two
+100.0% days could not distinguish stable routes from a frozen component — correct. **I then offered a reason
+the routes WOULD be stable, and it was false. A CAVEAT DOES NOT LICENSE A MECHANISM.**
+
+### 3 DEC DOUBLED OVERNIGHT — SAME-DAY READING 39.3%
+**Title 150 → 382, journal 53 → 66; NOTHING lost, 245 ADDED.** Series of ten deltas: 10.7 · 92.9 · 96.1 ·
+66.9 · 89.5 · 97.4 · 100.0 · 100.0 · 102.6 · **39.3%.** **The two 100.0% days sit mid-series looking like
+what they were: a pause.**
+**THE TWO-DAY WINDOW HAS JUSTIFIED ITSELF TWICE IN THREE DAYS** — 2 Dec caught 7 records REMOVED, today
+caught 245 NOT YET ARRIVED. **A one-day sweep on 3 Dec would have seen 39% of its own date.**
+
+### TWO LONG-STATIC BUCKETS MOVED IN TWO DAYS
+`CTX` +1 yesterday (first change in the series); **`NBK` 5 → 6 today, also a first.** Tiny and
+subject-irrelevant, **but the set of "constant" buckets has shrunk twice in two days and must not be called
+constant again.**
+
+### INDEX — NINTH EXACT DECOMPOSITION
+**Whole 49,366,311; eleven buckets summing to 49,366,311; RESIDUAL 0.** `MED` 41,470,536 · `PMC` 1,008,050 ·
+`PAT` 4,229,296 · `PPR` 1,305,264 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,942 ·
+`HIR` 2,868 · `NBK` 6 · `CIT` 624. **+9,258: `MED` +3,365, `PMC` +4,920, `PPR` +972, `NBK` +1.**
+**PMC CONTRIBUTED MORE THAN HALF THE DAY'S WHOLE-DATABASE GAIN — a first.**
+**30 Nov PMC still EXACTLY ZERO on its FIFTH reading while 3 Dec went to 4,237 in a day. SOME DATES FILL AND
+SOME APPEAR NEVER TO.**
+
+### SWEEP — LARGEST EVER RUN
+**382 + 66 + 78 + 2 = 528 collected, 509 unique, 506 after the filter, 500 new.** All shortfall zero.
+**FIRST SWEEP IN WHICH PMC SUPPLIES A PLURALITY.**
+**THE VETERINARY RULE EARNED ITS KEEP THREE TIMES:** ultrasound-guided infraorbital nerve block (*BMC Vet
+Res*) and two copies of a modified transversus thoracic plane block cadaveric study (*Front Vet Sci*) —
+**both REGIONAL ANAESTHESIA papers in veterinary journals, the single most tempting shape for this archive to
+get wrong.** Five removals in three days of live use.
+
+### ITEMS
+
+1. **Preoperative RASI management and AKI after cardiac surgery** (`10.1186/s44158-026-00456-x`,
+   J Anesth Analg Crit Care, pub 14 Sep, idx 3 Dec, PROSPERO CRD42024557912). **25 studies, 79,627
+   patients**, searched to 24 Jul 2025; randomised and observational pooled SEPARATELY; **Bayesian AND
+   frequentist NMA** of continuation vs withdrawal at 24 h, 48 h, morning of surgery; certainty by **CINeMA**.
+   **Observational: AKI aOR 0.90 (0.67–1.20) — NULL; short-term mortality aOR 0.77 (0.61–0.98).** Randomised
+   evidence sparse. **NMA: NO conclusive difference. Ranking and fixed-effects favour MORNING-OF-SURGERY
+   WITHDRAWAL — and the authors explicitly set it aside as not safe to act on.**
+   **THE CONCLUSION IS THE THING WORTH HOLDING UP.** **A NMA ALWAYS produces a ranking; a SPARSE network
+   produces one anyway, and treating a ranking probability as a recommendation is how low-certainty evidence
+   becomes local policy. THEY NAME THE TRAP AND DECLINE IT.**
+   **THE MORTALITY SIGNAL IS THE HEALTHY-USER PATTERN IN CLEANER FORM THAN YESTERDAY'S: no AKI association
+   but 23% lower adjusted mortality, with "substantial heterogeneity" acknowledged — the patients still ON a
+   RASI at cardiac surgery are the ones well enough to tolerate one.** **TWO PREOPERATIVE MEDICATION
+   QUESTIONS 24 HOURS APART: yesterday's SGLT2i paper treated a confounded survival signal as a FINDING;
+   this treats it as a reason for CAUTION.**
+2. **Noradrenaline and RV–PA coupling in septic shock** (`10.1016/j.aicoj.2026.100204`, Ann Intensive Care,
+   pub 17 Nov). **53 patients**, secondary analysis of two prospective cohorts; TTE before NE start/increase
+   and 1 h after stabilisation at MAP > 65. **Dose 0.20 → 0.42 µg/kg/min.** MAP, LVEF, CO, PASP, TAPSE, S'
+   ALL increased. **COUPLING UNCHANGED: TAPSE/PASP 0.59 → 0.58 (p = 0.15); S'/PASP 0.43 → 0.46 (p = 0.56)**,
+   same irrespective of baseline RV function or CO response.
+   **THE WORRY IT ADDRESSES IS REAL: NE constricts the pulmonary vasculature too, so escalating it could load
+   a failing RV.** **The ratio holding flat while numerator AND denominator climbed is a COUPLED response —
+   more informative than "nothing happened".**
+   **LIMITS: 53 patients and p = 0.15 IS NOT A DEMONSTRATION OF NO EFFECT**, and the interval around that
+   non-change admits a clinically relevant deterioration. **TAPSE/PASP is a SURROGATE for coupling and both
+   components are load-dependent. ONE HOUR, no outcomes** — authors say so. **DOES NOT LICENSE A HIGHER MAP
+   TARGET: patients were stabilised to >65, which is where guidance already sits.**
+3. **Conservative vs liberal oxygen after cardiac arrest, updated SR/MA** (`10.3389/fmed.2026.2000258`,
+   Front Med, pub 18 Nov, CRD420261462056). Jan 2023 – 15 Jul 2026; RoB 2; GRADE; random effects REML with
+   Hartung-Knapp; clustering adjusted; sensitivity to dedicated trials. **12 reports / 11 trials, 4,102
+   participants.** **Mortality RR 0.96 (0.84–1.11) LOW certainty · favourable neuro RR 1.01 (0.91–1.13) ·
+   dedicated-trials-only RR 1.05 (0.81–1.36) · ICU LOS MD −4.54 h (−8.56 to −0.53) · hypoxaemic episodes
+   RR 1.75 (0.93–3.30) VERY LOW · 180-day RR 0.90 (0.10–7.91).**
+   **A WELL-CONDUCTED NULL, AND THE TWO NUMBERS THAT WILL BE MISUSED ARE BOTH IN IT.** **ICU LOS: significant
+   and TRIVIAL — 4.5 h, promoted because the important endpoints did not move.** **HYPOXAEMIA is the
+   clinically important signal AND the very-low-certainty one, pointing the only direction that should worry
+   anyone restricting oxygen — deserves a TRIAL, not a footnote.** **The 180-day estimate should not have
+   been printed as a number: 0.10 to 7.91 from two trials carries none.**
+   **IT REFUSES ITS OWN MOST FAVOURABLE READING** — small-trial benefit "not confirmed in the large dedicated
+   trials and hypothesis-generating only"; evidence insufficient to define a target. **After 11 RCTs and
+   4,000 patients that is honest AND an argument the question has been asked the wrong way: a single target
+   for every post-arrest patient may be the wrong object of study.**
+4. **Induction-to-delivery time and neonatal resuscitation** (`10.1186/s12871-026-04242-8`, BMC Anesthesiol,
+   pub 12 Sep). **1,523 planned GA caesareans, 212 (13.9%) resuscitated.** **ID time OR 1.04 PER MINUTE
+   (1.01–1.06)**; GA < 34 wk **17.11 (10.49–28.17)**; 34–37 wk 3.59; ASA III–IV 1.82; propofol+sevoflurane
+   1.94 (1.09–3.34) vs propofol+remifentanil; "other regimens" 8.86 (authors caution).
+   **PER MINUTE COMPOUNDS AND THE ABSTRACT LEAVES THE READER TO DO IT: ~1.5× over ten extra minutes, >2× over
+   twenty** — the usable form and the least defensible one.
+   **BECAUSE THE QUESTION IS WHY THE INTERVAL WAS LONG: a prolonged ID time is the CONSEQUENCE of a difficult
+   airway, difficult incision, placental abnormality or maternal instability, all of which independently
+   predict a flat baby. CONFOUNDING BY INDICATION IN ITS PUREST FORM; no retrospective design separates "the
+   interval harmed the neonate" from "hard cases take longer".**
+   **THE GESTATIONAL-AGE COEFFICIENTS PUT IT IN PROPORTION: OR 17 for < 34 weeks dwarfs the interval. The
+   dominant determinant is HOW EARLY the baby is born, not how briskly the anaesthetist worked.**
+   **The anaesthetic comparison needs the SAME caution the authors give the "other" row: the regimen is
+   chosen in advance, and circumstances favouring a volatile technique are not the calm ones.**
+   **ACTIONABLE RESIDUE IS MODEST AND REAL: ID time is measurable and auditable and 13.9% is a high
+   resuscitation rate worth a department knowing. Defensible as a QUALITY MARKER, not as a causal claim — and
+   the paper's own "may serve as a clinically relevant perioperative marker" chooses the former.**
+
+**HANDED TO THE GUIDELINES WATCH: the 2026 AATS/STS Expert Consensus Document on surgical management of the
+SMALL AORTIC ROOT and annulus** (`10.1016/j.athoracsur.2026.11.001` AND `10.1016/j.jtcvs.2026.04.057`,
+published SIMULTANEOUSLY in both journals, both idx 3 Dec, both typed `Practice Guideline`). **13 consensus
+statements across 8 topics**, modified Delphi: definition of SAR and prosthesis-patient mismatch, incidence
+and natural history, imaging, prosthesis selection, root-enlargement, root-replacement, transcatheter options.
+**STS is tracked and both journals are on the guidance list — a document BOTH routes should see rather than
+one the brief had to rescue.**
+
+**ALSO SWEPT:** two *Critical Care Science* audits of basic practice — **GCS documentation consistency at ICU
+admission** (`10.62675/2965-2774.20260186`) and **oral care for ventilated patients**
+(`10.62675/2965-2774.20260397`). **The archive's bias is towards trials; documentation and mouth care are
+where VAP and prognostic scoring actually live.**

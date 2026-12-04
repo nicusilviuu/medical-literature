@@ -7942,3 +7942,36 @@ end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA st
 perioperative regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia
 RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional
 classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-04
+
+**PMC RESTARTED IN BULK: whole bucket +4,920 (first GAIN in the series), 3 Dec's component 0 → 4,237
+overnight, today's own date 1,675 PMC vs TWO `MED`.** **Four days now contain both same-day extremes.**
+
+**CORRECTION 28 — THE MECHANISM FOR THE TWO 100.0% DAYS WAS FALSE.** I wrote that "the brief sweep's routes
+barely touch PMC"; today PMC is 41% of the sweep and 141 of 232 overnight additions. **The caution was right
+and the mechanism was wrong. A CAVEAT DOES NOT LICENSE A MECHANISM.**
+
+**Partial-day delta series (ten): 10.7 · 92.9 · 96.1 · 66.9 · 89.5 · 97.4 · 100.0 · 100.0 · 102.6 · 39.3%.**
+**The two-day window justified itself twice in three days: 7 records removed on 2 Dec, 245 not-yet-arrived
+today.**
+
+**`CTX` +1 (3 Dec) and `NBK` +1 (today) — two buckets that had NEVER moved. Stop calling any bucket
+constant.**
+
+**HANDED TO TODAY'S GUIDELINES WATCH:** 2026 AATS/STS expert consensus, **small aortic root and annulus**
+(`10.1016/j.athoracsur.2026.11.001`, `10.1016/j.jtcvs.2026.04.057`, both typed `Practice Guideline`).
+
+**WATCH:** does 30 Nov EVER fill (five readings at zero)? Does 3 Dec's 4,237 now collapse ~90% as 27–29 Nov
+did? Does `MED` on today's date stay at 2 or arrive late?
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec due ~10 December, DO NOT DEFER**; AHA/ACC **and ESC**
+re-check 11 December; **DECIDE on retrospective entries for the seventeen recovered documents — now the
+largest open item**; **`lancet` substring admits Lancet Oncology — count 1**; HAS note de cadrage on acute
+aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the
+twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia practice
+guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393
+expected ~2028; `--alias --record` output wording. **Positional classifier rule stays REJECTED. ESPEN
+website-only; IACTS no readable source.**
