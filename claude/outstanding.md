@@ -8005,3 +8005,41 @@ Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; A
 analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional classifier rule
 stays REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-05
+
+**CLOSED — THE PMC PUZZLE, OPEN SINCE 26 NOVEMBER. MECHANISM IS SOURCE MIGRATION: staged as PMC under one
+date → replaced by a MEDLINE record with a NEW identifier under a LATER date → PMC record withdrawn.** Five of
+five traced. **Accounts for the ~90% per-date collapses, the freeze, the +4,920, today's −1,290, and 4 Dec
+holding two `MED` records while today holds 8,356.** **30 Nov never filled because nothing was staged.**
+**RULE: a same-day PMC record is a STAGING record — temporary identifier, large fraction gone tomorrow, work
+reappears under a new id. The DOI does not change, which is what protects dedupe.**
+
+**CORRECTION 29 — FOUR INVALID IDENTIFIER CHECKS IN ONE MORNING:** quoted `PMCID:"X"` returns zero for
+everything · `paste -sd' OR '` mangles a batch query · a correct batch query with a resolving control still
+returned a page of 13 of 43 and I read the rest as absent · **which is the exact shortfall-check fault from
+5 November, applied to a page versus a list.** **No evidence any archive PMC id has stopped resolving.**
+**RULE SHARPENED: an identifier check has at least FOUR ways of saying "absent" when it means "I asked
+wrongly".**
+
+**OUTSTANDING FROM TODAY: the full one-at-a-time check of all 43 archive PMC ids** (launched; only unquoted
+single queries are valid, service degraded). **Three tested individually resolve.**
+
+**NEW INSTRUMENT FAULT, NOT YET FIXED: a truncated JSON body made `index_reading.sh` print a date line with NO
+TOTAL while its per-source lines printed normally — a blank that reads as zero.** **Consider making the helper
+emit an explicit ERROR token on a decode failure rather than an empty field.**
+
+**HANDED TO TODAY'S GUIDELINES WATCH:** 2026 ESAIC end-of-life consensus (`10.1097/eja.0000000000002462`,
+**first ESAIC document since the journal was added 27 Nov**) and PROSPECT oesophagectomy
+(`10.1097/eja.0000000000002452`).
+
+**STILL OUTSTANDING:** **lagged window 6 Nov – 5 Dec DUE NOW — the window closes today, DO NOT DEFER**;
+AHA/ACC **and ESC** re-check 11 December; **watch whether 30 Nov ever gets a PMC record (six readings at
+zero)**; `lancet` substring admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes
+(SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve
+revised/reaffirmed ASA statements of 20 October; ASA perioperative regional analgesia practice guideline not
+held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028;
+`--alias --record` output wording. **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no
+readable source.**

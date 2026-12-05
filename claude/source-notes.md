@@ -14524,3 +14524,174 @@ CONSECUTIVE DAY WITH NO CLASSIFIER ERROR IN LIVE USE.**
 BRIEF, published forty minutes earlier, naming both DOIs in a handover sentence.** Same self-reference as the
 30 November spurious flag; **benign only because I knew to look for it.** **A held-or-not check against an
 archive that includes today's own output answers a slightly different question than it appears to.**
+
+---
+
+## 2026-12-05
+
+### THE PMC PUZZLE IS SOLVED — RECORDS MIGRATE PMC → MEDLINE
+
+**4 Dec re-swept: title 78 → 30, journal 2 → 0. ALL FIFTY LOSSES ARE PMC. NOT ONE `MED` RECORD LEFT.**
+**Five traced individually; ALL FIVE are now `MED` records with NEW identifiers under TODAY'S index date:**
+
+| Was, under 4 Dec | Is now |
+| --- | --- |
+| `PMC13830179` | `MED 43135046`, FIRST_IDATE 5 Dec |
+| `PMC13830183` | `MED 43134527`, FIRST_IDATE 5 Dec |
+| `PMC13830215` | `MED 43135059`, FIRST_IDATE 5 Dec |
+| `PMC13830455` | `MED 43135189`, FIRST_IDATE 5 Dec |
+| `PMC13830542` | `MED 43135205`, FIRST_IDATE 5 Dec |
+
+**MECHANISM: a work is STAGED as a PMC record under one index date, then REPLACED by a MEDLINE record with a
+DIFFERENT identifier under a LATER index date, and the PMC record is WITHDRAWN.** Neither re-dating nor
+deletion — **SOURCE MIGRATION.**
+
+**ONE MECHANISM ACCOUNTS FOR EVERYTHING SINCE LATE NOVEMBER:** the ~90% per-date PMC collapses of 27–29 Nov
+are staged records migrating out · the whole bucket shedding while `MED` gains is the same movement from above
+· **30 Nov never filled because NOTHING WAS STAGED under it** · the three-day freeze was staging stopping ·
+the +4,920 was staging resuming · today's −1,290 is that batch migrating · **and yesterday's oddest number —
+4 Dec holding TWO `MED` records and 1,675 PMC — resolves today: 4 Dec still holds 2 `MED`, and today holds
+8,356.**
+
+**OPERATIONAL RULE: A SAME-DAY PMC RECORD IS A STAGING RECORD.** Its identifier is temporary, a large fraction
+will be gone tomorrow, and the work reappears under a different identifier on a later date. **Publishing from
+one risks citing an identifier that stops resolving and reporting the same work twice.** **The two-day window
+protects against the first; the dedupe log's DOI and TITLE routes protect against the second, because THE DOI
+DOES NOT CHANGE in the migration.**
+
+### CORRECTION 29 — FOUR INVALID IDENTIFIER CHECKS IN ONE MORNING
+
+**The mechanism was established on the TITLE route. EVERY identifier check I attempted today was wrong.**
+1. **`PMCID:"PMC13830179"` returns ZERO FOR EVERYTHING — quoting breaks the field.** `PMCID:PMC13830179`
+   unquoted returns the record. **I reported five records as "not found by PMCID" before testing the query
+   against a control.**
+2. **A batch of 43 ids joined with `paste -sd' OR '` produced a MANGLED query** — that flag takes a list of
+   single delimiter characters and cycles through them. Returned a plausible-looking result.
+3. **The rebuilt batch query, syntactically correct WITH a positive control that resolved, returned
+   `hitCount` 44 for 44 ids but a result page containing only 13 of the 43.** I read the missing 30 as
+   unresolved. **THEY ARE NOT — three tested individually all resolve.** The 44 returned records were not the
+   44 asked for: **an unquoted `PMCID:` OR-list is not a valid way to ask this.**
+4. **READING A SHORT RESULT PAGE AS ABSENCE IS THE EXACT FAULT THE SHORTFALL CHECK EXISTS FOR** — written up
+   after a 5 November sweep reported 107 and returned 73, with the lesson "always compare `unique` against
+   `hitCount`, not the page-sum". **I compared a page against a list and called the difference missing.**
+
+**NET: a morning of alarms about records that were not missing.** **No evidence any PMC id in the published
+archive has stopped resolving** — three tested individually resolve; **the full check of all 43 is OUTSTANDING
+because only one-at-a-time unquoted queries are valid and the service is degraded.**
+**THE RULE, SHARPENED: an identifier check has at least FOUR distinct ways of saying "absent" when it means
+"I asked wrongly" — quoting, batching, truncation, and the query form itself.**
+
+### EUROPE PMC DEGRADED — CHARACTERISED BY PROBE, AND THE RETRY LOOP EARNED ITS PLACE
+**Probes: 200 in 1.17 s · NOTHING after a 40 s timeout · 200 in 18.69 s; a paged core request 26.16 s and
+succeeded.** Same minutes: `api.github.com` **0.21 s**, this site **0.37 s**. **One host, intermittently
+degraded, rest of the network fine.**
+**The sweep hit TWO HTTP 500s on its first collection and the retry loop absorbed both**; all four collections
+finished at shortfall zero. **First time this session a service fault cost nothing.**
+**WHAT IT DID NOT CATCH: the index reading's whole-count for 3 Dec hit a JSON decode error ("Unterminated
+string") and the script printed `idx 2026-12-03:` WITH NO NUMBER while the three per-source lines beneath
+printed normally.** **A blank where a total should be reads as ZERO to anyone skimming, and the healthy-looking
+component lines make it worse.** Figures recoverable from components (`MED` 9,884 · `PMC` 4,184 · `PPR` 1,243).
+**The fault is that the failure was silent in the shape most likely to be misread.**
+
+### INDEX — TENTH EXACT DECOMPOSITION
+**Whole 49,374,083; eleven buckets summing to 49,374,083; RESIDUAL 0.** `MED` 41,478,807 · `PMC` 1,006,760 ·
+`PAT` 4,229,296 · `PPR` 1,306,054 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,943 ·
+`HIR` 2,868 · `NBK` 6 · `CIT` 624. **+7,772: `MED` +8,271, `PMC` −1,290, `PPR` +790, `CTX` +1.**
+**`CTX` has moved TWICE in three days** after reading 3,941 every previous day.
+**PER-DATE, THE MIGRATION IN TABLE FORM: 4 Dec holds 2 `MED` and its PMC fell 1,675 → 455; TODAY holds 8,356
+`MED` and 9 PMC. 3 Dec lost 53 PMC and 15 MED. 30 Nov still EXACTLY ZERO PMC on its SIXTH reading.**
+
+### SWEEP
+**30 + 0 + 227 + 76 = 333 collected, 312 unique, 311 after the filter, ALL 311 new.** **PMC supplied 19
+records against 208 yesterday — the staging batch has drained.** **A zero-record collection noted rather than
+passed over: the 4 Dec journal route returned 0 against 2, because both were PMC staging records that have
+migrated. `hitCount=0 pages=0 unique=0 SHORTFALL=0` is a CORRECT reading, not a failure.**
+
+### ITEMS
+
+1. **ROCKet — perioperative ketamine for prevention of chronic post-surgical pain**
+   (`10.1016/S0140-6736(26)01764-2`, **Lancet**, pub 3 Dec, ACTRN12617001619336). **36 hospitals in Australia,
+   Aotearoa NZ and Hong Kong; 19 Dec 2017 – 5 Mar 2025; 4,884 randomised, 4,831 operated.** Abdominal
+   (incision ≥ 8 cm), thoracic, hip/knee/shoulder arthroplasty, spinal. **Ketamine 0.5 mg/kg pre-incision then
+   0.125 mg/kg/h intraoperatively AND FOR 72 H**; double-blind saline control. Primary = CPSP at 3 months by
+   structured telephone interview (free text + modified BPI-SF + Neuropathic Pain Questionnaire).
+   **A 25% RELATIVE REDUCTION WAS PRE-SPECIFIED AS CLINICALLY SIGNIFICANT.**
+   **CPSP or death: 532/2,353 (22.6%) vs 575/2,339 (24.6%), RR 0.91 (95.1% CI 0.83–1.01), p = 0.074.**
+   Moderate/severe CPSP 14.9% vs 16.4%, RR 0.91 (0.80–1.03). **Psychomimetic AEs 28.0% vs 13.0%, RR 2.15
+   (1.90–2.43). Infusion STOPPED EARLY BY CLINICIANS in 17.0% vs 7.6%.** No difference in major complications,
+   readmission, reoperation.
+   **NOT "A TREND TOWARDS BENEFIT": the trial pre-specified 25% and the CI EXCLUDES IT COMFORTABLY; the point
+   estimate is 9%. A CLEAR REJECTION OF THE HYPOTHESISED EFFECT SIZE, which is what a 4,831-patient trial is
+   for.** The small-trial meta-analyses that kept this open have been answered the usual way.
+   **TWO DESIGN DETAILS IN THE TRIAL'S FAVOUR: a 95.1% CI (alpha adjustment for a pre-planned interim look,
+   not a typo), and a COMPOSITE of pain OR DEATH** (25 died before follow-up) — composing with death avoids
+   treating a dead patient as pain-free, the right handling of informative censoring, **though it means the
+   headline is not purely about pain.**
+   **THE HARM SIDE IS THE PRACTICAL FINDING: psychomimetic effects DOUBLED and clinicians stopped ONE IN SIX
+   ketamine infusions early — a bedside judgement made 2,402 times over.**
+   **ONE COMPLICATION THAT CUTS THE OTHER WAY: 17% early cessation means incomplete delivery, which biases an
+   efficacy analysis TOWARDS THE NULL. Efficacy was BY TREATMENT ASSIGNED, so the estimate is the effect of a
+   STRATEGY of starting ketamine, not of completing 72 h.** That is the clinically relevant question — nobody
+   can promise an infusion a sixth of patients will not tolerate — **but it is not quite "the drug does
+   nothing".** **Ran 7+ years; practice changed underneath it; 76.2% White; three high-income systems.**
+2. **Abrupt vs gradual corticosteroid discontinuation in septic shock** (`10.1016/j.jclinane.2026.112394`,
+   J Clin Anesth, pub 3 Dec, PROSPERO CRD420261368258). **FOUR retrospective cohorts, 925 adults** (460
+   abrupt / 465 taper), searched to 14 Oct 2026, ROBINS-I, GRADE.
+   **Vasopressor reinitiation OR 0.41 (0.28–0.59), I² 0% · ICU LOS −2.73 d (−4.19 to −1.28), I² 0% ·
+   mortality OR 1.30 (0.75–2.26), I² 59.1% · hyperglycaemia OR 0.65 (0.20–2.10), I² 87.9%.** All retrospective,
+   SERIOUS risk of bias, low/very low certainty.
+   **THE DIRECTION IS THE TELL: physiology predicts the OPPOSITE** — abrupt withdrawal should cause rebound and
+   MORE vasopressor reinitiation. **Halving the odds is a strong hint the comparison is not about withdrawal.**
+   **CONFOUNDING BY INDICATION, CLOSE TO TOTAL: CLINICIANS TAPER THE PATIENTS THEY ARE WORRIED ABOUT.** Abrupt
+   is what happens to the patient who recovered convincingly → **"abrupt is better" substantially restates
+   "patients who looked well did well"**, and a 2.73-day ICU difference is far too large for a withdrawal
+   schedule.
+   **I² = 0% ON BOTH SIGNIFICANT OUTCOMES IS SUSPICIOUS, NOT REASSURING:** four cohorts in different units
+   with different habits agreeing perfectly fits ONE SHARED CONFOUNDING STRUCTURE better than a homogeneous
+   causal effect.
+   **Authors label it hypothesis-generating and call for RCTs — correct. THE REAL CONTRIBUTION IS A DIFFERENT
+   NEGATIVE: the taper almost everyone performs rests on expert opinion and four retrospective cohorts.**
+3. **EtCO₂/PETCO₂ for fluid responsiveness, SR+MA** (`10.1186/s13054-026-06320-2`, Crit Care, pub 11 Sep, idx
+   5 Dec). **20 studies, 1,515 diagnostic observations**; PLR / mini-fluid challenge / volume expansion against
+   an independent CO, SV or LVOT-VTI reference; bivariate random effects, QUADAS-2, GRADE.
+   **Sensitivity 0.748 (0.680–0.806), specificity 0.853 (0.797–0.895), SROC AUC 0.872; pooled reported AUC
+   0.839 (0.788–0.879). GRADE LOW.**
+   **THE USABLE FACT IS THE ASYMMETRY AND IT IS NOT STATED IN THOSE TERMS: specificity exceeds sensitivity by
+   ten points, so a RISE in EtCO₂ is a decent reason to believe responsiveness while ABSENCE of a rise is a
+   much weaker reason to exclude it.**
+   **THE LOAD-BEARING CAVEAT IS IN THE BACKGROUND, NOT THE CONCLUSION: "under stable ventilation and carbon
+   dioxide production".** EtCO₂ tracks pulmonary blood flow only if minute ventilation and CO₂ production hold
+   still — **in a febrile, septic or waking patient neither does. The test is least reliable in exactly the
+   population most likely to need it.**
+   **QUADAS-2's INDEX-TEST-THRESHOLD concern is the specific limit: if each study chose its own optimal cutoff
+   in its own data, pooled sens/spec are optimistic by an unmeasured amount.** The refusal to endorse a
+   universal threshold FOLLOWS from that and is right, not a hedge.
+   **READ BESIDE THE 2 DEC PEEP-TEST PAPER (39 patients, AUC 0.92, cutoff derived in the same patients): THIS
+   IS WHAT THAT LITERATURE LOOKS LIKE ONCE TWENTY STUDIES EXIST — the AUC comes down, thresholds do not
+   converge, and the honest recommendation is "adjunct, not standalone".**
+4. **HARBOR — urinary biomarkers and haemodynamic risk states in cardiac surgery**
+   (`10.1016/j.bja.2026.11.011`, BJA, pub 3 Dec). **121 adults, on-pump CABG**; urine at baseline, post-bypass,
+   ICU arrival, 24 h. **NGAL** (tubular injury) and **[TIMP2]×[IGFBP7]** (cellular stress). Haemodynamics as
+   time in three zones of **JOINT MAP/CVP**, previously established. **18 (15%) creatinine-defined AKI.**
+   **Time in the high-risk zone, per 5 min: NGAL β = 0.043 log₂ (0.007–0.078) p = 0.018 · [TIMP2]×[IGFBP7]
+   β = 0.014 (0.002–0.025) p = 0.023 · AKI odds OR 1.070 (1.016–1.128) p = 0.010 (EXPLORATORY).**
+   **Unchanged after adjusting for hypotension — AND HYPOTENSION ALONE WAS ASSOCIATED WITH NEITHER BIOMARKER.**
+   **THAT NEGATIVE IS THE CONTRIBUTION: nearly every intraoperative BP target in use is a MAP threshold, and
+   this says the MAP threshold is THE WRONG OBJECT.** Renal perfusion pressure is MAP − CVP, so **a congested
+   kidney at an acceptable MAP is still underperfused** — an argument for watching CVP during bypass, not only
+   the arterial line.
+   **SCALE IS SMALL AND THE PAPER SAYS WHICH PART IS EXPLORATORY: 18 events carry the clinical endpoint, and
+   OR 1.070 per 5 min compounds fast (~2.25 over an hour) — a large claim on eighteen events.** The biomarker
+   associations are the better-supported half.
+   **ONE UNEXPLAINED RESULT: [TIMP2]×[IGFBP7] DECREASED intraoperatively and rose only at 24 h — the opposite
+   of an early stress signal. HAEMODILUTION ON BYPASS is the obvious candidate and the abstract does not
+   address it; a biomarker that FALLS while the insult happens needs that explained before intraoperative
+   use.** **Exposure not randomised — sicker hearts spend longer in the high-risk zone; adjusted only for
+   preoperative predicted mortality.**
+
+**HANDED TO THE GUIDELINES WATCH:** **2026 ESAIC consensus document — end of life care, palliative medicine
+and the anaesthetist** (`10.1097/eja.0000000000002462`, idx today). **ESAIC is TRACKED and this is the FIRST
+ESAIC consensus document to reach the archive since the journal was added to the guidance list on
+27 November.** Also **PROSPECT recommendations for oesophagectomy pain management**
+(`10.1097/eja.0000000000002452`) — PROSPECT has been treated as guidance here before (hallux valgus,
+`_guidelines/2026-11-01.md`).
