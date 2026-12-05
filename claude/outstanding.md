@@ -8024,8 +8024,8 @@ returned a page of 13 of 43 and I read the rest as absent · **which is the exac
 **RULE SHARPENED: an identifier check has at least FOUR ways of saying "absent" when it means "I asked
 wrongly".**
 
-**OUTSTANDING FROM TODAY: the full one-at-a-time check of all 43 archive PMC ids** (launched; only unquoted
-single queries are valid, service degraded). **Three tested individually resolve.**
+**CLOSED SAME DAY: the full one-at-a-time check of all 43 archive PMC ids — 43 RESOLVE, 0 UNRESOLVED.** The
+"30 unresolved" was entirely a truncated-page artefact. **No stale PMC identifier in the archive.**
 
 **NEW INSTRUMENT FAULT, NOT YET FIXED: a truncated JSON body made `index_reading.sh` print a date line with NO
 TOTAL while its per-source lines printed normally — a blank that reads as zero.** **Consider making the helper

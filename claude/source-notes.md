@@ -14695,3 +14695,8 @@ ESAIC consensus document to reach the archive since the journal was added to the
 27 November.** Also **PROSPECT recommendations for oesophagectomy pain management**
 (`10.1097/eja.0000000000002452`) — PROSPECT has been treated as guidance here before (hallux valgus,
 `_guidelines/2026-11-01.md`).
+
+**RESOLVED SAME DAY — THE FULL PMC ID CHECK.** Run one unquoted `PMCID:` query at a time over all 43
+identifiers named in the published archive: **43 resolve, 0 unresolved, 0 errors.** **The "30 unresolved" was
+entirely an artefact of reading a truncated result page. NO STALE PMC IDENTIFIER IN THE ARCHIVE.** The page
+was patched in place to replace the "check outstanding" sentence with this result.
