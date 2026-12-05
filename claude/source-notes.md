@@ -14700,3 +14700,104 @@ ESAIC consensus document to reach the archive since the journal was added to the
 identifiers named in the published archive: **43 resolve, 0 unresolved, 0 errors.** **The "30 unresolved" was
 entirely an artefact of reading a truncated result page. NO STALE PMC IDENTIFIER IN THE ARCHIVE.** The page
 was patched in place to replace the "check outstanding" sentence with this result.
+
+### 2026-12-05, guidelines watch
+
+**TWO NEW, TWO RECOVERED BY THE LAGGED PASS.**
+
+**NEW — 2026 ESAIC consensus, END OF LIFE CARE, PALLIATIVE MEDICINE AND THE ANAESTHETIST, PAPER 1: AN ETHICAL
+OVERVIEW, with EuGMS** (`10.1097/EJA.0000000000002462`, EJA, idx 5 Dec, firstPub dated **9 Dec — FOUR DAYS IN
+THE FUTURE**, ahead-of-print).
+**FIRST THING TO SAY IS WHAT IT IS NOT: Paper 1 of a planned series. "ESAIC in collaboration with EuGMS WILL
+ISSUE two guidance documents"; "the two subsequent consensus papers will remedy it". NO CLINICAL
+RECOMMENDATION HERE** — a framing paper; the actionable content arrives later.
+**TWO TRANSFERABLE PIECES OF METHOD: (1) THE INVERSION STRATEGY — give up defining a GOOD death, agree what a
+BAD one looks like and how to prevent it**, stated as a deliberate choice; **(2) the CAPABILITIES APPROACH,
+imported from social care/public health, for the gap it names crisply — "it is one thing to have a right, but
+it is another to be able to access it."** A rights-based frame alone would have stopped at autonomy.
+**UNUSUALLY WILLING TO NAME THE HARD PART: European society documents route around assisted suicide and
+euthanasia; this says the laws differ, that the differences look irreconcilable, and that the common
+foundation is the ECHR.** **Whether that survives contact with the clinical recommendations in papers 2–3 is
+the test, and this paper does not attempt it.**
+**INSTITUTIONAL NOTE: ESAIC is tracked and THIS IS THE FIRST ESAIC CONSENSUS DOCUMENT THE ARCHIVE HAS EVER
+CAUGHT.** EJA was added to `JOURNALS_GUIDANCE` on 27 November when the audit measured its exposure at ZERO.
+**Eight days later the exposure is no longer zero — what a latent hole looks like when it stops being
+latent.**
+
+**NEW — PROSPECT, PERI-OPERATIVE PAIN MANAGEMENT FOR OESOPHAGECTOMY** (`10.1097/EJA.0000000000002452`, EJA,
+PROSPERO CRD42023487601). **11,408 records screened → 32 RCTs, n = 3,045.** **THORACIC EPIDURAL ANALGESIA
+NAMED THE GOLD STANDARD** (clinically important reductions in pain and opioid use). **Regional alternatives
+"point to encouraging outcomes yet DO NOT FULFIL the criteria for formal recommendation".** Minimally invasive
+/ robot-assisted improves QoL and may improve pain, evidence "inconsistent"; non-pharmacological insufficient.
+**THE TENSION IS THE HONEST CONTENT AND SHOULD NOT BE RESOLVED BY PREFERRING A SIDE: fascial plane blocks are
+displacing epidurals in thoracic practice on safety, failure rate and anticoagulation grounds — so EITHER
+practice has moved ahead of the evidence OR PROSPECT's bar excludes techniques that work in experienced
+hands.** **PROSPECT's value is that it refuses to recommend on insufficient evidence; the COST of that design
+is visible here — a reader gets a DEFENSIBLE answer, not a CURRENT one.** **Yield says how thin the
+literature is: 32 RCTs from 11,408 records, 3,045 patients total, for one of the most painful operations in
+surgery.**
+
+**RECOVERED — EPPVDN 2026, PULMONARY HYPERTENSION in infants, children and young adults**
+(`10.1016/j.healun.2026.01.013`, JHLT, pub 3 Nov, idx 13 Nov; **endorsed by AHA, AEPC, EACTS, ESPR, PASCAR,
+PCS, PICS**). Updates EPPVDN 2016 and 2019. PubMed 2000–2025, **13 section task forces**, COR/LOE on AHA/ESC
+definitions, incorporates **7th WSPH (2024)** classifications. **6 graded tables, 3 algorithms, 16 main +
+17 supplemental display items**; CHD-PH, DEVLD-PH, PPHN, PH-LHD.
+**THE EVIDENCE-INCLUSION RULE IS THE DETAIL WORTH COPYING: eligible evidence was paediatric PH studies, ADULT
+STUDIES INCLUDING A MINIMUM OF 15 CHILDREN, or adults with CHD. A STATED NUMERICAL THRESHOLD BEATS SILENT
+EXTRAPOLATION** and tells the reader how far from paediatric evidence each recommendation sits.
+**Provides ADAPTATION FOR MIDDLE-TO-LOW-INCOME REGIONS — rare from a European network, and the difference
+between guidance and guidance that can be followed.**
+
+**RECOVERED — EPPVDN 2026, FONTAN CIRCULATION and cardiovascular dysfunction**
+(`10.1016/j.healun.2025.12.020`, JHLT, pub 3 Nov, idx 13 Nov; **endorsed by AHA, AEPC, EACTS, ISACHD, ISHLT,
+PICS**). 7 graded tables + a pulmonary-vasodilator flowchart; assessment, pulmonary vascular disease, **Fontan
+pathway obstruction**, systemic venous/arterial abnormalities and collaterals, **LYMPHATIC DYSFUNCTION AND
+INTERVENTION**, myocardial dysfunction and heart failure therapy, thromboembolic risk.
+**"Fontan-specific evidence remains limited, so many recommendations necessarily represent expert opinion" —
+IN THE ABSTRACT, which is the right place for it.** **THE SUBSTANTIVE SHIFT IS LYMPHATIC DYSFUNCTION AS A
+MANAGED DOMAIN:** protein-losing enteropathy and plastic bronchitis were long endured as late complications;
+a section on lymphatic intervention makes them targets. **Phenotype-guided and haemodynamically informed
+rather than a single pathway — the only defensible approach when the circulation differs materially between
+patients.** **CLEAREST JUSTIFICATION FOR THE LAGGED PASS: a seven-society consensus on single-ventricle
+circulation, unrecorded for three weeks.**
+
+### THE LAGGED MONTHLY PASS — RUN ON THE DAY THE WINDOW CLOSED, NOT DEFERRED
+
+**First monthly pass with TWO routes.** 6 Nov – 5 Dec: **pubType 153 + title 39 = 183 unique → 43 in scope →
+29 PRIMARY → 26 HELD, 3 NOT.**
+**26 of 29 is the FIRST MEASURED COVERAGE FIGURE for a whole month of guidance — AND IT IS AN UPPER BOUND, NOT
+AN ESTIMATE.** It measures coverage of **what the two routes can see**; a document the index types as an
+ordinary article in a journal outside the guidance list is invisible to both, **which is exactly what the two
+ESC guidelines recovered on 1 December were.**
+**THE 14 SECONDARY RECORDS WERE DELIBERATELY NOT CHECKED** — a correction or letter is not a document the
+archive owes its readers. **AND THAT IS WHERE THE 1 DECEMBER FAILURE HID: three corrections whose underlying
+guidelines were missing. The rule stands — a secondary record is CHASED TO ITS PRIMARY, not counted.**
+
+### CORRECTION 30 — I BROKE YESTERDAY'S RULE IN YESTERDAY'S ENTRY
+
+**One of the three unheld documents is `10.3760/cma.j.cn112137-20260429-01162`, unheld because YESTERDAY'S
+ENTRY LISTED IT AND THREE OTHERS BY DESCRIPTION ONLY — "four Chinese-language expert consensus documents:
+…" with NO IDENTIFIERS.**
+**That is ONE DAY after the same entry established at length that an identifier the dedupe log cannot read is
+a document the archive can rediscover as new, and concluded: "WRITE THE FULL DOI IN THE ARCHIVE EVERY TIME,
+HOWEVER UNWIELDY THE TABLE."**
+**A RULE WRITTEN IN ONE PARAGRAPH AND BROKEN IN THE NEXT IS THE MOST ORDINARY WAY A RULE FAILS** — and it is
+the FOURTH time this week the pattern has appeared: a fix applied to what was in view and not to what was
+beside it.
+**FIXED, ALL FOUR, WITH FULL IDENTIFIERS:** `10.3760/cma.j.cn112137-20260429-01162` (targeted biologics,
+inflammatory airway disease) · `10.3760/cma.j.cn112138-20260603-00338` (co-ablation, perioperative management
+of bone and soft tissue tumours) · `10.3760/cma.j.cn112147-20260602-00327` (radionuclide V/Q scintigraphy
+protocol, PE) · `10.3760/cma.j.cn112137-20260411-00984` (CGM in adults perioperatively). **The fifth,
+`10.3760/cma.j.cn112137-20260616-01560` (CGM in critically ill), WAS already held because its DOI appeared in
+full on the 1 December page. FOUR OF FIVE ABSENT, ONE PRESENT, AND THE DIFFERENCE IS PURELY WHETHER I TYPED
+THE IDENTIFIER.** **Log rebuilt and re-audited: ZERO invisible identifiers in the archive.**
+
+### ROUTES, AND TWO NOTES
+**pubType 48 records / 5 in scope; title 10 / all 10 in scope. THIRD CONSECUTIVE DAY WITH NO CLASSIFIER ERROR**
+(the same three secondaries correctly demoted).
+**SELF-REFERENCE, SECOND DAY: both routes reported today's two new documents as HELD because the brief,
+published an hour earlier, named both DOIs in a handover.** Benign; repeated because **the check reads
+differently than it appears to whenever the archive includes the same day's own output.**
+**DATING ODDITY RECORDED NOT RESOLVED: both ESAIC documents carry `firstPublicationDate` 9 DECEMBER — FOUR
+DAYS IN THE FUTURE — while indexed 5 December.** Ahead-of-print scheduling explains it; **noted because this
+archive states publication dates from index records and a FUTURE date should be SEEN, not passed through.**

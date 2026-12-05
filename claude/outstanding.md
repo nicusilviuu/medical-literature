@@ -8043,3 +8043,35 @@ revised/reaffirmed ASA statements of 20 October; ASA perioperative regional anal
 held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028;
 `--alias --record` output wording. **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no
 readable source.**
+
+### 2026-12-05, guidelines watch
+
+**PUBLISHED:** 2026 ESAIC end-of-life Paper 1 (`10.1097/EJA.0000000000002462`, **first ESAIC document the
+archive has ever caught — the 27 Nov journal-list fix paying off eight days later**) · PROSPECT oesophagectomy
+(`10.1097/EJA.0000000000002452`). **RECOVERED BY THE LAGGED PASS:** EPPVDN pulmonary hypertension
+(`10.1016/j.healun.2026.01.013`) and EPPVDN Fontan (`10.1016/j.healun.2025.12.020`), both seven-society,
+both unrecorded three weeks.
+
+**CLOSED — LAGGED MONTHLY PASS, 6 Nov – 5 Dec, RUN ON THE DAY THE WINDOW CLOSED.** First with two routes.
+**183 unique → 43 in scope → 29 PRIMARY → 26 held, 3 not. 26/29 is an UPPER BOUND on coverage, not an
+estimate** — it measures only what the two routes can see. **14 SECONDARY records deliberately unchecked;
+the rule is chase-to-primary, not count.**
+
+**CORRECTION 30: I BROKE YESTERDAY'S RULE IN YESTERDAY'S ENTRY** — four Chinese consensus documents listed by
+description with NO identifiers, one day after concluding "write the full DOI every time". **Fixed, all four;
+log rebuilt; zero invisible identifiers.** **Fourth instance this week of a fix applied to what was in view
+and not to what was beside it.**
+
+**WATCH:** ESAIC end-of-life **papers 2 and 3** — the clinical recommendations; Paper 1 is framing only.
+**ESAIC papers carry firstPublicationDate 9 DECEMBER (future) while indexed 5 December — ahead-of-print; a
+future date should be seen, not passed through.**
+
+**STILL OUTSTANDING:** AHA/ACC **and ESC** re-check 11 December; **next lagged window ~6 Dec – 5 Jan, due
+early January — a monthly pass, and the notes say overlapping is NOT justified (no fill-in effect)**;
+**instrument fix: make the index-reading helper emit an explicit ERROR token on a JSON decode failure instead
+of a blank total**; watch whether 30 Nov ever gets a PMC record (six readings at zero); `lancet` substring
+admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM
+paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements
+of 20 October; ASA perioperative regional analgesia practice guideline not held (backlog 51); paediatric
+regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output
+wording. **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
