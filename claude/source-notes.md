@@ -14801,3 +14801,140 @@ differently than it appears to whenever the archive includes the same day's own 
 **DATING ODDITY RECORDED NOT RESOLVED: both ESAIC documents carry `firstPublicationDate` 9 DECEMBER — FOUR
 DAYS IN THE FUTURE — while indexed 5 December.** Ahead-of-print scheduling explains it; **noted because this
 archive states publication dates from index records and a FUTURE date should be SEEN, not passed through.**
+
+---
+
+## 2026-12-06
+
+### THE BLANK-TOTAL FAULT — DIAGNOSED PROPERLY AND FIXED
+
+**Yesterday I recorded it as a truncated response body. THE DIAGNOSIS WAS INCOMPLETE AND THE REAL CAUSE IS
+WORSE: every caller of `epmc` wrote to ONE SHARED SCRATCH FILE, `/tmp/claude-0/epmc.json`.** The helper
+verifies the body carries a `hitCount` and retries if not — a good check — **but the verification and the read
+are TWO SEPARATE PROCESSES opening the same path, so a concurrent caller writing between them makes the check
+pass on one file and the read hit another.** Yesterday the sweep, the index reading and ad-hoc queries were in
+flight together.
+**AND THE FAILURE SHAPE WAS THE WORST AVAILABLE: `tot()` ran `json.load` with NO error handling, so a decode
+failure produced an EMPTY STRING — a blank in a column of numbers, reading as ZERO, with healthy-looking
+component lines underneath making it look deliberate.**
+**BOTH HALVES FIXED AND BOTH TESTED.** `epmc` now honours **`EPMC_OUT`** (default unchanged, so no caller
+breaks); `index_reading.sh` sets a per-process path and removes it on an EXIT trap. **A failed read prints
+`ERROR` with the query named on stderr; `ERROR` IS NOT A NUMBER, so nothing downstream can quietly average or
+subtract it**, and the bucket sum refuses: `SUM=ERROR RESIDUAL=ERROR`.
+**TESTED AGAINST THE EXACT FAULT:** fed `{"version":"6.9","hitCount":12,"resultLi` the OLD code printed `[]`
+and the NEW code prints `[ERROR]` and trips the guard. **Full reading then run end to end: eleven buckets,
+`SUM` matching `WHOLE`, residual 0, scratch file cleaned by the trap.**
+**THIRD INSTRUMENT FAULT THIS WEEK WHOSE SYMPTOM WAS SILENCE:** a quoted `PMCID:` saying absent about
+everything · a result page shorter than its own hitCount read as absence · a blank where a total belongs.
+**AN INSTRUMENT THAT FAILS LOUDLY COSTS A RUN; ONE THAT FAILS SILENTLY COSTS A CONCLUSION.**
+
+### A PER-DATE RESIDUAL NOBODY HAD BEEN COMPUTING — NOW A STANDING CHECK
+**The split prints THREE sources while a date's total counts ELEVEN, so the three need not sum to the total
+and nobody had checked.** Computed by hand today: **30 Nov 0 · 4 Dec 0 · 6 Dec 0 · 3 Dec 2** — and from
+yesterday's stored reading, **3 Dec was 71.** **A per-date residual that MOVES means a source outside the
+three is contributing to a date, which nothing in the daily reading would otherwise show.** **ADDED TO
+`index_reading.sh` AND TESTED — printed, not asserted to be zero.**
+**NOTE on the whole-database residual: a second reading 25 minutes later gave `RESIDUAL=3` rather than 0.**
+Instant-mixing across eleven sequential bucket reads while the database changes. **Not a fault; a reason not
+to treat "residual zero" as an invariant.**
+
+### THE MIGRATION MECHANISM, SEEN FROM THE OTHER SIDE
+**5 Dec sweep SET-IDENTICAL across 24 h** — 227 + 76 both days, identifier for identifier, nothing in or out.
+**And 5 Dec's index components say WHY: `MED` 8,356 BOTH DAYS, unchanged, while `PMC` fell 9 → 2.** **The
+sweep was stable because its 5-Dec records are MEDLINE, and MEDLINE DOES NOT CHURN once deposited.**
+**4 Dec continues to hollow out: `PMC` 1,675 → 455 → 137 over three readings, `MED` EXACTLY 2 on all three.**
+The works staged under 4 Dec became MEDLINE under 5 Dec and later.
+**THE PARTIAL-DAY SERIES NOW HAS AN EXPLANATION RATHER THAN A PATTERN: a date read on its own day is
+PMC-weighted and unstable; a date read once settled is MEDLINE-weighted and stable.** Eleven deltas: 10.7 ·
+92.9 · 96.1 · 66.9 · 89.5 · 97.4 · 100.0 · 100.0 · 102.6 · 39.3 · **100.0%** — **a measure of how much
+STAGING a date happened to receive, not of how complete a sweep was.**
+**TODAY'S SWEEP HOLDS ONE PMC RECORD OUT OF 458. PMC share: 41% (4 Dec) → 4% (5 Dec) → 0.2% (today).
+Staging is INTERMITTENT and one day's composition predicts nothing about the next.**
+
+### INDEX — ELEVENTH EXACT DECOMPOSITION
+**Whole 49,377,787; eleven buckets summing to 49,377,787; RESIDUAL 0.** `MED` 41,482,803 · `PMC` 1,006,403 ·
+`PAT` 4,229,296 · `PPR` 1,306,119 · `AGR` 1,026,549 · `ETH` 176,799 · `CBA` 142,377 · `CTX` 3,943 ·
+`HIR` 2,868 · `NBK` 6 · `CIT` 624. **+3,704: `MED` +3,996, `PMC` −357, `PPR` +65.**
+**30 Nov `PMC` EXACTLY ZERO on its SEVENTH consecutive reading — under the migration mechanism, what a date
+with no staging looks like PERMANENTLY.**
+
+### SWEEP
+**227 + 76 + 171 + 15 = 489 collected, 458 unique, 457 after the filter, 451 new.** All shortfall zero.
+**VETERINARY RULE: SIXTH REMOVAL IN FOUR DAYS, and again the most tempting shape — *Vet Anaesth Analg* on
+TOPICAL LARYNGEAL LIDOCAINE AND PROPOFOL DOSE REQUIREMENTS, a paper sitting beside today's item 4 on the same
+anatomy and the same drug.**
+
+### ITEMS
+
+1. **Nurse-to-patient ratios, workload and outcomes in adult ICU, SR+MA** (`10.3389/fmed.2026.2003086`,
+   Front Med, pub 20 Nov, PROSPERO CRD420261509912). **26 studies, 15 countries, 2,322,348 patients**;
+   MEDLINE/Embase/WoS 2000–2026; **ROBINS-I against a PRE-SPECIFIED TARGET TRIAL**; REML + Hartung-Knapp;
+   GRADE.
+   **Mortality, higher ratio: 11 studies, OR 0.62 (0.48–0.79), I² 76%, 95% PREDICTION INTERVAL 0.29–1.31.**
+   Workload per nurse: 4 studies, OR 0.61 (0.36–1.02). **HAI: 6 studies, OR 0.46 (0.32–0.65), PI 0.23–0.92,
+   CROSSING 1 when restricted to odds ratios.** Sensitivity 0.58–0.76 across 18 analyses.
+   **NO study at low risk of bias · confounding SERIOUS in 62% · funnel plot ASYMMETRIC · certainty LOW to
+   VERY LOW.**
+   **THE PREDICTION INTERVAL IS THE FINDING AND IT IS IN THEIR OWN CONCLUSION: 0.62 describes the average of
+   this collection; 0.29–1.31 says the NEXT ICU could see NO BENEFIT.** For a result headed into workforce
+   negotiation the difference is the whole argument.
+   **THE NUMBER THAT WILL BE QUOTED — "~53 fewer deaths and 32 fewer infections per 1,000" — IS LABELLED BY
+   THE PAPER AS AN ILLUSTRATIVE CALCULATION AT ASSUMED BASELINE RISKS.** An OR on an assumed baseline is not
+   a measured absolute effect.
+   **CONFOUNDING IS STRUCTURAL AND UNFIXABLE HERE** (funding, case mix, seniority, protocols, country).
+   **Direction almost certainly real; MAGNITUDE NOT MEASURABLE FROM THIS LITERATURE — and magnitude is what
+   policy quotes.**
+   **THE GENUINELY NEW CONTRIBUTION IS A DISTINCTION IT DRAWS AND HONESTLY FAILS TO RESOLVE: HEADCOUNT RATIO
+   vs WORKLOAD PER NURSE** (pooled evidence behind current standards predates 2018; no prior synthesis
+   separated them) — **only FOUR studies measured workload.** **1:1 with a proned, filtered, three-pump
+   patient is not 1:1 with a stable post-op one.** Closing sentence asks for studies measuring both — the
+   right trial, and nobody is running it.
+2. **iHOLDs — high- vs standard-dose oxytocin for induction of labour** (`10.1016/S0140-6736(26)02024-6`,
+   **Lancet**, pub 3 Dec, ISRCTN79220656). **16 UK units, 976 nulliparous women** needing oxytocin after
+   membrane rupture; 1:1 with minimisation (gestation, ripening method, dilation, unit); **high 4 → 64 vs
+   standard 2 → 32 mU/min**; **AMPOULES MANUFACTURED IDENTICAL so participants, staff and researchers were
+   all masked.** **STOPPED EARLY FOR FUTILITY at the DMC's request.**
+   **Caesarean 218/489 (45%) vs 193/487 (40%), aRR 1.14 (0.99–1.32), p = 0.078 · uterine tachysystole 43% vs
+   35%, aRR 1.21 (1.03–1.41) · total dose 47% HIGHER · SAEs 28 (6%) vs 18 (4%).**
+   **DOUBLE-BLINDING AN INFUSION DOSE REGIMEN BY MATCHED AMPOULES IS RARELY DONE — most oxytocin dosing
+   trials are open, which is why this literature stayed inconclusive for decades.**
+   **THE INTERPRETATION SENTENCE IS ACCURATE BUT UNDERSTATES IT: "did not reduce caesarean section rates" is
+   true; EVERY SIGNAL POINTS THE WRONG WAY** — caesarean numerically higher with a lower bound of 0.99,
+   significantly more tachysystole, more SAEs, for 47% more drug. **NOT a neutral result; one that LEANS
+   TOWARDS HARM and stops short of demonstrating it.**
+   **Stopping for futility is correct conduct AND explains the near-miss: a smaller trial leaves p = 0.078
+   less informative than the tachysystole result, which is significant and mechanistically expected.**
+   **USABLE CONCLUSION: a high-dose regimen costs half again as much oxytocin, causes more tachysystole, and
+   does not reduce caesarean. Units that adopted high-dose protocols on reasoning now have evidence.**
+   87% White, all nulliparous, UK — stated.
+3. **Delirium superimposed on dementia, SR** (`10.3389/fnins.2026.1983338`, Front Neurosci, pub 19 Nov).
+   Searched to 1 Aug 2026, PubMed/Scopus/WoS + Google Scholar + citation searching **+ a TARGETED CNKI
+   SEARCH**; RoB 2; GRADE; narrative synthesis. **FIVE randomised studies, 510 PARTICIPANTS.**
+   Cognitive stimulation (2, N = 299): **larger trial NULL on delirium-free days and severity**, executive
+   function and post-acute LOS favoured it. Light therapy (69 randomised / 61 analysed): lower CAM and NPI,
+   caregiver-burden benefit uncertain. Quetiapine + **Annao tablets** (100): earlier improvement, **OPEN
+   LABEL**. Quetiapine + **naloxone** (42): improved scores, **"statistical inconsistencies limited
+   interpretation"**. **Certainty low/very low; safety reporting limited.**
+   **THE FIRST FINDING IS THE ARITHMETIC: five trials and 510 patients for a condition the review's own
+   opening describes as driving institutionalisation and death.**
+   **THE TWO POSITIVE SIGNALS ARE THE TWO LEAST TRUSTWORTHY** — the usual shape of a sparse literature — **and
+   the largest, best-conducted trial was NULL on its primary** and positive only on secondaries.
+   **THE CONCLUSION IS A MODEL: "does not establish a preferred adjunctive treatment OR demonstrate that all
+   adjunctive interventions are ineffective." Most reviews in this position pick one and assert it.**
+   **CREDIT THE CNKI SEARCH: both adjunct trials are Chinese-language; a Western-databases-only review would
+   have reported THREE trials and reached a more confident, worse answer.**
+4. **US-guided superior laryngeal nerve block for awake bronchoscopy, RCT** (`10.1186/s12890-026-04720-2`,
+   BMC Pulm Med, pub 15 Sep, ChiCTR2200060843). **80 patients, single centre (Hebei), 1 Jul – 20 Dec 2022**,
+   40/40. **BOTH groups had cricothyroid lidocaine; group L ALSO had the block.**
+   **HR at glottic entry 92.7 ± 13.8 vs 101.4 ± 12.0 (p = 0.004); MAP at biopsy 105.6 ± 13.0 vs 113.9 ± 9.9
+   (p = 0.003); URAPIDIL 2 (5%) vs 12 (30%), p = 0.006; cough score 1 (0–1) vs 2 (1–2), p < 0.001; OPEN VOCAL
+   CORDS 22 (55%) vs 7 (17.5%), p < 0.001.**
+   **THE HAEMODYNAMIC NUMBERS ARE THE STATED ENDPOINT AND THE WEAKEST PART: 9 bpm and 8 mmHg are clean and of
+   uncertain importance without coronary disease.** **THE RESCUE-DRUG ENDPOINT IS THE ONE THAT MATTERS — a
+   SIXFOLD difference in needing an antihypertensive, a decision made under pressure, harder to explain away
+   than a mean difference.**
+   **THE COMPARATOR IS THE REAL STRENGTH: group C got standard topical anaesthesia, so the block is shown to
+   ADD to adequate topical anaesthesia rather than substitute for nothing.**
+   **AND THE TWO MOST IMPRESSIVE ENDPOINTS ARE THE MOST EXPOSED: a block cannot be masked from the operator,
+   and cough score and vocal-cord position are OBSERVER-RATED.** 80 patients, one centre, data from 2022
+   published 2026.

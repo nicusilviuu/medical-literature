@@ -8075,3 +8075,36 @@ paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve revis
 of 20 October; ASA perioperative regional analgesia practice guideline not held (backlog 51); paediatric
 regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output
 wording. **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-06
+
+**CLOSED — THE BLANK-TOTAL FAULT, properly diagnosed and fixed.** Not just a truncated body: **every caller of
+`epmc` shared ONE scratch file, so concurrent callers raced it**, and `tot()` had no error handling so a decode
+failure printed a BLANK that reads as ZERO. **`EPMC_OUT` per-caller output added (default unchanged);
+`index_reading.sh` uses a per-process path with an EXIT trap; a failed read prints `ERROR` and the sum refuses.
+Tested against the exact fault (old `[]` vs new `[ERROR]`) and end to end.**
+**THIRD SILENT-FAILURE INSTRUMENT FAULT THIS WEEK. An instrument that fails loudly costs a run; one that fails
+silently costs a conclusion.**
+
+**CLOSED — PER-DATE RESIDUAL added as a standing check and tested.** The split prints 3 sources, the total
+counts 11. **3 Dec was 71 yesterday and 2 today; everything else 0.** A moving residual means a source outside
+the three is contributing to a date.
+
+**NOTE: the whole-database residual is INSTANT-SENSITIVE — a second reading 25 min later gave 3, not 0. Do not
+treat "residual zero" as an invariant.**
+
+**MIGRATION MECHANISM CONFIRMED FROM THE OTHER SIDE:** 5 Dec sweep set-identical AND 5 Dec `MED` 8,356 both
+days while `PMC` fell 9 → 2. **4 Dec hollowing out: `PMC` 1,675 → 455 → 137, `MED` exactly 2 on all three
+readings.** **The partial-day series measures HOW MUCH STAGING a date received, not sweep completeness.**
+Today's sweep: **1 PMC record in 458** (41% → 4% → 0.2% over three days).
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — five days**; next lagged window ~6 Dec – 5 Jan,
+early January, TILED not overlapped; watch whether 30 Nov ever gets a PMC record (**seven** readings at zero);
+`lancet` substring admits Lancet Oncology — count 1; **ESAIC end-of-life papers 2 and 3** (Paper 1 is framing
+only); HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life
+2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; ASA perioperative
+regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
+11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional classifier rule stays
+REJECTED. ESPEN website-only; IACTS no readable source.**
