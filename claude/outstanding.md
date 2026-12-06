@@ -7263,6 +7263,11 @@ all.)
 4. **ASA Practice Guideline NOT HELD, month precision, in scope:** "Perioperative Pain Management Using
    Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries",
    published January 2026, resources added February 2026. **Add to the pre-coverage backlog (now 51).**
+   **>>> FALSE, CORRECTED 6 DECEMBER 2026. This document IS HELD: `10.1097/aln.0000000000005790`,
+   published as a front-matter item in `_briefs/2026-08-22.md` on 22 August 2026 with effect sizes read
+   from the ASA HTML. `claude/source-notes.md` recorded "NOT a gap: published here 22 August 2026" IN
+   THIS SAME COMMIT. The claim here was written without an identifier and propagated for thirteen days.
+   DO NOT RE-COPY IT. <<<**
 5. **SCCM upcoming, tentatively 2026–2027, five in scope:** post-intensive care syndrome · adult skin as an
    organ · SCCM/ELSO adult ECMO consensus · adjunct and alternative sedatives · paediatric endotracheal
    intubation. **Expect these; year range only, no dates.**
@@ -8108,3 +8113,85 @@ only); HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM pa
 regional analgesia practice guideline not held (backlog 51); paediatric regional anaesthesia RFE gap (SFAR,
 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording. **Positional classifier rule stays
 REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-06 — GUIDELINES WATCH: quiet day, and a standing note found false
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.** pubType route 39 records over 27 Nov – 6 Dec, filter kept 3;
+title route 8, filter kept 8; **9 unique, both routes shortfall zero.** 7 PRIMARY all held (4 Dec ×2, 2 Dec ×3,
+5 Dec ×2). 2 SECONDARY not held, both `Letter` with ZERO-character abstracts, both correctly demoted:
+`10.1016/j.bja.2026.11.002` (DAS 2025 guidelines / airway trolley) and `10.1016/j.resuscitation.2026.111421`
+(impact of the 2021 RCUK anaphylaxis guideline). **25 NOVEMBER RULE APPLIED TO BOTH:** DAS title query returns
+**13 records sharing the title**; the guideline is `10.1016/j.bja.2025.10.006` (idate 2025-11-09) and **IS HELD,
+`_guidelines/2026-09-21.md`**; the other eleven are its correspondence tail. The anaphylaxis letter's underlying
+document is a **2021** guideline, four years pre-coverage.
+
+**THE DAY'S FINDING — A NOT-HELD CLAIM THAT WAS FALSE FOR THIRTEEN DAYS.** `claude/outstanding.md` has carried
+"ASA perioperative regional analgesia practice guideline not held (backlog 51)" since **23 November**, copied
+into the standing-items line on 23–30 Nov and 1–5 Dec. **The document is held:**
+`10.1097/aln.0000000000005790`, *Anesthesiology* 144(1), idate **2025-12-09**, pubType
+`['Practice Guideline','Journal Article']`, **published here 22 August 2026 as a FRONT-MATTER ITEM in
+`_briefs/2026-08-22.md`** with effect sizes read from the ASA HTML (1.33/10 and ~60 mg OME open cardiothoracic;
+0.68–0.78/10 and ~35 mg open abdominal/retroperitoneal/pelvic; 1.3/10 dynamic and ~25 mg mastectomy).
+
+**THE ARCHIVE ALREADY KNEW, IN THE SAME COMMIT (`67f6631`, 23 Nov).** `claude/source-notes.md` wrote
+"**NEAR-MISS, AND THE DEDUPE WORKED ... NOT a gap: published here 22 August 2026**". **Two memory files
+disagreed about one document on one day, and the WRONG one is the one that carries forward,** because
+`outstanding.md` is re-read each morning and `source-notes.md` only accumulates.
+
+**MECHANISM, from the note's own words: "month precision".** The society page gives January 2026 with no day;
+the archive holds it under `published: "2026-01"` inside a brief dated 22 August. **A date check looks in
+January and finds nothing; a description check has no index to query. The source-notes check used the DOI and
+succeeded.** Same document, two methods, one day — and the method that failed is the one that got written down.
+
+**NEW STANDING RULE (the other half of the 4 December identifier rule): a NOT-HELD claim in this file MUST
+carry the identifier the claim was tested with, or it is not a finding, it is a memory.** The 4 December rule
+says an identifier check can only say "found" and only a title check can say "absent". **This is its complement:
+a check carrying NO identifier cannot say either.**
+
+**PROCESS ERROR CAUGHT IN TODAY'S OWN WORK, worth keeping.** A grep for the five backlog DOIs reported four of
+them "HELD in published pages" and I began to write that the backlog was wrong. **It matched BODY PROSE, not
+`items:` entries** — the four were recorded on 24–25 Nov as pre-coverage absences, which is exactly what the
+backlog means. **The backlog five is CORRECT AND UNCHANGED. A DOI appearing in a page is not the document being
+a reported item.** Caught before publishing, by checking where the match was rather than that there was one.
+
+**BACKLOG FIVE: the identifier-less entry now has an identifier.** "ESICM circulatory shock and haemodynamic
+monitoring (Intensive Care Med Nov 2025, 50 statements)" is **`10.1007/s00134-025-08137-z`** — *ESICM guidelines
+on circulatory shock and hemodynamic monitoring 2025*, Intensive Care Med, idate 2025-11-15. **Confirmed NOT
+held.** **AND THE SPELLING IS THE LESSON: `TITLE:"haemodynamic monitoring"` returns 1 record and it is the WRONG
+one (a 2021 ACCPM piece); `hemodynamic` returns 4 and the first is the document.** The note was written in this
+archive's house spelling, which is not the spelling the index holds — **so the note could not find its own
+subject.** All five backlog entries now carry a DOI.
+
+**ESAIC END-OF-LIFE PAPERS 2 AND 3: CONFIRMED NEGATIVE, closed as an open question.** Exact-title query
+`end of life care, palliative medicine, and the anaesthetist` returns **hitCount 1** — Paper 1 only
+(`10.1097/eja.0000000000002462`). Paper 1 announces a series; the series has one member. Re-check, do not
+re-wonder.
+
+**YESTERDAY'S PROSPECT FRAMING SHARPENED.** 5 Dec set the counterweight to thoracic epidural as *practice*
+("fascial plane blocks are displacing epidurals in thoracic practice"). **The counterweight is a GUIDELINE, held
+here since 22 August:** the ASA document **strongly recommends fascial plane blocks** for open cardiothoracic,
+abdominal, retroperitoneal and pelvic surgery and mastectomy. **ASA does not name oesophagectomy and PROSPECT
+does, so it is not a formal contradiction** — but oesophagectomy sits inside both ASA strong-recommendation
+categories. **AND THE DISAGREEMENT IS NOT ABOUT THE EVIDENCE: ASA's own abstract says its analysis was "limited
+by low methodologic quality, inconsistencies in outcome measurements, and small sample sizes" and issues a
+STRONG recommendation anyway; PROSPECT screened 11,408 records for 32 trials and declined. Two societies,
+overlapping evidence, OPPOSITE THRESHOLDS for what a recommendation requires.** A property of the panels, not
+the trials.
+
+**ASA HOUSE OF DELEGATES, 20 OCTOBER — ATTEMPT FAILED, reported as a failure not an absence.** A web search for
+the October 2026 ASA HoD actions returned **no ASA source at all**; every result was an **American Medical
+Association** HoD document, a different body. The twelve revised/reaffirmed statements remain named and unread.
+**A reaffirmation is a dated editorial act the literature index does not carry — only the society page does.**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — five days**; next lagged window ~6 Dec – 5 Jan,
+early January, TILED not overlapped; watch whether 30 Nov ever gets a PMC record (**seven** readings at zero, the seventh taken by
+today's brief; the watch took no new reading);
+`lancet` substring admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes
+(SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; **the twelve
+revised/reaffirmed ASA statements of 20 October (today's attempt reached no ASA source)**; paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording.
+**Pre-coverage backlog five, unchanged, and now all five carry a DOI.** **Positional classifier rule stays
+REJECTED. ESPEN website-only; IACTS no readable source.** **REMOVED FROM THIS LIST: the ASA perioperative
+regional analgesia guideline, which was never missing.**

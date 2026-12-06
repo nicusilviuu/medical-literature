@@ -14938,3 +14938,64 @@ anatomy and the same drug.**
    **AND THE TWO MOST IMPRESSIVE ENDPOINTS ARE THE MOST EXPOSED: a block cannot be masked from the operator,
    and cough score and vocal-cord position are OBSERVER-RATED.** 80 patients, one centre, data from 2022
    published 2026.
+
+### 2026-12-06 — THE ASA GUIDELINE WAS NEVER MISSING, AND THIS FILE SAID SO ON 23 NOVEMBER
+
+**`10.1097/aln.0000000000005790`** — *2026 American Society of Anesthesiologists Practice Guideline on
+Perioperative Pain Management Using Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and
+Abdominal Surgeries*, *Anesthesiology* **144(1)**, print 1 Jan 2026, **firstIndexDate 2025-12-09**, pubType
+`['Practice Guideline', 'Journal Article']`, abstract 1,391 chars. **HELD: front-matter item in
+`_briefs/2026-08-22.md`, published 22 August 2026, five days into coverage.**
+
+**THE ABSTRACT'S OWN RECOMMENDATIONS.** Adults: **STRONGLY recommends fascial plane blocks** to reduce pain
+and/or opioid requirements in the first 24 h after **open cardiothoracic, abdominal, retroperitoneal and pelvic
+surgery and mastectomy**; **recommends** them after **minimally invasive abdominal** procedures;
+**CONDITIONALLY** recommends them for **minimally invasive cardiothoracic** surgery and **open hernia repair**.
+Children: **STRONGLY** recommends them after **open cardiac or thoracic** surgery, **CONDITIONALLY** for open
+hernia repair. **Closing sentence, and the most important one for reading the strength of these
+recommendations: "Overall, data analysis for this practice guideline was limited by low methodologic quality,
+inconsistencies in outcome measurements, and small sample sizes from individual centers."**
+
+**THE CONTRADICTION INSIDE THE ARCHIVE.** This file, in commit `67f6631` of 23 November, recorded the document
+as **"NOT a gap: published here 22 August 2026"**. `claude/outstanding.md`, **in that same commit**, recorded it
+as **"NOT HELD ... Add to the pre-coverage backlog (now 51)"** — and that is the file re-read every morning, so
+the false half propagated into the standing-items line for **thirteen consecutive days** while the true half sat
+here untouched. **The false claim carried no identifier; this one did. That is the whole difference.**
+
+**GUIDELINE AGAINST GUIDELINE ON ONE QUESTION — the sharpening of 5 December's PROSPECT entry.** 5 December
+recorded PROSPECT naming **thoracic epidural analgesia the gold standard** for oesophagectomy, with regional
+alternatives judged to **"point to encouraging outcomes yet not fulfil the criteria for formal
+recommendation"**, and framed the counterweight as *practice*. **The counterweight is this ASA guideline.**
+ASA does not name oesophagectomy; PROSPECT does — **so there is no formal contradiction** — but oesophagectomy
+is an open thoracic and abdominal operation and sits inside two ASA strong-recommendation categories.
+**THE DISAGREEMENT IS NOT EVIDENTIAL. ASA states its evidence is of low methodologic quality and recommends
+STRONGLY; PROSPECT screened 11,408 records to find 32 trials and declined to recommend. The difference is the
+threshold each panel sets for what a recommendation requires — a property of the panels, not of the trials.**
+**This is the first guideline-versus-guideline threshold disagreement this archive has documented on a single
+clinical question.**
+
+**BACKLOG IDENTIFIER RESOLVED, AND A SPELLING TRAP WORTH KEEPING.** The one pre-coverage backlog entry written
+without an identifier is **`10.1007/s00134-025-08137-z`** — *ESICM guidelines on circulatory shock and
+hemodynamic monitoring 2025*, Intensive Care Med, idate 2025-11-15, **confirmed not held**.
+**`TITLE:"circulatory shock" AND TITLE:"haemodynamic monitoring"` → hitCount 1, and it is the WRONG record**
+(`10.1016/j.accpm.2021.101003`, a 2021 ACCPM "in a nutshell" piece). **The American spelling → hitCount 4, and
+the first is the document.** **This archive writes British English; MEDLINE holds the publisher's spelling. A
+note written in house style could not retrieve its own subject.** Query both spellings for any
+haemodynamic/hemodynamic, anaesthesia/anesthesia or oesophagus/esophagus title.
+
+**ESAIC END-OF-LIFE SERIES: hitCount 1.** Exact-title query returns Paper 1 only
+(`10.1097/eja.0000000000002462`). **Papers 2 and 3 do not exist yet — a confirmed negative, not an open
+question.**
+
+**DAS 2025 GUIDELINES — THE CORRESPONDENCE TAIL IS THIRTEEN RECORDS DEEP.** Today's secondary record
+`10.1016/j.bja.2026.11.002` is a `Letter`, zero-char abstract. The 25 November rule sent the search to the
+underlying document: a title query returns **13 records sharing that title**, the guideline being
+`10.1016/j.bja.2025.10.006` (idate 2025-11-09), **HELD in `_guidelines/2026-09-21.md`**, with **eleven further
+correspondence records** between 2025-12-19 and 2026-11-27. **A single pre-coverage guideline can generate a
+decade's worth of secondary records; the rule resolves them cheaply because the underlying document is held.**
+
+**METHOD ERROR CAUGHT IN TODAY'S OWN WORK.** A grep of the five backlog DOIs across `_briefs` and `_guidelines`
+returned four as present, and I started to write that the backlog was wrong. **The matches were in BODY PROSE
+of the 24–25 November entries, where those documents were recorded AS pre-coverage absences — which is exactly
+what the backlog means.** **A DOI appearing in a page is not the document being a reported item. Check WHERE
+the match is, not that there is one.** The backlog five stands, correct and unchanged.
