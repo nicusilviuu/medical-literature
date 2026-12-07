@@ -8250,3 +8250,87 @@ paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve revis
 20 October (6 Dec attempt reached no ASA source); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
 NCT07309393 expected ~2028; `--alias --record` output wording. **Pre-coverage backlog five, unchanged, all five
 carry a DOI.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-07 — GUIDELINES WATCH: TERMS had 31 words and no infectious-disease term
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.** 7 Dec: pubType 2, title 0. 28 Nov – 7 Dec: pubType 38 → filter 3;
+title 7 → filter 7; **8 unique, all shortfall zero, 7 PRIMARY + 1 SECONDARY, EVERY ONE ALREADY HELD.**
+
+**THE FINDING: `scope_filter.TERMS` carried 31 words and NOT ONE infectious-disease term** — no `pneumonia`,
+`antibiotic`, `antimicrobial`, `infection`, `bacteraemia`, `endocarditis`, `meningitis`, `empyema`. `sepsis`
+and `septic` are ICU words that name an infectious syndrome, not ID terms. **Infectious disease is in the
+remit and SPILF is THIRD ON THE TRACKED-SOCIETY LIST, named in the daily instruction.** **So ID guidance only
+ever arrived when its journal was on `JOURNALS_GUIDANCE`** — SPILF is in fact covered via `infect dis now`, and
+the two IAS-USA HIV documents (2 Dec) arrived through `jama`, not through any term. **THIS IS THE 24 NOVEMBER
+ISHLT FAILURE APPLIED TO A WHOLE SUBJECT AREA RATHER THAN ONE SOCIETY.**
+
+**FOUND BY A DISCARD, WHICH IS THE PROCESS POINT.** Today's pubType route returned 2 records and the filter
+dropped BOTH; asking why rather than accepting a quiet day is what exposed it. **A zero-kept day is a question,
+not a result.**
+
+**MEASURED WITH THE OTHER ROUTE BEFORE CHANGING ANYTHING (1 Dec rule).** pubType route, 17 Aug – 7 Dec, seven
+ID terms in TITLE → **6 records**: 2 in-scope NOT HELD (below), 2 already held (`10.1016/j.bulcan.2026.08.007`
+15 Oct; `10.1186/s12879-026-14157-x` 1 and 4 Dec), 1 borderline (`10.1007/s13312-026-00439-9` paediatric
+empyema thoracis, NOT held — **leave as a lead**), 1 out of scope (`10.36849/jdd.10281` impetigo).
+**5 of 6 plausibly relevant; better precision than the 1 December title route (114 records, 55 held).**
+
+**WIDER SET TESTED AND REJECTED:** adding `infection`, `infective`, `stewardship` → **6 records becomes 18 and
+recovers NOTHING further** (paediatric UTI ×2, H. pylori, post-transplant CMV, STI/HIV, 2 haem-onc, ENT
+hearing loss, ME/CFS, Mexican paediatrics, meningococcal, C. difficile). **Both recoveries come from
+`antibiotic` and `pneumonia` alone**; `bacteraemia`/`bacteremia`/`endocarditis`/`empyema` are in on REMIT, not
+yield — endocarditis is a cardiac surgical indication, empyema a thoracic one.
+
+**CHANGE MADE: `TERMS` 31 → 38.** Added `pneumonia`, `antibiotic`, `antimicrobial`, `bacteraemia`,
+`bacteremia`, `endocarditis`, `empyema`, with the measurement written into the file as a comment.
+**16 OCTOBER RECALL TEST RE-RUN AS THE FILE REQUIRES: 37 → 8, known true positives 6/6 retained.**
+**Verified the change does its job: today's 2 records now reduce to 1 — CAP kept, cough correctly dropped.**
+
+**PUBLISHED (two items, both PRIMARY):**
+- **`10.3760/cma.j.cn112147-20260930-00594`** — Chinese Thoracic Society **CAP 2026**, idate 2026-12-07,
+  **abstract 25,895 chars containing all 41 questions**. SCAP criteria = substantially 2007 IDSA/ATS (1 major
+  or ≥3 of 6 minor; P/F ≤ 250). **Only TWO 1A recommendations in the whole guideline: ICU admission for SCAP
+  (Q6) and AGAINST steroids in non-severe CAP (Q27.1).** Steroids FOR SCAP with septic shock or needing
+  HFNC/NIV/IMV: hydrocortisone 200 mg/d ≤ 7 days **(2B)**, CRP as adjunctive trigger — **HFNC is inside
+  CAPE-COD's population, but the 2B grade and CRP trigger are the guideline's own admission of extrapolation.**
+  Vent: HFNC P/F 100–300 (1B); NIV type II or acute LV dysfunction (1B); **NIV caution in ARDS or P/F ≤ 150**;
+  Vt ≤ 6 ml/kg, plateau < 30, driving pressure < 15; **prone ≥ 12 h/d when P/F < 150**; **RMs NOT routine**;
+  **VV-ECMO when P/F < 50 for > 3 h or < 80 for > 6 h, or pH < 7.25 with PaCO2 > 60 for > 6 h.**
+  **Q20 is stewardship-forward**: virus-positive non-severe CAP gets antibiotics only with purulent sputum,
+  leukocytosis, high PCT or typical bacterial imaging. **Q41 recommends PALLIATIVE CARE for recurrent CAP in
+  frailty — same territory the ESAIC opened on 5 Dec, reached from the ID side.** Written for practice in
+  China; names omadacycline and lefamulin.
+- **`10.3238/arztebl.m2026.0154`** — **AWMF Germany, antibiotic treatment of severe MDRO infections**,
+  *Dtsch Arztebl Int* 123, **idate 2026-08-30 — UNHELD FOR 99 DAYS.** Published today as a RECOVERY, labelled
+  with its original index date, NOT back-dated. GRADE + AWMF nominal group. **THE LOAD-BEARING INSTRUCTION IS
+  DIAGNOSTIC AND COMES BEFORE ANY DRUG: in severe Gram-negative MDRO, metallo-β-lactamase must be detected or
+  ruled out — it splits the tree.** No MBL → ceftazidime-avibactam / meropenem-vaborbactam /
+  imipenem-relebactam. MBL → cefiderocol or aztreonam-avibactam. DTR-PA → ceftolozane-tazobactam preferred,
+  cefiderocol reserved for MBL producers. CRAB → cefiderocol; **sulbactam-durlobactam alternative is stated in
+  the guideline itself as NOT APPROVED IN EUROPE.** **MRSA split by site: bloodstream daptomycin or vancomycin;
+  PNEUMONIA linezolid or vancomycin — daptomycin absent, surfactant inactivation, which the guideline does not
+  spell out.** VRE bloodstream: linezolid or daptomycin 10–12 mg/kg.
+
+**TWO PRIORITY JOURNALS MISSING FROM `JOURNALS_GUIDANCE`, MEASURED COST ZERO, NOT FIXED.** The project's own
+priority list names **Clinical Infectious Diseases** and **JACC**; neither is on the journal list. Measured
+17 Aug – 7 Dec with the pubType route: **`Clin Infect Dis` = 0 guidance records.** **`J Am Coll Cardiol` = 1**,
+the 2026 AHA/ACC perioperative cardiovascular guideline (`10.1016/j.jacc.2026.06.017`, idate 1 Oct), **held
+since 30 September** because `perioperative` is in TERMS and the title route caught it. **Recorded, not fixed:
+an unmeasured gap found by inspection is a hypothesis, and this archive has twice published one as a finding.**
+**Add them when something is actually lost through them.**
+
+**READ AND DISCARDED:** `10.3760/cma.j.cn112147-20260820-00492` — Chinese national guideline on cough, 2026
+edition, 28 recommendations. **Out of scope: outpatient respiratory medicine** (cough reflex sensitivity,
+refractory chronic cough, paediatric antitussives). Named on the page so the discard is on the record.
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — four days**; next lagged window ~6 Dec – 5 Jan,
+early January, TILED not overlapped; **NEW LEAD: paediatric empyema thoracis guideline
+(`10.1007/s13312-026-00439-9`, Indian Pediatr, idate 2026-09-29) — borderline scope, not held, decide**;
+`lancet` substring admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes
+(SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve
+revised/reaffirmed ASA statements of 20 October (6 Dec attempt reached no ASA source); paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording;
+**`clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero — revisit only
+on a real loss.** **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule
+stays REJECTED. ESPEN website-only; IACTS no readable source.**

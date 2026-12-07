@@ -52,6 +52,30 @@ TERMS = [
     "extubation", "analgesia", "sedation", "delirium", "cardiac arrest",
     "ecmo", "nerve block", "airway",
     "anestesiologia", "anestesiologa", "anestesia", "reanimacion",
+    # 7 DECEMBER: THE INFECTIOUS-DISEASE TERMS, ADDED AFTER MEASUREMENT.
+    # This list carried 31 terms and NOT ONE infectious-disease word, although
+    # infectious disease is in this archive's remit and SPILF -- the French ID
+    # society -- is third on the tracked-society list. ID guidance reached the
+    # archive only when its journal happened to be on JOURNALS_GUIDANCE, which
+    # is the ISHLT failure of 24 November in a different subject: a tracked
+    # subject invisible to the title route.
+    # MEASURED BEFORE ADDING, with the pubType route (a DIFFERENT route from
+    # the journal list, per the 1 December rule). Over 17 Aug - 7 Dec 2026 the
+    # seven terms below return 6 guidance records: 2 are in-scope documents the
+    # archive did NOT hold (the AWMF/German guideline on antibiotic treatment of
+    # severe multiresistant infections, 10.3238/arztebl.m2026.0154, unheld for
+    # 99 days; and the Chinese Thoracic Society 2026 CAP guidelines,
+    # 10.3760/cma.j.cn112147-20260930-00594), 2 were already held, 1 is
+    # borderline-in-scope (paediatric empyema thoracis) and 1 is out of scope
+    # (topical therapy for impetigo). Five of six plausibly relevant.
+    # A WIDER SET WAS TESTED AND REJECTED: adding "infection", "infective",
+    # "stewardship" raises the window's yield from 6 records to 18 and recovers
+    # NOTHING FURTHER -- the extra 12 are urology, gastroenterology, transplant
+    # CMV, STI, oncology, ENT and ME/CFS. The two recoveries come from
+    # "antibiotic" and "pneumonia" alone; the rest are here on remit, because
+    # endocarditis is a cardiac surgical indication and empyema a thoracic one.
+    "pneumonia", "antibiotic", "antimicrobial", "bacteraemia", "bacteremia",
+    "endocarditis", "empyema",
 ]
 
 # "obstetric" and "obstetrics" were added with "airway" and then REMOVED after

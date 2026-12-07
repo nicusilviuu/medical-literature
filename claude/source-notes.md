@@ -15056,3 +15056,59 @@ claim about a far smaller question than a 1,769-patient global cohort yielding O
 **FILTER OBSERVATION:** `scope_filter.py --list brief` kept **55 of 55** today. The brief journal list does not
 discriminate when the input is the title route's own output, because the title terms have already gated it.
 **Not a fault — but it means the eye, not the filter, is doing the scope work on brief days.**
+
+### 2026-12-07 — THE SCOPE LIST HAD NO INFECTIOUS-DISEASE TERMS, AND A DISCARD IS WHAT FOUND IT
+
+**`scope_filter.TERMS` held 31 words, none of them an ID term**, while **infectious disease is in the remit and
+SPILF is third on the tracked-society list.** ID guidance reached this archive only via
+`JOURNALS_GUIDANCE`: SPILF is covered by `infect dis now`, and the two IAS-USA HIV documents of 2 December came
+in through `jama`. **One subject area with no term coverage at all is the 24 November ISHLT failure widened
+from a society to a field.**
+
+**PROCESS RULE WORTH KEEPING: A ZERO-KEPT DAY IS A QUESTION, NOT A RESULT.** Today's pubType route returned 2
+records and the filter dropped both. Reading *why* — rather than recording a quiet day — is the whole finding.
+**Any day the filter keeps nothing, print the dropped titles and the reason each failed.**
+
+**MEASUREMENT (pubType route, a different route from the journal list, per 1 Dec).** 17 Aug – 7 Dec, seven ID
+title terms → **6 records; 2 in-scope and unheld; 2 already held; 1 borderline; 1 out of scope.** Ten-term set
+→ **18 records, zero extra recoveries.** **`TERMS` now 38.** Recall test re-run: **37 → 8, 6/6 true positives.**
+
+**`10.3760/cma.j.cn112147-20260930-00594`** — Chinese Thoracic Society **CAP 2026**, *Chin J Tuberc Respir Dis*
+49, idate 2026-12-07, **English abstract 25,895 chars carrying all 41 question-and-recommendation units** —
+**the longest usable abstract this archive has met; treat a Chinese guideline's English abstract as near
+full text.** Revision of the 2016 edition, 2011 levels of evidence.
+**GRADE DISTRIBUTION IS THE READ: mostly 2B, several 4C, and only TWO 1A — ICU admission for severe CAP (Q6)
+and AGAINST corticosteroids in hospitalised non-severe CAP (Q27.1).** SCAP = 1 major (IMV; or septic shock on
+vasopressors despite fluids) or ≥ 3 of 6 minor (RR ≥ 30; P/F ≤ 250; multilobar; altered mental status;
+BUN ≥ 7.14 mmol/L; SBP < 90 needing fluids) — **substantially the 2007 IDSA/ATS criteria.**
+**Steroids in SCAP with septic shock OR needing HFNC/NIV/IMV: hydrocortisone 200 mg/d, ≤ 7 days (2B), CRP as
+adjunctive trigger.** HFNC sits inside CAPE-COD's population, **but the 2B grade and the CRP trigger are the
+guideline's own signal that it is extrapolating at the edge** — the CAPE-COD comparison is this archive's
+reading, NOT in the document. Vent: HFNC P/F 100–300 (1B); NIV type II / acute LV dysfunction (1B); **NIV
+caution if ARDS or P/F ≤ 150**, reassess every 1–2 h; Vt ≤ 6 ml/kg PBW (6–8 if not ARDS), plateau < 30,
+driving pressure < 15; **prone ≥ 12 h/d if P/F < 150**; **RMs explicitly NOT routine**, only during PEEP
+titration; **VV-ECMO if P/F < 50 for > 3 h or < 80 for > 6 h, or pH < 7.25 with PaCO2 > 60 for > 6 h.**
+Shock: early rapid fluids then **prompt transition to restrictive**; noradrenaline first line, + dobutamine or
+adrenaline monotherapy if LV dysfunction. **Q20 stewardship stratification by severity in virus-positive
+patients.** **Q41 PALLIATIVE CARE for recurrent CAP with frailty — the ESAIC 5 December end-of-life territory
+reached from infectious disease.** Written for Chinese practice; omadacycline and lefamulin named.
+
+**`10.3238/arztebl.m2026.0154`** — **AWMF antibiotic treatment of severe MDRO infections**, *Dtsch Arztebl Int*
+123, **idate 2026-08-30, unheld 99 days**, GRADE + AWMF-moderated nominal group, 0 citations.
+**THE DIAGNOSTIC STEP GOVERNS EVERYTHING AND PRECEDES DRUG CHOICE: in severe Gram-negative MDRO, detect or
+rule out metallo-β-lactamase.** No MBL → ceftazidime-avibactam, meropenem-vaborbactam, imipenem-relebactam
+(first choice). MBL or resistance → cefiderocol or aztreonam-avibactam. DTR-PA → ceftolozane-tazobactam
+preferred; cefiderocol RESERVED for MBL producers. CRAB → cefiderocol; **sulbactam-durlobactam + carbapenem is
+named as NOT APPROVED IN EUROPE, inside the guideline's own text.** **MRSA by site: bloodstream daptomycin or
+vancomycin; PNEUMONIA linezolid or vancomycin — daptomycin deliberately absent (surfactant inactivation),
+which the guideline does not explain.** VRE bloodstream: linezolid or daptomycin 10–12 mg/kg.
+**Background figure quoted from the guideline: ~10,000 deaths/year in Germany from MDRO.**
+**WHY IT WAS LOST: a `Practice Guideline` in a major national journal, inside the pubType route's reach the
+entire time, missed solely because its title says "Antibiotic" and the scope list lacked that word.**
+
+**TWO PRIORITY JOURNALS ABSENT FROM `JOURNALS_GUIDANCE` AT MEASURED COST ZERO — DELIBERATELY NOT FIXED.**
+This project's priority list names **Clin Infect Dis** and **JACC**; neither is on the journal list. Measured
+over the coverage window with the pubType route: **Clin Infect Dis 0 guidance records**; **JACC 1**, the 2026
+AHA/ACC perioperative cardiovascular guideline (`10.1016/j.jacc.2026.06.017`, idate 1 Oct), **held since
+30 September** via the title term `perioperative`. **AN UNMEASURED GAP FOUND BY INSPECTION IS A HYPOTHESIS.
+This archive has twice published one as a finding. Record the measurement; add the journal on a real loss.**
