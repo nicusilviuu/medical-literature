@@ -8195,3 +8195,58 @@ anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --
 **Pre-coverage backlog five, unchanged, and now all five carry a DOI.** **Positional classifier rule stays
 REJECTED. ESPEN website-only; IACTS no readable source.** **REMOVED FROM THIS LIST: the ASA perioperative
 regional analgesia guideline, which was never missing.**
+
+---
+
+## 2026-12-07 — BRIEF: induction agents in the very old, and a hypothermia benefit that does not survive its own follow-up
+
+**SWEEP:** title route 51, journal route 4, **both shortfall zero**, 55 unique. `scope_filter.py --list brief`
+kept **55 of 55** — the brief list does not discriminate on this input because the title route's own terms have
+already gated it, so all 55 were read by title. **Worth noting as a filter observation, not a fault.**
+
+**PUBLISHED (four items):** `10.1111/anae.70470` (propofol vs remimazolam vs etomidate, age ≥ 80, 3-arm RCT) ·
+`10.12659/msm.953632` (therapeutic hypothermia meta-analysis + TSA) · `10.1056/nejmoa2100591` (**TTM2, 2021,
+older-but-popular anchor, 766 citations**) · `10.1111/anae.70467` (GOAL-Trauma secondary analysis).
+
+**THE HYPOTHERMIA THREAD IS NOW THREE ENTRIES DEEP AND ALL THREE REFUSE THE SAME SIGNAL.** 20 Oct: oxygenation
+-target review, reduced mortality in the strict-hypothermia (33–34 °C) subgroup, **TSA unstable, said in the
+same sentence**. 5 Nov: ML heterogeneous-treatment-effect search across all 2,789 TTM + TTM2 patients, **no
+subgroup, posteriors 42–53%**. 7 Dec: direct hypothermia-vs-normothermia MA, **RR 1.40 (1.10–1.77) favourable
+neuro outcome AT DISCHARGE, nothing at 180 days, TSA insufficient.** **THE DECISIVE READ: a benefit present at
+discharge and absent at six months is not neuroprotection** — it points at sedation clearance, assessment
+timing, or differential withdrawal-of-therapy timing in the early period.
+
+**AND THE STABLE FINDING IS THE HARM, which is the line to reuse:** arrhythmia. Today's MA "more arrhythmia";
+**TTM2 24% vs 17%, p < 0.001**; 2022 six-trial MA (`10.1016/j.amsu.2022.103327`) **OR 1.43 (1.20–1.71),
+I² = 4%** — the tightest estimate in that paper. **Benefit moves with timepoint, design and analysis; the
+arrhythmia does not.**
+
+**TTM2'S COMPARATOR IS THE THING PEOPLE FORGET, keep restating it:** not "no temperature management" but
+**targeted normothermia with active fever treatment at ≥ 37.8 °C**. Today's MA uses a compatible 36–38 °C.
+**So the live question has been "33 °C or prevent fever" for five years, not "cool or do nothing" — which is
+why the 2002 positive trials do not contradict TTM2.**
+
+**HELD DELIBERATELY, NOT MISSED — both indexed today, both with identifiers so they are dedupe-visible:**
+- **`10.1186/s13054-026-06332-y`** — PRECISE-ECLS, *Crit Care*: 409 VA-ECMO patients, 6 Dutch ICUs, 2016–2024,
+  **time-dependent joint models**; PEEP stratified low ≤8 / intermediate 8.1–13.9 / high ≥14 cmH₂O.
+  **Cumulative PEEP exposure NOT associated with 30-day VA-ECMO weaning failure (HR 0.97, 0.92–1.01) or
+  mortality (HR 0.96, 0.90–1.02).** Higher PEEP went to sicker patients; PEEP barely changed after ECMO start
+  (median difference 0, IQR −1 to 2). NCT05444764. **A clean null on a plausible heart-lung interaction
+  hypothesis — good brief material on a quiet day.**
+- **`10.1186/s13054-026-06336-8`** — scoping review of **pump-controlled retrograde trial off (PCRTO)** for
+  VA-ECMO weaning: 21 studies, **predominantly case reports and case series**; retrograde flow targets commonly
+  −0.5 to −1.0 L/min or −5 to −10 mL/kg/min, trial duration minutes to hours, **definitions and outcomes
+  inconsistent**. Pairs with the PEEP paper as an ECMO-weaning pair.
+
+**ALSO SEEN TODAY, not pursued:** Fragility Fracture Network **position paper** on pre- and postoperative
+delirium assessment in acute hip fracture (`10.1093/ageing/afag354`, *Age Ageing*) — **this is guidance, so it
+belongs to the guidelines watch, not the brief; FFN is NOT a tracked society.** MELODY methadone trial
+**protocol** (`10.1016/j.bjao.2026.100908`) — protocol only, no results, flag when results publish.
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — four days**; next lagged window ~6 Dec – 5 Jan,
+early January, TILED not overlapped; watch whether 30 Nov ever gets a PMC record; `lancet` substring admits
+Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM
+paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of
+20 October (6 Dec attempt reached no ASA source); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording. **Pre-coverage backlog five, unchanged, all five
+carry a DOI.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**

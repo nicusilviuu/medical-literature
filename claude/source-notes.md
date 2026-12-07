@@ -14999,3 +14999,60 @@ returned four as present, and I started to write that the backlog was wrong. **T
 of the 24–25 November entries, where those documents were recorded AS pre-coverage absences — which is exactly
 what the backlog means.** **A DOI appearing in a page is not the document being a reported item. Check WHERE
 the match is, not that there is one.** The backlog five stands, correct and unchanged.
+
+### 2026-12-07 — THE HYPOTHERMIA TIMEPOINT ARGUMENT, AND A TRIAL THAT REASONS PAST ITS OWN NULL
+
+**`10.12659/msm.953632`** — *Med Sci Monitor*, idate 2026-12-07, searched to **August 2025**. **10 RCTs + 19
+cohort studies, 33,696 patients**, hypothermia 32–34 °C vs **controlled normothermia 36–38 °C**. RCT-only:
+**favourable neuro outcome at hospital discharge RR 1.40 (1.10–1.77), I² = 47%**; **nothing at 180 days**;
+hospital mortality **RR 0.9268 (0.8620–0.9963), P = 0.04**; **TSA: insufficient randomised evidence**; more
+arrhythmia; no interaction by initial rhythm.
+
+**THE ARGUMENT WORTH KEEPING, usable on any early-vs-late outcome split: a treatment effect that is present at
+hospital discharge and absent at 180 days is not a tissue-salvage effect.** Neuroprotection should persist or
+widen with recovery. An early-only difference points instead at **sedation clearance, the timing of the CPC/mRS
+assessment, or differential withdrawal-of-life-sustaining-therapy timing between arms** — all of which live
+entirely inside the index admission. **Ask of any such paper: what happened between discharge and the later
+timepoint that could erase a biological effect? Usually nothing, which is the answer.**
+
+**JOURNAL TIER IS PART OF THE READ.** *Med Sci Monitor* is low-impact; an effect there that is discordant with
+the largest RCT on the question deserves the scepticism the authors themselves show via TSA. **Credit where
+due: they reported the TSA refusal in the abstract rather than burying it.** **Third paper in seven weeks with
+a positive point estimate disowned by its own TSA** (20 Oct oxygenation review; 5 Nov TTM/TTM2 ML reanalysis).
+
+**TTM2 FIGURES, verified from its own abstract, for reuse:** `10.1056/nejmoa2100591`, NEJM **17 Jun 2021**,
+**citedByCount 766**. 1,900 randomised, 1,850 analysed. **6-month mortality 465/925 (50%) vs 446/925 (48%), RR
+1.04 (0.94–1.14), P = 0.37.** **mRS ≥ 4: 488/881 (55%) vs 479/866 (55%), RR 1.00 (0.92–1.09).** **Arrhythmia
+with haemodynamic compromise 24% vs 17%, P < 0.001.** Outcomes consistent across prespecified subgroups.
+**COMPARATOR: targeted normothermia with early fever treatment at ≥ 37.8 °C — NOT "no temperature
+management".** Restate this every time; it is why the 2002 trials and TTM2 are not in conflict.
+**2022 six-trial MA for the arrhythmia line: `10.1016/j.amsu.2022.103327`, OR 1.43 (1.20–1.71), I² = 4%.**
+
+**`10.1111/anae.70470`** — *Anaesthesia*, idate 2026-12-07. 3-arm RCT, **209 analysed**, age **≥ 80**,
+non-cardiac surgery, patient- and assessor-blind, single centre. **Post-induction hypotension (MAP < 65 mmHg
+≥ 1 min, induction to incision): propofol 27/70 (39%), remimazolam 9/70 (13%), etomidate 13/69 (19%),
+p < 0.001.** **vs propofol: remimazolam RR 0.33 (0.17–0.64); etomidate RR 0.49 (0.27–0.85).** **No significant
+difference remimazolam vs etomidate.** Vasopressor: **61% → 34% / 42%**. Complications no difference.
+**THE PAPER REASONS PAST ITS OWN NULL: it concludes remimazolam "may offer the most favourable overall safety
+profile" when its own head-to-head against etomidate is NOT significant.** **AND IT NEVER MEASURES ETOMIDATE'S
+ADRENAL SUPPRESSION** — the reason etomidate fell out of favour — so the comparison is fair on haemodynamics
+and silent on the actual controversy. Surrogate primary outcome; 70 per arm cannot test complications.
+
+**`10.1111/anae.70467`** — GOAL-Trauma secondary analysis, **1,769 patients, 51 countries**, structural
+equation modelling, 30-day in-hospital mortality. **Non-physician anaesthetic provider vs consultant
+anaesthetist: OR 1.10 (1.02–1.19), p = 0.016.** ASA OR 1.16; ISS per 10 units OR 1.05; SBP on arrival per
+10 mmHg OR 0.95. **AND THE SENTENCE THAT GOVERNS THE WHOLE PAPER: "83.5%-98.2% of variance across all outcomes
+remained unexplained through modelling."**
+
+**HOW TO READ A SMALL OR FROM A MODEL THAT EXPLAINS NOTHING.** OR 1.10 with CI nearly touching 1, observational,
+inside a model capturing at most ~16% of variance and for some outcomes under 2%. **The exposure is confounded
+by everything that travels with non-physician staffing — blood availability, imaging, theatre access, critical
+care capacity, injury burden — which an OR of 1.10 would absorb entirely if unmeasured, and the unexplained
+variance says it was.** **The authors' own framing is the defensible one: the only READILY MODIFIABLE factor
+found.** Their closing "paramount" is policy language on a weak coefficient.
+**KEEP THE PAIRING: a 209-patient single-centre RCT yielding RR 0.33 on a surrogate has a far stronger causal
+claim about a far smaller question than a 1,769-patient global cohort yielding OR 1.10 on mortality.**
+
+**FILTER OBSERVATION:** `scope_filter.py --list brief` kept **55 of 55** today. The brief journal list does not
+discriminate when the input is the title route's own output, because the title terms have already gated it.
+**Not a fault — but it means the eye, not the filter, is doing the scope work on brief days.**
