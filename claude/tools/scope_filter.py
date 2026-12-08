@@ -88,6 +88,18 @@ TERMS = [
 # "analgesia", "airway" and the anaesthesiology journals, which is the right
 # width.
 
+# THE COLLECTION QUERIES ARE NARROWER THAN THIS LIST, ON PURPOSE (8 December).
+# sweep_brief.sh carries 26 of these 38 terms. It omits "airway", the four
+# Spanish terms and the seven infectious-disease terms of 7 December, because
+# this list gates records already collected behind a pubType filter while that
+# query IS the brief's collection gate. Measured over 24 Nov - 8 Dec:
+# "antimicrobial" alone returns 519 records in 15 days against a route that
+# returns 19-51 a day, and 118 of the 145 "airway" records pass in_scope()
+# while almost none are in subject. in_scope() has no subject discrimination
+# beyond a TERMS hit; behind a pubType gate that is harmless, in an ungated
+# collection query it would not be. See the note above T= in sweep_brief.sh
+# before changing either list.
+
 # Matched against the record's journal abbreviation, so these are written as
 # abbreviations. 24 November: "j heart lung transplant" was missing, and the
 # ISHLT transplant-nursing consensus statement of 5 November was dropped

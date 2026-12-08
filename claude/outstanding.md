@@ -8334,3 +8334,109 @@ anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --
 **`clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero — revisit only
 on a real loss.** **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule
 stays REJECTED. ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-08 — BRIEF: a document class the classifier knew and the query never collected
+
+**SWEEP:** title 19, journal 5, **both shortfall zero**, 24 unique, filter kept 23 (one veterinary record
+dropped — **the 1 December journal exclusion working**). **One HTTP 500 absorbed by the retry loop at no cost.**
+
+**PUBLISHED (four items):** `10.1177/10892532261516189` (PSIB + IV dexmedetomidine vs lidocaine, cardiac
+surgery, 3-arm RCT) · `10.21203/rs.3.rs-11745267/v1` (**PREPRINT** — head-of-bed angle and IVC, 204 patients) ·
+`10.1186/s13054-024-05078-9` (**older-but-popular anchor**, Crit Care Sep 2024, 61 cites, fluid-responsiveness
+meta-analysis) · `10.21203/rs.3.rs-10604239/v1` (**PREPRINT** — early glycaemic treatment failure, MIMIC-IV).
+
+**THE IVC PAIRING IS THE BEST CONTENT AND IS REUSABLE.** Preprint: IVC measurements **unchanged 15°–60° at the
+GROUP level** (median 1.83 cm both ends, p = 0.762; IVCDI median 19.4–20.5%, p = 0.771) **but IVCDI
+reclassified 62.7% of intubated patients across the 18% threshold between at least two positions**;
+individual positional variability **0.26 cm vs 0.10 cm** in spontaneously breathing controls.
+**A group median can be stable while individuals move both ways around it — the group null is not the
+clinical finding.** Anchor: ∆IVC was ALREADY the weak index — **8 studies vs PPV's 40, AUC 0.83 (0.78–0.89)
+vs PPV 0.87, SVV 0.87, PVI 0.88; CVP 0.77; PPV/SVV/PVI superior to CVP and ∆IVC.**
+**THRESHOLD DISCREPANCY WORTH KEEPING: meta-analysis mean ∆IVC threshold 15.4% (13.3–17.6); the preprint uses
+18%, just OUTSIDE that interval, and its own medians are 19.4–20.5% — so the median patient was distensible
+by the chosen cut-off and borderline by the pooled one.** Caveat: **single unblinded operator** measured every
+patient at every angle, so 62.7% is a FLOOR not a ceiling; 2-minute equilibration is short.
+
+**ITEM 4 — THE EFFECT SIZE FALLING THROUGH THE ANALYSES IS THE RESULT:** crude 30.7% vs 4.1% → aOR 4.25
+(2.39–7.55) → extended 3.75 (2.07–6.80) → **PSM OR 2.12 (1.07–4.19), lower bound barely above 1.** **Each
+better-controlled analysis halves it.** Title says "treatment failure" (invites chasing the number);
+conclusion correctly says **prognostic marker of physiological stress**. **NICE-SUGAR is the reason not to
+chase it — that comparison is OURS, not the preprint's.** **And the 4.1% 28-day mortality in the comparator is
+strikingly low for ventilated Sepsis-3 patients — the inclusion criteria selected a healthier cohort, which
+inflates every relative measure.**
+
+**ITEM 1 pairs with 7 Dec as a discipline contrast:** both single-centre 3-arm RCTs in the same week; the
+induction trial **reasoned past its own null**, this one reported a null as a null and **named the cost of its
+one positive finding in the same breath (more epinephrine at ICU transfer).**
+
+### INSTRUMENT FINDING 1 — "scientific statement" was in the CLASSIFIER but not in the QUERY
+
+**Today's sweep returned an AHA scientific statement (`10.1161/cir.0000000000001487`, Circulation, idate
+today). It is GUIDANCE → belongs to the watch. Checking it would be found there showed IT WOULD NOT.**
+Typed **`['Review','Journal Article']`** → pubType route blind (the 1 Dec ESC failure mode).
+`guidance_title.sh` searched guideline/guidelines/consensus/position statement/position paper/recommendations
+— **NOT "scientific statement"** → title route blind too.
+**`classify_guidance.py` SELF_GUIDANCE_STRONG has matched `scientific statement`, `society statement` and
+`joint statement` SINCE IT WAS WRITTEN.** **So the classifier could recognise a document class the collection
+never handed it — the 2 December lesson VERBATIM, in the same family of files.**
+
+**MEASURED 17 Aug – 8 Dec: `TITLE:"scientific statement"` → 43 records; 19 pass the filter with the guidance
+journal list; 6 of the 19 already held.** Of the 13 not held: **3 are CORRECTIONS to the infective
+endocarditis statement the archive DOES hold** (`...001466`), and most of the rest are AHA statements in
+Circulation the journal-based filter admits but that are NOT this archive's subject (Raynaud, women's kidney
+health, veterans' CV health promotion, tactical athlete, AI-for-non-experts). **DO NOT CLAIM 13 MISSES.**
+**ONE CLEAR CORE-SCOPE LOSS: `10.1161/cir.0000000000001490` — AHA scientific statement on multidisciplinary
+collaboration in the performance of AORTIC SURGERY, Circulation, idate 2026-10-24, UNHELD 45 DAYS.**
+
+**HOW THE SIX THAT ARRIVED GOT IN, which is the real lesson: NOT through either guidance route, but through
+`sweep_brief.sh`'s `JOURNAL:"Circulation"` arm**, which collects that journal regardless of title for the
+research brief. **A whole document class has been reaching this archive BY ACCIDENT through a route built for
+something else, which is why the gap was invisible — the output looked fine.**
+
+**FIXED:** `guidance_title.sh` now also matches `scientific statement`, `society statement`, `joint statement`,
+`scientific advisory`, with the measurement in the file. **Cheap because that route crosses guidance words
+with the journal list and cannot flood (~19 records/113 days). VERIFIED: route over 8 Dec returned 0 records
+before and 1 after.**
+
+### INSTRUMENT FINDING 2 — the brief query / filter divergence is LOAD-BEARING, not a bug
+
+**`sweep_brief.sh` carries 26 title terms; `scope_filter.TERMS` carries 38. The 12 missing: `airway`, four
+Spanish terms, and yesterday's seven ID terms. NOTHING is in the query but absent from the filter.**
+
+**THE REFLEX WAS TO RECONCILE THEM. MEASURING SAYS DO NOT.** 24 Nov – 8 Dec, MED+PMC, per term:
+**antimicrobial 519 · antibiotic 354 · pneumonia 212 · airway 145 · bacteremia 85 · endocarditis 82 ·
+empyema 11 · bacteraemia 10 — 1,352 total in 15 days, against a route returning 19–51 A DAY.**
+**`antimicrobial` alone would roughly double the brief's volume.**
+**AND THE RECORDS ARE NOT IN SUBJECT: of 145 `airway` records, 118 PASS `in_scope` with the brief journal
+list, and reading all 145 titles, perhaps SIX are in subject** — the rest are asthma immunology, airway
+epithelial cell biology, sleep-apnoea orthodontics, mouse models, interventional bronchoscopy.
+
+**THE ARCHITECTURE, never written down until today: `in_scope` passes anything with a TERMS hit, so it has NO
+subject discrimination beyond the term. Behind the guidance pubType gate that is harmless (yesterday's ID
+terms cost 6 records in 113 days there). In the brief route there is NO gate — the term list IS the gate, so
+its width IS the route's width. THE SAME LIST CANNOT SERVE BOTH.**
+
+**ACTION WAS DOCUMENTATION, NOT CODE.** Both files now carry the measurement and an explicit
+**"DO NOT RECONCILE THESE"**, and `sweep_brief.sh` says a term belongs there only after ITS OWN daily yield is
+measured against that route. **Re-run after the edits: 19 and 5 for 8 Dec, shortfall zero, identical.**
+**Recall test still 6/6.**
+
+**SELF-CORRECTION ON THE RECORD:** the first framing today was that yesterday's filter change "does nothing
+for the brief route", stated as a fault. **It does nothing for the brief route and that is CORRECT; the fault
+was that the reason had never been recorded.**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — three days**; **FOR TOMORROW'S WATCH:
+`10.1161/cir.0000000000001490` (AHA aortic surgery scientific statement, 45 days unheld) and
+`10.1161/cir.0000000000001487` (AHA immune-mediated myocardial inflammation, idate today) — both GUIDANCE,
+both now reachable by the fixed title route**; next lagged window ~6 Dec – 5 Jan, early January, TILED;
+**LEAD: `10.1186/s40635-026-01009-w` (Intensive Care Med Exp, respiratory effort from airway signals vs
+oesophageal manometry) — seen in the airway measurement, in subject, not yet read**; paediatric empyema
+thoracis (`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits Lancet Oncology —
+count 1; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal
+end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October;
+paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record`
+output wording; `clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero.
+**Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED.
+ESPEN website-only; IACTS no readable source.**

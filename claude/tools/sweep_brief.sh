@@ -28,6 +28,29 @@ PREFIX="${1:?usage: sweep_brief.sh PREFIX DATE [DATE ...]}"; shift
 DATES=("$@")
 [ ${#DATES[@]} -gt 0 ] || { echo "sweep_brief: no dates given" >&2; exit 2; }
 
+# DELIBERATE DIVERGENCE FROM scope_filter.TERMS -- DO NOT "RECONCILE" THESE.
+# 8 December: this query carries 26 title terms; scope_filter.TERMS carries 38.
+# The 12 it does not carry are "airway", the four Spanish terms, and the seven
+# infectious-disease terms added on 7 December. THAT GAP IS LOAD-BEARING.
+# THE TWO LISTS DO DIFFERENT JOBS. scope_filter.TERMS gates records that have
+# ALREADY been collected -- in the guidance route, behind a pubType filter that
+# has cut the day to a handful -- so widening it is nearly free. THIS query IS
+# the collection gate for the brief, with no pubType ahead of it, so its width
+# is the route's width.
+# MEASURED, 24 Nov - 8 Dec 2026 (15 days), records per term in MED+PMC:
+#   antimicrobial 519 · antibiotic 354 · pneumonia 212 · airway 145 ·
+#   bacteremia 85 · endocarditis 82 · empyema 11 · bacteraemia 10
+#   (1,352 in total across the eight). This route currently returns 19-51
+#   records A DAY, so "antimicrobial" alone would roughly double it.
+# AND THE RECORDS ARE NOT THIS ARCHIVE'S SUBJECT. Of the 145 "airway" records,
+# 118 pass scope_filter with the brief journal list -- and reading them, they
+# are asthma immunology, airway epithelial cell biology, sleep-apnoea
+# orthodontics, mouse models and bronchoscopy. Perhaps six are in subject.
+# scope_filter passes anything with a TERMS hit, so it has no subject
+# discrimination beyond the term itself; behind a pubType gate that does not
+# matter, and here it would.
+# SO: add a term here only after measuring ITS OWN daily yield against this
+# route, not because the filter already has it.
 T='(TITLE:"anaesthesia" OR TITLE:"anesthesia" OR TITLE:"anaesthetic" OR TITLE:"anesthetic" OR TITLE:"intensive care" OR TITLE:"critical care" OR TITLE:"critically ill" OR TITLE:"resuscitation" OR TITLE:"sepsis" OR TITLE:"septic" OR TITLE:"cardiac surgery" OR TITLE:"thoracic surgery" OR TITLE:"cardiothoracic" OR TITLE:"perioperative" OR TITLE:"postoperative" OR TITLE:"ICU" OR TITLE:"ventilation" OR TITLE:"ventilated" OR TITLE:"intubation" OR TITLE:"extubation" OR TITLE:"analgesia" OR TITLE:"sedation" OR TITLE:"delirium" OR TITLE:"cardiac arrest" OR TITLE:"ECMO" OR TITLE:"nerve block")'
 J='(JOURNAL:"Anaesthesia" OR JOURNAL:"Anesthesiology" OR JOURNAL:"Critical care medicine" OR JOURNAL:"Intensive care medicine" OR JOURNAL:"British journal of anaesthesia" OR JOURNAL:"Anaesthesia critical care and pain medicine" OR JOURNAL:"European journal of cardio-thoracic surgery" OR JOURNAL:"The Annals of thoracic surgery" OR JOURNAL:"Regional anesthesia and pain medicine" OR JOURNAL:"Resuscitation" OR JOURNAL:"Journal of critical care" OR JOURNAL:"Critical care" OR JOURNAL:"Anesthesia and analgesia" OR JOURNAL:"European journal of anaesthesiology" OR JOURNAL:"Journal of cardiothoracic and vascular anesthesia" OR JOURNAL:"Circulation" OR JOURNAL:"JAMA" OR JOURNAL:"The New England journal of medicine" OR JOURNAL:"Lancet" OR JOURNAL:"Chest" OR JOURNAL:"The Journal of heart and lung transplantation" OR JOURNAL:"Interactive cardiovascular and thoracic surgery" OR JOURNAL:"Annals of intensive care")'
 

@@ -44,7 +44,25 @@ OUT="${1:?usage: guidance_title.sh OUTFILE FROM_DATE TO_DATE}"
 FROM="${2:?from date}"
 TO="${3:?to date}"
 
-T='(TITLE:"guideline" OR TITLE:"guidelines" OR TITLE:"consensus" OR TITLE:"position statement" OR TITLE:"position paper" OR TITLE:"recommendations")'
+# 8 DECEMBER: "scientific statement" AND ITS SIBLINGS ADDED.
+# classify_guidance.py has matched "scientific statement", "society statement"
+# and "joint statement" in SELF_GUIDANCE_STRONG since it was written. THIS
+# QUERY DID NOT, so the classifier could recognise a document class the
+# collection never handed it -- the 2 December lesson ("a classifier cannot
+# classify what the query never collected") in the same file family.
+# MEASURED, 17 Aug - 8 Dec 2026: TITLE:"scientific statement" returns 43
+# records across all sources; 19 pass scope_filter with the guidance journal
+# list and 6 of those 19 were already in the archive. Nearly every one is typed
+# ['Review', 'Journal Article'], so THE pubType ROUTE CANNOT SEE ANY OF THEM.
+# The clearest core-scope loss is the AHA scientific statement on
+# multidisciplinary collaboration in the performance of aortic surgery
+# (10.1161/cir.0000000000001490, Circulation, indexed 24 October, unheld 45
+# days). The six that DID reach the archive arrived through sweep_brief.sh's
+# JOURNAL:"Circulation" arm -- a route built for research papers -- which is to
+# say they were caught by accident, not by this route.
+# Cost of the addition is small because this route crosses the guidance words
+# with the journal list, so it cannot flood: ~19 records in 113 days.
+T='(TITLE:"guideline" OR TITLE:"guidelines" OR TITLE:"consensus" OR TITLE:"position statement" OR TITLE:"position paper" OR TITLE:"recommendations" OR TITLE:"scientific statement" OR TITLE:"society statement" OR TITLE:"joint statement" OR TITLE:"scientific advisory")'
 J='(JOURNAL:"European heart journal" OR JOURNAL:"Circulation" OR JOURNAL:"Chest" OR JOURNAL:"Anaesthesia" OR JOURNAL:"Anesthesiology" OR JOURNAL:"Critical care medicine" OR JOURNAL:"Intensive care medicine" OR JOURNAL:"British journal of anaesthesia" OR JOURNAL:"Anaesthesia critical care and pain medicine" OR JOURNAL:"European journal of cardio-thoracic surgery" OR JOURNAL:"The Annals of thoracic surgery" OR JOURNAL:"The Journal of thoracic and cardiovascular surgery" OR JOURNAL:"Regional anesthesia and pain medicine" OR JOURNAL:"Resuscitation" OR JOURNAL:"Journal of critical care" OR JOURNAL:"Critical care" OR JOURNAL:"The Journal of heart and lung transplantation" OR JOURNAL:"Interactive cardiovascular and thoracic surgery" OR JOURNAL:"Annals of intensive care" OR JOURNAL:"Revista espanola de anestesiologia y reanimacion" OR JOURNAL:"Infectious diseases now" OR JOURNAL:"European journal of anaesthesiology" OR JOURNAL:"Medicina intensiva" OR JOURNAL:"JAMA" OR JOURNAL:"The New England journal of medicine" OR JOURNAL:"Lancet" OR JOURNAL:"American journal of respiratory and critical care medicine" OR JOURNAL:"Anesthesia and analgesia" OR JOURNAL:"Canadian journal of anaesthesia" OR JOURNAL:"Journal of cardiothoracic and vascular anesthesia")'
 
 echo "--- guidance title route $FROM .. $TO ---"

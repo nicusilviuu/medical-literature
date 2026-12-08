@@ -15112,3 +15112,75 @@ over the coverage window with the pubType route: **Clin Infect Dis 0 guidance re
 AHA/ACC perioperative cardiovascular guideline (`10.1016/j.jacc.2026.06.017`, idate 1 Oct), **held since
 30 September** via the title term `perioperative`. **AN UNMEASURED GAP FOUND BY INSPECTION IS A HYPOTHESIS.
 This archive has twice published one as a finding. Record the measurement; add the journal on a real loss.**
+
+### 2026-12-08 — A CLASSIFIER THAT KNEW A DOCUMENT CLASS ITS QUERY NEVER COLLECTED
+
+**THE SAME FAULT, THIRD TIME, SAME FILE FAMILY.** 2 December: a missing pubType meant the classifier could not
+classify what the query never collected. 7 December: the filter had no ID terms. **8 December:
+`classify_guidance.py` has matched `scientific statement`, `society statement` and `joint statement` in
+SELF_GUIDANCE_STRONG since it was written, and `guidance_title.sh` never searched for any of them.**
+**AUDIT THE COLLECTION QUERY AGAINST THE CLASSIFIER'S OWN VOCABULARY. If the classifier names a document
+class, something upstream must be able to fetch it.** That diff would have found this in one command.
+
+**MEASURED 17 Aug – 8 Dec: `TITLE:"scientific statement"` → 43 records; 19 in scope by the guidance journal
+list; 6 already held; ONE clear core-scope loss.** Nearly all are typed `['Review','Journal Article']` →
+**pubType route structurally blind to the entire class.**
+**THE LOSS: `10.1161/cir.0000000000001490`, AHA scientific statement, multidisciplinary collaboration in the
+performance of aortic surgery, Circulation, idate 2026-10-24, unheld 45 days.**
+**BE PRECISE ABOUT THE OTHER 12 — they are NOT misses: 3 are corrections to `...001466` (infective
+endocarditis, held), and most of the rest are AHA statements the JOURNAL-based filter admits while being out
+of subject (Raynaud, women's kidney health, veterans' CV health, tactical athlete). Counting them as misses
+would be the veterinary overclaim in reverse.**
+
+**AND THE DIAGNOSIS OF WHY IT STAYED HIDDEN IS THE PART TO REMEMBER: the six that DID arrive came through
+`sweep_brief.sh`'s `JOURNAL:"Circulation"` arm — a research-paper route that collects the journal regardless
+of title. A document class was reaching the archive BY ACCIDENT through the wrong route, so the output looked
+healthy and the broken route was never suspected.** **A gap whose symptom is masked by a second, unrelated
+route is the hardest kind to see: check each route in isolation, not the union.**
+**FIXED + VERIFIED: `guidance_title.sh` now matches the four statement phrases; route over 8 Dec gave 0
+records before and 1 after. ~19 records/113 days, cheap because the route is journal-crossed.**
+
+**THE TERM-LIST ARCHITECTURE, written down for the first time.** `scope_filter.TERMS` (38) is a POST-COLLECTION
+gate; `sweep_brief.sh`'s T= (26) IS the brief's collection gate. **`in_scope()` passes any record with a TERMS
+hit and has NO subject discrimination beyond that term.** Behind the guidance pubType filter this is harmless;
+in an ungated collection query it is the route's width. **MEASURED: antimicrobial 519 · antibiotic 354 ·
+pneumonia 212 · airway 145 · bacteremia 85 · endocarditis 82 · empyema 11 · bacteraemia 10 per 15 days,
+against 19–51/day for the whole brief route. Of 145 `airway` records, 118 pass in_scope and ~6 are in
+subject.** **SO THE 12-TERM DIVERGENCE IS DELIBERATE AND IS NOW DOCUMENTED IN BOTH FILES WITH "DO NOT
+RECONCILE". Add a term to a collection query only after measuring that term's own yield against that route.**
+
+**`10.1177/10892532261516189`** — *Semin Cardiothorac Vasc Anesth*, idate 2026-12-08. 108 adults, elective
+sternotomy with CPB, **3 arms of 36**: PSIB + dexmedetomidine (0.5 µg/kg then 0.4 µg/kg/h) vs PSIB + lidocaine
+(1.5 mg/kg then 1.0 mg/kg/h) vs PSIB + saline. **24-h fentanyl and VAS COMPARABLE ACROSS ALL THREE, placebo
+included — with a working parasternal block, neither IV adjunct added analgesia.** Dexmedetomidine: less
+supplemental fentanyl induction-to-CPB (P = 0.017), lower MAP at incision/sternotomy/retraction,
+**and GREATER EPINEPHRINE SUPPORT AT ICU TRANSFER.** Ventilation duration comparable.
+**MODEL CONCLUSION-WRITING: "the absolute reduction in fentanyl exposure was small and accompanied by greater
+epinephrine requirement at ICU transfer." Blunting the sternotomy response and arriving in ICU needing more
+vasoactive support are the same pharmacology from two ends; a paper reporting only the first reads very
+differently.** Contrast with 7 Dec's induction trial, which reasoned past its own null in the same week.
+
+**IVC PAIR — KEEP BOTH TOGETHER.** `10.21203/rs.3.rs-11745267/v1` (**PREPRINT**, idate 2026-12-08): 204
+patients (102 ventilated / 102 spontaneously breathing), M-mode at 15/30/45/60°, 2-min equilibration,
+**single unblinded operator**. **Group level NULL: IVC_MAX median 1.83 cm at both 15° and 60° (p = 0.762),
+IVCDI median 19.4–20.5% (p = 0.771), proportion IVCDI > 18% 57.8–64.7% (p = 0.609).** **Individual level:
+IVCDI RECLASSIFIED 62.7% of intubated patients between at least two positions** (IVCCI 29.4% of controls);
+positional variability **0.26 vs 0.10 cm**; reclassification clustered near the threshold.
+**THE ARGUMENT TO REUSE: a dichotomous index with a threshold converts small measurement noise into
+categorical disagreement, so a borderline value is uninformative rather than a decision. A stable group
+median tells you nothing about individual repeatability.**
+`10.1186/s13054-024-05078-9` (*Crit Care*, idate 2024-09-03, **61 cites**, PROSPERO CRD42019146781, 69
+studies / 3,185 fluid challenges / 2,711 patients, responsiveness prevalence 49.9%): **PPV AUC 0.87 (40
+studies), SVV 0.87 (24), PVI 0.88 (17), CVP 0.77 (12), ∆IVC 0.83 (8). PPV/SVV/PVI SUPERIOR TO CVP AND ∆IVC.**
+**THRESHOLD CLASH: pooled mean ∆IVC threshold 15.4% (13.3–17.6) vs the preprint's 18%, which sits OUTSIDE that
+interval, while the preprint's medians are 19.4–20.5%.** **Position: ∆IVC is the index for when the better
+ones are unavailable, not the preferred one; AUC 0.83 is real discrimination on the thinnest evidence base.**
+
+**`10.21203/rs.3.rs-10604239/v1`** (**PREPRINT**, MIMIC-IV, 967 non-diabetic ventilated Sepsis-3 patients,
+EGTF = mean glucose ≥ 180 mg/dL over 24 h despite ≥ 1 h IV insulin; 166 (17.2%) had EGTF).
+**WATCH THE EFFECT SIZE FALL: crude 30.7% vs 4.1% → aOR 4.25 (2.39–7.55) → extended 3.75 (2.07–6.80) → PSM
+2.12 (1.07–4.19). Every better-controlled analysis roughly halves it; most of the crude gap was severity.**
+Authors report all four — credit. **Conclusion ("marker of severe physiological stress") is right; the TITLE's
+"treatment failure" invites chasing the glucose, and NICE-SUGAR says do not. That comparison is OURS.**
+**AND: a 4.1% 28-day mortality in ventilated Sepsis-3 controls is implausibly low — requiring adequate
+monitoring and sustained insulin selected a healthier cohort, which inflates every relative measure.**
