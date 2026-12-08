@@ -8440,3 +8440,109 @@ paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expecte
 output wording; `clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero.
 **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED.
 ESPEN website-only; IACTS no readable source.**
+
+---
+
+## 2026-12-08 — GUIDELINES WATCH: this morning's fix returned its first document this afternoon
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.** (AHA is not on the twelve-society list; it reaches the archive
+on subject via *Circulation*.) 8 Dec: pubType **0**, title **1**. 29 Nov – 8 Dec: pubType 47 → filter 10;
+title 9 → filter 9; **16 unique, all shortfall zero, 14 PRIMARY + 2 SECONDARY.**
+
+**THE FIX WORKED ON ITS FIRST DAY IN PRODUCTION.** `guidance_title.sh` over 8 Dec: **0 records before this
+morning's change, 1 after** — `10.1161/cir.0000000000001487`. **A route blind to a document class at
+breakfast returned a member of it the same afternoon.**
+
+**DEDUPE SUBTLETY THAT CHANGED TWO ANSWERS — THE 6 DECEMBER RULE EARNING ITS KEEP.** A DOI grep marked
+`...001487` and `...001490` as HELD. **Both were only PROSE MENTIONS in yesterday's brief, in the section
+discussing the instrument gap — never published as items.** Opened and read every apparent hit before
+trusting it. **A DOI appearing in a page is not the document being a reported item. This is now the second
+time that rule has changed a conclusion.**
+
+**PUBLISHED (four items):**
+- **`10.1161/cir.0000000000001490`** — **AHA, multidisciplinary collaboration in AORTIC SURGERY**, Circulation,
+  idate **2026-10-24, RECOVERY, 45 days unheld** — the clearest loss the scientific-statement measurement
+  found. **Written from THREE VIEWPOINTS in turn: surgeon, ANAESTHETIST, perfusionist.** Names single-lung
+  ventilation, systemic cooling/rewarming, myocardial/cerebral/visceral protection as where aortic surgery
+  differs. **Explicitly NOT a guideline, no graded recommendations — read it as a brief for the team huddle.**
+  **Keep the sentence: "an action by one member of the team can have immediate consequences for other team
+  members."** And note "Much has been made of the utility of the multidisciplinary team" — a society conceding
+  the MDT has become a slogan, then giving it content.
+- **`10.2459/jcm.0000000000001965`** — **Italian consensus, DEFINITION of minimally invasive cardiac surgery**,
+  J Cardiovasc Med, idate 2026-12-05, typed `Consensus Statement`. Modified Delphi / RAND-UCLA, **12 national
+  experts, 2 rounds, systematic review of 170 RCT or PSM studies, 49 statements → 27 (55.1%) appropriate,
+  9 (18.4%) inappropriate, 13 (26.5%) UNCERTAIN.** **THE DEFINITION IS THE FINDING AND IT IS BROADER THAN THE
+  PHRASE: an INTEGRATED STRATEGY — reduced incision AND enhanced recovery AND minimised CPB circuit AND
+  dedicated organisation. A SMALL INCISION ALONE DOES NOT QUALIFY.** Three of the four components are
+  anaesthetic or shared territory. **26.5% uncertain after two rounds with 170 studies behind them is the
+  honest part — barely half the panel's own propositions survived as appropriate.** Limits: 12 experts, one
+  country; a Delphi defines a term but cannot show the referent works; "institutional experience" is hard to
+  apply to a low-volume unit.
+- **`10.1161/cir.0000000000001487`** — **AHA, immune-mediated myocardial inflammation**, Circulation, idate
+  today. **Second sentence is the honest core: diagnosis is hard because presentations are non-specific,
+  biomarkers non-specific, phenotypes heterogeneous — "a fundamental mismatch between disease biology and
+  conventional diagnostic strategies."** Offers a PHENOTYPE framework, no thresholds, no graded recs.
+  **ICU relevance is FULMINANT MYOCARDITIS, and the load-bearing line is that ENDOMYOCARDIAL BIOPSY remains
+  necessary for definitive classification — imaging can characterise inflammation without naming its cause,
+  and in the sickest patients the cause IS the decision. (That framing is OURS, not the statement's.)**
+  Limitation: a framework needing MRI, molecular tracers and "data-driven analytics" describes a
+  well-resourced centre.
+- **`10.1093/ageing/afag354`** — **FFN position paper, DELIRIUM ASSESSMENT IN HIP FRACTURE**, Age Ageing, idate
+  2026-12-07. **FFN NOT a tracked society — reaches the archive on subject.** **≥ 1 in 4 hip fracture patients
+  delirious; the complaint is NOT under-recognition but that national guidance disagrees on tool, timing and
+  frequency.** **BEST IDEA, REUSABLE ANYWHERE: monitor assessment COMPLETION *and* POSITIVE SCORE RATES —
+  95% screened with a 4% positive rate tells you the screening is broken, because true prevalence is ≥ 25%.
+  Auditing completion rewards ticking the box; auditing both rewards finding the delirium. A process metric
+  that cannot fail is not a check.** Also separates general perioperative guidance / registry data capture /
+  hip-fracture clinical standards — three different audiences, and conflating them is how the variation arose.
+
+### THE MEASUREMENT — 19% OF A TEN-DAY WINDOW APPEARED OVERNIGHT
+
+**Yesterday pubType 28 Nov – 7 Dec → 38 records. Today 29 Nov – 8 Dec → 47, and since today's route returned
+0 for 8 Dec, ALL 47 carry index dates in the shared overlap. 9 OF THOSE 47 WERE ABSENT FROM YESTERDAY'S RUN.**
+Index dates and the lag before they became queryable: **MASCC statement 3 Dec (5 days) · EURO-NMD myasthenia
+3 Dec (5) · ESAIC end-of-life Paper 1 5 Dec (3) · TKI/DLI 5 Dec (3) · hepatic steatosis 5 Dec (3) · Italian
+MICS consensus 5 Dec (3) · FFN delirium 7 Dec (1) · CAP key updates 7 Dec (1) · burns nutrition 7 Dec (1).**
+
+**A RECORD CAN CARRY AN INDEX DATE FIVE DAYS BEFORE THE DAY IT BECOMES QUERYABLE.** This is the
+retrospective-growth half of the 5–6 December source-migration mechanism, **seen from the guidance side and
+dated precisely for the first time.**
+
+**THREE CONSEQUENCES:**
+1. **A SAME-DAY GUIDANCE SWEEP IS STRUCTURALLY INCOMPLETE.** Today's pubType route returned 0 for 8 Dec; some
+   of 8 Dec's guidance will surface over the next five days. **THE LOOKBACK WINDOW IS NOT REDUNDANCY — IT IS
+   THE MECHANISM BY WHICH THIS WATCH SEES ANYTHING. Two of today's four items came from it, not from today.**
+2. **THE INSTINCT ON FINDING A 3-DAY-OLD DOCUMENT IN TODAY'S SWEEP IS TO SUSPECT THE FILTER. MEASURE INSTEAD.**
+   Tested directly: `in_scope` accepts the Italian consensus on the term `cardiac surgery`, and it was simply
+   **not in yesterday's 38.** The index was the cause, not the filter.
+3. **ONE OF THE NINE IS ALREADY HELD** — ESAIC Paper 1, published here 5 Dec, **caught then by the BRIEF's
+   journal route** (EJA regardless of title); the guidance pubType route could only see it three days later.
+   **SECOND TIME IN TWO DAYS A DOCUMENT REACHED THIS ARCHIVE THROUGH A ROUTE BUILT FOR SOMETHING ELSE. STATE
+   IT AS A PATTERN: the brief's journal arm has been quietly covering for the guidance routes' latency AND
+   their blind spots, which is exactly why both went unnoticed.**
+
+**READ AND NOT PUBLISHED:** `10.3760/cma.j.cn112147-20261022-00641` — **COMPANION SUMMARY** to yesterday's CAP
+guideline, same society, same journal, 90-word abstract describing the revision. **Not a separate document —
+same judgement as the JAMA Research Summary records on 29 November.** Recorded for dedupe visibility.
+`10.1016/s2352-3026(26)00132-8` out of scope (haematology). `10.36849/jdd.10281` SECONDARY, impetigo, already
+recorded out of scope yesterday.
+
+**NEW LEAD, DELIBERATELY NOT ACTED ON:** **`10.3760/cma.j.cn501225-20260717-00263` — expert consensus on
+NUTRITIONAL THERAPY FOR ADULT BURNS (2026 edition)**, idate 2026-12-07. **Filter dropped it: no TERMS word in
+title, journal not listed.** **Nutrition in critical illness is ESPEN's subject and ESPEN IS TRACKED, so this
+may be the same shape as yesterday's ID gap.** **NOT fixed — yesterday's lesson is to measure a candidate
+term's own yield first, and that measurement has not been done. Candidate terms to measure: `nutrition`,
+`nutritional`, `burns`, `enteral`, `parenteral`.**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — three days**; **measure `nutrition`/`burns`
+candidate terms against the GUIDANCE route before adding (per 7–8 Dec method)**; next lagged window
+~6 Dec – 5 Jan, early January, TILED; **LEAD: `10.1186/s40635-026-01009-w` (Intensive Care Med Exp,
+respiratory effort from airway signals vs oesophageal manometry) — in subject, not yet read**; paediatric
+empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits Lancet Oncology
+— count 1; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal
+end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October;
+paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record`
+output wording; `clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero.
+**Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED.
+ESPEN website-only; IACTS no readable source.** **DO NOT RECONCILE the brief query's 26 terms with the
+filter's 38 — see the note in sweep_brief.sh.**

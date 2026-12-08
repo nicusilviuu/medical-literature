@@ -15184,3 +15184,83 @@ Authors report all four — credit. **Conclusion ("marker of severe physiologica
 "treatment failure" invites chasing the glucose, and NICE-SUGAR says do not. That comparison is OURS.**
 **AND: a 4.1% 28-day mortality in ventilated Sepsis-3 controls is implausibly low — requiring adequate
 monitoring and sustained insulin selected a healthier cohort, which inflates every relative measure.**
+
+### 2026-12-08 — INDEX LATENCY, MEASURED: 19% OF A TEN-DAY GUIDANCE WINDOW APPEARED OVERNIGHT
+
+**THE NUMBER.** Yesterday pubType 28 Nov – 7 Dec → **38**. Today 29 Nov – 8 Dec → **47**, and today's route
+returned **0 for 8 Dec**, so all 47 sit in the shared overlap. **9 of the 47 were absent from yesterday's
+run.** Lag between FIRST_IDATE and becoming queryable: **5 days ×2 (MASCC `10.1007/s00520-026-11539-4`,
+EURO-NMD `10.1212/cpj.0000000000200690`), 3 days ×4 (ESAIC Paper 1 `10.1097/eja.0000000000002462`, TKI/DLI
+`10.1016/s2352-3026(26)00132-8`, hepatic steatosis `10.4067/s0034-98872026000901412`, Italian MICS
+`10.2459/jcm.0000000000001965`), 1 day ×3 (FFN `10.1093/ageing/afag354`, CAP key updates
+`10.3760/cma.j.cn112147-20261022-00641`, burns nutrition `10.3760/cma.j.cn501225-20260717-00263`).**
+
+**A RECORD CAN CARRY AN INDEX DATE FIVE DAYS BEFORE IT IS QUERYABLE.** This is the retrospective-growth half
+of the source-migration mechanism settled on 5–6 December, **now seen from the guidance side and dated.**
+
+**THE RULE THAT FOLLOWS: A SAME-DAY GUIDANCE SWEEP IS STRUCTURALLY INCOMPLETE, AND THE LOOKBACK WINDOW IS THE
+MECHANISM BY WHICH THIS WATCH SEES ANYTHING AT ALL — NOT REDUNDANCY.** Two of 8 December's four items came
+from the lookback rather than from 8 December. **Never report a quiet same-day sweep as evidence that a day
+was quiet; the window is the instrument.**
+
+**AND THE DIAGNOSTIC DISCIPLINE: when a 3-day-old document turns up in today's sweep, the instinct is to
+suspect the filter. TEST THAT.** `in_scope` accepts the Italian consensus on the term `cardiac surgery`; it
+was simply not in yesterday's 38 records. **The index was the cause. A filter accusation needs a filter test.**
+
+**THE PATTERN, NOW STATED TWICE IN TWO DAYS: THE BRIEF'S JOURNAL ARM HAS BEEN COVERING FOR THE GUIDANCE
+ROUTES.** 7 Dec: six AHA scientific statements reached the archive through `sweep_brief.sh`'s
+`JOURNAL:"Circulation"` arm because both guidance routes were blind to the class. 8 Dec: ESAIC Paper 1 was
+caught by the brief's EJA arm on 5 December and the guidance pubType route could not see it until 8 December.
+**A gap whose symptom is masked by an unrelated route is the hardest kind to see — the output looks healthy.
+CHECK EACH ROUTE IN ISOLATION, NOT THE UNION.**
+
+**DEDUPE: THE 6 DECEMBER RULE CHANGED TWO ANSWERS TODAY.** A DOI substring grep reported
+`10.1161/cir.0000000000001487` and `10.1161/cir.0000000000001490` as HELD. **Both were prose mentions in
+yesterday's brief, in the passage about the instrument gap — never reported items.** **Open every apparent
+dedupe hit and read it. A DOI in a page is not the document being an item. Second time this rule has reversed
+a conclusion (first: the backlog-five grep on 6 December).**
+
+**`10.1161/cir.0000000000001490`** — AHA, **multidisciplinary collaboration in aortic surgery**, Circulation,
+idate **2026-10-24**, pubType `['Review','Journal Article']`, **unheld 45 days**, published today as a
+recovery with its original index date. **Structured as THREE VIEWPOINTS IN TURN — surgeon, anaesthesiologist,
+perfusionist — and explicitly NOT exhaustive and NOT a guideline: "to illustrate the specific concerns that
+each member of the team may have."** Aortic-specific complexity named: **single-lung ventilation, systemic
+cooling and rewarming, myocardial/cerebral/visceral protection.** **QUOTE TO REUSE: "an action by one member
+of the team can have immediate consequences for other team members."** **AND: "Much has been made of the
+utility of the multidisciplinary team" — a major society conceding the MDT is a slogan, then giving it
+content. A better posture than another endorsement of teamwork.**
+
+**`10.2459/jcm.0000000000001965`** — **Italian consensus DEFINING minimally invasive cardiac surgery**,
+J Cardiovasc Med, idate 2026-12-05, `['Systematic Review','Consensus Statement','Journal Article']`.
+RAND/UCLA modified Delphi, **12 national experts, 2 rounds**, systematic review → **170 randomised or
+propensity-matched studies**; 4 domains (definition, technology, procedures, selection/training);
+**49 statements → 27 (55.1%) appropriate, 9 (18.4%) inappropriate, 13 (26.5%) UNCERTAIN.**
+**THE DEFINITION: an INTEGRATED STRATEGY — reduced incision + enhanced recovery protocols + minimised CPB
+circuits + dedicated organisation. ON THIS DEFINITION A SMALL INCISION ALONE IS NOT MINIMALLY INVASIVE**, a
+direct challenge to how the term is used in literature and marketing. **THREE OF THE FOUR COMPONENTS ARE NOT
+SURGICAL** — enhanced recovery, minimised bypass and case organisation are anaesthetic or shared, so a unit
+cannot claim the label from the incision. **26.5% uncertain after two rounds with 170 studies behind them is
+the informative part: a consensus reporting its uncertain fraction tells you where the disagreement is.**
+**METHOD POINT: a Delphi is the right instrument for DEFINING a term and the wrong one for showing the term's
+referent works.**
+
+**`10.1093/ageing/afag354`** — FFN position paper, delirium assessment in acute hip fracture, Age Ageing,
+idate 2026-12-07, `['Practice Guideline','Review','Journal Article']`. **FFN is NOT tracked; in on subject.**
+**≥ 1 in 4 hip fracture patients delirious. The complaint is NOT under-recognition — it is that national
+guidelines and registries disagree on TOOL, TIMING and FREQUENCY.**
+**THE BEST MEASUREMENT IDEA THIS ARCHIVE HAS SEEN THIS MONTH, AND IT GENERALISES: monitor assessment
+COMPLETION *AND* POSITIVE SCORE RATES. 95% screened with a 4% positive rate proves the screening is broken,
+because true prevalence is ≥ 25%. Completion alone rewards ticking the box. A PROCESS METRIC THAT CANNOT FAIL
+IS NOT A CHECK — the same lesson this archive keeps meeting from the instrument side.**
+Also separates general perioperative delirium guidance / registry-audit data capture / hip-fracture clinical
+standards: **three different audiences, and conflating them is how the variation arose.**
+
+**`10.1161/cir.0000000000001487`** — AHA, immune-mediated myocardial inflammation, Circulation, idate
+2026-12-08, `['Review','Journal Article']`, **the first document returned by this morning's fixed route.**
+**The abstract's second sentence is unusually candid for a society document: diagnosis is hard because
+presentations are non-specific, biomarker specificity is limited and phenotypes are heterogeneous — "a
+fundamental mismatch between disease biology and conventional diagnostic strategies."** Declines a cut-off,
+offers a phenotype framework; **retains ENDOMYOCARDIAL BIOPSY for definitive histopathologic classification.**
+**OUR FRAMING, NOT THE STATEMENT'S: the ICU interest is fulminant myocarditis, where imaging can characterise
+inflammation without naming its cause and the cause is the decision (immunosuppression; bridge to recovery vs
+transplant).** Limitation: MRI + molecular tracers + "data-driven analytics" describes a well-resourced centre.
