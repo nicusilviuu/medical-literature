@@ -8546,3 +8546,98 @@ output wording; `clin infect dis` and `j am coll cardiol` absent from JOURNALS_G
 **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED.
 ESPEN website-only; IACTS no readable source.** **DO NOT RECONCILE the brief query's 26 terms with the
 filter's 38 — see the note in sweep_brief.sh.**
+
+---
+
+## 2026-12-09 — BRIEF: three documents in two days, hip-fracture delirium at 25% / 22.5% / 5.1%
+
+**SWEEP:** title 73, journal 4, **both shortfall zero**, 77 unique, **filter kept 77 of 77 — the documented
+behaviour, not a fault** (the title route's terms have already gated the input; see the note in
+sweep_brief.sh). All 77 read by title.
+
+**PUBLISHED (four items):** `10.1177/0310057x261507105` (methadone safety, webAIRS) ·
+`10.1093/ofid/ofag792` (FUNDICU misclassification) · `10.21203/rs.3.rs-11055132/v1` (**PREPRINT**, regional +
+dexmedetomidine and POD) · `10.1001/jama.2021.22647` (**RAGA, older anchor, 291 cites**).
+
+### THE DAY'S BEST FINDING — AN ASCERTAINMENT SPREAD, NOT A BIOLOGY ONE
+
+**Hip-fracture POD rates from three documents that reached this archive within two days: FFN position paper
+(8 Dec) "AT LEAST 1 IN 4" · today's preprint GA arm **22.5%** · RAGA GA arm **5.1%**. Same operation, same
+age group, FOUR- TO FIVEFOLD SPREAD. Biology does not vary that much — this is ascertainment.**
+**AND IT VINDICATES THE FFN RECOMMENDATION WITH DATA: audit completion AND positive score rates, because a
+low positive rate against a known ≥25% prevalence is evidence the screening failed. RAGA's 5.1% IS such a
+number.** **RAGA's internal contrast is still sound — randomisation protects it whatever the ascertainment —
+BUT A TRIAL THAT DETECTS ~A FIFTH OF THE EVENTS HAS LITTLE POWER TO FIND A DIFFERENCE IN THEM.**
+**SO THE HONEST READING IS NOT "THE RCT WINS": the cohort is confounded by indication AND the RCT's null is
+weaker than n=950 suggests. The question is less settled than either paper implies, and the prerequisite for
+settling it is a delirium assessment that finds the delirium — the instrument problem arriving in the
+clinical literature.** **REUSE THIS ARGUMENT.**
+
+**ITEM 3 CRITIQUE, keep it:** allocation **"based on clinical anaesthesia indications"** = the anaesthetist
+chose, and the factors driving spinal-vs-GA in an 80-year-old (cognitive baseline, frailty, cardiorespiratory
+reserve, duration) ARE the delirium predictors. **adjusted OR 0.38 sits almost on top of unadjusted RR 0.44 →
+the measured covariates absorbed almost nothing**, which is the tell. **Registration: retrospective AND
+"registration number pending" — a registration with no number is not a registration**, and the paper reports
+primary outcome + 3 BPV parameters + catecholamines + 2 inflammatory markers + sedation + cognition + sleep +
+neuropathic pain + QoL. **Mediation (BPV 31.5%, NE 40.8%) COMPOUNDS the problem: it inherits every assumption
+of the exposure-outcome analysis and adds no-unmeasured-mediator-outcome-confounding; a confounded exposure
+produces confounded mediators, since sicker patients routed to GA have more labile pressure and higher
+catecholamines.** **GENUINE AMBIGUITY DESERVING CREDIT: the regional arm got DEXMEDETOMIDINE; RAGA's regional
+arm got NO SEDATION. So it is not a regional-vs-general comparison at all — it is regional+dex vs general,
+and the design cannot separate technique from drug. The trial that would answer it is spinal+dex vs spinal
+alone.**
+
+**ITEM 1 — METHADONE, threads to the MELODY protocol logged 7 Dec (`10.1016/j.bjao.2026.100908`).**
+18 incidents in **12,760 webAIRS reports, 2009–2025**; contributory in 14, **11 (79%) with OIVI**; naloxone in
+8 of those (73%), **40–400 µg boluses "with variable reversal"** — methadone's half-life vastly outlasts a
+naloxone bolus, **so a patient who wakes is not a patient who is safe**; **unplanned ICU/HDU in 10 (56%)**;
+**drug/dosing/communication/systems errors in HALF** → mostly ordinary process failure, not idiosyncratic
+reaction. Frequent co-administration of opioids, sedatives and **preoperative pregabalin**.
+**THE NEGATIVE FINDING IS THE USEFUL CORRECTION: NO cardiac complications attributed to methadone in 16
+years. QT is the risk everyone cites; the realised harm was respiratory.** Denominator caveat stated both
+ways: an incident system cannot give incidence and does not try to.
+
+**ITEM 2 — FUNDICU, threads to the fungal-pneumonia Delphi held 1 and 4 Dec
+(`10.1186/s12879-026-14157-x`).** 1,847 non-neutropenic ICU patients screened 2017–2025, 287 positive
+mycology, 242 analysed. **18.7% (23/123) of FUNDICU-"Colonization" reclassified as Clinical IPA by blinded
+adjudication.** **THE SURVIVAL CURVES ARE THE ARGUMENT: 90-d mortality Clinical IPA 69.57% ≈ FUNDICU-IPA
+73.95%, vs True colonization 31.0% (P < .001), overlapping KM curves.** **MECHANISM IS SPECIFIC AND FIXABLE:
+these patients LACK CLASSICAL HOST FACTORS — FUNDICU inherits a haematology host-factor frame (neutropenia,
+transplant, steroids) and the non-neutropenic ICU route is different: AKI, DKA, bronchiectasis, with the
+mycology doing the work (BALF culture, A. fumigatus, mixed species, cavitation). A coherent alternative
+signature, not a plea for clinical judgement — which is why it is implementable.**
+**CAVEATS: retrospective, single cohort; adjudicators blinded but not blind to the strongest predictor (the
+mycology); 40% of "true colonization" got antifungals so the 31% is a treated/untreated mixture; 23 is a
+small numerator — read 18.7% as "FUNDICU under-calls", not as a precise figure.**
+**The Delphi was convened BECAUSE the criteria do not fit this population; this is the cohort showing the
+cost. Good pairing.**
+
+**HELD DELIBERATELY, both indexed today, both with identifiers:**
+- **`10.1097/crd.0000000000001494`** — prophylactic **HFNC vs conventional O2 after adult cardiac surgery**,
+  updated SR/MA, **9 studies, 2,573 patients**: **oxygen-therapy time −14.48 h (−24.45 to −4.51, P = 0.004)
+  and FEV1 +0.08 L (0.00–0.16, P = 0.04); NO effect on reintubation, mortality, ICU LOS, hospital LOS,
+  atelectasis score, FVC, SpO2 or respiratory rate.** **THE 20 OCTOBER PATTERN EXACTLY — process/physiology
+  benefit, no outcome. Pairs with the closed-loop oxygen item (17 Oct) and the oxygenation-target null
+  (20 Oct) as a third instance. Strong brief material.**
+- **`10.25259/ijmr_1214_2026`** — **HACOR-U validation for NIV failure in AHRF**, n=**50** only. NIV failure
+  40%; **AUROC 0.764 at 1–2 h, baseline HACOR-U 0.745 vs HACOR 0.601 (P = 0.047)**; **28-d mortality 48%
+  overall, 90% with NIV failure vs 20% with success.** **CAP was the leading cause (34%) — threads to the
+  Chinese CAP guideline's NIV-caution recommendations (7 Dec).** Weak on n=50; authors say "fair" and
+  "larger studies needed".
+
+**ALSO SEEN, not pursued:** `10.1016/j.ccrj.2026.100235` (TRIPOD, perceptions of resuscitation in potential
+organ donors) · `10.1155/cria/9478636` (delayed recognition of rocuronium anaphylaxis — threads to the 6 Dec
+anaphylaxis letters) · `10.4103/jpgm.jpgm_71_26` (dexmedetomidine vs midazolam and POCD, SR) ·
+`10.1016/j.atssr.2026.05.012` (quantitative benchmarks for postoperative empyema management).
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — two days**; measure `nutrition`/`burns`
+candidate terms against the GUIDANCE route before adding; next lagged window ~6 Dec – 5 Jan, early January,
+TILED; **LEAD STILL UNREAD: `10.1186/s40635-026-01009-w` (Intensive Care Med Exp, respiratory effort from
+airway signals vs oesophageal manometry)**; paediatric empyema thoracis (`10.1007/s13312-026-00439-9`)
+borderline, decide; `lancet` substring admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic
+syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve
+revised/reaffirmed ASA statements of 20 October; paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording; `clin infect dis` and `j am coll cardiol`
+absent from JOURNALS_GUIDANCE at measured cost zero. **Pre-coverage backlog five, unchanged, all five carry a
+DOI.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+**DO NOT RECONCILE the brief query's 26 terms with the filter's 38 — see the note in sweep_brief.sh.**

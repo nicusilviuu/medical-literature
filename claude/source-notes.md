@@ -15264,3 +15264,77 @@ offers a phenotype framework; **retains ENDOMYOCARDIAL BIOPSY for definitive his
 **OUR FRAMING, NOT THE STATEMENT'S: the ICU interest is fulminant myocarditis, where imaging can characterise
 inflammation without naming its cause and the cause is the decision (immunosuppression; bridge to recovery vs
 transplant).** Limitation: MRI + molecular tracers + "data-driven analytics" describes a well-resourced centre.
+
+### 2026-12-09 — THE ASCERTAINMENT ARGUMENT: WHEN THREE SOURCES DISAGREE ON THE EVENT RATE, NOT THE EFFECT
+
+**THE SPREAD.** Hip-fracture postoperative delirium, same operation, same age group, three documents reaching
+this archive inside two days: **FFN position paper (published here 8 Dec) "at least 1 in 4" · today's preprint
+general-anaesthesia arm 22.5% · RAGA (`10.1001/jama.2021.22647`) general-anaesthesia arm 5.1%.**
+**FOUR- TO FIVEFOLD. BIOLOGY DOES NOT VARY THAT MUCH.**
+
+**THE ARGUMENT, REUSABLE WHENEVER TWO STUDIES OF ONE QUESTION DISAGREE: CHECK THE EVENT RATES BEFORE THE
+EFFECT ESTIMATES.** A disagreement about effect size is a question about confounding or chance. **A
+disagreement about the event rate in the comparator arm is a question about measurement, and it propagates
+into every effect estimate built on it.**
+**AND IT GIVES THE FFN RECOMMENDATION EMPIRICAL TEETH: audit assessment COMPLETION *and* POSITIVE SCORE RATES,
+because a low positive rate against a known ≥25% prevalence is evidence that screening failed. RAGA's 5.1% is
+exactly such a number.**
+**THE CAREFUL VERSION, which must be stated or the point becomes an attack on RAGA: randomisation protects
+RAGA's INTERNAL contrast whatever its ascertainment. But a trial detecting perhaps a fifth of the events has
+little power to find a difference in them.** **SO: the cohort is confounded by indication and cannot support
+its causal claim, AND the RCT's null is weaker than n=950 implies. Neither settles it. The prerequisite is a
+delirium assessment that finds the delirium — the instrument problem arriving in the clinical literature.**
+
+**`10.1001/jama.2021.22647` — RAGA, figures for reuse.** JAMA, idate **2021-12-25**, **291 citations**.
+Randomised, allocation-concealed, open-label, **950 patients ≥ 65, 9 university teaching hospitals,
+southeastern China**, with or without pre-existing dementia; 941 evaluable. **Regional arm was spinal,
+epidural or both WITH NO SEDATION (n = 476).** **POD 29/476 (6.2%) vs 24/474 (5.1%); unadjusted RD 1.1%
+(−1.7 to 3.8), P = .48; RR 1.2 (0.7–2.0).** Severity 23.0 vs 24.1. LOS 7 vs 7 days. Death 8 (1.7%) vs
+4 (0.9%). **NUMERICALLY MORE DELIRIUM IN THE REGIONAL ARM.** NCT02213380.
+**THE "NO SEDATION" DETAIL IS LOAD-BEARING — it is what makes RAGA a clean test of TECHNIQUE and makes any
+regional+sedative study a different question.**
+
+**`10.1177/0310057x261507105`** — perioperative methadone, **webAIRS Australia and New Zealand, 12,760
+reports 2009–2025 → 18 methadone incidents**, contributory in 14, **11 (79%) with opioid-induced ventilatory
+impairment**; naloxone in 8/14 (73%), **boluses 40–400 µg "with variable reversal"**; **unplanned ICU/HDU in
+10 (56%)**; **drug, dosing, communication or systems errors in half**. Co-administration of opioids, sedatives
+and **preoperative pregabalin** was frequent.
+**THE PHARMACOLOGICAL POINT TO REUSE: methadone's half-life vastly outlasts a naloxone bolus, so "variable
+reversal" is predictable and A PATIENT WHO WAKES UP IS NOT A PATIENT WHO IS SAFE.**
+**AND THE NEGATIVE FINDING IS THE REAL CORRECTION: NO cardiac complications attributed to methadone in 16
+years of reports. QT prolongation is the risk always cited when perioperative methadone is proposed; the
+realised harm is respiratory. POINT THE ATTENTION AT VENTILATION, NOT THE ECG.**
+**Errors in half the cases ⇒ this is mostly ORDINARY PROCESS FAILURE around an unusually long-acting opioid,
+not an idiosyncratic drug effect.** Threads to the MELODY protocol (7 Dec, `10.1016/j.bjao.2026.100908`):
+**efficacy case = opioid-sparing analgesia; safety case = OIVI alongside other sedatives. "Enhanced
+postoperative monitoring" is the expensive item on the authors' remedy list.**
+**DENOMINATOR DISCIPLINE: an incident reporting system records what people choose to report. It cannot give
+an incidence and this paper does not try to — it describes the SHAPE of the harm, and that shape is
+consistent.**
+
+**`10.1093/ofid/ofag792`** — 2024 **FUNDICU** criteria in non-neutropenic ICU patients. 1,847 screened
+2017–2025; 287 positive mycology; 242 analysed; FUNDICU-IPA 119 / FUNDICU-Colonization 123.
+**18.7% (23/123) of "colonization" reclassified as Clinical IPA by blinded adjudication.**
+**90-d mortality: Clinical IPA 69.57% ≈ FUNDICU-IPA 73.95%, vs True colonization 31.0%, P < .001;
+OVERLAPPING KM CURVES for the first two, both separated from the third.**
+**WHY THIS IS A STRONG ARGUMENT AND NOT A DEFINITIONAL QUARREL: the two groups the criteria SEPARATE have
+overlapping survival, while the group they correctly call colonization sits 40 points lower. The criteria put
+a group that dies like probable disease into the category that does not get treated** (all Clinical IPA got
+antifungals vs 40% of true colonization).
+**MECHANISM, SPECIFIC AND FIXABLE: these patients lack CLASSICAL HOST FACTORS. FUNDICU inherits a haematology
+frame — neutropenia, transplant, prolonged steroids. The non-neutropenic ICU route is AKI, DKA,
+bronchiectasis, with mycology carrying the weight: positive BALF culture, A. fumigatus, mixed species,
+pulmonary cavitation. AN ALTERNATIVE SIGNATURE, NOT A PLEA FOR JUDGEMENT — which is what makes it
+implementable.**
+**CAVEATS TO CARRY: retrospective, single cohort; adjudicators blinded to allocation but NOT blind to the
+mycology, which is the strongest predictor; 40% of "true colonization" received antifungals so the 31% is a
+treated-and-untreated mixture; 23 is a small numerator — read it as "FUNDICU under-calls", not as a precise
+18.7%.** Pairs with the fungal-pneumonia Delphi (1 and 4 Dec, `10.1186/s12879-026-14157-x`): **the Delphi was
+convened because the criteria do not fit this population; this cohort measures the cost.**
+
+**HELD FOR A LATER BRIEF — `10.1097/crd.0000000000001494`, prophylactic HFNC vs conventional oxygen after
+adult cardiac surgery, 9 studies / 2,573 patients: oxygen-therapy time −14.48 h and FEV1 +0.08 L, and NOTHING
+on reintubation, mortality, ICU LOS, hospital LOS, atelectasis, FVC, SpO2 or respiratory rate.**
+**THIRD INSTANCE OF THE 17/20 OCTOBER PATTERN: a respiratory intervention that moves process and physiology
+and not outcome. The three together (closed-loop oxygen control 17 Oct, oxygenation targets 20 Oct, HFNC after
+cardiac surgery) are a publishable thread on their own.**
