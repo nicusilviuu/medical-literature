@@ -8641,3 +8641,96 @@ NCT07309393 expected ~2028; `--alias --record` output wording; `clin infect dis`
 absent from JOURNALS_GUIDANCE at measured cost zero. **Pre-coverage backlog five, unchanged, all five carry a
 DOI.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
 **DO NOT RECONCILE the brief query's 26 terms with the filter's 38 — see the note in sweep_brief.sh.**
+
+---
+
+## 2026-12-09 — GUIDELINES WATCH: ILCOR CoSTR, 33 days from publication to index
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.** 9 Dec itself: pubType **0**, title **0**. Window 30 Nov – 9 Dec:
+pubType 51 → filter 11; title 10 → filter 10; **17 unique, shortfall zero on all four runs, 15 PRIMARY +
+2 SECONDARY, ONE not held.** ILCOR and the Chinese Medical Association are not tracked; both in on subject.
+
+**HORIZON CONFIRMED TWO DAYS RUNNING: THE GUIDANCE ROUTE CANNOT SEE TODAY.** Today's window max idate =
+**8 Dec**; yesterday's max idate = **7 Dec**. **A same-day zero is STRUCTURAL and must never be reported as a
+quiet day.** Per-date counts today: 30 Nov 2 · 1 Dec 4 · 2 Dec 9 · 3 Dec 18 · **4 Dec 0** · 5 Dec 7 · 6 Dec 1 ·
+7 Dec 6 · 8 Dec 4.
+
+**PUBLISHED (two items, BOTH "identified, not read" — stated plainly on the page):**
+- **`10.1161/cir.0000000000001473`** — **2026 ILCOR CoSTR**, Circulation **154(23)**, `['Review','Consensus
+  Statement','Journal Article']`, 6 task forces (BLS, ALS, PLS, NLS, EIT, First Aid), GRADE, comprehensive
+  review completed 2025. **THE CoSTR IS THE LAYER BENEATH THE GUIDELINES — AHA and ERC write from it, so it is
+  the most consequential resuscitation document of the year.**
+  **THE DATE PAIR IS THE FINDING: firstPublicationDate / electronicPublicationDate 2026-11-05,
+  firstIndexDate 2026-12-08 → THIRTY-THREE DAYS publicly available and invisible to every route here.**
+  **YESTERDAY'S 1–5 DAY LATENCY WAS THE LAG FOR RECORDS ENTERING THE INDEX. THIS IS THE OTHER QUANTITY —
+  PUBLICATION TO INDEXING — AND IT IS A MONTH.**
+  **THE SAVING GRACE, worth restating: windows are queried over FIRST_IDATE, so a document ENTERS THE WINDOW
+  ON THE DAY THE INDEX FIRST SEES IT, however old. The 10-day lookback caught a 34-day-old document one day
+  after it became visible. THE WINDOW PROTECTS DISCOVERY; NOTHING HERE PROTECTS TIMELINESS.**
+  **WHY NOT READ: abstract is 996 chars and PURELY DESCRIPTIVE — names the task forces and the method, ZERO
+  treatment recommendations. `inEPMC: N`, `isOpenAccess: N`, no PMCID, single full-text link "Subscription
+  required". Fulltext route CHECKED FIRST (as that tool's header demands) and does not apply.**
+  **AHA "Top Things to Know" route FAILED: professional.heart.org science-news page AND its top-things-to-know
+  page both return HTTP 403 Forbidden to automated fetches — a site refusal, not a timeout. NOW A RECORDED
+  BLOCKED PUBLISHER ROUTE.**
+  **ILCOR hosts a May 2026 merged CoSTR PREPRINT PDF on ilcor.org. DELIBERATELY NOT QUOTED — a May draft of a
+  November document is not the document. Recorded as a route to check, never as content.**
+  **ACTION: the recommendations remain to be obtained.**
+- **`10.3760/cma.j.cn112140-20260601-00425`** — **paediatric ECMO nutrition consensus**, Chinese Journal of
+  Pediatrics, **idate 2026-09-16, RECOVERY, 84 days unheld**, `['Consensus Statement','Journal Article']`.
+  **ZERO-character abstract; inEPMC N, isOpenAccess N, subscription.** Published as an identified document with
+  its full DOI so it is dedupe-visible — the most that can honestly be said.
+  **CURIOSITY, NOTED NOT EXPLAINED: idate 16 Sep PRECEDES its stated firstPublicationDate of 1 Oct by two
+  weeks — the opposite of item 1's 33-day lag, in the same week's sweep. New shape; year-ahead titles and
+  month-precision dates are known, an index date two weeks AHEAD of publication is not.**
+
+### THE DEFERRED DECISION — MEASURED AND ANSWERED **NO**. STANDING ITEM CLOSED.
+
+**`nutrition` / `nutritional` / `enteral` / `parenteral` / `burns` / `refeeding` × guidance pubTypes,
+17 Aug – 9 Dec: 16 records, THE FILTER DROPS ALL 16, and on reading essentially NONE is in subject** — renal
+nutrition ×2 (ISRNM/ISPD, one document in two journals), 3 Chinese consensus documents (cow's milk protein
+allergy, GI cancer neoadjuvant, energy metabolism monitoring), 2 ESPEN-related but on medical-school education
+and access routes, **1 UCI position statement on nutrition for CYCLING**, 8 endocrine/obesity/oncology/trauma/
+ultra-processed foods. **The one arguable case — the adult burns nutrition consensus that prompted the
+question — is burns care, its own specialty. TERMS REJECTED.**
+**7 Dec ID terms recovered 2 in-scope documents in 113 days; these recover 0 in 115. SAME METHOD, OPPOSITE
+ANSWER — which is what a method is for.**
+
+### THE FAULT THE REJECTED MEASUREMENT FOUND — `ecmo` NEVER MATCHED ITS OWN EXPANDED FORM
+
+**Not a scope widening: `ecmo` has been a term from the start. A title that SPELLS IT OUT was invisible.**
+**MEASURED ON BOTH ROUTES BEFORE CHANGING EITHER (8 Dec rule):**
+- **Guidance route** (behind pubType gate), 17 Aug – 9 Dec: **exactly ONE record** with the expanded form and
+  no abbreviation — the paediatric ECMO consensus above. Cost: 1 record / 115 days.
+- **Brief route** (no gate), 25 Nov – 9 Dec: **34 records with the expanded form, 32 WITHOUT the abbreviation,
+  27 of those matching NO term in that query at all.** ~2/day. **AND THE TITLES ARE OVERWHELMINGLY IN
+  SUBJECT**: VA/VV ECMO outcomes, propofol sedation during ECMO, next-day major-bleeding prediction on ECMO,
+  CRRT during ECMO, hyperoxia and neurologic complications in paediatric VA-ECMO.
+
+**FIRST TIME THE BRIEF ROUTE'S OWN TEST HAS RETURNED YES, AND THE CONTRAST IS THE POINT.** 8 Dec refused
+`airway`: **118 of 145 passed the filter, ~6 in subject** — a body part catches a whole literature.
+**"Extracorporeal membrane oxygenation" names a SPECIFIC INTERVENTION, so precision is high.**
+**THE TEST IS YIELD *AND* SUBJECT PRECISION TOGETHER, MEASURED. The same test that rejected `airway`,
+`antimicrobial` and today's nutrition terms ACCEPTS this one.**
+
+**ADDED to `scope_filter.TERMS` (now 39) AND to `sweep_brief.sh`'s collection query, measurement written into
+both files. VERIFIED: recall test 6/6; filter now keeps the paediatric ECMO consensus; brief sweep over 9 Dec
+went 73 → 74 records — one extra, which is what a precise term should look like.**
+
+**LEAD RECORDED, NOT ACTED ON: several of the 27 invisible records are in ASAIO JOURNAL — the dedicated
+extracorporeal-support journal — which is on NEITHER the term list NOR either journal list. A journal-list
+change needs its own measurement. CANDIDATE: `asaio j`.**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check 11 DECEMBER — two days**; **OBTAIN THE ILCOR CoSTR
+RECOMMENDATIONS (`10.1161/cir.0000000000001473`) — subscription, AHA pages 403, ilcor.org May preprint is not
+the final text**; **measure `asaio j` for the journal lists**; next lagged window ~6 Dec – 5 Jan, early
+January, TILED; **LEAD STILL UNREAD: `10.1186/s40635-026-01009-w` (Intensive Care Med Exp, respiratory effort
+from airway signals vs oesophageal manometry)**; paediatric empyema thoracis (`10.1007/s13312-026-00439-9`)
+borderline, decide; `lancet` substring admits Lancet Oncology — count 1; HAS note de cadrage on acute aortic
+syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve
+revised/reaffirmed ASA statements of 20 October; paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording; `clin infect dis` and `j am coll cardiol`
+absent from JOURNALS_GUIDANCE at measured cost zero. **NUTRITION/BURNS TERMS: MEASURED AND REJECTED 9 Dec —
+do not revisit without new evidence.** **Pre-coverage backlog five, unchanged, all five carry a DOI.**
+**Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+**DO NOT RECONCILE the brief query's terms with the filter's — see the note in sweep_brief.sh.**

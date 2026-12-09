@@ -76,6 +76,16 @@ TERMS = [
     # endocarditis is a cardiac surgical indication and empyema a thoracic one.
     "pneumonia", "antibiotic", "antimicrobial", "bacteraemia", "bacteremia",
     "endocarditis", "empyema",
+    # 9 DECEMBER: "ecmo" DID NOT MATCH ITS OWN EXPANDED FORM.
+    # This is not a widening of scope -- "ecmo" has been a term from the start.
+    # A title that spells the intervention out was invisible to it.
+    # MEASURED, guidance route (behind the pubType gate), 17 Aug - 9 Dec 2026:
+    # exactly ONE record carries the expanded form without the abbreviation --
+    # the Chinese expert consensus on nutritional assessment and support for
+    # paediatric ECMO patients (10.3760/cma.j.cn112140-20260601-00425, indexed
+    # 16 September, unheld 84 days), recovered and published 9 December.
+    # Found incidentally while measuring and REJECTING the nutrition terms.
+    "extracorporeal membrane oxygenation",
 ]
 
 # "obstetric" and "obstetrics" were added with "airway" and then REMOVED after

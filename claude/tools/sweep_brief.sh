@@ -28,6 +28,23 @@ PREFIX="${1:?usage: sweep_brief.sh PREFIX DATE [DATE ...]}"; shift
 DATES=("$@")
 [ ${#DATES[@]} -gt 0 ] || { echo "sweep_brief: no dates given" >&2; exit 2; }
 
+# 9 DECEMBER -- THE FIRST TERM THIS ROUTE'S OWN MEASUREMENT HAS JUSTIFIED.
+# "extracorporeal membrane oxygenation" added. It is not a widening of scope:
+# "ECMO" was already here and simply did not match its own expanded form.
+# MEASURED on this route, 25 Nov - 9 Dec 2026 (15 days), MED+PMC: 34 records
+# carry the expanded form, 32 of them WITHOUT the abbreviation, and 27 of those
+# match NO term in this query at all. Reading the titles, they are
+# overwhelmingly in subject -- VA/VV ECMO outcomes, propofol sedation during
+# ECMO, next-day bleeding prediction on ECMO, CRRT during ECMO, hyperoxia and
+# neurologic complications in paediatric VA-ECMO. About 2 records a day.
+# CONTRAST WITH THE TERMS THIS ROUTE REFUSED on 8 December: of 145 "airway"
+# records, 118 passed the filter and about six were in subject, because a body
+# part catches everything. "extracorporeal membrane oxygenation" names a
+# specific intervention, so its precision is high. THAT is the test a candidate
+# term has to pass here -- yield AND subject precision, measured, not assumed.
+# RECORDED BUT NOT ACTED ON: several of the 27 are in ASAIO Journal, the
+# dedicated extracorporeal-support journal, which is on neither the term nor
+# the journal list. A journal-list change needs its own measurement.
 # DELIBERATE DIVERGENCE FROM scope_filter.TERMS -- DO NOT "RECONCILE" THESE.
 # 8 December: this query carries 26 title terms; scope_filter.TERMS carries 38.
 # The 12 it does not carry are "airway", the four Spanish terms, and the seven
@@ -51,7 +68,7 @@ DATES=("$@")
 # matter, and here it would.
 # SO: add a term here only after measuring ITS OWN daily yield against this
 # route, not because the filter already has it.
-T='(TITLE:"anaesthesia" OR TITLE:"anesthesia" OR TITLE:"anaesthetic" OR TITLE:"anesthetic" OR TITLE:"intensive care" OR TITLE:"critical care" OR TITLE:"critically ill" OR TITLE:"resuscitation" OR TITLE:"sepsis" OR TITLE:"septic" OR TITLE:"cardiac surgery" OR TITLE:"thoracic surgery" OR TITLE:"cardiothoracic" OR TITLE:"perioperative" OR TITLE:"postoperative" OR TITLE:"ICU" OR TITLE:"ventilation" OR TITLE:"ventilated" OR TITLE:"intubation" OR TITLE:"extubation" OR TITLE:"analgesia" OR TITLE:"sedation" OR TITLE:"delirium" OR TITLE:"cardiac arrest" OR TITLE:"ECMO" OR TITLE:"nerve block")'
+T='(TITLE:"anaesthesia" OR TITLE:"anesthesia" OR TITLE:"anaesthetic" OR TITLE:"anesthetic" OR TITLE:"intensive care" OR TITLE:"critical care" OR TITLE:"critically ill" OR TITLE:"resuscitation" OR TITLE:"sepsis" OR TITLE:"septic" OR TITLE:"cardiac surgery" OR TITLE:"thoracic surgery" OR TITLE:"cardiothoracic" OR TITLE:"perioperative" OR TITLE:"postoperative" OR TITLE:"ICU" OR TITLE:"ventilation" OR TITLE:"ventilated" OR TITLE:"intubation" OR TITLE:"extubation" OR TITLE:"analgesia" OR TITLE:"sedation" OR TITLE:"delirium" OR TITLE:"cardiac arrest" OR TITLE:"ECMO" OR TITLE:"extracorporeal membrane oxygenation" OR TITLE:"nerve block")'
 J='(JOURNAL:"Anaesthesia" OR JOURNAL:"Anesthesiology" OR JOURNAL:"Critical care medicine" OR JOURNAL:"Intensive care medicine" OR JOURNAL:"British journal of anaesthesia" OR JOURNAL:"Anaesthesia critical care and pain medicine" OR JOURNAL:"European journal of cardio-thoracic surgery" OR JOURNAL:"The Annals of thoracic surgery" OR JOURNAL:"Regional anesthesia and pain medicine" OR JOURNAL:"Resuscitation" OR JOURNAL:"Journal of critical care" OR JOURNAL:"Critical care" OR JOURNAL:"Anesthesia and analgesia" OR JOURNAL:"European journal of anaesthesiology" OR JOURNAL:"Journal of cardiothoracic and vascular anesthesia" OR JOURNAL:"Circulation" OR JOURNAL:"JAMA" OR JOURNAL:"The New England journal of medicine" OR JOURNAL:"Lancet" OR JOURNAL:"Chest" OR JOURNAL:"The Journal of heart and lung transplantation" OR JOURNAL:"Interactive cardiovascular and thoracic surgery" OR JOURNAL:"Annals of intensive care")'
 
 for d in "${DATES[@]}"; do

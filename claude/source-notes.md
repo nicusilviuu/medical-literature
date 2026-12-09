@@ -15338,3 +15338,58 @@ on reintubation, mortality, ICU LOS, hospital LOS, atelectasis, FVC, SpO2 or res
 **THIRD INSTANCE OF THE 17/20 OCTOBER PATTERN: a respiratory intervention that moves process and physiology
 and not outcome. The three together (closed-loop oxygen control 17 Oct, oxygenation targets 20 Oct, HFNC after
 cardiac surgery) are a publishable thread on their own.**
+
+### 2026-12-09 — TWO LATENCIES, NOT ONE: PUBLICATION→INDEX IS A MONTH, INDEX→QUERYABLE IS DAYS
+
+**`10.1161/cir.0000000000001473` — 2026 ILCOR CoSTR, Circulation 154(23).
+firstPublicationDate = electronicPublicationDate = 2026-11-05. firstIndexDate = 2026-12-08. THIRTY-THREE
+DAYS.** Print issue 2026-12-01. Caught 9 December, one day after it became queryable.
+
+**THE DISTINCTION TO KEEP, because 8 December measured only half of it:**
+1. **PUBLICATION → INDEXING.** How long after a document is publicly available before the index holds it.
+   **For this document, 33 days. Nothing in this archive's design shortens it.**
+2. **INDEXING → QUERYABLE.** Measured 8 December as 1–5 days, and the guidance route's horizon is yesterday
+   (max idate 7 Dec yesterday, 8 Dec today — **two consecutive days**).
+**BOTH ARE INVISIBLE IN THE OUTPUT. A same-day zero means the route cannot see today; it never means the day
+was quiet.**
+**THE SAVING GRACE IS THE QUERY FIELD: windows are over FIRST_IDATE, so a document enters the window the day
+the index first sees it, HOWEVER OLD. A 10-day lookback therefore caught a 34-day-old document. THE WINDOW
+PROTECTS DISCOVERY AND CANNOT PROTECT TIMELINESS — say so rather than implying the archive is current.**
+
+**BLOCKED PUBLISHER ROUTE, NEW: `professional.heart.org` science-news pages return HTTP 403 FORBIDDEN to
+automated fetches — both the science-news page and its "Top Things to Know" summary. A site refusal, not a
+timeout, so do not retry variants.** This matters because AHA's "Top Things to Know" pages are the obvious
+attributable route into AHA documents whose abstracts carry no content.
+
+**THE CoSTR'S ABSTRACT IS A NEW SHAPE OF UNREADABILITY AND DESERVES A NAME: 996 characters that describe the
+document rather than report it.** It names the six task forces (BLS, ALS, PLS, NLS, EIT, First Aid), the GRADE
+method and the existence of Justification and Evidence-to-Decision sections, and contains **ZERO treatment
+recommendations.** **This is not a missing abstract and not a paywalled abstract — it is a PRESENT abstract
+with no content.** `inEPMC: N`, `isOpenAccess: N`, no PMCID, "Subscription required"; the fulltext route was
+checked before being attempted, per its own header, and does not apply.
+**AND THE TEMPTATION TO RESIST IS NAMED: ILCOR hosts a May 2026 merged CoSTR preprint PDF publicly. A MAY
+DRAFT OF A NOVEMBER DOCUMENT IS NOT THE DOCUMENT. Not quoted. Recorded as a route to check.**
+
+**`10.3760/cma.j.cn112140-20260601-00425`** — paediatric ECMO nutrition consensus, Chinese Journal of
+Pediatrics, **idate 2026-09-16, firstPublicationDate 2026-10-01 — THE INDEX DATE PRECEDES THE PUBLICATION
+DATE BY TWO WEEKS.** Zero-char abstract, inEPMC N, subscription. Published as identified-only, with DOI, for
+dedupe visibility. **A NEW DATE SHAPE: this archive has logged year-ahead titles (ASA), month-precision dates
+(ASA website) and 21-month-late metadata (ASRA). An index date AHEAD of publication is new. NOTED, NOT
+EXPLAINED.**
+
+**TERM-CANDIDATE METHOD, NOW WITH A YES AND A NO ON THE SAME DAY — this is the record to consult before
+touching any term list.**
+**NO: nutrition/nutritional/enteral/parenteral/burns/refeeding × guidance pubTypes, 17 Aug – 9 Dec = 16
+records, filter drops ALL 16, essentially none in subject (incl. a UCI position statement on nutrition for
+CYCLING). REJECTED; standing item closed.** Compare 7 Dec, where the ID terms recovered 2 in-scope documents
+in 113 days. **Same method, opposite answer.**
+**YES: `extracorporeal membrane oxygenation`. NOT a widening — `ecmo` was always a term and simply never
+matched its own expanded form.** Guidance route: **1 record in 115 days** (the consensus above). Brief route,
+25 Nov – 9 Dec: **34 with the expanded form, 32 without the abbreviation, 27 matching NO term at all, ~2/day,
+and the titles overwhelmingly IN SUBJECT.**
+**THE RULE THIS SETTLES: A CANDIDATE TERM MUST PASS YIELD *AND* SUBJECT PRECISION, MEASURED ON THE ROUTE IT
+WOULD JOIN. 8 Dec refused `airway` (118 of 145 passed the filter, ~6 in subject) because A BODY PART CATCHES
+AN ENTIRE RESEARCH LITERATURE. AN INTERVENTION NAME DOES NOT. That is the discriminating property.**
+Added to TERMS (39) and to sweep_brief.sh's query; recall test 6/6; brief sweep 9 Dec went 73 → 74.
+**LEAD: ASAIO JOURNAL — the dedicated extracorporeal-support journal — is on NEITHER term nor journal list,
+and several of the 27 invisible records are in it. Measure `asaio j` before adding.**
