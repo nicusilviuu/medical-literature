@@ -15393,3 +15393,82 @@ AN ENTIRE RESEARCH LITERATURE. AN INTERVENTION NAME DOES NOT. That is the discri
 Added to TERMS (39) and to sweep_brief.sh's query; recall test 6/6; brief sweep 9 Dec went 73 → 74.
 **LEAD: ASAIO JOURNAL — the dedicated extracorporeal-support journal — is on NEITHER term nor journal list,
 and several of the 27 invisible records are in it. Measure `asaio j` before adding.**
+
+### 2026-12-10 — THE SAME QUESTION, TWO OBSERVATIONAL DESIGNS, TWO DAYS APART
+
+**THE TEACHING PAIR. Hip-fracture delirium in older patients, same operation, same age band:**
+**9 Dec preprint** (`10.21203/rs.3.rs-11055132/v1`): 240 patients, allocation "based on clinical anaesthesia
+indications", **adjusted OR 0.38 ≈ unadjusted RR 0.44** (the tell: covariates absorbed nothing),
+retrospective registration with no number, mediation analysis on a confounded exposure → **56% relative
+reduction claimed.**
+**10 Dec** (`10.1002/pds.70557`): **TARGET TRIAL EMULATION.** 124,768 assessed → 2,128 included (1,303
+flumazenil / 825 none), Japanese administrative database, Sep 2020 – Sep 2024. **IPTW for baseline
+confounding; explicit 7-day estimand; weighted Aalen-Johansen cumulative incidence with DEATH and DISCHARGE
+ALIVE AS COMPETING EVENTS; bootstrap CIs.** → **15.0% vs 15.2%, RR 0.99 (0.80–1.22), RD −0.20%
+(−3.37 to +2.92)**, and it still names residual confounding by indication.
+**THE RULE: WHEN AN OBSERVATIONAL DESIGN REPORTS A LARGE EFFECT WHERE A WELL-SPECIFIED EMULATION ON THE SAME
+POPULATION REPORTS NONE, EXAMINE THE DESIGN BEFORE THE BIOLOGY.** Observational data can answer this; these
+two differ by the care taken.
+
+**CORRECTION TO THE 9 DECEMBER DELIRIUM-RATE ARGUMENT — CARRY THE REFINED VERSION.** 9 Dec attributed the
+FFN ≥25% / 22.5% / 5.1% spread to ASCERTAINMENT. **Part of it is DEFINITIONAL.** `10.1002/pds.70557` measures
+**hyperactive delirium REQUIRING PHARMACOLOGICAL TREATMENT** — a subset twice over (hypoactive excluded,
+drug-free management excluded) — so **15% there is consistent with ≥25% total.**
+**`10.1016/j.neumar.2026.100180`** (prospective cohort, CAM, elective non-cardiac surgery, 168 age/sex-matched
+patients) gives **33.3%**. **HONEST VERSION: outcome definitions differ AND ascertainment differs; RAGA's 5.1%
+is still the outlier neither covers.** **ALWAYS READ THE OUTCOME DEFINITION BEFORE COMPARING INCIDENCES.**
+
+**THE MONITORING THREAD — THREE ENTRIES, NOW NAMEABLE.**
+**20 Oct** closed-loop oxygen control: **+21 percentage points** time-in-target; whether the target matters is
+null. **8 Dec** IVC distensibility: group-level null across 15–60° bed angles, **62.7% of individual
+ventilated patients reclassified** across the 18% threshold. **10 Dec**
+(`10.1186/s40635-026-01009-w`): non-invasive PmusPTP from airway pressure and flow vs oesophageal manometry —
+**per breath r_rm 0.780, bias −0.046 cmH2O·s, LoA −1.34 to +1.24; per minute r_rm 0.961, slope 1.012, bias
+−0.74, LoA −6.92 to +5.45**, over **3,865 breaths in 11 patients.**
+**THE PATTERN: A MONITORING METHOD'S AVERAGE OR GROUP-LEVEL PERFORMANCE IS ROUTINELY REPORTED AS IF IT
+LICENSED INDIVIDUAL DECISIONS; THE INDIVIDUAL-LEVEL NUMBER IS THE CONSTRAINT.**
+**TODAY'S IS THE EXCEPTION THAT PROVES THE RULE AND SHOULD BE CITED AS A MODEL: the authors hold r = 0.961 and
+still conclude "Agreement for individual breaths was not sufficient to establish interchangeability with
+esophageal manometry." THE CORRELATION-VS-AGREEMENT DISTINCTION, APPLIED BY THE PEOPLE WHO STOOD TO GAIN FROM
+BLURRING IT.** Mechanism to reuse: **bias ~zero at both timescales; what widens is SCATTER. Averaging over a
+minute cancels breath-to-breath noise and raises r — it does not make one breath trustworthy.**
+Limits: 11 patients; calibration from passively insufflated breaths; **constant-flow VOLUME-CONTROLLED only,
+NOT pressure support, where effort monitoring would matter most.**
+
+**`10.1053/j.jvca.2026.11.026`** — ropivacaine PK, superficial vs deep parasternal intercostal plane block,
+30 patients, **3 mg/kg in 40 mL bilaterally after sternal closure**, arterial sampling ×8/120 min.
+**Peak 1,937 ± 459 v 1,664 ± 549 ng/mL (p = 0.151); AUC0-120 176,316 v 163,543 (p = 0.491).**
+**THE SAFETY NUMBER TO CARRY: highest individual 2,920 ng/mL against 4,300 ng/mL, the mean total arterial
+concentration at the MAXIMUM TOLERATED DOSE in volunteers — about two thirds, with a real margin, for a block
+already in widespread use and almost never measured.**
+**THE ONLY SIGNIFICANT RESULT IS TIMING: 73% of deep vs 27% of superficial peaked within 30 min (p = 0.027).
+Depth changed WHEN, not HOW MUCH — and after sternal closure that puts the peak in the transfer-and-handover
+window, when nobody is watching closely.**
+**DESIGN, UNUSUAL, STATE IT EVERY TIME: NOT randomised; only 9 of 30 by sealed envelope; CABG-with-ITA-harvest
+patients ASSIGNED to superficial, so groups differ by operation type, which plausibly affects absorption.
+Authors call it "descriptive pharmacokinetic data" requiring confirmation.**
+
+**`10.1053/j.jvca.2026.11.031`** — seizures on VV-ECMO, **ELSO registry, 25,279 adults, 2018–2025**,
+competing-risks + time-dependent Cox. **195 (0.8%); 0.43 per 1,000 ECMO days; IRR/year 1.02 (0.89–1.16).**
+**Median 3.5 days to first seizure (IQR 0.9–15.2) — half inside four days, so a single day-one neuro
+assessment misses half.** **ABI → seizure HR 3.77 (1.85–7.65); seizure → 90-day in-hospital mortality HR 1.46
+(1.10–1.93) after adjusting for ABI and baseline.**
+**THE LINE THAT MATTERS AND IS EASY TO MISS: "most patients with documented seizures had no recorded ABI." The
+intuitive model — seizure as a marker of already-found stroke or haemorrhage — FAILS for the majority. Either
+non-structural causes, or the injury is not being found. A REGISTRY CANNOT DISTINGUISH THOSE, and that is the
+distinction a clinician needs.**
+**ASCERTAINMENT IS DOCUMENTATION, NOT DETECTION: 0.8% is a FLOOR — electrographic seizures need cEEG these
+patients largely did not have.**
+
+**STAGING DAY, RECORDED WITH A PREDICTION.** Today's brief sweep is the largest run: **title 269, journal 67,
+315 unique, shortfall zero on both** (recent days 19–77). **104 of 315 are PMC-source; 168 of 315 have ZERO
+abstract.** Per the 5–6 Dec mechanism, **a same-day PMC record is a staging record**, so this is a bulk load.
+**PREDICTION LOGGED: a re-reading of 10 December will be substantially smaller. CHECK IT.**
+**AND THE EXPANDED ECMO TERM, ADDED 9 DEC, CAUGHT 4 RECORDS ON ITS FIRST FULL DAY against a predicted ~2 —
+3 of 4 in subject, including the ELSO seizures study, the strongest dataset in the brief. The 8 December
+yield-and-precision test is now validated prospectively, not just retrospectively.**
+
+**PROCESS NOTE ON THIS ARCHIVE'S OWN DISCIPLINE: three of today's four held leads were first written into
+outstanding.md with truncated or missing DOIs (`10.1093/jac/dkag...`, "Clin Microbiol Infect", "NPJ Digit
+Med") and were fixed before the commit. That is the 4–5 December dedupe-invisibility fault recurring, caught
+this time by re-reading rather than by the lagged pass. WRITE THE FULL DOI THE FIRST TIME.**

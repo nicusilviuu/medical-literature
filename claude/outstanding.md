@@ -8734,3 +8734,121 @@ absent from JOURNALS_GUIDANCE at measured cost zero. **NUTRITION/BURNS TERMS: ME
 do not revisit without new evidence.** **Pre-coverage backlog five, unchanged, all five carry a DOI.**
 **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
 **DO NOT RECONCILE the brief query's terms with the filter's — see the note in sweep_brief.sh.**
+
+---
+
+## 2026-12-10 — BRIEF: two observational studies of hip-fracture delirium in two days, and the careful one is null
+
+**SWEEP — THE LARGEST THIS ARCHIVE HAS RUN: title 269, journal 67, both shortfall zero, 315 unique**, filter
+kept 314 (one dropped: *J Vet Emerg Crit Care*, ARDS in a dog — the veterinary exclusion working).
+**BUT IT IS NOT 315 NEW PAPERS: 104 of 315 are PMC-source and 168 of 315 have ZERO abstract.** On the 5–6 Dec
+source-migration mechanism, **a same-day PMC record is a STAGING record**, so this is a bulk staging load.
+**PREDICTION TO CHECK TOMORROW: a re-reading of 10 Dec will be substantially smaller.**
+
+**THE EXPANDED ECMO TERM EARNED ITS PLACE ON DAY ONE.** Predicted ~2/day; **caught 4 records today that NO
+other term in the query would have matched**: `10.1053/j.jvca.2026.11.031` (ELSO seizures — published below,
+the strongest dataset of the day), `10.1177/21501351261484520` (paediatric ECMO-Impella / ECpella),
+a Nagoya J Med Sci AKI-during-ECMO analysis, and `10.21203/rs.3.rs-11614902/v1` (work stressors among ECMO
+staff). **3 of 4 in subject.**
+
+**PUBLISHED (four items, all idate today except item 4):** `10.1053/j.jvca.2026.11.026` (ropivacaine PK,
+superficial vs deep parasternal) · `10.1002/pds.70557` (flumazenil after remimazolam TIVA, target trial
+emulation) · `10.1053/j.jvca.2026.11.031` (seizures on VV-ECMO, ELSO) · `10.1186/s40635-026-01009-w`
+(**STANDING LEAD CLEARED after three days** — respiratory effort from airway signals).
+
+### THE METHOD CONTRAST — KEEP THIS, IT IS THE BEST TEACHING PAIR THE ARCHIVE HAS
+
+**Two observational studies of hip-fracture delirium, same operation, same age group, two days apart.**
+**9 Dec preprint:** 240 patients, allocated "based on clinical anaesthesia indications", adjusted OR 0.38
+sitting almost on top of unadjusted RR 0.44 → **claims a 56% relative reduction.**
+**10 Dec:** `10.1002/pds.70557`, **TARGET TRIAL EMULATION**, 124,768 assessed → 2,128 included (1,303 vs 825),
+**IPTW, explicit estimand, death and discharge alive as COMPETING EVENTS**, weighted Aalen-Johansen cumulative
+incidence → **15.0% vs 15.2%, RR 0.99 (0.80–1.22), RD −0.20% (−3.37 to +2.92)** — a clean null, and it STILL
+names residual confounding by indication as a limitation.
+**THE LESSON IS NOT THAT OBSERVATIONAL STUDIES CANNOT ANSWER THIS. It is that two of them differ by the care
+taken, and the careful one found nothing. WHEN AN OBSERVATIONAL DESIGN REPORTS A LARGE EFFECT WHERE A
+WELL-SPECIFIED EMULATION REPORTS NONE, EXAMINE THE DESIGN FIRST.**
+
+### CORRECTION TO THE 9 DECEMBER DELIRIUM-RATE ARGUMENT — PART OF THE SPREAD IS DEFINITIONAL
+
+9 Dec attributed the FFN ≥25% / preprint 22.5% / RAGA 5.1% spread to **ascertainment**. **Today refines that
+and the refinement must be carried:** `10.1002/pds.70557`'s outcome is **HYPERACTIVE delirium REQUIRING
+PHARMACOLOGICAL TREATMENT** — a subset twice over (hypoactive excluded; drug-free management excluded) — so
+its **15.0%/15.2% is entirely consistent with a total incidence ≥25%.** And a fourth paper today,
+**`10.1016/j.neumar.2026.100180`** (prospective cohort, CAM, elective non-cardiac surgery, 168 matched
+patients), reports **33.3%**. **HONEST VERSION: rates differ because OUTCOME DEFINITIONS differ AND
+ascertainment differs — and RAGA's 5.1% remains the outlier neither explanation covers.**
+
+**ITEM 1 — ROPIVACAINE PK, threads to 9 Dec's parasternal block RCT (`10.1177/10892532261516189`).**
+30 patients, 15/group, **ropivacaine 3 mg/kg in 40 mL bilaterally after sternal closure**, arterial sampling
+×8 over 120 min. **Peak 1,937 ± 459 (SPIP) v 1,664 ± 549 (DPIP) ng/mL, p = 0.151; AUC0-120 176,316 v 163,543,
+p = 0.491; no individual timepoint differed.** **THE MARGIN IS THE TAKEAWAY: highest individual 2,920 ng/mL vs
+4,300 ng/mL mean total arterial concentration at the MAXIMUM TOLERATED DOSE in volunteers.**
+**THE SIGNIFICANT RESULT IS TIMING: 73% of DPIP vs 27% of SPIP peaked within 30 min (p = 0.027). Depth did not
+change HOW MUCH was absorbed; it changed WHEN — and for a block placed after sternal closure that puts the
+peak in the transfer-and-handover window.**
+**DESIGN CAVEAT, UNUSUAL AND MUST BE STATED: NOT randomised — only 9 of 30 allocated by sealed envelope;
+CABG-with-ITA-harvest patients were ASSIGNED to SPIP, so groups differ by operation type. Authors call it
+"descriptive pharmacokinetic data" requiring confirmation — the right call.**
+**TOGETHER WITH 9 DEC: the block is doing the analgesic work, with a safety margin, and the thing to monitor
+is timing not drug level.**
+
+**ITEM 3 — SEIZURES ON VV-ECMO, ELSO registry, 25,279 adults 2018–2025.** **195 (0.8%) documented seizures;
+rate 0.43 per 1,000 ECMO days; IRR per year 1.02 (0.89–1.16) — stable despite changing utilisation.**
+**Median 3.5 days from initiation to first seizure (IQR 0.9–15.2) → HALF inside the first four days; a single
+day-one neuro assessment misses half.** **ABI → first seizure HR 3.77 (1.85–7.65).** **Seizures → 90-day
+in-hospital mortality HR 1.46 (1.10–1.93) after adjusting for ABI and baseline.**
+**THE SENTENCE THAT SHOULD CHANGE PRACTICE AND IS EASY TO READ PAST: "most patients with documented seizures
+had no recorded ABI." The obvious model — seizure as a marker of already-identified stroke/haemorrhage — fails
+for the majority. EITHER these seizures have non-structural causes OR the injury is not being found, and a
+registry cannot distinguish those.**
+**LIMITATION IS THE REGISTRY'S: seizure ascertainment is DOCUMENTATION, not detection — 0.8% is a FLOOR, since
+electrographic seizures need cEEG most of these patients never had.**
+
+**ITEM 4 — STANDING LEAD CLEARED. `10.1186/s40635-026-01009-w`**, ICM Experimental, idate 2026-12-03,
+**inEPMC Y**. 11 adults, volume-controlled ventilation, **3,865 active breaths**; non-invasive PmusPTP from
+Paw and Faw vs oesophageal manometry. **Per breath: r_rm 0.780, slope 0.920, bias −0.046 cmH2O·s, LoA −1.34
+to +1.24. Per minute (110 epochs): r_rm 0.961, slope 1.012, bias −0.74, LoA −6.92 to +5.45.**
+**THE REASON TO PUBLISH IT: r = 0.961 AND the authors' own conclusion says "Agreement for individual breaths
+was not sufficient to establish interchangeability." THE CORRELATION-VS-AGREEMENT DISTINCTION, APPLIED BY THE
+PEOPLE WHO STOOD TO GAIN FROM BLURRING IT.**
+**BIAS IS ~ZERO AT BOTH TIMESCALES; WHAT WIDENS IS SCATTER. Aggregating over a minute raises r from 0.78 to
+0.96 by cancelling breath-to-breath noise — it does NOT make a single breath trustworthy. Honest use is trend
+monitoring over minutes to hours.** Limits: **11 patients**; calibration needs passively insufflated breaths;
+**constant-flow VOLUME-CONTROLLED only — NOT pressure support, where effort monitoring would matter most.**
+
+### THE MONITORING THREAD IS NOW THREE ENTRIES AND DESERVES A NAME
+
+**20 Oct** closed-loop oxygen control: +21 percentage points time-in-target, and whether hitting the target
+matters is null. **8 Dec** IVC distensibility: group-level null across bed angles, **62.7% individual
+reclassification**. **10 Dec** non-invasive respiratory effort: agrees on average, not per breath.
+**THE PATTERN: A MONITORING METHOD'S GROUP-LEVEL OR AVERAGE PERFORMANCE IS ROUTINELY REPORTED AS IF IT
+LICENSED INDIVIDUAL DECISIONS, AND IN ALL THREE CASES THE INDIVIDUAL-LEVEL NUMBER IS THE CONSTRAINT.**
+Today's differs in one respect: **the authors drew that line themselves.**
+
+**HELD AS LEADS (read today, not published):** `10.1016/j.neumar.2026.100180` (neurodegeneration biofluid
+markers and POD — preoperative amyloid β1-40 associated with POD incidence; **5 of 7 markers associated with
+SEVERITY**; POD 33.3% in 168 matched patients; **storage-time stratification < 10 vs ≥ 10 years changed mean
+values significantly, which is a sample-integrity caveat worth remembering for any biobank study**) ·
+`10.1093/jac/dkag395` caspofungin PK on ECMO (J Antimicrob Chemother, threads to the FUNDICU/antifungal work
+of 9 Dec) · `10.1016/j.resuscitation.2026.111424` pre-ICU location and survival to hospital discharge ·
+`10.1016/j.cmi.2026.12.004` pulmonary HSV-1/CMV reactivation in ventilated severe COVID-19 ·
+`10.1038/s41746-026-03168-2` AI tools in sepsis prediction, SR/MA.
+**(Three of these four were first written here with truncated or absent identifiers and fixed in the same
+session — the 4–5 December dedupe-invisibility fault, caught by re-reading before commit rather than by the
+lagged pass. WRITE THE FULL DOI THE FIRST TIME.)**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check TOMORROW, 11 DECEMBER**; **check whether 10 Dec's record
+count shrinks (PMC staging prediction above)**; **OBTAIN THE ILCOR CoSTR RECOMMENDATIONS
+(`10.1161/cir.0000000000001473`) — subscription, AHA pages 403, ilcor.org May preprint is NOT the final text**;
+**measure `asaio j` for the journal lists**; next lagged window ~6 Dec – 5 Jan, early January, TILED;
+paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits
+Lancet Oncology — count 1; HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM
+paediatric/neonatal end-of-life 2026; SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of
+20 October; paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028;
+`--alias --record` output wording; `clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at
+measured cost zero. **NUTRITION/BURNS TERMS: MEASURED AND REJECTED 9 Dec.** **Pre-coverage backlog five,
+unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no
+readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
+**OWED: an older-but-popular item — deferred today because four new papers with live threads filled the
+brief. Do not let this slide a second day.**
