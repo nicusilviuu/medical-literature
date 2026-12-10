@@ -16,8 +16,8 @@ import json, re, sys
 # a) editorial apparatus: the record is a note attached to another article
 APPARATUS = re.compile(
     r'^\s*(comment|commentar(y|ies)|reply|response|correction|corrigendum|erratum|retraction|'
-    r'withdrawn|editorial|letter|in reply|author.s reply|perspective)\b'
-    r'|^\s*(comment|commentary|reply|correction|corrigendum|erratum|retraction) (on|to|regarding)\b'
+    r'withdrawn|editorial|letter|in reply|author.s reply|perspective|correspondence)\b'
+    r'|^\s*(comment|commentary|reply|correction|corrigendum|erratum|retraction|correspondence) (on|to|regarding)\b'
     r'|\bretraction note\b|\bexpression of concern\b'
     # Added 2026-12-02 from the held-out score. "A Perspective on an ISHLT Expert
     # Consensus Statement" begins with an article, so the anchored `perspective`
@@ -137,15 +137,43 @@ def classify(rec):
     pts = {p.lower() for p in (rec.get('pubTypeList') or {}).get('pubType', [])}
     if APPARATUS.search(t):
         return 'SECONDARY', 'editorial apparatus'
+    # `strong` is computed here rather than further down because the
+    # apparatus-pubType stage below needs it. See the note on that stage.
+    strong = SELF_GUIDANCE_STRONG.search(t) or SELF_GUIDANCE_STRONG_PREFIX.search(t)
+    about = (ABOUT.search(t) or ABOUT_WITH_GUIDANCE_OBJECT.search(t)
+             or ABOUT_OVERRIDES_PUBTYPE.search(t))
+    # THE SAME DESIGN ASYMMETRY, THIRD INSTANCE (2026-12-10). On 18 November
+    # pubType was found to be read only as evidence FOR guidance and never
+    # against; the fix added this stage. On 2 December the override stage was
+    # found to have no self-naming escape while this one did. TODAY this stage
+    # itself turned out to have no self-naming escape, and it demoted the ESICM
+    # position paper on pharmacotherapy expertise in the ICU
+    # (10.1007/s00134-026-08668-z) -- a TRACKED SOCIETY naming its own document a
+    # position paper in its title -- because Intensive Care Medicine types it
+    # 'Editorial'. The lesson is now a rule: EVERY STAGE THAT DEMOTES MUST HAVE A
+    # SELF-NAMING ESCAPE, AND EVERY STAGE THAT PROMOTES MUST HAVE AN ABOUT CHECK.
+    #
+    # MEASURED BEFORE CHANGING, and the measurement rejected the blanket fix.
+    # Over 17 Aug - 10 Dec 2026, apparatus pubTypes whose titles name themselves
+    # strongly: 42 records, 5 in scope. Labelled by reading BEFORE the change:
+    # 'Insights from the AATS 2025 expert consensus document' x2 and
+    # "Correspondence on 'regional anaesthesia in combat settings: a position
+    # paper'" are genuinely SECONDARY; the ESICM paper and a South African RSV
+    # joint statement are not. So an unqualified escape would have created three
+    # false positives to repair one false negative -- a net loss.
+    # The qualified escape requires the absence of an about-marker, and
+    # 'correspondence' was added to APPARATUS above because nothing in the file
+    # caught "Correspondence on '...'". Re-scored after the change: 5/5 correct.
     if pts & APPARATUS_PUBTYPE and not (pts & GUIDANCE_PUBTYPE):
-        return 'SECONDARY', 'apparatus pubType'
+        if not (strong and not about):
+            return 'SECONDARY', 'apparatus pubType'
+        return 'PRIMARY', 'names itself as guidance (strong), apparatus pubType overridden'
     # The override stage had NO self-naming escape, while the pubType stage below
     # has had one all along -- the same asymmetry found on 18 November, when
     # pubType was read only as evidence FOR guidance and never against. Here an
     # override was read only as evidence AGAINST and never checked against a title
     # that names itself guidance, which is how "[Expert consensus on the clinical
     # application of continuous glucose monitoring]" was demoted.
-    strong = SELF_GUIDANCE_STRONG.search(t) or SELF_GUIDANCE_STRONG_PREFIX.search(t)
     if ABOUT_OVERRIDES_PUBTYPE.search(t) and not strong:
         return 'SECONDARY', 'about guidance (overrides pubType)'
     if ABOUT_WITH_GUIDANCE_OBJECT.search(t) and not strong:

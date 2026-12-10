@@ -15472,3 +15472,74 @@ yield-and-precision test is now validated prospectively, not just retrospectivel
 outstanding.md with truncated or missing DOIs (`10.1093/jac/dkag...`, "Clin Microbiol Infect", "NPJ Digit
 Med") and were fixed before the commit. That is the 4–5 December dedupe-invisibility fault recurring, caught
 this time by re-reading rather than by the lagged pass. WRITE THE FULL DOI THE FIRST TIME.**
+
+### 2026-12-10 — EVERY STAGE THAT DEMOTES NEEDS A SELF-NAMING ESCAPE (THE THIRD TIME)
+
+**THE FAULT.** `classify_guidance.classify` demotes on apparatus pubType (editorial, letter, comment, news,
+erratum, retraction) and **that stage had no escape for a title that names itself guidance.** So
+`10.1007/s00134-026-08668-z` — titled "...: a European Society of Intensive Care Medicine **position paper**",
+`position paper` having been in SELF_GUIDANCE_STRONG from the start, from a **TRACKED SOCIETY** — was called
+SECONDARY because *Intensive Care Medicine* types it `Editorial`.
+
+**ONE MISTAKE, THREE STAGES, THREE WEEKS, AND THE FILE DOCUMENTED THE FIRST TWO ITSELF.**
+**18 Nov:** pubType read only as evidence FOR guidance, never against → the apparatus-pubType stage was added.
+**2 Dec:** the about-overrides stage had no self-naming escape while the pubType stage did → a Chinese expert
+consensus on continuous glucose monitoring had been demoted.
+**10 Dec:** the apparatus-pubType stage itself had none.
+**THE GENERALISATION, NOW IN THE FILE: EVERY STAGE THAT DEMOTES MUST HAVE A SELF-NAMING ESCAPE; EVERY STAGE
+THAT PROMOTES MUST HAVE AN ABOUT CHECK. When a fix is applied at one stage, GREP THE OTHER STAGES FOR THE SAME
+SHAPE THE SAME DAY — this cost three separate discoveries because that was never done.**
+
+**THE MEASUREMENT CHANGED THE DESIGN, which is what the 1 December rule is for.** Apparatus pubTypes × strong
+self-naming titles, 17 Aug – 10 Dec: **42 records, 5 in scope.** **Labelled by reading BEFORE any code
+changed** — 2× "Insights from the AATS 2025 expert consensus document" and 1× "Correspondence on 'regional
+anaesthesia in combat settings: a position paper'" are SECONDARY; the ESICM paper and a South African RSV
+joint statement are PRIMARY. **A BLANKET ESCAPE WOULD HAVE PROMOTED THREE COMMENTARIES TO REPAIR ONE
+DEMOTION. The obvious fix was wrong and only measurement showed it.**
+
+**THE FIX, two narrow parts.** (1) The escape requires strong self-naming **AND** no about-marker. (2)
+**`correspondence` added to `APPARATUS` — the pattern anchored comment, commentary, reply, response,
+correction, corrigendum, erratum, retraction, withdrawn, editorial, letter and perspective, and NEVER
+`correspondence`.** **Re-scored 5/5.** Window 17/4 → 18/3. **CONTROL: the *Chest* editorial "Application of
+Clinical Guidelines From the Global Health Perspective" stayed SECONDARY — same apparatus pubType, no strong
+phrase, guidance as object. That control is what shows the change did not over-promote, and a change like this
+should always be reported with one.**
+
+### RETRACTION: "THE GUIDANCE ROUTE CANNOT SEE TODAY" WAS NEVER A RULE
+
+**8 Dec: max idate 7 Dec. 9 Dec: max idate 8 Dec. 9 Dec's entry turned that into a mechanism.
+10 DEC: THE pubType ROUTE RETURNED 9 RECORDS ALL DATED 10 DEC. FALSE.**
+**The lag is VARIABLE: 0 days (today), up to 5 (measured 8 Dec), 33 (ILCOR, 9 Dec), 36 (ISHLT, today).**
+**SURVIVING VERSION: a same-day zero is UNINFORMATIVE, not reassuring, and the lookback window is what makes
+the watch work.** **DROPPED: "the route cannot see today."**
+**META-LESSON, SECOND OFFENCE: two observations of the same value are not a rule. The first was the 2 December
+PMC-lifecycle overcorrection, built on two days of a frozen component. STATE A LAG AS A RANGE UNTIL IT HAS
+BEEN SEEN TO REPEAT ACROSS DIFFERENT CONDITIONS.**
+
+**PUBLICATION→INDEX, SECOND AND THIRD DATA POINTS IN TWO DAYS: ILCOR 33 days (9 Dec), ISHLT
+`10.1016/j.healun.2026.08.022` 36 days (firstPub 2026-11-04, idate 2026-12-10). TWO MAJOR SOCIETY DOCUMENTS
+PUBLICLY AVAILABLE FOR OVER A MONTH BEFORE ANY ROUTE HERE COULD SEE THEM. The 10-day lookback caught both
+because the window is queried on FIRST_IDATE — a document enters the window when the index first sees it,
+however old.**
+
+**`10.1016/j.healun.2026.08.022`** — ISHLT consensus, processing explanted native and allograft hearts.
+Task force of cardiovascular pathologists, cardiologists, transplant surgeons, biologists, immunologists and
+biobanking experts; expert-led literature review + **international ISHLT practice survey** + **2-round
+modified Delphi**. Sections: specimen handling, gross and histologic examination, disease-specific evaluation,
+**MCS and re-transplantation**, post-transplant autopsy, biobanking, clinicopathologic correlation, ancillary
+investigations.
+**THE IDEA WORTH STEALING: CORE recommendations = a minimum standard applicable across all centres; ENHANCED =
+for centres with additional expertise and resources. A GUIDELINE THAT STATES ITS OWN FLOOR IS USABLE BY MORE
+PEOPLE THAN ONE THAT STATES ONLY ITS IDEAL.** Contrast ILCOR (9 Dec) and the AHA myocardial-inflammation
+framework (8 Dec), both of which describe well-resourced practice only.
+**SCOPE HONESTY: a pathology/biobanking document. In scope via the organ and the operation; gives a clinician
+nothing to do differently in theatre or on the unit.**
+
+**ASAIO JOURNAL — MEASURED AND REJECTED (standing item closed).** Guidance route: **0** guidance records over
+the coverage window. Brief route: 14 records in 15 days, **7 matching no existing term**, of which **1 is in
+subject** (Impella 5.5 bridge to transplant) and 6 are a sweep-gas controller, an artificial-placenta membrane
+oxygenator prototype, a 3D-printed cannula for preclinical models, a public-attitudes survey on artificial
+wombs, a medical-student opinion piece, and **"Meet the Authors"**.
+**PRECISION ~1 IN 7. ASAIO J IS SUBSTANTIALLY A BIOENGINEERING JOURNAL. THE SAME YIELD-AND-PRECISION TEST THAT
+ACCEPTED "extracorporeal membrane oxygenation" ON 9 DECEMBER REJECTS THE JOURNAL THAT PUBLISHES MOST ABOUT IT
+— the test discriminates on SUBJECT PRECISION, not on topical closeness.**

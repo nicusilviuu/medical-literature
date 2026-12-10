@@ -8852,3 +8852,105 @@ unchanged, all five carry a DOI.** **Positional classifier rule stays REJECTED. 
 readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OWED: an older-but-popular item — deferred today because four new papers with live threads filled the
 brief. Do not let this slide a second day.**
+
+---
+
+## 2026-12-10 — GUIDELINES WATCH: a TRACKED society published, and the classifier demoted it
+
+**NOT A NO-NEW-GUIDELINES DAY. The standing phrase is NOT used today and must not be used when a tracked
+society has published.** 10 Dec itself: pubType **9**, title **2**. Window 1–10 Dec: pubType 64 → filter 13;
+title 13 → filter 13; **21 unique, shortfall zero on all four runs, 18 PRIMARY + 3 SECONDARY after today's
+classifier fix (was 17/4), FOUR not held.**
+
+### RETRACTION — "THE GUIDANCE ROUTE CANNOT SEE TODAY" WAS NOT A RULE
+
+**8 and 9 Dec reported the route's newest record as always the previous day, and 9 Dec stated it as a
+mechanism. TODAY THE pubType ROUTE RETURNED 9 RECORDS ALL CARRYING FIRST_IDATE 2026-12-10. THE RULE IS
+FALSE.** The two observations were real (max idate 7 Dec on the 8th, 8 Dec on the 9th); **generalising them
+was the error — a two-day run at one day's lag was a coincidence reported as a mechanism.**
+**THE SURVIVING, WEAKER VERSION: the lag is VARIABLE — 0 days today, up to 5 measured 8 Dec, 33 measured
+9 Dec — so a same-day zero is UNINFORMATIVE rather than reassuring, and the lookback window is what makes the
+watch work. Keep that; drop "cannot see today".**
+**LESSON: two observations of the same value are not a rule. This archive has now done this twice (the PMC
+lifecycle prediction of 2 Dec, overcorrected on two days of a frozen component; and this).**
+
+**PUBLISHED (two items):**
+- **`10.1007/s00134-026-08668-z`** — **ESICM POSITION PAPER, pharmacotherapy expertise in the ICU**,
+  *Intensive Care Medicine*, firstPub 2026-12-09, idate 2026-12-10. **TRACKED SOCIETY.**
+  **pubType `['IM','Editorial']`, ZERO-character abstract, inEPMC N, isOpenAccess N → identified, NOT read.**
+  **FIRST ESICM DOCUMENT HERE SINCE 12 NOVEMBER** (SCCM/ESICM refractory septic shock Delphi); before that
+  28 October (human-centred partnership consensus). **ICM publishes short ESICM position papers in editorial
+  sections, so the type is probably a format label, not a misclassification — but the consequence was real.**
+  **ACTION: OBTAIN THE TEXT. A position paper on who holds pharmacotherapy expertise in an ICU is squarely in
+  scope and likely short and quotable once reachable.**
+- **`10.1016/j.healun.2026.08.022`** — **ISHLT consensus on processing explanted native and allograft
+  hearts**, JHLT, **firstPub 2026-11-04, idate 2026-12-10 → 36-DAY GAP** (yesterday's ILCOR was 33; **two
+  major society documents in two days each publicly available over a month before any route could see it**).
+  International multidisciplinary task force; expert-led review + **international ISHLT practice survey** +
+  **2-round modified Delphi**.
+  **THE TRANSFERABLE IDEA: CORE recommendations = a minimum standard every centre can meet, ENHANCED = for
+  centres with more resources. A GUIDELINE THAT STATES ITS OWN FLOOR IS USABLE BY MORE PEOPLE THAN ONE THAT
+  STATES ONLY ITS IDEAL** — contrast yesterday's ILCOR and the 8 Dec AHA myocardial-inflammation framework,
+  both of which describe well-resourced practice and say nothing to a unit without the kit.
+  **SCOPE NOTE, state it: this is a PATHOLOGY AND BIOBANKING document. It earns its place via the organ and
+  the operation (explant at transplant/re-transplant/autopsy; MCS and re-transplantation have their own
+  section) but gives a clinician NOTHING to do differently in theatre or on the unit.**
+
+### CLASSIFIER FAULT — ONE DESIGN ASYMMETRY, THIRD APPEARANCE
+
+**The apparatus-pubType demotion stage had NO self-naming escape**, so the ESICM paper — whose title ends
+"a European Society of Intensive Care Medicine **position paper**", and `position paper` has been in
+SELF_GUIDANCE_STRONG from the start — was demoted because ICM types it `Editorial`.
+**THE SAME MISTAKE THREE TIMES, TWICE ALREADY DOCUMENTED IN THAT FILE:** 18 Nov — pubType read only as
+evidence FOR guidance, never against (which is why this stage exists); 2 Dec — the about-overrides stage had
+no self-naming escape while the pubType stage did; **10 Dec — this stage itself had none.**
+**RULE NOW WRITTEN INTO THE FILE: EVERY STAGE THAT DEMOTES MUST HAVE A SELF-NAMING ESCAPE, AND EVERY STAGE
+THAT PROMOTES MUST HAVE AN ABOUT CHECK.**
+
+**THE BLANKET FIX WAS MEASURED AND REJECTED — this is the 1 December rule earning its keep.** Apparatus
+pubTypes × strong self-naming titles, 17 Aug – 10 Dec: **42 records, 5 in scope. LABELLED BY READING BEFORE
+ANY CODE CHANGED:** 2× "Insights from the AATS 2025 expert consensus document" (*J Vis Surg*) → SECONDARY ·
+`10.1136/military-2026-003564` "Correspondence on 'regional anaesthesia in combat settings: a position
+paper'" → SECONDARY · ESICM paper → PRIMARY · South African RSV joint statement → PRIMARY.
+**AN UNQUALIFIED ESCAPE WOULD HAVE PROMOTED THREE COMMENTARIES TO REPAIR ONE DEMOTION — NET LOSS OF THREE.**
+
+**THE QUALIFIED FIX (two narrow changes):** (1) the escape requires strong self-naming **AND** no about-marker
+(`ABOUT` / `ABOUT_WITH_GUIDANCE_OBJECT` / `ABOUT_OVERRIDES_PUBTYPE`), so "Insights from…" stays demoted;
+(2) **`correspondence` added to `APPARATUS`, which never had it** — the anchored alternation already held
+comment, commentary, reply, response, correction, corrigendum, erratum, retraction, withdrawn, editorial,
+letter and perspective, and **"Correspondence on '…'" matched NONE of them.**
+**RE-SCORED: 5/5.** Window went 17/4 → 18/3, the only change being the ESICM paper.
+**CONTROL CASE THAT PROVES NO OVER-PROMOTION: `10.1016/j.chest.2026.06.052` "Application of Clinical
+Guidelines From the Global Health Perspective" — same apparatus pubType, no strong self-naming phrase,
+guidance as the object → STAYED SECONDARY.** Scope-filter recall test unaffected, 6/6.
+
+### ASAIO JOURNAL — MEASURED AND REJECTED. STANDING ITEM CLOSED.
+
+**Guidance route: ZERO guidance-pubType records in ASAIO J over the whole coverage window** — adding it costs
+and gains nothing. **Brief route: 14 records 26 Nov – 10 Dec, 7 matching no existing term** (what a journal
+entry would newly catch). Read individually: **1 in subject** (Impella 5.5 past 14 days as bridge to
+transplant); the other 6 are a closed-loop sweep-gas controller, a microfluidic silicon membrane oxygenator
+prototype for an artificial placenta, a 3D-printed nasal cannula for preclinical models, a public-attitudes
+survey on artificial womb technology, an opinion piece on medical students and biomedical innovation, and an
+item literally titled **"Meet the Authors"**.
+**ASAIO J IS SUBSTANTIALLY A BIOENGINEERING JOURNAL; precision ~1 in 7. THE SAME TEST THAT ACCEPTED
+"extracorporeal membrane oxygenation" YESTERDAY REJECTS THE JOURNAL THAT PUBLISHES MOST ABOUT IT.**
+
+**READ AND NOT PUBLISHED:** `10.1016/s2468-1253(26)00241-4` (perianal Crohn's classification, Lancet
+Gastroenterol Hepatol — PRIMARY but **out of scope, gastroenterology**) · `10.1016/j.chest.2026.06.052`
+(the control case above).
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check TOMORROW, 11 DECEMBER**; **check whether 10 Dec's brief
+record count shrinks — 315 records with 104 PMC and 168 zero-abstract were logged as a staging load**;
+**OBTAIN THE ESICM PHARMACOTHERAPY POSITION PAPER TEXT (`10.1007/s00134-026-08668-z`)**; **OBTAIN THE ILCOR
+CoSTR RECOMMENDATIONS (`10.1161/cir.0000000000001473`) — subscription, AHA pages 403, ilcor.org May preprint
+is NOT the final text**; next lagged window ~6 Dec – 5 Jan, early January, TILED; paediatric empyema thoracis
+(`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits Lancet Oncology — count 1; HAS
+note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026;
+SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording;
+`clin infect dis` and `j am coll cardiol` absent from JOURNALS_GUIDANCE at measured cost zero.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec). Do not revisit without new
+evidence.** **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays
+REJECTED. ESPEN website-only; IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the
+filter's.** **OWED: an older-but-popular brief item, deferred 10 Dec — do not let it slide again.**
