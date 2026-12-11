@@ -9072,3 +9072,120 @@ unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only; IA
 **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OWED, NOW TWO DAYS: a genuinely older-but-popular brief item (~1–5 years, well cited). HISTAP at 5.5 months
 does NOT discharge it and the page says so.**
+
+---
+
+## 2026-12-11 — GUIDELINES WATCH: the diff written on 8 DECEMBER, finally run, had cost three document classes
+
+**NOT A NO-NEW-GUIDELINES DAY — ASA IS TRACKED AND ASA PUBLISHED.** Standing phrase NOT used. 11 Dec: pubType
+8, title 4. Window 2–11 Dec: pubType 67 → filter 12; title 15 → **21 after today's fix** → filter 15/21;
+**22 unique in-scope, 20 PRIMARY + 2 SECONDARY, FIVE not held.**
+
+### THE SELF-INFLICTED FINDING
+
+**On 8 December this archive found `scientific statement` in the classifier and absent from
+`guidance_title.sh`, and WROTE THE REMEDY IN CAPITALS: "AUDIT THE COLLECTION QUERY AGAINST THE CLASSIFIER'S
+OWN VOCABULARY... That diff would have found this in one command." THE DIFF WAS NOT RUN. Run today, it found
+THREE MORE missing document-class phrases.**
+**COST OF `declaration`, DATED: the LONDON DECLARATION was published SIMULTANEOUSLY in Anesthesiology, BJA and
+EJA — ALL THREE ON THIS ARCHIVE'S GUIDANCE JOURNAL LIST. Index dates 5 Dec (BJA), 6 Dec (EJA), 11 Dec (ALN).
+THE WATCHES OF 6, 8, 9 AND 10 DECEMBER ALL RAN WINDOWS COVERING 5–6 DEC AND ALL FOUR MISSED IT.** It arrived
+today only because the BRIEF's journal arm caught the Anesthesiology version — **THIRD TIME IN FOUR DAYS a
+research-paper route covered for this one** (8 Dec AHA scientific statements; 9 Dec ESAIC Paper 1; 11 Dec the
+Declaration).
+**AND `practice advisory` IS THE WORSE OMISSION: ASA IS A TRACKED SOCIETY AND "PRACTICE ADVISORY" IS ASA'S OWN
+DOCUMENT CLASS.** The 23 Nov notes recorded the ASA page as "15 practice guidelines, 10 advisories, 3
+standards, 110 statements". **THE QUERY COULD NOT FETCH AN ADVISORY. TWO WERE WAITING.**
+
+**MEASURED BEFORE ADDING (17 Aug – 11 Dec, each phrase × guidance scope filter):**
+`declaration` **49 → 10 in scope → ADDED** · `practice advisory` **5 → 2 → ADDED (both the ASA advisories)** ·
+`practice parameter` **4 → 0 → ADDED on remit (ASA uses it), zero cost so far** · `appropriateness criteria`
+**16 → 0 → ADDED on remit, zero cost so far** · **`standards` 596 → 8 → REJECTED** (read individually:
+"Commentary: Rethinking Standards in Mitral Valve Surgery", "In Defense of Essential…", "Quality standards
+for preclinical research in cardio-oncology" — **a common noun, not a document class. THE `airway` RESULT
+AGAIN: high yield, poor subject precision.**)
+**VERIFIED: title route 2–11 Dec went 15 → 21; the six newly visible are both ASA advisories, all three
+London Declaration versions, and one out-of-subject record.**
+**FIRST FALSE POSITIVE OF THE NEW TERM, RECORDED NEXT TO ITS FIRST RECOVERIES: `10.1001/jama.2026.27277` WMA
+Declaration of Rotterdam (medical neutrality in armed conflict) — passes the filter via JAMA, not our subject.
+10 in-scope `declaration` records in four months means more will come.**
+
+**PUBLISHED (four items):**
+- **`10.1097/aln.0000000000006371`** — **2027 ASA PRACTICE ADVISORY FOR PREOPERATIVE ASSESSMENT AND
+  OPTIMIZATION**, Anesthesiology **146**, Jan 2027 issue, firstPub 2026-12-08, idate 2026-12-10,
+  `['Journal Article']`, **ZERO abstract, inEPMC N → identified, not read.**
+  **HIGHEST-PRIORITY OUTSTANDING ACTION IN THIS ARCHIVE: OBTAIN THE TEXT.** Preoperative assessment and
+  optimisation is the most routine activity in the specialty and the most locally variable.
+- **`10.1097/aln.0000000000006370`** — **2027 ASA PRACTICE ADVISORY ON PERIOPERATIVE PAIN MANAGEMENT USING
+  LOCAL AND REGIONAL ANALGESIA FOR ORTHOPEDIC SURGERIES**, same journal/issue/dates, **ZERO abstract.**
+  **THE PAIRING IS THE FINDING: this is the ORTHOPAEDIC COMPANION to `10.1097/aln.0000000000005790` (2026 ASA
+  Practice GUIDELINE, cardiothoracic/mastectomy/abdominal), the document whose false "not held" note this
+  archive corrected on 6 December. ASA IS BUILDING A SURGERY-BY-SURGERY SET.** We hold the
+  cardiothoracic/abdominal member WITH content and the orthopaedic member BY TITLE ONLY.
+  **NOTE THE CLASS CHANGED: August = Practice GUIDELINE; December = Practice ADVISORY. Different instruments
+  with different evidentiary thresholds in ASA's own taxonomy (23 Nov notes list them as separate
+  categories). CHECK THAT DISTINCTION WHEN THE TEXT IS OBTAINED.**
+- **`10.1097/aln.0000000000006453`** (+ **`10.1016/j.bja.2026.05.014`**, **`10.1097/eja.0000000000002549`**) —
+  **THE LONDON DECLARATION**, identical 1,169-char abstract in all three. Seven organisations, conceived at
+  the **EBPOM World Congress, London, July 2025**. **ADVOCACY, NOT GUIDANCE: no recommendation, no graded
+  evidence; the declaration proper is four sentences asserting value and naming patients, workforce and
+  partnerships. A clinician will find nothing to do differently tomorrow.**
+  **BUT IT IS THE INSTRUMENT A GUIDELINE CANNOT BE: the last fortnight's documents keep hitting resource
+  limits (ISHLT Core/Enhanced tiers, 10 Dec; ILCOR and AHA describing well-resourced practice, 8–9 Dec). A
+  declaration argues the resources should exist.** Simultaneous publication in the three leading anaesthesia
+  journals is a deliberate act of coordination — **and is why the word belonged in the query.**
+  **Dated to 2 Dec (earliest, EJA), not to the day we found it; the page says we were six days late.**
+- **`10.1161/cir.0000000000001498`** — **2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA GUIDELINE ON THE
+  PRIMARY PREVENTION OF CARDIOVASCULAR DISEASE**, Circulation, firstPub 2026-12-10, idate 2026-12-11, abstract
+  1,185 chars. **THE DATED AHA/ACC RE-CHECK FELL DUE TODAY AND THIS IS WHAT IT FOUND.**
+  **RETIRES AND REPLACES THE 2019 ACC/AHA primary prevention guideline.** Literature search Apr–Oct 2025.
+  **SCOPE JUDGEMENT STATED ON THE PAGE: primary prevention is AT THE EDGE OF OUR SUBJECT AND ARGUABLY OUTSIDE
+  IT** — published because (a) it is the result of a re-check we scheduled, (b) it retires a seven-year-old
+  guideline, (c) nine organisations signed it. **The abstract is scope and method with NO recommendation, so
+  what changed from 2019 cannot be stated.**
+  **TWO THINGS WORTH KEEPING: "from children to adults of all ages" widens the 2019 frame; and "A LIVING,
+  WORKING DOCUMENT" — if ACC/AHA now update continuously, A LIVING GUIDELINE HAS NO SINGLE PUBLICATION DATE
+  TO CATCH, which changes how this archive must track it.**
+  **The AHA/ACC document that IS our subject is held: `10.1016/j.jacc.2026.06.017`, perioperative
+  cardiovascular management, published here 30 September.**
+
+### THREE CLASSIFIER FALSE POSITIVES — REPORTED, DELIBERATELY NOT FIXED
+
+The primary prevention guideline arrived with **three companion commentaries in the same journal on the same
+day, all called PRIMARY by the WEAK self-naming rule firing on the bare word `guideline`**:
+`10.1161/circulationaha.126.083264` ("A User's Guide to the 2026 Guideline") ·
+`10.1161/circulationaha.126.083956` ("Why … Guideline Is Relevant to Brain Health") ·
+`10.1161/circulationaha.126.083295` ("The 2026 ACC/AHA Primary Prevention Guideline: Progress, Promise, and
+Practical Challenges"). **All typed `['IM','Journal Article']`, so yesterday's apparatus-pubType work does not
+reach them, and none matches an about-pattern.**
+
+**AN ATTRACTIVE DISCRIMINATOR WAS TESTED AND REFUTED — WRITE THIS DOWN SO IT IS NOT RE-PROPOSED.** Across
+today's in-scope window, **every weak-self-naming record with a ZERO abstract was a false positive and every
+one with an abstract was genuine** (the three above have 0; PROSPECT 2,726; IAS-USA 2,244 and 2,604). **BUT
+`10.1093/eurheartj/ehag099` and `ehag098` — the two 2026 ESC Guidelines whose invisibility BUILT this route on
+1 December — HAVE ZERO-CHARACTER ABSTRACTS and are classified PRIMARY BY THE IDENTICAL WEAK RULE. An
+abstract-length test would have demoted the very documents the route exists to find.**
+**SO NOTHING WAS CHANGED, per the 2 December rule: DO NOT TUNE TO THE EXAMPLES IN VIEW.** Three titles from
+one day are exactly that, and "The 2026 … Guideline: Progress, Promise, and Practical Challenges" is
+syntactically near-indistinguishable from a real guideline title. **LABELLED INSTANCE SET FOR THE NEXT SCORED
+PASS: 3 false positives (the Circulation companions) + 2 refuting true positives (ehag098/099). Address it
+with a HELD-OUT set, not a regex written against today's three.** Writing one now is how the
+obstetric-terms mistake of 26 November happened.
+
+**STILL OUTSTANDING:** **OBTAIN the two ASA practice advisory texts (`10.1097/aln.0000000000006371`,
+`...6370`) — HIGHEST PRIORITY**; **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)**; **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)**; **the weak-self-naming false-positive class — scored pass on a held-out
+set**; **re-read 10 Dec's whole-db PMC component (baseline 3,045) — the staging test**; **ESC re-check: today's
+re-check found the ACC/AHA document; NO new ESC guidance appeared — set the next ESC look for early January
+with the lagged window**; next lagged window ~6 Dec – 5 Jan, early January, TILED; paediatric empyema thoracis
+(`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits Lancet Oncology — count 1; HAS
+note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026;
+SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October (**today's advisories
+show ASA output IS reachable by title now**); paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026);
+NCT07309393 expected ~2028; `--alias --record` output wording; check whether the European landiolol Delphi
+consensus is held (`10.1186/s13054-026-06342-w` is the related research paper).
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec).**
+**Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
+IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
+**OWED, TWO DAYS: a genuinely older-but-popular brief item.**

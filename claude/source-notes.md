@@ -15620,3 +15620,87 @@ AND NOBODY HAS TESTED WHETHER THE HIGHER TARGET PROTECTS THE BRAIN.**
 **PROCESS, SECOND DAY RUNNING: I wrote placeholder identifiers into this file again — `10.1002/ehf2.70?` and
 a "DOI not captured, re-query before use" — and fixed them before the commit. THE QUERY COSTS ONE CALL.
 NEVER WRITE A PLACEHOLDER IDENTIFIER.**
+
+### 2026-12-11 — I WROTE THE DIFF DOWN ON 8 DECEMBER AND DID NOT RUN IT
+
+**THE RULE, WRITTEN BY THIS ARCHIVE ON 8 DECEMBER, VERBATIM: "AUDIT THE COLLECTION QUERY AGAINST THE
+CLASSIFIER'S OWN VOCABULARY. If the classifier names a document class, something upstream must be able to
+fetch it. That diff would have found this in one command."**
+**IT WAS NOT RUN. RUN TODAY, IT FOUND THREE MORE MISSING DOCUMENT CLASSES, AND THE DELAY HAS A DATED COST.**
+**THE META-RULE THAT FOLLOWS, AND IT IS THE REAL LESSON OF THE WEEK: A RULE WRITTEN INTO THE NOTES IS NOT A
+RULE UNTIL IT HAS BEEN EXECUTED ONCE. When a note says "that diff would find the rest in one command", RUN
+THE COMMAND IN THE SAME SESSION — the cost of writing it down and deferring is that the next instance is
+discovered the same expensive way as the first.** This is the third time one design asymmetry has been found
+one instance at a time (18 Nov, 2 Dec, 10 Dec, in classify_guidance) and the second time a collection
+vocabulary gap has (8 Dec, 11 Dec, in guidance_title).
+
+**COST OF `declaration`, DATED PRECISELY.** The word has been in SELF_GUIDANCE_WEAK from the start and was
+never in `guidance_title.sh`. **THE LONDON DECLARATION was published SIMULTANEOUSLY in Anesthesiology, BJA
+and EJA — all three on the guidance journal list — with an identical 1,169-char abstract.
+Index dates: BJA 2026-12-05, EJA 2026-12-06, Anesthesiology 2026-12-11. THE WATCHES OF 6, 8, 9 AND 10
+DECEMBER ALL COVERED 5–6 DECEMBER AND ALL FOUR MISSED IT, IN THREE JOURNALS AT ONCE.**
+**IT ARRIVED VIA THE BRIEF'S JOURNAL ARM — THE THIRD TIME IN FOUR DAYS (8 Dec AHA scientific statements,
+9 Dec ESAIC Paper 1, 11 Dec the Declaration). THAT ARM IS NOT A BACKUP, IT IS MASKING THE GUIDANCE ROUTES'
+FAULTS, WHICH IS WHY EACH TOOK SO LONG TO SEE. CHECK EACH ROUTE IN ISOLATION.**
+
+**COST OF `practice advisory` — THE WORSE ONE. ASA IS A TRACKED SOCIETY AND "PRACTICE ADVISORY" IS ASA'S OWN
+DOCUMENT CLASS.** The 23 November notes already recorded the ASA page as "15 practice guidelines, 10
+advisories, 3 standards, 110 statements" — **the taxonomy was written down here three weeks ago and the query
+could still not ask for an advisory.** Two were waiting:
+**`10.1097/aln.0000000000006371` — 2027 ASA Practice Advisory for PREOPERATIVE ASSESSMENT AND OPTIMIZATION**,
+Anesthesiology 146, Jan 2027, firstPub 2026-12-08, idate 2026-12-10, zero abstract, inEPMC N.
+**`10.1097/aln.0000000000006370` — 2027 ASA Practice Advisory on PERIOPERATIVE PAIN MANAGEMENT USING LOCAL AND
+REGIONAL ANALGESIA FOR ORTHOPEDIC SURGERIES**, same issue and dates, zero abstract.
+**THE SECOND IS THE ORTHOPAEDIC COMPANION TO `10.1097/aln.0000000000005790`** (2026 ASA Practice GUIDELINE,
+cardiothoracic/mastectomy/abdominal — the document whose false "not held" note was corrected here on
+6 December, and which STRONGLY recommends fascial plane blocks). **ASA IS BUILDING A SURGERY-BY-SURGERY SET;
+we hold one member with content and one by title.**
+**AND THE DOCUMENT CLASS CHANGED BETWEEN THEM: GUIDELINE in August, ADVISORY in December. In ASA's taxonomy
+those are different instruments with different evidentiary thresholds. CHECK THAT WHEN THE TEXT IS OBTAINED —
+if the orthopaedic recommendation is weaker, the class change may be the reason.**
+
+**MEASUREMENTS (17 Aug – 11 Dec, each phrase × guidance scope filter).** `declaration` 49/10 ADDED ·
+`practice advisory` 5/2 ADDED · `practice parameter` 4/0 added on remit · `appropriateness criteria` 16/0
+added on remit · **`standards` 596/8 REJECTED** — its eight in-scope records read individually are commentary
+("Commentary: Rethinking Standards in Mitral Valve Surgery", "Quality standards for preclinical research in
+cardio-oncology"). **`standards` IS A COMMON NOUN, NOT A DOCUMENT-CLASS PHRASE — the `airway` result again.**
+**Verified: title route 2–11 Dec 15 → 21 records.**
+**FIRST FALSE POSITIVE OF THE NEW TERM, RECORDED BESIDE ITS FIRST RECOVERIES: `10.1001/jama.2026.27277`, WMA
+Declaration of Rotterdam on medical neutrality in armed conflict — in scope only via JAMA. RECORD A TERM'S
+FIRST FALSE POSITIVE WHEN YOU RECORD ITS FIRST CATCH.**
+
+### A DISCRIMINATOR TESTED AND REFUTED — DO NOT RE-PROPOSE IT
+
+**The primary prevention guideline arrived with THREE companion commentaries the same day, all promoted to
+PRIMARY by the WEAK self-naming rule firing on the bare word `guideline`:**
+`10.1161/circulationaha.126.083264` · `.083956` · `.083295`. All typed `['IM','Journal Article']` so the
+apparatus-pubType stage does not reach them; none matches an about-pattern.
+**ABSTRACT LENGTH LOOKED LIKE A CLEAN NON-REGEX FIX: across today's in-scope window, every weak-self-naming
+record with a ZERO abstract was a false positive and every one with an abstract was genuine.**
+**REFUTED BY `10.1093/eurheartj/ehag099` AND `ehag098` — the two 2026 ESC Guidelines whose invisibility BUILT
+guidance_title.sh on 1 DECEMBER. BOTH HAVE ZERO-CHARACTER ABSTRACTS AND BOTH ARE PRIMARY BY THE IDENTICAL
+WEAK RULE. THE TEST WOULD HAVE DEMOTED THE DOCUMENTS THE ROUTE EXISTS TO FIND.**
+**NOTHING CHANGED. Per 2 December: DO NOT TUNE TO THE EXAMPLES IN VIEW.** Labelled instance set for the next
+scored pass: **3 false positives (the Circulation companions) + 2 refuting true positives (ehag098/099)**.
+Address with a HELD-OUT set. **Writing a regex against three titles found today is how the obstetric-terms
+mistake of 26 November happened.**
+
+**`10.1161/cir.0000000000001498`** — 2026 ACC/AHA + 7 others, PRIMARY PREVENTION OF CVD, Circulation, firstPub
+2026-12-10, idate 2026-12-11, abstract 1,185 chars. **RETIRES AND REPLACES the 2019 ACC/AHA guideline.**
+Literature search Apr–Oct 2025. **Abstract is scope and method with NO recommendation.**
+**SCOPE: primary prevention is at the edge of this archive's subject and arguably outside it. Published
+because the re-check was ours, it retires a 7-year-old document, and nine organisations signed it — and the
+page says so.**
+**TWO DURABLE POINTS: "from children to adults of all ages" widens the 2019 frame; and "A LIVING, WORKING
+DOCUMENT" — IF ACC/AHA NOW UPDATE CONTINUOUSLY, A LIVING GUIDELINE HAS NO SINGLE PUBLICATION DATE TO CATCH,
+and a FIRST_IDATE-based watch will see it once and never again. That is a tracking problem this archive has
+not had to solve yet.**
+
+**THE LONDON DECLARATION, read as what it is.** Seven organisations, conceived at the EBPOM World Congress,
+London, July 2025. **Advocacy: no recommendation, no graded evidence; the declaration proper is four
+sentences naming patients, workforce and partnerships.** Nothing for a clinician to do differently tomorrow.
+**BUT IT IS THE INSTRUMENT A GUIDELINE CANNOT BE. The last fortnight's documents keep colliding with resource
+limits — ISHLT wrote Core and Enhanced tiers (10 Dec) precisely because centres differ; ILCOR and the AHA
+imaging framework (8–9 Dec) describe practice a unit without the kit cannot follow. A GUIDELINE SAYS WHAT TO
+DO WITH WHAT YOU HAVE; A DECLARATION ARGUES THAT YOU SHOULD HAVE MORE.** Simultaneous publication in the
+three leading anaesthesia journals is a deliberate act of coordination.
