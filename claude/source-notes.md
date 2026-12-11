@@ -15543,3 +15543,80 @@ wombs, a medical-student opinion piece, and **"Meet the Authors"**.
 **PRECISION ~1 IN 7. ASAIO J IS SUBSTANTIALLY A BIOENGINEERING JOURNAL. THE SAME YIELD-AND-PRECISION TEST THAT
 ACCEPTED "extracorporeal membrane oxygenation" ON 9 DECEMBER REJECTS THE JOURNAL THAT PUBLISHES MOST ABOUT IT
 — the test discriminates on SUBJECT PRECISION, not on topical closeness.**
+
+### 2026-12-11 — THREE CLAIMS CORRECTED IN TWO DAYS, ALL THREE GENERALISATIONS FROM TOO LITTLE
+
+**THE PATTERN IS NOW THE FINDING.** 8–9 Dec: "the guidance route cannot see today" — retracted 10 Dec when
+nine records arrived dated that day. 10 Dec: "a re-reading of 10 December will be substantially smaller" —
+**retracted today, the re-read is BYTE-IDENTICAL (269 vs 269, same 102 PMC ids, zero gone, zero new).**
+10 Dec: "the largest sweep this archive has run" (315) — **false, 6 December returned 458, and the figure was
+in this archive's own notes.**
+**ALL THREE WERE GENERALISATIONS FROM ONE OR TWO OBSERVATIONS, OR FROM A NUMBER THAT HAPPENED TO BE IN VIEW.
+THE REMEDY IS NOT MORE CAUTION IN PROSE; IT IS TWO CHECKS BEFORE THE CLAIM:**
+**(1) BEFORE PREDICTING, GREP THE NOTES — "5 Dec sweep set-identical" was written in the 6 December entry,
+five days before the prediction that contradicted it.**
+**(2) BEFORE CALLING A NUMBER A RECORD OR AN OUTLIER, GREP FOR THE PREVIOUS VALUES.** Daily sweep volume is
+**highly variable: 24 (8 Dec) · 55 (7 Dec) · 77 (9 Dec) · 260 (11 Dec) · 315 (10 Dec) · 458 (6 Dec).**
+**A single day's count carries no information on its own.**
+
+**AND THE SUBSTANTIVE DIAGNOSIS — TWO DIFFERENT POPULATIONS WERE CONFLATED.** The PMC collapse of 4–6 Dec
+(`PMC` 1,675 → 455 → 137 for 4 Dec) was measured on **WHOLE-DATABASE PER-DATE COMPONENT COUNTS** from
+`index_reading.sh`. The 104 PMC records of 10 Dec were **SCOPE-FILTERED SWEEP RECORDS.**
+**THE SWEEP'S PMC SUBSET DID NOT MOVE AT ALL IN 24 HOURS; THE WHOLE-DB COMPONENT IS THE THING THAT COLLAPSES.
+NEVER SUBSTITUTE ONE FOR THE OTHER.**
+**BASELINE NOW TAKEN PROPERLY (residual 0 on all three): 9 Dec 6,711 / MED 5,288 / PMC 154 / PPR 1,269 ·
+10 DEC 9,816 / MED 5,806 / PMC 3,045 / PPR 965 · 11 Dec 7,307 / MED 6,184 / PMC 0 / PPR 1,123.**
+**THE TEST IS TOMORROW'S READING OF 10 DECEMBER AGAINST PMC = 3,045.** Note 11 Dec PMC = 0 while 10 Dec got
+3,045 — the staging load is lumpy, and today's 260-record sweep contains NO PMC records at all.
+
+**`10.1093/ajrccm/aamag666`** — RSI secondary analysis, **2,535 intubations.** **SBP < 80: 14.6% vs 10.1%;
+SBP fall > 30 mmHg: 23.9% vs 14.7%; cardiovascular collapse: 24.1% vs 17.5%, ketamine worse.** Collapse
+difference **survived adjustment for vasopressor administration**; larger with higher severity, HR and shock
+index; **consistent across induction doses.**
+**THE STRUCTURE IS WHAT MAKES IT CONVINCING: IT WAS BUILT TO TEST THE THREE ESCAPE ROUTES FROM THE PARENT
+TRIAL'S RESULT — "it's just vasopressor use", "it's only the sickest", "it's the dose" — AND CLOSED ALL
+THREE.** **"Effect estimates favored etomidate in EVERY subgroup": a subgroup hunt conducted on behalf of the
+LOSING arm that found nothing. The inverse of the 20 Oct / 5 Nov / 7 Dec subgroup-refusal papers.**
+**SCOPE LIMIT TO STATE EVERY TIME: haemodynamics only. ETOMIDATE'S ADRENAL SUPPRESSION IS NOT AN OUTCOME
+HERE** — so "etomidate is haemodynamically superior at induction in the critically ill" is the claim, and
+nothing follows about the adrenal axis. **Same gap as the 7 Dec three-arm trial in ≥80s; two papers now agree
+on haemodynamics and NEITHER has measured the thing the etomidate argument actually turns on.**
+
+**`10.1093/ajrccm/aamag667`** — accuracy of clinical assessment of inspiratory effort, two prospective
+cohorts (80 and 73), five-level physician grading from bedside information with **no ventilator manoeuvres.**
+**PTPes cohort: 60% correct; AUROC 0.78 excessive (sens 0.71, spec 0.76), 0.77 insufficient (sens 0.40,
+spec 0.85); "very excessive effort" SPECIFICITY 1.00; nurses 64%, same as physicians. ΔPocc cohort: 36%
+correct; AUROC 0.53 and 0.63. Interrater Krippendorff's α 0.45. P0.1 HIGHER AUROC IN BOTH COHORTS.**
+**THE MOST INFORMATIVE NUMBER IS THE GAP BETWEEN COHORTS — 0.78 vs 0.53 for the same judgement against two
+accepted references. That indicts the JUDGEMENT, not a reference.**
+**THE MONITORING THREAD IS NOW FOUR ENTRIES AND THIS IS ITS BRACKET — REUSE WHOLE: the EYE is 36–60% accurate
+with α 0.45; the AIRWAY-SIGNAL method (10 Dec, `10.1186/s40635-026-01009-w`) agrees with manometry over a
+MINUTE (r 0.961) and not per breath, by its own authors; the VENTILATOR'S P0.1 beats the eye; the REFERENCE
+STANDARD REMAINS AN OESOPHAGEAL CATHETER. Modes are complementary — 10 Dec volume-controlled, 11 Dec pressure
+support — so between them they cover where the question arises.**
+
+**BLOOD PRESSURE TARGETS — THE PAIR TO KEEP TOGETHER.**
+**`10.1016/j.accpm.2026.102018`**: 38 RCTs / 23,172 patients (33 / 22,882 primary), searched to 30 Jun 2026,
+PROSPERO CRD420261324617. **LOWER target: mortality 10.6% vs 11.6%, OR 0.88 (0.80–0.97), p = 0.01, I² = 0%;
+Bayesian probability of benefit 98.2%; TSA EVIDENCE SUFFICIENT AND ROBUST.**
+**FIRST TSA IN THIS RUN TO CONFIRM RATHER THAN REFUSE (cf. 20 Oct, 5 Nov, 7 Dec, all of which disowned their
+own positive finding). A TSA IS NOT A DEBUNKING DEVICE — it asks whether enough randomised evidence has
+accumulated. Stop treating a TSA as a sign the result is about to be withdrawn.**
+**BUT: "benefit was driven by critically ill patients; perioperative mortality remained NEUTRAL." THE POOLED
+OR AVERAGES TWO POPULATIONS AND DESCRIBES NEITHER.**
+**`10.1007/s00134-026-08501-7` HISTAP** (firstPub 2026-06-29, 18 Italian centres, Mar 2023–Apr 2025, 630 ITT,
+median age 74, hypertensive on home therapy + ≥1 high-risk criterion, elective major abdominal surgery,
+NCT05637606): **MAP ≥ 80 vs ≥ 65, achieved 88 ± 9 vs 77 ± 7. Primary composite 38.1% vs 48.9%, RR 0.78
+(0.65–0.93), P = 0.006. AKI 23.5% vs 33.7%, P = 0.005.**
+**THE SYNTHESIS: NO CONFLICT. IN CRITICAL ILLNESS AIM LOWER (mortality); IN A HYPERTENSIVE 74-YEAR-OLD HAVING
+A LAPAROTOMY A HIGHER TARGET PROTECTS KIDNEYS (organ dysfunction). DIFFERENT POPULATION, DIFFERENT OUTCOME.**
+**HISTAP CAUTIONS: composite dominated by MILD-TO-MODERATE AKI (authors say so) — not mortality, not
+dialysis; achieved separation only 11 mmHg, so it is a trial of 11 mmHg not of two strategies; required
+continuous haemodynamic monitoring and protocolised fluid therapy.**
+**ASPIRE-85 (`10.1016/j.bjao.2026.100889`, protocol, 3,432 patients, MAP ≥ 85 vs ≥ 65, primary outcome
+DELIRIUM at 3 days, NCT07713121) FILLS THE REMAINING GAP: item 3 covers mortality, HISTAP organ dysfunction,
+AND NOBODY HAS TESTED WHETHER THE HIGHER TARGET PROTECTS THE BRAIN.**
+
+**PROCESS, SECOND DAY RUNNING: I wrote placeholder identifiers into this file again — `10.1002/ehf2.70?` and
+a "DOI not captured, re-query before use" — and fixed them before the commit. THE QUERY COSTS ONE CALL.
+NEVER WRITE A PLACEHOLDER IDENTIFIER.**

@@ -8954,3 +8954,121 @@ anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --
 evidence.** **Pre-coverage backlog five, unchanged, all five carry a DOI.** **Positional classifier rule stays
 REJECTED. ESPEN website-only; IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the
 filter's.** **OWED: an older-but-popular brief item, deferred 10 Dec — do not let it slide again.**
+
+---
+
+## 2026-12-11 — BRIEF: lower BP targets in the ICU, higher ones in theatre, and the pooled OR hides both
+
+**SWEEP:** title 210, journal 66, **both shortfall zero**, 260 unique (**226 MED, 34 PPR, ZERO PMC**),
+67 zero-abstract, filter kept 257. 153 MED records with abstract > 900 chars read by title.
+
+### THREE CORRECTIONS — TWO OF THEM RETRACTIONS OF YESTERDAY
+
+**1. THE PMC STAGING PREDICTION IS FALSE.** Yesterday predicted "a re-reading of 10 December will be
+substantially smaller". **Re-read today: 269 title records vs yesterday's 269 — SAME COUNT, SAME 102 PMC IDS,
+ZERO GONE, ZERO NEW. The sets are IDENTICAL.**
+**DIAGNOSIS — WRONG INSTRUMENT.** The 4–6 Dec PMC collapse (`PMC` 1,675 → 455 → 137 for 4 Dec) was measured on
+**whole-database per-date component counts from `index_reading.sh`**. Yesterday's 104 was a count of
+**scope-filtered SWEEP records** — a different and far smaller population. **NOTHING ESTABLISHED ABOUT THE
+WHOLE-DB COMPONENT LICENSES A PREDICTION ABOUT THE SWEEP.**
+**RIGHT INSTRUMENT RUN TODAY (residual 0 on all three dates): 9 Dec total 6,711 / MED 5,288 / PMC 154 /
+PPR 1,269 · 10 DEC total 9,816 / MED 5,806 / **PMC 3,045** / PPR 965 · 11 Dec total 7,307 / MED 6,184 /
+**PMC 0** / PPR 1,123.** **10 Dec PMC = 3,045 is the baseline; TODAY IS ITS FIRST READING, SO THE TEST IS
+TOMORROW'S READING OF 10 DEC. Logged properly this time.**
+**AND THE ARCHIVE ALREADY KNEW: the 6 December notes contain "5 Dec sweep set-identical". THE PREDICTION
+CONTRADICTED A FINDING WRITTEN DOWN FIVE DAYS EARLIER.**
+**NEW RULE, DULL AND WOULD HAVE PREVENTED THIS: BEFORE PREDICTING, GREP THE NOTES FOR WHETHER THE QUESTION
+HAS ALREADY BEEN ANSWERED.**
+
+**2. "THE LARGEST SWEEP THIS ARCHIVE HAS RUN" (315, yesterday) IS FALSE. 6 DECEMBER RETURNED 458**, and the
+figure is in this file at the 2026-12-06 entry. **Verified in the repo, not recalled.**
+**HONEST DESCRIPTION OF DAILY VOLUME: HIGHLY VARIABLE — 24 (8 Dec) to 458 (6 Dec); 315 (10 Dec); 260 today
+with ZERO PMC records. A single day's count carries no information on its own, and "unusually large" was an
+unearned framing.**
+
+**3. Yesterday also retracted the 8–9 Dec "route cannot see today" rule. Three claims corrected in two days;
+all three were generalisations from one or two observations.**
+
+**PUBLISHED (four items):** `10.1093/ajrccm/aamag666` (ketamine vs etomidate, RSI secondary) ·
+`10.1093/ajrccm/aamag667` (accuracy of clinical assessment of inspiratory effort) ·
+`10.1016/j.accpm.2026.102018` (low vs high BP targets, 38 RCTs) · `10.1007/s00134-026-08501-7`
+(**HISTAP**, 29 Jun 2026).
+
+**ITEM 1 — RSI SECONDARY, 2,535 intubations (1,268 ketamine / 1,267 etomidate). KETAMINE WORSE ON EVERY
+MEASURE: SBP < 80 mmHg 14.6% vs 10.1%; SBP fall > 30 mmHg 23.9% vs 14.7%; cardiovascular collapse 24.1% vs
+17.5%.** Collapse difference **persisted after adjustment for vasopressors**; larger with higher severity,
+higher HR, higher shock index; **consistent across induction doses.**
+**THE CLOSING LINE IS THE ONE THAT SETTLES IT: "effect estimates favored etomidate in EVERY subgroup." This
+is a paper that went looking for a subgroup rescue ON BEHALF OF THE LOSING ARM AND DID NOT FIND ONE — the
+inverse of the three subgroup-refusal papers of 20 Oct / 5 Nov / 7 Dec.**
+**WHAT IT DOES NOT SAY: haemodynamics only. Etomidate's ADRENAL SUPPRESSION is not an outcome. So: etomidate
+is haemodynamically superior at induction in the critically ill, and this says nothing about the adrenal axis
+afterwards.** Threads to 7 Dec's three-arm trial in ≥80s (propofol 39% / remimazolam 13% / etomidate 19%):
+**today strengthens etomidate's haemodynamic case in a sicker population, and LEAVES THE 7 DEC GAP EXACTLY
+WHERE IT WAS, because neither paper measured the adrenal effect the argument turns on.**
+
+**ITEM 2 — CLINICAL ASSESSMENT OF INSPIRATORY EFFORT. Two cohorts (80 and 73), five-level physician grading,
+NO ventilator manoeuvres. PTPes cohort: 60% correct; AUROC 0.78 excessive (sens 0.71 spec 0.76), 0.77
+insufficient (sens 0.40 spec 0.85). ΔPocc cohort: 36% correct; AUROC 0.53 and 0.63. Interrater α 0.45.
+NURSES 64%, same as physicians. P0.1 BEAT THE CLINICIAN IN BOTH COHORTS.**
+**THE GAP BETWEEN COHORTS IS THE INFORMATIVE NUMBER: 0.78 vs 0.53 for the same judgement against two accepted
+references — a problem for the JUDGEMENT, not for either reference.**
+**USABLE BOTH WAYS: "very excessive effort" had SPECIFICITY 1.00 — that end of the scale can be acted on. But
+sensitivity 0.40 for insufficient effort, and α 0.45 means two clinicians disagree about half the time.
+Seniority is not the fix (nurses scored the same).**
+**THE BRACKET, WITH YESTERDAY'S PAPER — REUSE THIS: the EYE is 36–60% accurate with α 0.45; the SIGNAL-DERIVED
+method (10 Dec, `10.1186/s40635-026-01009-w`) agrees with manometry over a MINUTE (r 0.961) and not per
+breath by its authors' own statement; the VENTILATOR'S OWN P0.1 outperforms the eye; and the REFERENCE
+STANDARD REMAINS A CATHETER IN THE OESOPHAGUS. Neither paper alone says this.** Modes are complementary:
+yesterday volume-controlled, today pressure support.
+
+**ITEM 3 — BP TARGETS, 38 RCTs / 23,172 patients (33 trials / 22,882 in the primary). LOWER target reduced
+mortality: 10.6% vs 11.6%, OR 0.88 (0.80–0.97), p = 0.01, I² = 0%; Bayesian probability of benefit 98.2%;
+**TSA: EVIDENCE SUFFICIENT AND ROBUST.** PROSPERO CRD420261324617.
+**FIRST TSA IN THIS ARCHIVE'S RECENT RUN TO CONFIRM RATHER THAN REFUSE. The previous three all disowned their
+own positive finding (20 Oct oxygenation/hypothermia subgroup; 5 Nov TTM/TTM2 ML; 7 Dec hypothermia MA). A TSA
+IS NOT A DEBUNKING DEVICE — it asks whether enough randomised evidence has accumulated, and here it says yes.**
+**BUT THE POOLED OR IS THE WRONG NUMBER FOR A PATIENT: "benefit was driven by critically ill patients;
+perioperative mortality remained NEUTRAL." An OR averaged across critical illness and theatre describes
+neither.**
+
+**ITEM 4 — HISTAP (older companion, 29 Jun 2026, 1 citation). 18 Italian centres, Mar 2023–Apr 2025,
+630 ITT, median age 74, hypertensive on home therapy + ≥1 high-risk criterion, elective major abdominal
+surgery. MAP ≥ 80 vs ≥ 65. Achieved 88 ± 9 vs 77 ± 7 mmHg. PRIMARY COMPOSITE 38.1% vs 48.9%, RR 0.78
+(0.65–0.93), P = 0.006. AKI 23.5% vs 33.7%, P = 0.005.** NCT05637606.
+**THE SYNTHESIS, AND IT IS THE DAY'S BEST CONTENT: items 3 and 4 do NOT conflict — different population,
+different outcome. IN CRITICAL ILLNESS AIM LOWER (mortality); IN A HYPERTENSIVE 74-YEAR-OLD HAVING A
+LAPAROTOMY A HIGHER TARGET PROTECTS KIDNEYS (organ dysfunction).**
+**CAUTIONS: composite dominated by MILD-TO-MODERATE AKI (authors say so) — not mortality, not dialysis. And
+the achieved separation was 77 vs 88 mmHg, so this is a trial of ~11 mmHg, not of two strategies. Required
+continuous haemodynamic monitoring and protocolised fluid therapy.**
+
+**HELD AS LEADS, full identifiers:** **`10.1016/j.bjao.2026.100889` — ASPIRE-85 PROTOCOL** (BJA Open,
+3,432 hypertensive patients ≥ 65, MAP ≥ 85 vs ≥ 65, **primary outcome DELIRIUM within 3 days**, NCT07713121;
+**protocol only, no results — flag when results publish. HISTAP makes its premise well-founded, and its
+outcome fills the gap: item 3 covers mortality, HISTAP organ dysfunction, NOBODY HAS TESTED WHETHER THE HIGHER
+TARGET PROTECTS THE BRAIN**) · **`10.1186/s13054-026-06342-w`** early haemodynamic tolerance of landiolol in
+critically ill patients with supraventricular arrhythmias (*Crit Care*) — **note the guidance_sweep.sh header
+names a European landiolol Delphi consensus among the twelve documents the missing pubType cost, so check
+whether that consensus is held** · **`10.1093/eschf/xvag303`** head-to-head ECPELLA vs VA-ECMO in AMI-related
+cardiogenic shock (*ESC Heart Fail*) · **`10.1097/aln.0000000000006453`** **"The London Declaration:
+High-quality Perioperative Care Transforms Lives"** (*Anesthesiology*) — a DECLARATION, so it belongs to the
+GUIDELINES WATCH, not the brief; `declaration` is in SELF_GUIDANCE_WEAK so the classifier should take it.
+**(I wrote two of these three as placeholders with a question mark and a "re-query before use" note, which is
+the truncated-identifier fault for the second day running. Captured properly before commit. STOP WRITING
+PLACEHOLDER IDENTIFIERS — the query costs one call.)**
+
+**STILL OUTSTANDING:** **AHA/ACC and ESC re-check — TODAY, 11 DECEMBER, for the guidelines watch**;
+**TOMORROW: re-read 10 Dec's WHOLE-DB PMC component (baseline 3,045) — that is the real staging test**;
+**OBTAIN the ESICM pharmacotherapy position paper text (`10.1007/s00134-026-08668-z`)**; **OBTAIN the ILCOR
+CoSTR recommendations (`10.1161/cir.0000000000001473`)**; **capture the two DOIs flagged above**; next lagged
+window ~6 Dec – 5 Jan, early January, TILED; paediatric empyema thoracis
+(`10.1007/s13312-026-00439-9`) borderline, decide; `lancet` substring admits Lancet Oncology — count 1; HAS
+note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU); SCCM paediatric/neonatal end-of-life 2026;
+SCARTD Delphi proportion; the twelve revised/reaffirmed ASA statements of 20 October; paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026); NCT07309393 expected ~2028; `--alias --record` output wording.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec).** **Pre-coverage backlog five,
+unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only; IACTS no readable source.**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
+**OWED, NOW TWO DAYS: a genuinely older-but-popular brief item (~1–5 years, well cited). HISTAP at 5.5 months
+does NOT discharge it and the page says so.**
