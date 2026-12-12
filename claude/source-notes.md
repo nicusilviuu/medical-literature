@@ -15704,3 +15704,88 @@ limits — ISHLT wrote Core and Enhanced tiers (10 Dec) precisely because centre
 imaging framework (8–9 Dec) describe practice a unit without the kit cannot follow. A GUIDELINE SAYS WHAT TO
 DO WITH WHAT YOU HAVE; A DECLARATION ARGUES THAT YOU SHOULD HAVE MORE.** Simultaneous publication in the
 three leading anaesthesia journals is a deliberate act of coordination.
+
+### 2026-12-12 — THE SOURCE-MIGRATION MECHANISM, MEASURED EXACTLY
+
+**10 DECEMBER'S WHOLE-DATABASE COMPONENTS, 24 HOURS APART:
+MED 5,806 → 5,806 · PMC 3,045 → 996 · PPR 965 → 965 · total 9,816 → 7,767.
+5,806 + 996 + 965 = 7,767. THE TOTAL FELL BY PRECISELY THE PMC DECREMENT, AND MEDLINE AND PREPRINTS DID NOT
+MOVE BY A SINGLE RECORD.**
+**THIS IS THE CLEANEST DEMONSTRATION OF THE MECHANISM THIS ARCHIVE HAS PRODUCED. Prior evidence was a series
+(4 Dec PMC 1,675 → 455 → 137) with MED "exactly 2 on all three readings"; this is the same shape at
+thousand-record scale with an exactly closing decomposition.**
+**AND IT CONFIRMS THE 11 DECEMBER DIAGNOSIS RATHER THAN THE 10 DECEMBER CLAIM: the collapse is real on the
+WHOLE-DATABASE per-date component and ABSENT from the scope-filtered sweep, which was byte-identical over the
+same 24 hours. TWO POPULATIONS, TWO BEHAVIOURS — never substitute one for the other.**
+Context: 9 Dec PMC 154 → 151 (already collapsed, now stable); 11 Dec PMC 0 → 0; **12 Dec PMC 4,871.**
+**PREDICTION FOR 13 DEC, STATED THE RIGHT WAY ROUND: 12 December's WHOLE-DB PMC falls substantially; the
+SWEEP's set does not shrink.**
+
+**MEASUREMENT HYGIENE, LEARNED THE EXPENSIVE WAY.** The index reading was piped through
+`grep -E "^idx|RESIDUAL"`. **The per-source lines begin with TWO SPACES, so the pattern threw away exactly the
+numbers the test existed to collect** — a ten-minute query wasted, replaced by twelve direct per-source
+counts. **CHECK A FILTER AGAINST THE MEASUREMENT'S OWN OUTPUT FORMAT BEFORE RUNNING THE MEASUREMENT.**
+
+**`10.1016/j.jclinane.2026.112403`** — PIPB + SAPB vs PIPB + morphine, median sternotomy, 69 analysed,
+ASA III–IV, NCT07522229.
+**THE ANATOMICAL POINT IS THE CONTRIBUTION AND IT IS ALMOST EMBARRASSINGLY SIMPLE: PIPB NUMBS THE STERNUM;
+THE DRAINS COME OUT THROUGH THE LATERAL CHEST WALL; THE DRAIN SITE HAD NOT BEEN MEASURED SEPARATELY.** Three
+parasternal papers in four days (9 Dec IV adjuncts null; 10 Dec ropivacaine PK; today) **and only this one
+asked where the pain was.**
+**Drain-site VAS lower in the SAPB arm at ALL SEVEN time points (p ≤ 0.001); at extubation 2.0 (2.0–3.2) vs
+4.0 (4.0–5.0). 24-h rescue morphine 8.0 (0.0–24.0) vs 32.0 (16.0–40.0) mg, p = 0.001.**
+**THE TRADE-OFF THE ABSTRACT REPORTS AND READERS WILL SKIP: GENERAL resting VAS was lower in the MORPHINE arm
+at 12 and 24 h (p = 0.007, p = 0.035). Better drain-site pain with the block, better general pain with the
+morphine, later in the day. NOT A CLEAN WIN.**
+**THE AUTHORS NAME THEIR OWN CONFOUND IN THE CONCLUSION — quote it as a model: "because Group A received a
+fixed dose of systemic morphine whereas Group B did not, the difference in rescue morphine consumption cannot
+be attributed solely to SAPB."** The drain-site VAS result survives because the asymmetry works AGAINST the
+block arm there.
+**PRACTICE POINT: MEASURE DRAIN-SITE PAIN SEPARATELY FROM STERNAL PAIN. A single global VAS averages away the
+only thing this trial established.**
+
+**SEDATIVE CHOICE AND DELIRIUM — THE PAIR TO KEEP, AND THE TABLE TO REUSE.**
+**`10.1016/j.accpm.2026.102022`** (today): 224 patients aged 60–90, elective noncardiac surgery + AICU,
+single-centre, **SINGLE-BLIND**, **noninferiority margin 6 points**, ChiCTR2500102616. Esketamine
+0.15 mg/kg/h vs dexmedetomidine 0.2 µg/kg/h, both with sufentanil.
+**POD ≤3 days 13.4% vs 24.1%, difference −10.7 (95% CI −20.8 to −0.6).** **Bradycardia 44.6% vs 70.5%;
+hypotension 42.0% vs 61.6%; tachycardia 25.9% vs 12.5%.**
+**TWO CAUTIONS THAT MUST TRAVEL WITH THE NUMBER: powered for NONINFERIORITY and reporting superiority with
+the CI upper bound at −0.6 (six tenths of a point from zero) — FRAGILE; and SINGLE-BLIND with a CLINICALLY
+ASSESSED primary outcome.**
+**`10.1056/nejmoa2024922` MENDS2** (NEJM, idate 2021-02-03, **232 cites**, NCT01739933): multicentre,
+**DOUBLE-BLIND**, 432 randomised / 422 analysed, ventilated adults with **SEPSIS**, light sedation
+(median RASS −2.0), median 3.0 days. **FOUR OUTCOMES, FOUR NULLS: delirium-/coma-free days 10.7 vs 10.8
+(OR 0.96, 0.74–1.26); ventilator-free days 23.7 vs 24.0; 90-day death 38% vs 39%; TICS-T at SIX MONTHS 40.9
+vs 41.4.**
+**THE RECONCILIATION TABLE — FOUR DIFFERENCES, EACH ABLE TO CARRY THE WHOLE EFFECT: population (sepsis vs
+ELECTIVE surgery) · duration (3 days vs short postoperative) · outcome (delirium-/coma-FREE DAYS vs POD
+INCIDENCE) · blinding (DOUBLE vs SINGLE).**
+**MOST LIKELY: POPULATION — a septic patient's delirium is driven by the sepsis. LEAST COMFORTABLE: BLINDING —
+a double-blind trial finding nothing and a single-blind trial finding ten points on a subjective outcome is
+the classic shape of assessment bias, and neither abstract settles which it is.**
+**MENDS2 SUPPLIES WHAT DELIRIUM TRIALS USUALLY LACK: A SIX-MONTH COGNITIVE ENDPOINT, ALSO NULL. Delirium
+prevention is judged on delirium; cognition later is the question anyone actually cares about. ASK FOR IT.**
+
+**THE MONITORING THREAD — FIVE ENTRIES, AND TODAY ADDS THE OTHER DIRECTION.**
+**20 Oct** closed-loop oxygen: +21 points time-in-target, target itself null · **8 Dec** IVC: group null,
+62.7% individual reclassification · **10 Dec** airway-signal effort: agrees per minute, not per breath ·
+**11 Dec** clinical effort assessment: 36–60%, α 0.45 · **12 Dec** `10.1007/s12630-026-03243-y` pEEG scoping
+review: 43 studies, **BIS 79%**, improves titration (propofol), **outcomes on delirium/ICU stay/mortality
+INCONSISTENT**, benefits greatest in **prolonged DEEP sedation.**
+**THE CLAIM: A MONITOR THAT MEASURES SOMETHING BETTER THAN THE CLINICAL ALTERNATIVE DOES NOT THEREBY IMPROVE
+OUTCOMES; THE TWO QUESTIONS ARE ANSWERED BY DIFFERENT STUDIES. All five establish the first and leave the
+second open or negative.**
+**NEW TODAY, AND IT CUTS THE OTHER WAY: "Correlation between pEEG and clinical sedation scales varied,
+especially at DEEPER sedation levels." Read with 11 December, THE SUBJECTIVE SCALE IS THE WEAK LINK IN BOTH.
+A SCALE THAT DEPENDS ON A RESPONSE CANNOT GRADE A PATIENT WHO CANNOT RESPOND — which is exactly why the
+review's one positive signal sits in prolonged deep sedation.**
+
+**DELIRIUM-RATE TALLY, SIX FIGURES IN FIVE DAYS: FFN ≥25% · 33.3% (CAM cohort, 10 Dec) · 24.1% (today's
+dexmedetomidine arm) · 22.5% (hip-fracture observational, 9 Dec) · 15.0% (hyperactive requiring drugs,
+10 Dec) · RAGA 5.1% (9 Dec). RAGA REMAINS THE OUTLIER NEITHER DEFINITION NOR ASCERTAINMENT EXPLAINS.**
+
+**PROCESS, THIRD CONSECUTIVE DAY: a placeholder identifier went into outstanding.md again, after the same
+fault on 10 and 11 December. Fixed before commit each time. THE DIAGNOSIS IS ORDERING, NOT RESOLVE — the
+placeholder appears because the DOI is not in front of me while the leads paragraph is being drafted.
+PULL EVERY LEAD'S DOI IN ONE QUERY BEFORE WRITING THE PARAGRAPH.**

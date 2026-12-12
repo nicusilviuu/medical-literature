@@ -9189,3 +9189,128 @@ consensus is held (`10.1186/s13054-026-06342-w` is the related research paper).
 **Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
 IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OWED, TWO DAYS: a genuinely older-but-popular brief item.**
+
+---
+
+## 2026-12-12 — BRIEF: the chest drain is where cardiac surgery hurts, and the staging prediction is CONFIRMED
+
+**SWEEP:** title 394, journal 43, **both shortfall zero**, 423 unique (**279 MED, 137 PMC, 7 PPR**),
+172 zero-abstract, filter kept 420. 235 MED with abstract > 900 read by title.
+
+### THE STAGING TEST — CONFIRMED, AND THE DECOMPOSITION CLOSES EXACTLY
+
+**Whole-database per-date components for 10 DECEMBER, 24 hours apart:**
+**MED 5,806 → 5,806 (ZERO change) · PMC 3,045 → 996 (−2,049) · PPR 965 → 965 (ZERO change) · total
+9,816 → 7,767 (−2,049).** **5,806 + 996 + 965 = 7,767 EXACTLY. THE TOTAL FELL BY PRECISELY THE PMC
+DECREMENT.**
+**MEDLINE AND PREPRINTS DID NOT MOVE BY A SINGLE RECORD WHILE THE PMC COMPONENT LOST TWO THIRDS OF ITSELF IN
+A DAY. THIS IS THE CLEANEST DEMONSTRATION OF THE SOURCE-MIGRATION MECHANISM THIS ARCHIVE HAS.**
+**IT CONFIRMS YESTERDAY'S DIAGNOSIS, NOT THE ORIGINAL CLAIM: the collapse is real on the WHOLE-DATABASE
+component and ABSENT from the scope-filtered SWEEP, which was byte-identical over the same 24 hours.**
+**Other dates today: 9 Dec PMC 154 → 151 (already collapsed, stable) · 11 Dec PMC 0 → 0 · 12 DEC PMC 4,871.**
+**PREDICTION FOR TOMORROW, STATED THE RIGHT WAY ROUND: 12 December's WHOLE-DB PMC (4,871) should fall
+substantially; the SWEEP's record set should NOT shrink.**
+
+**SELF-INFLICTED WASTE TO RECORD:** the index reading was piped through `grep -E "^idx|RESIDUAL"`. **The
+per-source component lines begin with TWO SPACES, so the pattern discarded exactly the numbers the test
+existed to collect**, and a ten-minute query had to be replaced by direct per-source counts.
+**A FILTER APPLIED TO AN EXPENSIVE MEASUREMENT MUST BE CHECKED AGAINST THAT MEASUREMENT'S OWN OUTPUT FORMAT
+BEFORE THE MEASUREMENT IS RUN.**
+
+**PUBLISHED (four items):** `10.1016/j.jclinane.2026.112403` (PIPB + SAPB, drain-site pain) ·
+`10.1016/j.accpm.2026.102022` (esketamine vs dexmedetomidine, POD) · **`10.1056/nejmoa2024922` (MENDS2 —
+THE OLDER-BUT-POPULAR ITEM, OWED SINCE 10 DEC, NOW DELIVERED; 232 citations)** ·
+`10.1007/s12630-026-03243-y` (processed EEG for ICU sedation, scoping review).
+
+**ITEM 1 — THE PARASTERNAL SERIES IS NOW THREE PAPERS IN FOUR DAYS AND THIS ONE ASKS WHERE THE PAIN IS.**
+69 analysed (72 randomised), ASA III–IV, median sternotomy, Konya City Hospital, NCT07522229.
+**THE ANATOMICAL POINT: PIPB numbs the STERNUM; the DRAINS come out through the LATERAL chest wall; nobody was
+measuring the drain site separately.** Group A = bilateral PIPB + fixed morphine 0.1 mg/kg; Group B =
+bilateral PIPB + unilateral SAPB on the drain side, **no fixed opioid.**
+**Drain-site VAS lower in B at ALL SEVEN time points (p ≤ 0.001); at extubation 2.0 (2.0–3.2) vs 4.0
+(4.0–5.0). 24-h rescue morphine FOURFOLD lower: 8.0 (0.0–24.0) vs 32.0 (16.0–40.0) mg, p = 0.001.**
+**BUT READ THE TRADE-OFF THE ABSTRACT REPORTS AND MOST READERS WILL SKIP: GENERAL resting VAS was
+significantly lower in GROUP A at 12 and 24 h (p = 0.007, p = 0.035). Better drain-site pain with the block,
+better general pain with the morphine, later in the day.**
+**AND THE AUTHORS NAME THEIR OWN CONFOUND IN THE CONCLUSION: "because Group A received a fixed dose of
+systemic morphine whereas Group B did not, the difference in rescue morphine consumption cannot be attributed
+solely to SAPB." CREDIT THAT. The DRAIN-SITE VAS finding survives because the asymmetry works AGAINST
+Group B there.** Extubation time, ICU LOS, time to mobilisation all unchanged.
+**TAKE: add SAPB on the drain side for drain-site pain, and MEASURE DRAIN-SITE PAIN SEPARATELY — a global VAS
+averages away what this trial found. DO NOT TAKE: the morphine-sparing magnitude.**
+
+**ITEM 2 — ESKETAMINE vs DEXMEDETOMIDINE, 224 patients aged 60–90, elective noncardiac surgery + AICU,
+single-centre, SINGLE-BLIND, NONINFERIORITY margin 6 points, ChiCTR2500102616.**
+**POD within 3 days: 15/112 (13.4%) esketamine vs 27/112 (24.1%) dexmedetomidine; difference −10.7 points
+(95% CI −20.8 to −0.6).** Esketamine (0.15 mg/kg/h) vs dexmedetomidine (0.2 µg/kg/h), both with sufentanil.
+**HAEMODYNAMICS ARE THE MOST USABLE PART AND THEY ARE LARGE: bradycardia 44.6% vs 70.5% (P < 0.001);
+hypotension 42.0% vs 61.6% (P = 0.003); tachycardia 25.9% vs 12.5% (P = 0.011). TWO THIRDS OF THE
+DEXMEDETOMIDINE ARM WERE BRADYCARDIC — the "theoretical caution" measured.**
+**TWO CAUTIONS: (a) POWERED FOR NONINFERIORITY, reports superiority with the CI upper bound at −0.6 — six
+tenths of a point from zero, so the superiority signal is FRAGILE. (b) SINGLE-BLIND with a CLINICALLY
+ASSESSED primary outcome — exactly where a 10-point difference can come from, and 11 Dec showed bedside
+judgement on a related construct was 36–60% accurate with α 0.45.**
+**DELIRIUM-RATE TALLY, NOW SIX FIGURES OVER FIVE DAYS: FFN ≥25% · 33.3% (CAM cohort) · 24.1% (today's dex
+arm) · 22.5% (hip-fracture observational) · 15.0% (hyperactive requiring drugs) · RAGA 5.1%. TODAY SITS WITH
+THE MAJORITY; RAGA REMAINS THE OUTLIER.**
+
+**ITEM 3 — MENDS2 (`10.1056/nejmoa2024922`), NEJM, idate 2021-02-03, 232 cites, NCT01739933. Multicentre,
+DOUBLE-BLIND, 432 randomised / 422 analysed, ventilated adults with SEPSIS, light sedation (median RASS −2.0),
+median 3.0 days of drug.** Dexmedetomidine 0.27 µg/kg/h median vs propofol 10.21 µg/kg/min median.
+**FOUR OUTCOMES, FOUR NULLS: days alive without delirium or coma 10.7 vs 10.8 (OR 0.96, 0.74–1.26) ·
+ventilator-free days 23.7 vs 24.0 · 90-day death 38% vs 39% · TICS-T at 6 MONTHS 40.9 vs 41.4.**
+**THE PAIRING WITH ITEM 2 IS THE DAY'S BEST CONTENT AND IT IS NOT A CONTRADICTION — FOUR THINGS DIFFER, EACH
+COULD CARRY THE WHOLE DIFFERENCE: population (sepsis vs ELECTIVE surgery) · duration (3 days vs short
+postoperative) · outcome (delirium-/coma-FREE DAYS vs POD INCIDENCE) · blinding (DOUBLE vs SINGLE).**
+**MOST LIKELY RECONCILIATION IS POPULATION; LEAST COMFORTABLE IS BLINDING — a double-blind trial finding
+nothing and a single-blind trial finding ten points on a subjective outcome is the classic shape of assessment
+bias, and neither abstract settles it.**
+**AND MENDS2 SUPPLIES WHAT DELIRIUM TRIALS USUALLY LACK: A SIX-MONTH COGNITIVE OUTCOME, ALSO NULL. Delirium
+prevention is judged on delirium; the question anyone cares about is cognition later.**
+
+**ITEM 4 — pEEG FOR ICU SEDATION, scoping review, PRISMA-ScR, 2000–2025, 43 studies, BIS = 79%.**
+**"Correlation between pEEG and clinical sedation scales varied, especially at DEEPER sedation levels."
+Improves titration (particularly PROPOFOL); impact on delirium, ICU stay, mortality INCONSISTENT. Benefits
+more pronounced in PROLONGED DEEP sedation.**
+**THE MONITORING THREAD IS NOW FIVE ENTRIES AND HAS NOT VARIED ONCE: 20 Oct closed-loop oxygen (+21 points
+time-in-target, target itself null) · 8 Dec IVC (group null, 62.7% individual reclassification) · 10 Dec
+airway-signal effort (agrees per minute, not per breath) · 11 Dec clinical effort assessment (36–60%, α 0.45)
+· 12 Dec pEEG (titration yes, outcomes inconsistent).**
+**THE THREAD'S CLAIM, STATED PLAINLY: A MONITOR THAT MEASURES SOMETHING BETTER THAN THE CLINICAL ALTERNATIVE
+DOES NOT THEREBY IMPROVE OUTCOMES, AND THE TWO QUESTIONS ARE ANSWERED BY DIFFERENT STUDIES.**
+**TODAY ADDS THE OTHER DIRECTION, AND IT IS NEW: THE SUBJECTIVE SCALE IS THE WEAK LINK. A SCALE THAT DEPENDS
+ON A RESPONSE CANNOT GRADE A PATIENT WHO CANNOT RESPOND — which is why the review's one positive signal is
+precisely in prolonged DEEP sedation.** Limits: scoping (maps, does not pool); 79% BIS = one proprietary
+algorithm standing for a class; "improves titration" is a process outcome.
+
+**HELD AS LEADS, full identifiers:** **`10.1016/j.accpm.2026.102025`** ultrasound-guided serratus posterior
+superior intercostal plane block (ACCPM — a FOURTH chest-wall block paper in the same week) ·
+**`10.1016/j.jcrc.2026.155836`** IV sodium bicarbonate in critically ill adults with metabolic acidosis, SR ·
+**`10.1016/j.resplu.2026.101569`** adjunctive levosimendan during targeted temperature management ·
+**`10.3390/jcm15239399`** "Neurological Complications in ECMO: Contemporary Monitoring and Management"
+(threads to 10 Dec ELSO seizures) · **`10.3390/diagnostics16234121`** "Echocardiography in Emergency and
+Intensive Care: When Clinical and Imaging Findings Disagree" (monitoring thread, sixth candidate).
+
+**PROCESS — THIRD CONSECUTIVE DAY. I wrote a placeholder identifier into this file AGAIN
+(`10.1016/j.accpm.2026.102021`-adjacent, "DOI NOT CAPTURED, re-query before use") after flagging the same
+fault on 10 and 11 December. Captured before commit all three times, but the pattern is the point: THE
+PLACEHOLDER IS WRITTEN WHILE DRAFTING THE NOTE, BECAUSE THE DOI IS NOT IN FRONT OF ME AT THAT MOMENT.
+THE FIX IS ORDERING, NOT RESOLVE: PULL EVERY LEAD'S DOI IN ONE QUERY *BEFORE* WRITING THE LEADS PARAGRAPH,
+NOT AFTER.** Done that way today only because the earlier two days made me check.
+
+**STILL OUTSTANDING:** **TOMORROW: re-read 12 Dec whole-db PMC (baseline 4,871); expect a fall. DO NOT
+predict the sweep shrinks.** **OBTAIN the two ASA practice advisory texts (`10.1097/aln.0000000000006371`,
+`...6370`) — HIGHEST PRIORITY** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **the weak-self-naming false-positive class — scored pass on a HELD-OUT
+set (labelled set: 3 Circulation companions FP + ehag098/099 TP)** · **capture the ACCPM serratus posterior
+DOI** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January with the lagged
+window · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring
+admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 expected ~2028 ·
+`--alias --record` output wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec).**
+**Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
+IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
+**OLDER-BUT-POPULAR DEBT: DISCHARGED TODAY with MENDS2 (232 cites). Next one due within a week or so.**
