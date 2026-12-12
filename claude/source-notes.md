@@ -15789,3 +15789,68 @@ dexmedetomidine arm) · 22.5% (hip-fracture observational, 9 Dec) · 15.0% (hype
 fault on 10 and 11 December. Fixed before commit each time. THE DIAGNOSIS IS ORDERING, NOT RESOLVE — the
 placeholder appears because the DOI is not in front of me while the leads paragraph is being drafted.
 PULL EVERY LEAD'S DOI IN ONE QUERY BEFORE WRITING THE PARAGRAPH.**
+
+### 2026-12-12 — THE ASA PAGE ANSWERED A QUESTION THE TEXT COULD NOT, AND A PAPER MEASURED THE TREND
+
+**ASA standards page: HTTP 200, 304,611 bytes, reachable. STILL THE ROUTE OF RECORD FOR ASA.**
+**IT ANSWERED THE 11 DECEMBER QUESTION WITHOUT THE DOCUMENT TEXT.** Public-comment section, verbatim:
+**"...comments on two draft practice parameters, GUIDELINE for Perioperative Pain Management for Orthopedic
+Surgeries and ADVISORY on Preoperative Assessment and Optimization. Please submit your comments by June
+15th."**
+**And the published lists separate the siblings by heading: Practice GUIDELINES holds the cardiothoracic /
+mastectomy / abdominal document (`10.1097/aln.0000000000005790`, Jan 2026); Practice ADVISORIES & ALERTS holds
+Orthopedic Surgeries (`...6370`) and Preoperative Assessment and Optimization (`...6371`), both Jan 2027.**
+**CONCLUSION: THE ORTHOPAEDIC DOCUMENT WAS CIRCULATED AS A GUIDELINE IN JUNE 2026 AND PUBLISHED AS AN ADVISORY
+IN JANUARY 2027. THE CLASS CHANGED DURING DEVELOPMENT, NOT BY ANATOMY.**
+**ASA'S OWN CATEGORY DESCRIPTIONS ARE WHAT MAKE THIS MEANINGFUL: Guidelines are "evidence-based and developed
+using a rigorous process that combines scientific and consensus-based evidence"; Advisories give "guidance in
+the form of requirements, recommendations OR OTHER INFORMATION". A DOCUMENT MOVED FROM THE FIRST TO THE SECOND
+IS ONE WHOSE EVIDENCE DID NOT SUPPORT THE STRONGER INSTRUMENT.**
+**PREDICTABLE FROM WHAT WE ALREADY HELD: the August cardiothoracic GUIDELINE states in its own abstract that
+its analysis was "limited by low methodologic quality, inconsistencies in outcome measurements, and small
+sample sizes from individual centers". If that was the evidence base where regional analgesia is BEST studied,
+orthopaedic evidence is unlikely to be stronger — and orthopaedic practice runs on peripheral nerve blocks.**
+**NOT ESTABLISHED: the reason is not published. Inference from category definitions + draft title; could be
+procedural. SAY SO, AND KEEP THE ACTION OPEN.**
+**AND A PAGE-HYGIENE FACT WORTH KEEPING: "Date of last update: October 20, 2026" — IDENTICAL TO THE
+23 NOVEMBER READING — while the page lists January 2027 documents as "New!". THE UPDATE FIELD IS STALE AND
+CANNOT BE USED TO DECIDE WHETHER THE PAGE IS WORTH RE-READING. Re-read it on a schedule, not on its own
+timestamp.**
+
+**`10.1016/j.jcrc.2026.155747` — SSC GUIDELINES OVER TWO DECADES. 554 statements, 7 publications, 2004–2026.
+STRONG RECOMMENDATIONS 69.7% (2008) → 18.0% (2026). Weak/conditional 30.3% → 58.6%. HIGH-CERTAINTY EVIDENCE
+15.8% → 2.3%. VERY-LOW-CERTAINTY 25.0% → 5.4% (2016) → 32.3% (2026). High-certainty evidence INCREASINGLY
+CONCENTRATED IN A LIMITED NUMBER OF DOMAINS.** Research article → publish in the BRIEF.
+**THIS IS THE QUANTITATIVE VERSION OF A PATTERN THIS ARCHIVE ASSEMBLED ONE DOCUMENT AT A TIME: Italian MICS
+26.5% uncertain (10 Dec) · Chinese CAP two 1A recommendations in 41 questions (7 Dec) · ILCOR priority
+knowledge gaps for every task force (9 Dec) · ASA Guideline→Advisory demotion (today).**
+**THE NON-MONOTONIC FIGURE IS THE FINDING: very-low-certainty FELL to 5.4% by 2016 and ROSE to 32.3% by 2026.
+NOT a field whose evidence is steadily improving — a field whose guidelines EXPANDED INTO THINNER TERRITORY
+THAN THEY STARTED IN.**
+**THE READING RULE TO CARRY INTO EVERY GUIDELINE THIS WATCH REPORTS: high-certainty evidence concentrated in
+few domains means a modern guideline is TWO DOCUMENTS BOUND TOGETHER — a few well-evidenced areas and a much
+larger body of conditional guidance — and the UNIFORM FORMAT CONCEALS WHICH IS WHICH UNLESS GRADES ARE READ
+INDIVIDUALLY. Report the grade distribution, not just the recommendations.**
+
+**WEAK-SELF-NAMING FALSE POSITIVES — FOURTH INSTANCE, AND IT CHANGES THE REMEDY.**
+`10.1001/jama.2026.24064` "WHO Issues First Guidelines for Type 1 Diabetes in Adults" — JAMA news item, zero
+abstract, PRIMARY on the bare word `guideline`.
+**ITS SYNTAX DIFFERS FROM THE 11 DECEMBER THREE: those were commentary ABOUT a named guideline ("A User's
+Guide to…", "Why … Is Relevant to…", "…: Progress, Promise and Practical Challenges"); THIS IS A NEWS HEADLINE
+— "X ISSUES Y". TWO DISTINCT SYNTACTIC FAMILIES ACROSS FOUR INSTANCES, SO NO SINGLE REGEX COVERS BOTH. That
+is now a positive argument for a SCORED PASS rather than a patch, not merely the 2 December prohibition.**
+**LABELLED SET: FP = `10.1161/circulationaha.126.083264`, `.083295`, `.083956`, `10.1001/jama.2026.24064`.
+REFUTING TP = `10.1093/eurheartj/ehag099`, `ehag098` (zero abstracts, genuinely PRIMARY by the same rule).
+NOTHING CHANGED.**
+
+**READING A TRUNCATION AS DATA — THIRD OCCURRENCE, AND THE FIRST CAUGHT BY THE QUOTATION REQUIREMENT.**
+I counted three January 2027 ASA documents from a grep snippet ending
+`...Scheduled for Inpatient Surgery ( New! published Janua` and nearly published the third as a recovery.
+**VERBATIM: "published January 2025, resources added June 2025, November 2025" — it is
+`10.1097/aln.0000000000005172`, HELD since 7 September 2026. NO THIRD DOCUMENT.**
+**PRIOR INSTANCES: 5 Nov, a result page shorter than its hitCount read as absence; 5 Dec, a page of 13 of 43
+read the same way. TODAY: a truncated string read as a date.**
+**RULE: WHEN THE EVIDENCE FOR A CLAIM IS A FRAGMENT, RE-READ THE FULL TEXT BEFORE WRITING THE CLAIM.**
+**AND THE MECHANISM THAT SAVED IT: the full section was extracted only in order to QUOTE it accurately.
+QUOTING SOURCES CATCHES INFERENCE ERRORS THAT PARAPHRASE WOULD HAVE PRESERVED. Quote even when paraphrase
+would do.**

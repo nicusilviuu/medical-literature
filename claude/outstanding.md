@@ -9314,3 +9314,105 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 **Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
 IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OLDER-BUT-POPULAR DEBT: DISCHARGED TODAY with MENDS2 (232 cites). Next one due within a week or so.**
+
+---
+
+## 2026-12-12 — GUIDELINES WATCH: ASA drafted it as a GUIDELINE and published it as an ADVISORY
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES TODAY.** 12 Dec: pubType 2, title 2. Window 3–12 Dec: pubType
+60 → filter 12; title 21 → 21; **28 unique in-scope, 25 PRIMARY + 3 SECONDARY, three not held, none of them
+new in-scope guidance**: `10.1001/jamanetworkopen.2026.48346` (AI chatbot suicide-risk consensus, out of
+subject, named 11 Dec) · `10.1001/jama.2026.24064` (JAMA NEWS ITEM on a WHO type 1 diabetes guideline — out of
+subject AND a classifier FP, below) · `10.1016/j.jcrc.2026.155747` (RESEARCH ARTICLE → belongs to the brief).
+
+### THE 11 DECEMBER QUESTION, ANSWERED WITHOUT THE TEXT
+
+**ASA standards page reachable: HTTP 200, 304,611 bytes.** Both advisories still unreadable (zero abstracts,
+not in Europe PMC) **but the page answers the class-change question.**
+**PUBLIC-COMMENT SECTION, VERBATIM: "...comments on two draft practice parameters, GUIDELINE for Perioperative
+Pain Management for Orthopedic Surgeries and ADVISORY on Preoperative Assessment and Optimization. Please
+submit your comments by June 15th."**
+**PUBLISHED LISTS PUT THE SIBLINGS UNDER DIFFERENT HEADINGS:**
+— **Practice Guidelines** ("evidence-based and developed using a rigorous process that combines scientific and
+consensus-based evidence"): *Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries* (New! Jan 2026,
+resources Feb 2026) = `10.1097/aln.0000000000005790`, held 22 Aug.
+— **Practice Advisories & Alerts** ("guidance in the form of requirements, recommendations OR OTHER
+INFORMATION"): *Orthopedic Surgeries* (New! Jan 2027) = `...6370` · *Preoperative Assessment and Optimization*
+(New! Jan 2027) = `...6371`.
+**SO: THE ORTHOPAEDIC DOCUMENT WENT OUT FOR COMMENT IN JUNE 2026 AS A GUIDELINE AND WAS PUBLISHED IN JANUARY
+2027 AS AN ADVISORY. THE CLASS WAS NOT CHOSEN BY ANATOMY — IT CHANGED DURING DEVELOPMENT.**
+**ON ASA'S OWN DEFINITIONS THAT MEANS THE EVIDENCE DID NOT SUPPORT THE STRONGER INSTRUMENT.** Expected, since
+the August cardiothoracic GUIDELINE says in its own abstract that its analysis was "limited by low
+methodologic quality, inconsistencies in outcome measurements, and small sample sizes" — **if that was the
+evidence where regional analgesia is best studied, orthopaedic evidence is unlikely to be stronger**, and
+orthopaedic practice runs on peripheral nerve blocks, a messier literature.
+**WHAT IS NOT ESTABLISHED, SAID ON THE PAGE: the reason for the demotion is not published. This is an
+inference from the categories' definitions + the draft title; it could be procedural. ACTION REMAINS OPEN:
+OBTAIN BOTH TEXTS.**
+**PAGE DETAIL: "Date of last update: October 20, 2026" — SAME DATE AS THE 23 NOVEMBER READING — while listing
+January 2027 documents as "New!". THE UPDATE FIELD IS STALE AND CANNOT BE USED TO DECIDE WHETHER TO RE-READ
+THE PAGE.**
+
+### THE PAPER THAT MEASURES THE TREND — HELD FOR THE BRIEF
+
+**`10.1016/j.jcrc.2026.155747`** — "Two decades of sepsis guidelines: Evolution of recommendation strength and
+evidence certainty in the surviving sepsis campaign", *J Crit Care*, firstPub 2026-09-20, idate 2026-12-12.
+**RESEARCH ARTICLE → PUBLISH IN THE BRIEF; discussed on the watch page because its subject is the watch's
+subject.**
+**554 statements, 7 SSC publications, 2004–2026. STRONG RECOMMENDATIONS 69.7% (2008) → 18.0% (2026).
+Weak/conditional 30.3% → 58.6% (P trend <0.001). HIGH-CERTAINTY EVIDENCE 15.8% → 2.3% (P < 0.001).
+VERY-LOW-CERTAINTY 25.0% (2008) → 5.4% (2016) → 32.3% (2026), P < 0.001. Good Practice Statements and
+"insufficient evidence" statements more frequent. HIGH-CERTAINTY EVIDENCE INCREASINGLY CONCENTRATED IN A
+LIMITED NUMBER OF DOMAINS.**
+**THIS QUANTIFIES WHAT THIS ARCHIVE HAS BEEN NOTICING ONE DOCUMENT AT A TIME FOR A MONTH: Italian MICS
+consensus 26.5% uncertain (10 Dec) · Chinese CAP guideline TWO 1A recommendations across 41 questions (7 Dec)
+· ILCOR priority knowledge gaps for every task force (9 Dec) · and today's ASA Guideline→Advisory demotion.**
+**THE NON-MONOTONIC FIGURE IS THE MOST STRIKING: very-low-certainty FELL to 5.4% by 2016 then ROSE to 32.3%.
+Not a field whose evidence is steadily improving — a field whose guidelines expanded into thinner territory
+than they started in.**
+**THE SENTENCE WITH PRACTICAL CONSEQUENCES: high-certainty evidence concentrated in few domains means a modern
+sepsis guideline is TWO DOCUMENTS BOUND TOGETHER — a few well-evidenced areas and a much larger body of
+conditional guidance — AND THE UNIFORM FORMAT CONCEALS WHICH IS WHICH UNLESS THE GRADES ARE READ
+INDIVIDUALLY. Best single thing this watch can tell a clinician about reading what it tracks.**
+
+### FOURTH INSTANCE OF THE WEAK-SELF-NAMING FP CLASS — STILL NOT FIXED, AND NOW FOR A BETTER REASON
+
+`10.1001/jama.2026.24064` "WHO Issues First Guidelines for Type 1 Diabetes in Adults" — JAMA news item, zero
+abstract, **PRIMARY by weak self-naming on the bare word `guideline`.**
+**ITS SHAPE DIFFERS FROM THE 11 DEC THREE, AND THAT IS THE USEFUL PART: those were commentary ABOUT a named
+guideline; this is a NEWS HEADLINE — subject, verb, object ("X Issues Y"). FOUR INSTANCES NOW SPAN TWO
+DISTINCT SYNTACTIC FAMILIES, so a single regex would not have caught both. CONFIRMS that a SCORED PASS, not a
+patch, is the right response.**
+**LABELLED SET NOW: 4 FALSE POSITIVES — `10.1161/circulationaha.126.083264`, `.083295`, `.083956`,
+`10.1001/jama.2026.24064` — AND 2 REFUTING TRUE POSITIVES — `10.1093/eurheartj/ehag099`, `ehag098` (both
+zero-abstract, both genuinely PRIMARY by the identical rule). NOTHING CHANGED TODAY EITHER.**
+
+### MY OWN NEAR-MISS, CAUGHT BY THE QUOTATION REQUIREMENT
+
+**I counted THREE January 2027 ASA documents and nearly published the third as a recovery.** The grep snippet
+ended `...Scheduled for Inpatient Surgery ( New! published Janua` — **truncated mid-year** — and both
+neighbours are Jan 2027. **THE VERBATIM TEXT READS "published January 2025, resources added June 2025,
+November 2025". That is `10.1097/aln.0000000000005172`, ALREADY HELD (published here 7 September 2026). THERE
+IS NO THIRD NEW ASA DOCUMENT.**
+**SAME ERROR CLASS, THIRD TIME: READING A TRUNCATION AS DATA. 5 Nov — a result page shorter than its hitCount
+read as absence. 5 Dec — a page of 13 of 43 read the same way. 12 Dec — a truncated string read as a date.**
+**RULE: WHEN THE EVIDENCE FOR A CLAIM IS A FRAGMENT, RE-READ THE FULL TEXT BEFORE THE CLAIM IS WRITTEN.**
+**CAUGHT ONLY BECAUSE THE FULL SECTION WAS EXTRACTED IN ORDER TO QUOTE IT ACCURATELY — AN ARGUMENT FOR
+QUOTING SOURCES EVEN WHERE PARAPHRASE WOULD DO.**
+
+**STILL OUTSTANDING:** **PUBLISH `10.1016/j.jcrc.2026.155747` IN TOMORROW'S BRIEF** · **re-read 12 Dec
+whole-db PMC (baseline 4,871); expect a fall; do NOT predict the sweep shrinks** · **OBTAIN the two ASA
+advisory texts (`10.1097/aln.0000000000006371`, `...6370`) — still the highest priority; the society page
+announces them without a retrievable full text** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations (`10.1161/cir.0000000000001473`)**
+· **weak-self-naming FP class — scored pass on a HELD-OUT set; labelled set of 4 FP + 2 TP recorded above** ·
+next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January · paediatric empyema
+thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits Lancet Oncology —
+count 1 · HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) · SCCM paediatric/neonatal
+end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements of 20 October ·
+paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 expected ~2028 ·
+`--alias --record` output wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec).**
+**Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
+IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
+**OLDER-BUT-POPULAR DEBT discharged 12 Dec with MENDS2.**
