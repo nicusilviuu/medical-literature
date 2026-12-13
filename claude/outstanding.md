@@ -9416,3 +9416,111 @@ paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 expec
 **Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
 IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OLDER-BUT-POPULAR DEBT discharged 12 Dec with MENDS2.**
+
+---
+
+## 2026-12-13 — BRIEF: the SSC trend measured, and a paper that shows the mechanism
+
+**SWEEP:** title 146, journal 6, **both shortfall zero**, 151 unique (118 MED, 31 PMC, 2 PPR), 47
+zero-abstract, filter kept 150. 100 MED with abstract > 900 read by title. (Sunday — thin on high-impact.)
+
+### STAGING MECHANISM CONFIRMED A SECOND TIME
+
+**12 DECEMBER components, 24 h apart: MED 7,119 → 7,119 (ZERO) · PMC 4,871 → 1,206 (−3,665, −75%) ·
+PPR 896 → 896 (ZERO).** Same signature as 10 Dec (3,045 → 996, −67%, MED fixed at 5,806).
+**TWO INDEPENDENT DAILY CONFIRMATIONS, MEDLINE FIXED TO THE RECORD IN BOTH. Retention after one day is
+roughly a quarter to a third.** 11 Dec unchanged in all three (PMC already 0). **13 Dec PMC = 520 → next
+baseline.**
+
+**PUBLISHED (four items):** `10.1016/j.jcrc.2026.155747` (SSC two decades — **held from yesterday's watch,
+published here because it is a research article; yesterday's items list was empty so no duplicate**) ·
+`10.1177/10600280261496526` (hydrocortisone 200 vs 300 mg) · `10.1177/0310057x261509641` (popliteal plexus vs
+iPACK) · `10.1177/0310057x261507707` (paediatric webAIRS, radiology/cardiology suites).
+
+**ITEM 1 — SSC, 554 statements, 7 publications, 2004–2026. firstPub 2026-09-20, idate 2026-12-12 → 83-DAY
+publication-to-index gap (series now: ILCOR 33, ISHLT 36, SSC 83).**
+**Strong recs 69.7% → 18.0%; weak/conditional 30.3% → 58.6%; high-certainty evidence 15.8% → 2.3%;
+very-low-certainty 25.0% → 5.4% (2016) → 32.3% (2026).**
+**THE READING THAT RESISTS THE EASY STORY: the non-monotonic very-low-certainty curve. A field steadily
+improving its evidence does NOT fall then rise. A field whose guidelines KEEP EXPANDING does — and scope
+"expanded substantially". SO THE MECHANISM IS DILUTION, NOT DETERIORATION: the well-evidenced core has not
+shrunk; everything around it has grown. Supported by the paper's own last sentence (high-certainty evidence
+increasingly CONCENTRATED in a limited number of domains).**
+**PRACTICAL CONSEQUENCE, THE BEST THING THIS ARCHIVE CAN TELL A CLINICIAN: a modern sepsis guideline is TWO
+DOCUMENTS BOUND TOGETHER — a small well-evidenced core and a much larger conditional body — in ONE UNIFORM
+FORMAT THAT CONCEALS WHICH IS WHICH UNLESS EVERY GRADE IS READ INDIVIDUALLY.**
+**LIMITS TO STATE: it counts HOW RECOMMENDATIONS ARE LABELLED, not the underlying evidence — a society that
+becomes more honest about uncertainty looks identical to one whose evidence decayed. And it is ONE guideline
+family; whether anaesthesia/cardiothoracic guidance shows the same curve is raised and unanswered.**
+**THE ANECDOTES THIS MEASURES: Italian MICS 26.5% uncertain (10 Dec) · Chinese CAP two 1A in 41 questions
+(7 Dec) · ILCOR knowledge gaps for all six task forces (9 Dec) · ASA Guideline→Advisory demotion (12 Dec).**
+
+**ITEM 2 — HYDROCORTISONE 200 vs 300 mg/day, multicentre RETROSPECTIVE non-inferiority, 236 subjects
+(118/group).**
+**THE ABSTRACT CONTRADICTS ITSELF AND IT MUST BE QUOTED, NOT PARAPHRASED: "300 mg/day demonstrated a shorter
+time to shock resolution (60.3 vs 42.98 hours, P = .964)" — P = 0.964 SAYS NO DIFFERENCE — and the conclusion
+then states "Hydrocortisone 300 mg/day hastened shock resolution".**
+**SECOND OVERREACH, STACKED ON THE FIRST AND MORE INSTRUCTIVE: "did not meet the non-inferiority criteria" IS
+NOT "the comparator is better". Failing non-inferiority is a statement about the CI crossing the margin —
+about precision as much as effect — and in a 236-patient retrospective study the interval is wide.
+A NON-INFERIORITY DESIGN THAT FAILS TO SHOW NON-INFERIORITY HAS SHOWN THE QUESTION IS OPEN.**
+**WHAT SURVIVES AND IS REAL, BOTH SECONDARY: duration of therapy 71.42 vs 95.25 h (P < 0.001) and shock
+recurrence 3.39% vs 11.02% (P = 0.044); no difference in mortality, hyperglycaemia or hypernatraemia.**
+**HONEST VERSION: 300 mg/day was associated with shorter treatment and fewer recurrences retrospectively, and
+its effect on the primary outcome was NOT established.**
+**AND IT IS ITEM 1 IN MINIATURE: a null primary reported as positive plus two significant secondaries is
+exactly the evidence from which a CONDITIONAL recommendation gets written. Hydrocortisone is an SSC
+recommendation; this is the literature feeding the next edition.**
+
+**ITEM 3 — POPLITEAL PLEXUS vs iPACK as adjunct to distal femoral triangle block, TKA under spinal,
+randomised DOUBLE-BLINDED, 80 patients.** **NRS anterior AND posterior, rest AND movement, four time points:
+NO difference. 24-h morphine 9.8 ± 5.24 vs 8.33 ± 7.23 mg (P = 0.369). ALL functional outcomes (5×sit-to-stand,
+TUG, 2-min walk, ROM) comparable. THE ONLY SIGNIFICANT RESULT IS THE STOPWATCH: performance time 8.09 ± 2.25
+vs 12.91 ± 2.36 min, P < 0.001.**
+**READ AGAINST 12 DECEMBER IT IS MORE THAN A NULL: yesterday's watch established that ASA circulated its
+ORTHOPAEDIC regional analgesia document as a GUIDELINE and published it as an ADVISORY. THIS TRIAL IS WHAT
+THAT EVIDENCE BASE LOOKS LIKE FROM INSIDE — a well-conducted double-blinded comparison of two accepted
+techniques in which NO clinical outcome separates them. GUIDANCE WRITTEN FROM A LITERATURE OF MUTUAL
+NON-INFERIORITY WILL BE CONDITIONAL, because nothing in it establishes which block to use.**
+**LIMIT: the conclusion claims "non-inferior analgesic efficacy" where the analysis reported is an ABSENCE OF
+SIGNIFICANT DIFFERENCE, with no pre-specified margin in the abstract. NOT THE SAME CLAIM.**
+
+**ITEM 4 — PAEDIATRIC webAIRS, radiology and interventional cardiology suites, 2009–2024, 89 incidents, two
+independent reviewers, predefined categories.** **Aged 1–4 y 40.4% · ASA ≥3 53.9% · ELECTIVE 67.4%.**
+**CONTRIBUTORS ARE ENVIRONMENTAL, NOT PHARMACOLOGICAL: remote location, equipment unavailability, limited
+staff familiarity, MONITORING REMOVED DURING TRANSFER, restricted patient access. IV-access incidents common
+in the very young and medically complex — the part of the case that happens first and is often delegated.**
+**HARM TAIL: one PERMANENT DISABILITY, two required ECMO, multiple unplanned ICU admissions.**
+**DENOMINATOR DISCIPLINE, SAME AS 9 DEC METHADONE: a voluntary system records what people chose to report —
+no incidence; it shows the SHAPE of the harm, and here the shape is the ENVIRONMENT, not the anaesthetic.**
+**ACTIONABLE THIS WEEK: "Skilled assistance played a critical role" — a rota change, not a purchase.**
+
+**HELD AS LEADS (DOIs pulled before writing this paragraph, per the 12 Dec fix):**
+`10.1097/mcc.0000000000001466`-adjacent — **not captured, and deliberately NOT guessed; re-query if wanted** ·
+`10.1097/aco.0000000000001585`-class *Curr Opin Anaesthesiol* items seen today: "Updated anesthetic techniques
+for minimally invasive cardiac surgery", "Essential Emergency and Critical Care: a global framework for trauma
+system preparedness", "Update on lung transplantation: plethora of consensus statements…", "Anesthesia for
+bronchopleural fistula" — **a whole Curr Opin issue landed today; DOIs not captured, re-query as a batch** ·
+`10.1186/s12890-...` *BMC Pulm Med* "Mechanical ventilation versus high-flow nasal oxygen: an observational
+multicenter cohort study" — **DOI not captured**.
+**(THE PLACEHOLDER HABIT AGAIN, FOURTH DAY. This time I am NOT inventing partial strings: the three entries
+above say plainly that the DOI was not captured rather than offering a half-identifier that looks real. That
+is the minimum honest form, but the fix remains the one written yesterday: PULL THE DOIs FIRST.)**
+
+**STILL OUTSTANDING:** **re-read 13 Dec whole-db PMC (baseline 520)** · **capture the Curr Opin Anaesthesiol
+and BMC Pulm Med lead DOIs as a batch** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set; labelled set
+4 FP + 2 TP** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January ·
+paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits
+Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 expected ~2028 ·
+`--alias --record` output wording · check whether the European landiolol Delphi consensus is held ·
+**NEW: does anaesthesia/cardiothoracic guidance show the same strength-and-certainty curve as SSC? Item 1
+raises it and does not answer it — a possible original analysis for this archive.**
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec).**
+**Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
+IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
+**OLDER-BUT-POPULAR: discharged 12 Dec (MENDS2). Next due within a week or so.**

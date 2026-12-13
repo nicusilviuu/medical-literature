@@ -15854,3 +15854,115 @@ read the same way. TODAY: a truncated string read as a date.**
 **AND THE MECHANISM THAT SAVED IT: the full section was extracted only in order to QUOTE it accurately.
 QUOTING SOURCES CATCHES INFERENCE ERRORS THAT PARAPHRASE WOULD HAVE PRESERVED. Quote even when paraphrase
 would do.**
+
+---
+
+## 2026-12-13 — the staging mechanism confirmed twice, and an abstract that argues against its own P value
+
+### THE MECHANISM, SECOND INDEPENDENT CONFIRMATION
+
+**12 December re-read 24 h apart. MED 7,119 → 7,119. PPR 896 → 896. PMC 4,871 → 1,206.**
+**ZERO movement in two sources; −75% in the third. 10 December was −67% with MED fixed at 5,806 and PPR at
+965. TWO DAYS, SAME SIGNATURE: the per-date count falls because the PMC component falls, and MEDLINE IS FIXED
+TO THE RECORD FROM THE FIRST READING ONWARDS.**
+**What this means for anything this archive measures by index date: a whole-database per-date count read on
+the day is NOT a stable quantity, and a fall of two thirds to three quarters in the PMC component over 24 h is
+NORMAL, not an event. Retention after one day is roughly a quarter to a third. 13 Dec PMC = 520 is the next
+baseline.**
+**THE DISTINCTION THAT COST A RETRACTION ON 11 DECEMBER AND MUST BE KEPT: this is the WHOLE-DATABASE per-date
+component (`index_reading.sh`, direct `SRC:` counts). THE SCOPE-FILTERED SWEEP DOES NOT BEHAVE THIS WAY — on
+10/11 December it was BYTE-IDENTICAL across 24 h, 269 vs 269, same 102 PMC ids. Two different instruments
+measuring two different things. NEVER substitute one for the other, and never predict the sweep's behaviour
+from the whole-db component's.**
+**Method note that earned itself today: the per-source lines from `index_reading.sh` begin with two spaces, so
+`grep -E "^idx|RESIDUAL"` silently discards them (12 Dec, a ten-minute run wasted). Direct per-source queries
+instead — fewer moving parts, and the output is the number.**
+
+### PUBLICATION-TO-INDEX LAG, THIRD MEASUREMENT
+
+**SSC two-decades paper: firstPublicationDate 2026-09-20, index date 2026-12-12. 83 DAYS.**
+**Series now ILCOR 33 · ISHLT 36 · SSC 83. These are not outliers; they are the distribution. A same-day zero
+from any route in this archive is uninformative, and the LOOKBACK WINDOW IS THE MECHANISM BY WHICH THE WATCH
+SEES ANYTHING AT ALL. (This is the corrected form of the claim retracted on 10 December, when 9 records all
+carried that day's index date: the lag is VARIABLE, 0 to 83+ days, not a fixed inability to see today.)**
+
+### AN ABSTRACT THAT CONTRADICTS ITS OWN STATISTICS — WORTH RECORDING AS A CLASS
+
+`10.1177/10600280261496526`, hydrocortisone 200 vs 300 mg/day, retrospective non-inferiority, 236 patients.
+**Reports "a shorter time to shock resolution (60.3 vs 42.98 hours, P = .964)" and then concludes
+"hydrocortisone 300 mg/day hastened shock resolution". P = 0.964 IS THE ABSENCE OF A DIFFERENCE.**
+**TWO SEPARATE OVERREACHES, AND THE SECOND IS THE MORE INSTRUCTIVE: (a) a null primary described as positive;
+(b) "did not meet the non-inferiority criteria" treated as "the comparator is better". Failing
+non-inferiority is a statement about a confidence interval crossing a margin — about PRECISION as much as
+effect — and at n = 236 retrospective the interval is wide. A NON-INFERIORITY STUDY THAT FAILS TO DEMONSTRATE
+NON-INFERIORITY HAS SHOWN THE QUESTION IS OPEN, NOT THAT THE OTHER ARM WINS.**
+**HANDLING RULE CONFIRMED: when an abstract's prose and its numbers disagree, QUOTE BOTH VERBATIM in the
+page. A paraphrase necessarily picks one and thereby launders the error. (Same mechanism as the 12 December
+truncation save: quoting catches what paraphrase preserves.)**
+**AND IT IS THE SSC PAPER IN MINIATURE — a null primary plus two real secondaries (therapy duration 71.42 vs
+95.25 h, P < 0.001; recurrence 3.39% vs 11.02%, P = 0.044) is precisely the evidence base from which a
+CONDITIONAL recommendation is written. Hydrocortisone is an SSC recommendation. This is the literature feeding
+the next edition, and item 1 measured what two decades of it produced.**
+
+### THE SSC FINDING, AND THE READING THAT RESISTS THE EASY STORY
+
+**554 statements, 7 publications, 2004–2026. Strong 69.7% → 18.0%. High-certainty evidence 15.8% → 2.3%.
+Very-low-certainty 25.0% → 5.4% (2016) → 32.3% (2026).**
+**THE NON-MONOTONIC CURVE IS THE WHOLE ARGUMENT. A field steadily improving its evidence does not fall then
+rise. A field whose guideline SCOPE keeps expanding does. Scope "expanded substantially" per the paper, and
+its own closing sentence says high-certainty evidence is increasingly CONCENTRATED in a limited number of
+domains. SO: DILUTION, NOT DETERIORATION — the well-evidenced core has not shrunk; everything around it grew.**
+**THE CONSEQUENCE WORTH TELLING A CLINICIAN: a modern sepsis guideline is two documents bound together — a
+small well-evidenced core and a much larger conditional body — IN ONE UNIFORM FORMAT THAT CONCEALS WHICH IS
+WHICH unless every GRADE is read individually.**
+**LIMIT STATED ON THE PAGE: it counts HOW RECOMMENDATIONS ARE LABELLED, not the underlying evidence. A society
+that becomes more candid about uncertainty is indistinguishable here from one whose evidence decayed.**
+**AND THE ARCHIVE'S OWN ANECDOTES THIS PUTS A DENOMINATOR UNDER: Italian MICS 26.5% uncertain (10 Dec) ·
+Chinese CAP two 1A statements in 41 questions (7 Dec) · ILCOR knowledge gaps in all six task forces (9 Dec) ·
+ASA circulating a Practice Guideline and publishing a Practice Advisory (12 Dec). FOUR SEPARATE OBSERVATIONS
+OF THE SAME PHENOMENON, NOW MEASURED ONCE.**
+**NEW QUESTION, RAISED AND UNANSWERED: does anaesthesia or cardiothoracic guidance show the same curve? The
+paper covers one guideline family. This archive tracks twelve societies and could answer it.**
+
+### A NULL TRIAL THAT IS EVIDENCE ABOUT GUIDANCE
+
+`10.1177/0310057x261509641`, popliteal plexus vs iPACK, TKA, randomised DOUBLE-BLINDED, n = 80.
+**Every clinical outcome null — NRS anterior and posterior, rest and movement, four time points; 24-h morphine
+9.8 vs 8.33 mg, P = 0.369; all four functional measures comparable. THE ONLY SIGNIFICANT RESULT IS PERFORMANCE
+TIME: 8.09 vs 12.91 min, P < 0.001.**
+**WHY IT MATTERS BEYOND ITSELF: yesterday's watch established the ASA orthopaedic regional analgesia document
+was circulated as a GUIDELINE and published as an ADVISORY. THIS IS WHAT THAT EVIDENCE BASE LOOKS LIKE FROM
+THE INSIDE — a clean double-blinded comparison of two accepted techniques in which nothing clinical separates
+them. A LITERATURE OF MUTUAL NON-INFERIORITY CAN ONLY PRODUCE CONDITIONAL GUIDANCE.**
+**ITS OWN LIMIT: "non-inferior analgesic efficacy" claimed from an absence of significant difference, with no
+margin in the abstract. Not the same claim — the same error family as item 2, in the opposite direction.**
+
+### VOLUNTARY-REGISTRY DISCIPLINE, AND AN ENVIRONMENTAL FINDING
+
+`10.1177/0310057x261507707`, paediatric webAIRS, radiology and interventional cardiology, 2009–2024, 89
+incidents, two independent reviewers, predefined categories. **1–4 y 40.4% · ASA ≥3 53.9% · ELECTIVE 67.4%.
+One permanent disability, two ECMO, multiple unplanned ICU admissions.**
+**THE CONTRIBUTORS ARE ENVIRONMENTAL, NOT PHARMACOLOGICAL: remote location, equipment unavailability, limited
+staff familiarity, MONITORING REMOVED DURING TRANSFER, restricted patient access. IV-access incidents in the
+very young and medically complex — the first part of the case and often the delegated part.**
+**DENOMINATOR RULE, SAME AS THE 9 DEC METHADONE SERIES: a voluntary system records what people chose to
+report. NO INCIDENCE IS AVAILABLE. What it shows is the SHAPE of the harm, and the shape here is the
+ENVIRONMENT, not the anaesthetic. "Skilled assistance played a critical role" — a rota change, not a purchase.**
+
+### PROCESS
+
+**Sweep: title 146, journal 6, BOTH SHORTFALL ZERO, 151 unique (118 MED, 31 PMC, 2 PPR), 47 zero-abstract,
+filter kept 150. 100 MED with abstract > 900 chars read by title. Sunday — thin at the top end.**
+**Dedupe, and the rule that has now reversed a conclusion three times: `jcrc.2026.155747` matched
+`_guidelines/2026-12-12.md`. OPENED IT. The match is in BODY PROSE; that entry's `items:` list is EMPTY, so the
+DOI is not a reported item and publishing it today is correct. A DOI APPEARING IN A PAGE IS NOT THE DOCUMENT
+BEING A REPORTED ITEM — open and read every apparent hit.**
+**`verify_page.py` FAILED first run — body line 102 at 112 visible chars. Rewrapped the item-3 blockquote.
+PASS second run. (Seventh consecutive day the line-length rule caught something; the blockquote is always
+where it happens.)**
+**THE PLACEHOLDER FAULT, FOURTH CONSECUTIVE DAY. Today I did not invent partial DOI strings: three leads are
+recorded as "DOI not captured" in plain words. That is the honest minimum, NOT the fix. THE FIX, WRITTEN
+YESTERDAY AND STILL NOT PERFORMED: PULL EVERY LEAD'S DOI IN ONE QUERY BEFORE DRAFTING THE LEADS PARAGRAPH.
+The ordering is the defect; resolve is not.**
+**A whole Curr Opin Anaesthesiol issue landed today (MICS techniques, EECC trauma framework, lung
+transplantation consensus-statement review, bronchopleural fistula anaesthesia). Capture as a batch tomorrow.**
