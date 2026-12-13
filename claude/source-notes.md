@@ -15966,3 +15966,105 @@ YESTERDAY AND STILL NOT PERFORMED: PULL EVERY LEAD'S DOI IN ONE QUERY BEFORE DRA
 The ordering is the defect; resolve is not.**
 **A whole Curr Opin Anaesthesiol issue landed today (MICS techniques, EECC trauma framework, lung
 transplantation consensus-statement review, bronchopleural fistula anaesthesia). Capture as a batch tomorrow.**
+
+---
+
+## 2026-12-13, guidelines watch — a publisher the index does not cover, and the cleanest comparison this archive has had
+
+### THE ROUTE-COVERAGE FINDING, STATED PRECISELY
+
+**Two SFAR recommendations, both adopted by the HAS Collège on 3 September 2026, were missing from this
+archive. `TITLE:"urgence vitale"`, `TITLE:"intra-hospitali"` and `TITLE:"nutrition clinique"` each return ZERO
+Europe PMC records for the whole of 2026. The documents are not in the index at all.**
+**SO THIS IS NOT A FILTER FAULT, A JOURNAL-LIST FAULT OR A CLASSIFIER FAULT, AND IT IS IMPORTANT NOT TO
+"FIX" IT AS ONE. HAS is not a journal. No query, no added term, no journal-list entry and no classifier escape
+would have surfaced them. Only reading the society's own output does.** The watch has had the
+French-societies-first instruction since it was written; today is the first time this month it returned
+something the automated routes could not, which is the whole argument for keeping a manual leg.
+**CONSEQUENCE RECORDED AS AN ACTION: check HAS systematically, and decide whether a has-sante.fr route belongs
+in the watch. Today's two were found by accident — a December-targeted search surfaced September documents.
+That means the question "what else has HAS labelled in 2026 that this archive never held?" is open and
+probably has answers.**
+
+### THE REJECTION THAT TODAY DOES NOT OVERTURN — AND WHY THAT DISTINCTION MATTERS
+
+**On 9 December nutrition and burns terms were measured for `scope_filter.TERMS`: 16 records over 115 days,
+all filtered out, none in subject. REJECTED.** Today a major SFAR nutrition recommendation is published here.
+**THE TEMPTING INFERENCE IS THAT THE REJECTION WAS WRONG. IT IS NOT, AND THE REASON IS THE SAME DISTINCTION
+THAT COST A RETRACTION ON 11 DECEMBER: TWO INSTRUMENTS, TWO QUANTITIES.** The 9 December measurement was over
+INDEXED Europe PMC records and answers "which indexed records would this term admit?". Today's document is NOT
+indexed and answers "which publishers does the index not cover?". **A term cannot admit a record that does not
+exist in the database it queries. THE REJECTION STANDS, and a note to that effect is on the page so it is not
+quietly reversed later.**
+
+### SUBJECT MATTER, NOT SPECIALTY — AND A CORRECTION TO YESTERDAY'S OWN INFERENCE
+
+**The two documents share a society, a college, an adoption date and a grading legend, and their profiles are
+opposites.**
+
+| | UVIH (organisation) | Nutrition (therapeutic) |
+| --- | --- | --- |
+| Grade 1, forte | **0** | **11** |
+| Grade 2, faible | 4 | 9 |
+| ABS, pas de recommandation | 4 | 3 |
+| AE, avis d'experts | 30 | 16 |
+| Regulatory | 1 | 1 |
+| **Total** | **39** | **40** |
+
+**THAT IS AS CLOSE TO A CONTROLLED COMPARISON AS THIS ARCHIVE IS LIKELY TO GET, AND THE ISOLATED VARIABLE IS
+WHAT THE DOCUMENT IS ABOUT.** A feeding target is randomisable against mortality and the trials exist. Whether
+a hospital runs a single emergency number, how a crash trolley is stocked, who staffs the response team — these
+are rarely randomised and often cannot be.
+**THIS BEARS DIRECTLY ON TODAY'S BRIEF, ITEM 1 (SSC: strong 69.7% → 18.0%, high-certainty 15.8% → 2.3%,
+very-low-certainty 25.0% → 5.4% → 32.3%). The brief argued DILUTION BY SCOPE EXPANSION rather than evidential
+decay, and raised as unanswered whether anaesthesia and critical care guidance shows the same curve.**
+**THE ANSWER SHARPENS THE BRIEF'S OWN CLAIM AND PARTLY CORRECTS ITS FRAMING: the question is not whether a
+SPECIALTY's guidance declines. A single society produced both extremes in one month. The strength profile
+tracks SUBJECT MATTER. Guidance expanding into organisation, process and training will show a falling
+strong-recommendation share whatever happens to trial quality, because that territory is not where randomised
+evidence accumulates.** The brief's "two documents bound together" reading survives and gains a mechanism: the
+larger conditional body is largely the organisational and process material.
+**LIMITS WRITTEN ONTO THE PAGE RATHER THAN LEFT TO A READER: two documents is not a series — it shows subject
+matter CAN produce the whole range, not how often it does. And the counting was not blind; the grades were
+counted after the question had been posed, by one reader, from the published tables. Reproducible from the
+linked PDFs, and said so. ACTION LOGGED: extend the comparison over more documents, counted blind, before the
+subject-matter claim is generalised.**
+
+### THE SINGLE MOST USEFUL CLINICAL FACTS IN THE TWO DOCUMENTS
+
+**UVIH R1.2.1, graded ABS: the literature does not permit concluding that early warning scores improve
+morbi-mortality over vital-signs observation, in adults OR children.** A widely implemented intervention,
+formally told it has no demonstrated benefit. **R1.3.2 (AE): the single call number should be 2222, per
+European proposals** — expert opinion, but cheap and checkable.
+**NUTRITION, strong recommendations with numbers, all restrictive: stabilised critically ill — do not exceed
+20 kcal/kg/day (R2.4.1) and do not exceed 0.9 g/kg/day protein (R2.4.3). Shock or MOF — enteral and parenteral
+interchangeable at equal energy target (R2.3.4), and NOT combined to reach target (R2.3.5). Upper GI
+intolerance — prokinetics first line (R2.6.1); intermittent NOT preferred over continuous (R2.6.2).**
+
+### A FRAGMENT READ AS DATA, CAUGHT — FOURTH SAVE BY YESTERDAY'S RULE
+
+**The regex tallying nutrition grades scored R2.9.1 as GRADE 1. The block reads "Rappel à la réglementation",
+and the "1" was a digit from the wrapped decree number "n°2022-694 du 26 avril 2022". Uncorrected it would have
+published 12 strong instead of 11 — and 12/40 against 0/39 is the same argument, so the error would have
+survived review on plausibility.**
+**RULE APPLIED, VERBATIM FROM YESTERDAY: WHEN THE EVIDENCE FOR A CLAIM IS A FRAGMENT, RE-READ THE FULL TEXT
+BEFORE WRITING THE CLAIM. The whole tally was then re-derived record by record rather than trusted.**
+**THE GENERAL FORM, NOW WORTH STATING: A REGEX OVER PDF TEXT IS A FRAGMENT READER BY CONSTRUCTION. Column
+layout, wrapped lines and footnote digits all land inside its match window. Any count taken that way is a
+hypothesis until the records are read individually.**
+
+### PROCESS
+
+**Routes: pubType 45, title 19, 61 unique, filter kept 25; classifier 23 PRIMARY / 2 SECONDARY / 0 OTHER.
+Recall fixture 37 → 8, known true positives 6/6. ALL 25 ALREADY HELD.** Every apparent dedupe hit was OPENED,
+not grepped — the prose-versus-item rule that has reversed a conclusion three times. Prose-only on
+`jamanetworkopen.2026.48346`, `s2352-3026(26)00132-8`, `cn112147-20261022-00641`, `jama.2026.24064`,
+`jama.2026.27277`, the three primary-prevention commentaries, `chest.2026.06.052`; London Declaration siblings
+`bja.2026.05.014` and `eja.0000000000002549` dedupe correctly against the ALN version, which IS the 11 December
+item; `jcrc.2026.155747` went to today's brief.
+**HAS retrieval: the canonical page URLs return HTTP 200 to curl, the bare `/jcms/p_XXXXXXX/` form returns 403
+behind a JavaScript bot wall. Document links are absent from the rendered text but present as
+`/upload/docs/application/pdf/...` in the raw HTML, so the recommendation PDFs are retrievable by extracting
+hrefs from source rather than from text. RECORDED AS A WORKING ROUTE FOR has-sante.fr.**
+**`verify_page.py` FAILED first run — body line 45 at 113 visible chars; rewrapped, PASS. Eighth consecutive
+day the line-length rule caught something.**

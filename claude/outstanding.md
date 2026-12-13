@@ -9524,3 +9524,104 @@ raises it and does not answer it — a possible original analysis for this archi
 **Pre-coverage backlog five, unchanged.** **Positional classifier rule stays REJECTED. ESPEN website-only;
 IACTS no readable source.** **DO NOT RECONCILE the brief query's terms with the filter's.**
 **OLDER-BUT-POPULAR: discharged 12 Dec (MENDS2). Next due within a week or so.**
+
+---
+
+## 2026-12-13 — GUIDELINES: two SFAR documents no route can see, and a controlled comparison that falls out of them
+
+**ROUTES: pubType 45, title 19, 61 unique, filter kept 25 (23 PRIMARY, 2 SECONDARY). ALL 25 ALREADY HELD —
+checked DOI by DOI, each matching page OPENED to confirm item vs prose.** Prose-only confirmations:
+`jamanetworkopen.2026.48346` (out of subject, named 11+12 Dec) · `s2352-3026(26)00132-8` (haematology, 8 Dec) ·
+`cn112147-20261022-00641` (CAP companion summary, 8 Dec, deliberately not an item) · `jama.2026.24064` (WHO T1D
+news item, known weak-self-naming FP) · `jama.2026.27277` (WMA Rotterdam, `declaration`'s first FP, 11 Dec) ·
+`bja.2026.05.014` + `eja.0000000000002549` (London Declaration siblings; ALN version IS the item, 11 Dec) ·
+`083264`/`083295`/`083956` (primary-prevention commentaries, known FPs) · `chest.2026.06.052` (10 Dec) ·
+`jcrc.2026.155747` (published in today's BRIEF).
+
+### PUBLISHED (two items) — BOTH FOUND BY READING THE SOCIETY, NOT BY A QUERY
+
+**1. `has-sante.fr/jcms/p_3961703` — SFAR/SFMU/SRLF, organisation de la prise en charge de l'UVIH.
+Adopté par le Collège 3 Sept 2026, mis en ligne 28 Sept 2026. 76 DAYS UNHELD.** CARO, ADARPEF, GFRUP, SFPC
+contributed. PDF name is `rfe_urgence_vitale_...` → an RFE under a HAS label.
+**39 RECOMMENDATIONS: GRADE 1 = ZERO · GRADE 2 = 4 · ABS = 4 · AE = 30 · obligation réglementaire = 1.**
+The four weak ones are the document's skeleton: institutional UVIH pathway (R1.1.1), single call number
+(R1.3.1), standardised crash trolleys (R2.5.1), simulation training (R3.11.2).
+**R1.2.1 (ABS): evidence does NOT permit concluding early warning scores beat vital-signs observation for
+morbi-mortality, adults OR children — a widely implemented intervention told it has no demonstrated benefit.**
+**R1.3.2 (AE): the single number should be 2222, per European proposals.** R3.11.1 is not a grade but French
+law (valid level-2 AFGSU for every professional).
+
+**2. `has-sante.fr/jcms/p_3961149` — SFAR/SFNCM/SFCD/AFDN, nutrition clinique de l'adulte périopératoire et
+soins critiques. Adopté par le Collège 3 Sept 2026.** **DATING AMBIGUITY STATED ON THE PAGE, NOT RESOLVED: the
+HAS header reads "mis en ligne 23 avr. 2026", which PRE-DATES adoption, while the PDF sits in the site's
+2026-10 upload directory. Used the adoption date the document itself carries.** Excludes paediatrics,
+micronutrients, disease-specific regimens, low-risk surgery.
+**40 RECOMMENDATIONS: GRADE 1 = 11 · GRADE 2 = 9 · ABS = 3 · AE = 16 · rappel à la réglementation = 1.**
+**STRONG AND RESTRICTIVE, WITH NUMBERS: stabilised critically ill — DO NOT EXCEED 20 kcal/kg/day (R2.4.1) or
+0.9 g/kg/day protein (R2.4.3). Shock/MOF — enteral and parenteral interchangeable at equal energy target, no
+mortality superiority (R2.3.4), and NOT to be combined to reach target (R2.3.5). Upper GI intolerance —
+prokinetics first line, erythromycin/metoclopramide (R2.6.1); intermittent NOT preferred over continuous
+(R2.6.2).**
+
+### THE FINDING: SUBJECT MATTER, NOT SPECIALTY, DRIVES THE STRENGTH PROFILE
+
+**ONE SOCIETY · SAME COLLÈGE · SAME ADOPTION DATE (3 SEPT 2026) · SAME GRADING LEGEND · 0/39 STRONG vs 11/40
+STRONG. The isolated variable is WHAT THE DOCUMENT IS ABOUT.** A feeding target is randomisable with mortality
+endpoints and the trials exist; a single call number, trolley stocking and team composition are organisational
+questions rarely randomised and often unrandomisable.
+**THIS ANSWERS PART OF THE QUESTION TODAY'S BRIEF RAISED (item 1, SSC: strong 69.7%→18.0%, high-certainty
+15.8%→2.3%) AND CORRECTS ITS FRAMING: the falling strong-recommendation share is NOT a property of a specialty
+and NOT evidence of decay. Guidance expanding into organisation, process and training will show the fall
+whatever happens to trial quality, BECAUSE THAT TERRITORY IS NOT WHERE RANDOMISED EVIDENCE ACCUMULATES. That
+is the dilution mechanism seen in ONE MONTH'S OUTPUT FROM ONE SOCIETY rather than inferred from a 20-year
+trend.**
+**LIMITS ON THE PAGE: two documents, not a series — it shows subject matter CAN produce the whole range, not
+how often it does. And the counting was not blind: grades counted after the question was posed, from the
+published tables, by one reader; reproducible from the linked PDFs.**
+
+### ROUTE-COVERAGE FINDING, AND A REJECTION THAT STANDS
+
+**`TITLE:"urgence vitale"`, `TITLE:"intra-hospitali"` and `TITLE:"nutrition clinique"` ALL RETURN ZERO in
+Europe PMC for all of 2026. NEITHER DOCUMENT IS INDEXED THERE AT ALL.** HAS is not a journal. **NO adjustment
+to the query, the journal list or the classifier would have found them. Only reading the society does.** This
+is the first time this month the French-societies-first instruction returned something the routes could not.
+**THE 9 DECEMBER NUTRITION/BURNS TERM REJECTION IS NOT REVISITED AND MUST NOT BE READ AS SUCH: those terms
+were measured against INDEXED records (16/115 days, all filtered, none in subject); this document is NOT
+indexed. Different questions. THE REJECTION STANDS.**
+
+### METHOD FAULT CAUGHT, SAME CLASS AS 12 DECEMBER
+
+**A regex tallying the nutrition grades scored R2.9.1 as GRADE 1. Opened the block: it reads "Rappel à la
+réglementation", and the "1" my pattern caught was a digit from the wrapped decree number "n°2022-694 du 26
+avril 2022". Would have reported 12 strong instead of 11.** Caught by the rule written yesterday — WHEN THE
+EVIDENCE FOR A CLAIM IS A FRAGMENT, RE-READ THE FULL TEXT. **Fourth save by that rule; the tally was
+re-derived per-record rather than trusted.**
+
+### OTHER SOCIETIES — NOTHING NEW
+
+SFAR: the two above. **SPILF:** C. difficile update presented at JNI 2026 as a CONGRESS PRESENTATION, not a
+publication; the April 2026 antibiotic-allergy slides restate the Feb 2026 ESCMID guideline (ESCMID is not
+tracked). **SRLF:** co-signatory above only. **ESICM/ESAIC/ESC:** nothing; EANM/ESICM PET consensus and an
+antimicrobial stewardship guideline still listed as in development. **EACTS/STS:** nothing; temporary MCS
+guideline and Ross procedure consensus both already held. **ESPEN** website-only, **IACTS** no readable
+source. **ASA:** nothing beyond 11–12 December.
+
+**STILL OUTSTANDING:** **re-read 13 Dec whole-db PMC (baseline 520)** · **capture the Curr Opin Anaesthesiol
+and BMC Pulm Med lead DOIs as a batch (brief, today)** · **NEW: check HAS systematically — it publishes
+labelled SFAR guidance that Europe PMC never indexes, and two were missed for 76 days. Decide whether a
+has-sante.fr route belongs in the watch.** · **NEW: are there other HAS-labelled SFAR/SRLF/SFMU documents
+adopted in 2026 and not held? Today's two were found by accident, via a search aimed at December.** ·
+**EXTEND the strength-profile comparison: more documents, counted blind, before the subject-matter claim is
+generalised** · **OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN
+the ESICM pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR
+recommendations (`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT
+set; labelled set 4 FP + 2 TP** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early
+January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring
+admits Lancet Oncology — count 1 · **HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) — now
+higher priority given today** · SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the
+twelve revised/reaffirmed ASA statements of 20 October · paediatric regional anaesthesia RFE gap (SFAR,
+11 Sep 2026) · NCT07309393 ~2028 · `--alias --record` wording · check whether the European landiolol Delphi
+consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec, AND NOT REVISITED TODAY); `asaio j` (10 Dec);
+`standards` (11 Dec); positional classifier rule.** **DO NOT RECONCILE the brief query's terms with the
+filter's.** **Pre-coverage backlog five, unchanged.**
