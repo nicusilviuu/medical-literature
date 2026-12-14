@@ -9747,3 +9747,124 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 `standards` (11 Dec); positional classifier rule.** **DO NOT RECONCILE the brief query's terms with the
 filter's.** **Pre-coverage backlog five, unchanged.** **OLDER-BUT-POPULAR: discharged 12 Dec (MENDS2); next
 due within a week or so.**
+
+---
+
+## 2026-12-14 — GUIDELINES: one new item, and I republished two documents the archive already held
+
+### THE CORRECTION, FIRST, BECAUSE IT IS THE DAY'S REAL CONTENT
+
+**YESTERDAY I PUBLISHED THE SFAR/SFMU/SRLF UVIH AND SFAR/SFNCM/SFCD/AFDN NUTRITION RECOMMENDATIONS AS NEW
+ITEMS "MISSED FOR 76 DAYS". BOTH WERE REPORTED IN `_guidelines/2026-09-30.md` AS ITEMS 2 AND 3, FROM
+sfar.org, WITH THE SAME 3 SEPTEMBER ADOPTION DATE. THE 76-DAY CLAIM IS FALSE AND IS WITHDRAWN ON THE PAGE.**
+**ALSO WITHDRAWN: "no query could have found them, only reading the society does" and "the first time this
+month the French-societies-first instruction returned something the routes could not". The instruction DID
+return them — in September.**
+
+**HOW THE DEDUPE FAILED, EXACTLY:** I grepped `p_3961703`, `p_3961149`, `urgence vitale intra-hospitali`,
+`Nutrition clinique de l'adulte en phase`. The archive holds them as **urgenceS vitaleS intra-hospitalièreS**
+(plural) and **nutrition clinique de l'adulte en CONTEXTE périopératoire** (not "en phase").
+**AN EXACT-STRING SEARCH ON A TITLE THAT TWO PUBLISHERS WORD DIFFERENTLY IS NOT A DEDUPE.**
+**AND WORSE: the same check HIT `voies aériennes de l'adulte au bloc` → `_guidelines/2026-09-30.md` — THE
+THIRD DOCUMENT OF THE SAME 3 SEPTEMBER SFAR BATCH, ON THE PAGE HOLDING THE OTHER TWO. I read that hit as
+settling the airway document and DID NOT OPEN THE ENTRY.**
+**NEW RULE, THE SYMMETRIC FORM OF ONE THE ARCHIVE ALREADY HAD: the open-and-read rule was being used only to
+check that MATCHES were harmless, never to ask whether a NON-MATCH was real. WHEN A CANDIDATE SHARES A DATE
+AND A SOCIETY WITH ANYTHING IN THE ARCHIVE, OPEN THAT ENTRY. Titles get translated, re-worded and
+re-published; dates and societies do not.**
+**AND THE COMPARISON I PRESENTED AS NEW HAD BEEN RUNNING SINCE EARLY OCTOBER.** `_guidelines/2026-10-02.md`
+and `2026-10-04.md` carry a nine-document table of recommendations / high evidence / expert opinion for French
+guidance, and 4 October already states the ordering: **"the more time-pressured and unselected the clinical
+situation, the less randomised evidence exists."** Yesterday's "one society, one college, one adoption date"
+was a NARROWER CASE OF A FINDING THIS ARCHIVE HAD ALREADY MADE, and should have cited it.
+**THAT IS THE FOURTH FAILURE IN A WEEK OF THE SAME KIND — NOT GREPPING THE ARCHIVE PROPERLY BEFORE CLAIMING
+NOVELTY. The rule "grep before predicting / before generalising" needs its third clause: GREP BEFORE CLAIMING
+SOMETHING IS NEW, AND GREP BY DATE AND SOCIETY, NOT BY TITLE STRING.**
+
+**WHAT SURVIVES:** grade counts from the HAS PDFs are reproducible. **Nutrition 11 strong of 40 MATCHES the
+30 September entry exactly (40 / 11 high evidence) — a genuine independent replication, one count from the
+SFAR text and one from the HAS text.** **UVIH DOES NOT MATCH: 30 Sept recorded 36 recommendations / 28 expert
+opinion; I counted 39 / 30 AE / 4 weak / 4 ABS / 1 regulatory. BOTH CANNOT BE RIGHT. UNRESOLVED — the HAS and
+SFAR versions may number differently, or one count is wrong. LOGGED, NOT FIXED.**
+
+### PUBLISHED (one item)
+
+**`10.62675/2965-2774.20260005` — AMIB Guidelines on circulatory shock: evaluation, monitoring, and
+hemodynamic assessment.** *Critical Care Science* 2026;38:e20260005. **Journal page says 27 Nov 2026;
+Europe PMC firstPub 4 Dec, idate 12 Dec. Used the journal's date; discrepancy stated on the page.**
+17 clinical experts + 1 methodologist, advisory input from nurses, administrators, patients, families.
+**GRADE throughout; 26 PICO questions; QUIPS / ROB 2 / QUADAS-2.** Four core domains (tissue perfusion markers ·
+MAP targets · fluid responsiveness tests · fluid tolerance tests) + fifth integrative phase-based framework.
+
+**GRADES, EACH OF THE 26 LOCATED AND READ INDIVIDUALLY, STRENGTH TAG CROSS-CHECKED AGAINST THE VERB
+("we recommend" = strong, "we suggest" = conditional). BOTH SIGNALS AGREE ON ALL 26 — the verification
+yesterday's fragment rule demands, after a regex first miscounted the SFAR nutrition grades.**
+**STRONG 6 (23.1%) · CONDITIONAL 18 (69.2%) · BPS 2 (7.7%).**
+**CERTAINTY: HIGH 4 (15.4%) · MODERATE 13 · LOW 6 · VERY LOW 1 · NOT GRADED 2.**
+**THE SIX STRONG:** lactate for mortality risk stratification (moderate) · lactate clearance for
+prognostication (moderate) · PLR (HIGH) · **AGAINST using CVP as a static parameter** (moderate) · PPV/SVV in
+sedated, fully ventilated, sinus rhythm, adequate Vt (moderate) · EEOT (HIGH).
+**STRENGTH AND CERTAINTY COME APART, AND THE DOCUMENT SHOWS IT: mini-fluid challenge and
+plethysmographic/pulsatility indices are HIGH CERTAINTY but only CONDITIONAL; PLR is high certainty and
+STRONG. HIGH-CERTAINTY EVIDENCE THAT A TEST PREDICTS FLUID RESPONSIVENESS IS NOT CONFIDENCE THAT USING IT
+HELPS — and this guideline grades the two separately and visibly. That is the monitoring thread's central
+claim built into a document's structure rather than inferred.**
+**WHY ONLY 4/26 REACH HIGH CERTAINTY: all four are fluid-responsiveness tests, the only question answerable by
+diagnostic accuracy against a measurable reference standard. Perfusion markers are graded against mortality
+(observational by construction); a MAP target needs a randomised trial OF A TARGET. THE CERTAINTY GRADIENT
+FOLLOWS THE STUDY DESIGN EACH QUESTION ADMITS — same mechanism as yesterday's 0/39 organisational guideline.**
+**THE MONITORING THREAD WALKS INTO THE TABLE: cIVC (18, conditional/moderate) · dIVC (19, conditional/moderate
+— THE SUBJECT OF THE 8 DEC PAPER WITH 62.7% INDIVIDUAL RECLASSIFICATION) · VExUS (21, conditional/low) · lung
+ultrasound score (20, BPS) · ultrasound-guided fluid removal (22, BPS) · CVP as trend (24/25, conditional/low)
+· EVLWI (26, conditional/VERY LOW). EVERY ONE CONDITIONAL OR BPS.**
+**ALSO: MAP ~65 mmHg individualised, avoid routinely higher (9, conditional/moderate).**
+**FIRST IN THIS ARCHIVE: AN ENVIRONMENTAL FOOTPRINT RATING ON EVERY RECOMMENDATION, alongside
+cost-effectiveness and equity (Table 2). Nearest comparator is the 2026 ESAIC mitigation consensus
+`10.1097/eja.0000000000002420` (idate 4 Jul 2026, IN THE NOTES, NEVER PUBLISHED AS AN ITEM) — but that is a
+document ABOUT environmental impact. THIS IS THE FIRST GUIDELINE SEEN HERE TREATING FOOTPRINT AS AN ORDINARY
+ATTRIBUTE OF A CLINICAL RECOMMENDATION. Worth watching whether it catches on.**
+**LIMITS ON THE PAGE: AMIB is NOT one of the twelve tracked societies — published on the same basis as the
+Italian MICS consensus and the Chinese CAP guideline (core subject, formal method, journal on the guidance
+list). And THE GRADE COUNTS ARE MINE, NOT THE AUTHORS' — the abstract gives no tally and the summary figures
+are images; checkable against the open-access full text.**
+**COMPARISON NOT ATTEMPTED, AND SAID SO: ESICM's Nov 2025 circulatory shock and haemodynamic monitoring
+guidelines, 50 statements, `10.1007/s00134-025-08137-z`, ON THE NOT-HELD LIST SINCE 6 DECEMBER AND STILL
+UNOBTAINED. Two societies, same question, about a year apart — the comparison is obvious and CANNOT BE MADE
+HONESTLY UNTIL THE ESICM TEXT IS READ.**
+
+### ROUTES AND OTHER SOCIETIES
+
+**pubType 52, title 19, 68 unique, filter kept 26, classifier 24 PRIMARY / 2 SECONDARY. Recall fixture
+37 → 8, true positives 6/6. ONE new record (AMIB); the other 25 all held, each confirmed by OPENING the
+matching entry.** (Title route hit one HTTP 502, retried automatically and recovered.)
+**SFAR/SPILF/SRLF:** nothing new; French route returned only held documents — Sept airway, UVIH and nutrition;
+April pleural drainage (reported 5 Oct); March cardiogenic shock (reported 1 Oct).
+**DATING ODDITY FROM YESTERDAY RESOLVED: the HAS nutrition page's "mis en ligne 23 avr. 2026", which pre-dates
+the Collège adoption, is the NOTE DE CADRAGE's posting date (27 April for the companion). My inference
+yesterday was right and is now sourced.**
+**ESAIC/ESC/ESICM:** nothing new. **EACTS/STS:** nothing new. **SCCM:** nothing. **ESPEN** website-only,
+**IACTS** no readable source. **ASA:** nothing beyond 11–12 December.
+
+**STILL OUTSTANDING:** **RESOLVE the UVIH recommendation-count discrepancy (36 vs 39) — compare the SFAR and
+HAS texts directly** · **OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z` — now the
+highest-value not-held document, because a direct AMIB/ESICM comparison is available the moment it is read** ·
+**decide whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** ·
+**re-read 14 Dec whole-db PMC (baseline 545) and LOOK FOR A SMALL-COHORT WEEKDAY** · **decide on the ONSD
+meta-analysis `10.1186/s12873-026-01790-7`** · **triage the eight captured Curr Opin / BMC Pulm Med leads —
+several are consensus-statement reviews that may belong to the WATCH not the brief** · **EXTEND the
+strength-profile table — AND CITE THE EXISTING NINE-DOCUMENT TABLE IN `_guidelines/2026-10-02.md` AND
+`2026-10-04.md` WHEN DOING SO** · **check HAS systematically; decide whether a has-sante.fr route belongs in
+the watch (today's lesson: HAS is a DUPLICATE SOURCE for SFAR documents, not a missing one — so the value of
+such a route is lower than yesterday claimed)** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · next
+lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January · paediatric empyema thoracis
+(`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits Lancet Oncology — count 1 · HAS
+note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) · SCCM paediatric/neonatal end-of-life 2026 ·
+SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements of 20 October · paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 · `--alias --record` wording · check whether the
+European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
+classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
+five, unchanged.**

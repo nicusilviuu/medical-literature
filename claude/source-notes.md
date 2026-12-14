@@ -16190,3 +16190,118 @@ REWRAP, which merged a sentence onto the following line and pushed it to 123 cha
 rewrap that edits across a line boundary must include the whole following line in the replacement, or it
 lengthens what it was meant to shorten.** PASS on the fourth run.
 **Lag series extended: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83. Today's four items: 1, 18, 26 and 1 days.**
+
+---
+
+## 2026-12-14, guidelines watch — the archive caught me, and the mechanism is worth more than the item
+
+### I REPUBLISHED TWO DOCUMENTS THIS ARCHIVE ALREADY HELD, AND BUILT AN ARGUMENT ON TOP OF IT
+
+**Yesterday's entry presented the SFAR/SFMU/SRLF UVIH recommendation and the SFAR/SFNCM/SFCD/AFDN nutrition
+recommendation as new items unheld for 76 days. `_guidelines/2026-09-30.md` holds both, as items 2 and 3,
+sourced from sfar.org, with the same 3 September 2026 adoption date. The 76-day claim is FALSE, withdrawn on
+the page and annotated on yesterday's page.**
+**THE ARGUMENT BUILT ON IT IS ALSO WITHDRAWN: "Europe PMC indexes neither, so no query could have found them;
+only reading the society does" and "the first time this month the French-societies-first instruction returned
+something the routes could not". THE INSTRUCTION RETURNED THEM IN SEPTEMBER. The Europe PMC fact is still
+true and is now uninteresting: the archive never needed Europe PMC to find them.**
+
+**THE MECHANISM, WHICH IS THE PART WORTH KEEPING.** The dedupe searched HAS page identifiers (`p_3961703`,
+`p_3961149`) and HAS title wording (`urgence vitale intra-hospitali`, `Nutrition clinique de l'adulte en
+phase`). **The archive holds the same documents under the SFAR's wording: *urgences vitales
+intra-hospitalières*, plural, and *en contexte périopératoire*, not *en phase*.**
+**AN EXACT-STRING SEARCH FOR A TITLE THAT TWO PUBLISHERS WORD DIFFERENTLY IS NOT A DEDUPE. A French society
+title and its HAS re-publication differ in number, preposition and sometimes language, and every one of those
+breaks a substring match.**
+**AND THE CHECK ACTUALLY RETURNED THE ANSWER AND I MISREAD IT: `voies aériennes de l'adulte au bloc` hit
+`_guidelines/2026-09-30.md` — the THIRD document of the same 3 September SFAR batch, on the page holding the
+other two. I read that hit as disposing of the airway document and never opened the entry.**
+**THE ARCHIVE'S OWN RULE COVERS THIS AND I APPLIED IT IN ONE DIRECTION ONLY. The rule since 6 December is that
+an apparent dedupe hit must be OPENED AND READ, because a DOI in a page is not the document being a reported
+item. Yesterday I used it to confirm that MATCHES were harmless and never once to ask whether a NON-MATCH was
+real. A dedupe rule that only guards against false positives is half a rule.**
+**THE SYMMETRIC FORM, RECORDED: WHEN A CANDIDATE SHARES A DATE AND A SOCIETY WITH ANYTHING IN THE ARCHIVE,
+OPEN THAT ENTRY. Titles are translated, re-worded and re-published. Dates and societies are not.**
+
+**AND THE COMPARISON I PRESENTED AS ORIGINAL HAD BEEN RUNNING HERE SINCE EARLY OCTOBER.**
+`_guidelines/2026-10-02.md` and `2026-10-04.md` carry a NINE-DOCUMENT TABLE of recommendations, high-evidence
+counts and expert-opinion counts across French guidance, and 4 October states the ordering outright:
+**"the more time-pressured and unselected the clinical situation, the less randomised evidence exists."**
+**Yesterday's "one society, one college, one adoption date, 0/39 against 11/40" was a narrower and tidier case
+of a finding this archive had already made and should have cited. The table even CONTAINS BOTH DOCUMENTS:
+"SFAR in-hospital emergencies, 3 Sep 2026 | 36 | 0 | 28 (77.8%)" and "SFAR perioperative + ICU nutrition,
+3 Sep 2026 | 40 | 11 (27.5%) | 16 (40.0%)".**
+
+**FOURTH FAILURE OF THE SAME KIND IN A WEEK: 8–9 Dec "the guidance route cannot see today"; 10 Dec "a
+re-reading will be substantially smaller"; 13 Dec the two staging rules; today, novelty claimed for something
+already held. THE EXISTING RULES — GREP BEFORE PREDICTING, GREP BEFORE GENERALISING — NEED A THIRD CLAUSE:
+GREP BEFORE CLAIMING SOMETHING IS NEW, AND GREP BY DATE AND SOCIETY, NOT BY TITLE STRING.**
+
+**WHAT SURVIVES, AND ONE GENUINE REPLICATION.** The HAS-text grade counts are reproducible. **Nutrition:
+11 strong of 40, which MATCHES the 30 September count of 40 / 11 high-evidence EXACTLY — one count read from
+the SFAR text in September, one from the HAS text yesterday, by different routes, agreeing. That is a real
+independent replication and it is the one good thing to come out of the duplicate.**
+**UVIH DOES NOT REPLICATE: 30 September recorded 36 recommendations and 28 expert opinions; yesterday I
+counted 39 recommendations, 30 AE, 4 weak, 4 ABS and 1 regulatory obligation. BOTH CANNOT BE RIGHT. The HAS
+and SFAR versions may number differently, or one count is wrong. LOGGED AS UNRESOLVED, NOT PAPERED OVER.**
+
+### THE ACTUAL NEW ITEM, AND WHY IT MATTERS TO THE MONITORING THREAD
+
+`10.62675/2965-2774.20260005`, AMIB guidelines on circulatory shock, *Critical Care Science* 2026;38:e20260005.
+**Journal page 27 Nov 2026; Europe PMC firstPub 4 Dec, idate 12 Dec. Used the journal's date and said so.**
+**GRADE, 26 PICO questions, 17 experts + 1 methodologist, QUIPS / ROB 2 / QUADAS-2.**
+**COUNTED THE RIGHT WAY THIS TIME, AFTER YESTERDAY'S REGEX MISCOUNT: each of the 26 located and read
+individually, and the strength tag CROSS-CHECKED AGAINST THE RECOMMENDATION'S OWN VERB (GRADE convention —
+"we recommend" = strong, "we suggest" = conditional). THE TWO SIGNALS AGREE ON ALL 26. Two independent signals
+agreeing is what the fragment rule actually asks for; a single regex is not.**
+**STRONG 6 (23.1%) · CONDITIONAL 18 (69.2%) · BPS 2 (7.7%) · HIGH CERTAINTY ONLY 4 (15.4%).**
+
+**THE FINDING WORTH CARRYING: STRENGTH AND CERTAINTY COME APART, AND THIS DOCUMENT GRADES THEM SEPARATELY AND
+VISIBLY. The mini-fluid challenge and plethysmographic/pulsatility indices rest on HIGH CERTAINTY and are
+graded only CONDITIONAL; the passive leg raise rests on high certainty and is graded STRONG.**
+**HIGH-CERTAINTY EVIDENCE THAT A TEST PREDICTS FLUID RESPONSIVENESS IS NOT CONFIDENCE THAT USING IT HELPS. The
+monitoring thread has been circling that distinction for two months (20 Oct closed-loop oxygen · 8 Dec IVC
+distensibility · 10 Dec airway-signal effort · 11 Dec clinical effort assessment · 12 Dec processed EEG ·
+14 Dec ULTV through bypass). HERE IT IS BUILT INTO A GUIDELINE'S STRUCTURE RATHER THAN INFERRED BY THIS
+ARCHIVE, which is much stronger evidence for the claim than another single paper.**
+**AND THE THREAD'S SUBJECTS ARE ALL IN THE TABLE, ALL CONDITIONAL OR BPS: cIVC · dIVC (recommendation 19 — THE
+SUBJECT OF THE 8 DECEMBER PAPER WITH 62.7% INDIVIDUAL RECLASSIFICATION, now written as guidance) · VExUS ·
+lung ultrasound score · ultrasound-guided fluid removal · CVP as trend · EVLWI (very low certainty).**
+**WHY 4/26: the four high-certainty recommendations are ALL fluid-responsiveness tests — the one question in
+the document answerable by diagnostic accuracy against a measurable reference standard. Perfusion markers are
+graded against mortality and are observational by construction; a MAP target needs a randomised trial OF A
+TARGET. THE CERTAINTY GRADIENT FOLLOWS THE STUDY DESIGN EACH QUESTION ADMITS, not the panel's diligence —
+the same mechanism behind the 0/39 of an organisational guideline.**
+**FIRST IN THIS ARCHIVE: AN ENVIRONMENTAL FOOTPRINT RATING ON EVERY RECOMMENDATION, with cost-effectiveness
+and equity. The nearest comparator, the 2026 ESAIC mitigation consensus `10.1097/eja.0000000000002420`
+(idate 4 Jul 2026, in the notes, never an item), is a document ABOUT environmental impact. THIS IS THE FIRST
+GUIDELINE SEEN HERE TREATING FOOTPRINT AS AN ORDINARY ATTRIBUTE OF A CLINICAL RECOMMENDATION.**
+**A COMPARISON DELIBERATELY NOT ATTEMPTED: ESICM's Nov 2025 circulatory shock guidelines, 50 statements,
+`10.1007/s00134-025-08137-z`, on the not-held list since 6 December and STILL UNOBTAINED. Two societies, one
+question, a year apart. The comparison is obvious and CANNOT BE MADE HONESTLY UNTIL THE TEXT IS READ, and
+saying so is better than making it from abstracts. THIS IS NOW THE HIGHEST-VALUE NOT-HELD DOCUMENT.**
+
+### RETRIEVAL ROUTE RECORDED
+
+**criticalcarescience.org: `https://doi.org/<doi>` resolves to the article landing page (HTTP 200), whose
+rendered TEXT is only ~10,000 characters — a landing page, not the article. The full PDF URL is present in the
+RAW HTML under `/wp-content/uploads/sites/7/articles_xml/<slug>/<slug>.pdf` and downloads freely (10.7 MB).
+Europe PMC marks this record `inEPMC=N`, `isOpenAccess=N`, "Subscription required" — WHICH IS WRONG FOR THIS
+JOURNAL. DO NOT TRUST THE EUROPE PMC ACCESS FLAG AS A REASON NOT TO TRY THE PUBLISHER.**
+**AND ON EXTRACTION: `pdftotext -layout` on this two-column PDF scattered the grade tags away from their
+recommendations; PLAIN `pdftotext` (no -layout) put each recommendation and its grade in one readable block.
+For two-column journal PDFs, TRY BOTH — layout preserves tables, plain preserves reading order.**
+
+### PROCESS
+
+**pubType 52, title 19, 68 unique, filter kept 26, classifier 24 PRIMARY / 2 SECONDARY / 0 OTHER; recall
+fixture 37 → 8 with 6/6 true positives. ONE new record; the other 25 held, each confirmed by OPENING the
+matching entry.** Title route hit one HTTP 502 and `epmc_all` retried and recovered — the retry logic earning
+its place.
+**Yesterday's HAS dating oddity is RESOLVED and now sourced: the nutrition page's "mis en ligne 23 avr. 2026",
+which pre-dates the Collège adoption, is the NOTE DE CADRAGE's posting date (27 April for the companion
+document). The inference recorded yesterday was right; it is now evidence rather than inference.**
+**AND THE PRACTICAL CONSEQUENCE FOR THE HAS-ROUTE QUESTION LOGGED YESTERDAY: HAS IS A DUPLICATE SOURCE FOR
+SFAR DOCUMENTS, NOT A MISSING ONE. The value of adding a has-sante.fr route is therefore much lower than
+yesterday's entry claimed. It may still be worth having for documents HAS labels from societies that do not
+publish them as prominently — but that is now a question, not a conclusion.**
