@@ -9625,3 +9625,125 @@ consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec, AND NOT REVISITED TODAY); `asaio j` (10 Dec);
 `standards` (11 Dec); positional classifier rule.** **DO NOT RECONCILE the brief query's terms with the
 filter's.** **Pre-coverage backlog five, unchanged.**
+
+---
+
+## 2026-12-14 — BRIEF: two retractions of my own rules, and the leads fault finally discharged
+
+**SWEEP:** title 67, journal 6, **both shortfall zero**, 70 unique (57 MED, 11 PMC, 2 PPR), 14 zero-abstract.
+**FILTER KEPT ALL 70 — first time this month it has dropped nothing.** Monday reading a weekend cohort.
+
+### TWO CLAIMS I WROTE AS RULES YESTERDAY, BOTH FALSIFIED TODAY
+
+**13 DECEMBER RE-READ: MED 5,065 → 5,066 (+1) · PMC 520 → 468 (−52, −10%) · PPR 176 → 176 (0).**
+**(a) "MEDLINE IS FIXED TO THE RECORD FROM THE FIRST READING ONWARDS" — FALSE. It moved by one. 0.02% and
+practically nothing, but I wrote it as an ABSOLUTE and one record falsifies an absolute. CORRECT FORM: the
+MEDLINE component is STABLE TO WITHIN A RECORD OR TWO.**
+**(b) "RETENTION AFTER ONE DAY IS ROUGHLY A QUARTER TO A THIRD" — FALSE. 10 Dec −67%, 12 Dec −75%,
+13 Dec −10%. A quantity taking 10/67/75% HAS NO CHARACTERISTIC VALUE. Reporting a range off two observations
+is the SAME ERROR as 11 December's shrinking-sweep prediction.**
+**NEW RULE, COMPANION TO "GREP BEFORE PREDICTING": GREP BEFORE GENERALISING, AND COUNT HOW MANY OBSERVATIONS
+A RULE RESTS ON BEFORE CALLING IT ONE. Two is not enough. It has now cost three retractions in six days.**
+**HYPOTHESIS, LABELLED AS SUCH: the fall tracks STARTING COHORT SIZE — 3,045→996, 4,871→1,206, 520→468. A large
+same-day PMC cohort loses most of itself, a small one loses little; consistent with a large PROVISIONAL
+same-day batch being re-dated rather than uniform decay. NOT ESTABLISHED: two large + one small, and 13 Dec was
+a SUNDAY, so cohort size and day-of-week are CONFOUNDED and cannot be separated by these data.
+**THE TEST IS A SMALL-COHORT WEEKDAY.** **14 Dec PMC = 545 → next baseline.**
+
+### THE LEADS FAULT IS DISCHARGED — FIFTH DAY, FIXED
+
+**DOIs pulled in ONE QUERY BATCH BEFORE ANY ITEM WAS DRAFTED, exactly as the 12 December fix specified.**
+Yesterday's three unidentified leads now resolve to six: `10.1097/aco.0000000000001731` (MICS anaesthetic
+techniques) · `10.1097/aco.0000000000001728` (lung transplantation consensus statements) ·
+`10.1097/aco.0000000000001740` (EECC trauma framework) · `10.1097/aco.0000000000001734` (bronchopleural
+fistula) · `10.1097/aco.0000000000001729` (LLMs for cardiac surgical risk) · `10.1097/aco.0000000000001735`
+(obstetric anaesthesia and obstetric violence) · `10.1097/aco.0000000000001738` (military-civilian trauma
+partnerships) · `10.1186/s12890-026-05120-2` (mechanical ventilation vs HFNO, BMC Pulm Med).
+**ALL EIGHT CHECKED AGAINST THE ARCHIVE: ALL NEW, NONE HELD.**
+
+**PUBLISHED (four items):** `10.1053/j.jvca.2026.11.033` (ULTV during CPB, RCT) ·
+`10.64898/2026.12.11.26370210` (**medRxiv PREPRINT** — intraoperative hypotension quality indicator) ·
+`10.1016/j.jagp.2026.11.007` (delirium severity inter-rater reliability) · `10.1016/j.hrtlng.2026.103036`
+(new-onset antidepressant after cardiothoracic ICU).
+
+**ITEM 1 — ULTV 3–4 mL/kg + PEEP 5–8 during aortic cross-clamp vs COMPLETE APNOEA, elective CABG, randomised,
+PARTICIPANT- AND ASSESSOR-BLINDED, single centre.** **DE higher by 0.90 cm (0.56–1.18) pre-extubation and
+0.92 cm (0.60–1.30) at 24 h, both p<0.001; mixed-effects adjusted MD 0.71 cm (0.55–0.87). Extubation shorter,
+atelectasis less severe. ICU LOS NO DIFFERENCE — and THE CONCLUSION DECLINES TO CLAIM IT DID.**
+**MONITORING THREAD, NOW SIX ENTRIES — and this one differs: an INTERVENTION, not a monitor, so the
+surrogate-to-outcome gap is a question a larger trial CAN settle. The authors say exactly that.**
+**Counterpoint to yesterday's item 2 (P = 0.964 reported as "hastened shock resolution"): same structure,
+opposite discipline. WORTH NAMING BOTH.** 18-day publication-to-index gap.
+
+**ITEM 2 — THE QUALITY INDICATOR IS PARTLY A FACT ABOUT THE SOFTWARE. medRxiv PREPRINT, NOT PEER REVIEWED,
+said so on the page.** MOVER (1,690 confirmation / 730 discovery / 49,956 post hoc) + VitalDB (1,363 / 3,544).
+**Spec-approximation vs research engine kappa 0.935–0.950 (reassuring). BUT five-minute median aggregation in
+arterial-line cases moved the flagged proportion by 6.3–11.6 PERCENTAGE POINTS, kappa down to 0.740–0.835.**
+**THE FINDING THAT SHOULD TRAVEL: 18–22% OF COHORT CASES WERE INDETERMINATE AND COUNTED AS UNFLAGGED. An
+unmeasured interval and a measured-normal interval are being treated as identical, AND THE ERROR IS NOT
+RANDOM — the patchiest monitoring records are not the calmest operations.**
+**WHAT KEEPS IT FROM BEING A DATA-QUALITY COMPLAINT: (a) the association is real, OR 1.12 per 10 min <65 mmHg
+(1.06–1.19); (b) minutes added almost NOTHING beyond the binary ≥15-min indicator, 1.07 (1.00–1.14) — an
+argument FOR the simple indicator.** **Hypothesis registered AFTER discovery, BEFORE unpermuting confirmation
+outcomes; much of the detail is author-labelled post hoc; aggregation-loser risk REMAINED UNCERTAIN, so
+reclassification is shown, MISCLASSIFICATION OF THE PATIENTS WHO MATTER IS NOT.**
+**CONNECTS TO YESTERDAY'S ITEM 1 ONE LEVEL DOWN: a uniform format concealing what is underneath — there a
+guideline's GRADE mix, here a department's hypotension rate.**
+
+**ITEM 3 — AND THE METHOD SENTENCE IS THE HEADLINE.** 46 participants, 7 independent reviewers, identical
+packets, severity 0–10, before/after modified-Delphi consensus. **Severity κ 0.82 (0.74–0.88) → 0.93
+(0.89–0.95). Presence κ 0.75 (0.62–0.85) → 0.79 (0.67–0.89).**
+**THE CARELESS READING IS "RATERS AGREE MORE ABOUT SEVERITY THAN ABOUT PRESENCE". THE ABSTRACT'S OWN METHOD
+SENTENCE DISSOLVES MOST OF IT: severity used QUADRATIC AGREEMENT WEIGHTS (partial credit for near-misses);
+presence counted ONLY IDENTICAL RATINGS. A weighted κ and an unweighted binary κ ARE NOT THE SAME STATISTIC.
+QUOTED RATHER THAN PARAPHRASED FOR EXACTLY THIS REASON.**
+**WHAT SURVIVES: consensus moved severity 0.82→0.93 and presence 0.75→0.79 only. Discussion CALIBRATED THE
+SCALE AND DID NOT RESOLVE THE THRESHOLD — if the threshold problem were informational, shared packets plus a
+Delphi meeting should have fixed it.**
+**FIRST DIRECT MEASUREMENT OF THE DEFINITIONAL COMPONENT IN THE ARCHIVE'S SIX-FIGURE DELIRIUM TALLY (FFN ≥25% ·
+33.3% CAM · 24.1% · 22.5% · 15.0% hyperactive-on-drugs · RAGA 5.1%). SUPPORTS the standing note that part of
+the spread is definitional, not only ascertainment.**
+**LIMITS: NOT ICU PATIENTS (acute medical, elective surgical, nursing home) — ICU assessment runs through
+sedation, ventilation and inability to interview, so agreement there is unlikely to be better. 46 participants
+is a reliability substudy; see the 0.62–0.85 initial presence interval.** 26-day gap.
+
+**ITEM 4 — 27,006 Swedish cardiothoracic ICU survivors, no antidepressant in prior 6 months. 2,051 (7.6%)
+initiated within 12 months.** **Risk factors: psychiatric comorbidity OR 3.29 (2.76–3.93) · ICU STAY >7 DAYS
+OR 3.44 (2.96–3.99) · substance use 1.70 · Charlson >1 1.60 · MALE SEX OR 0.67 (0.61–0.75).**
+**MORTALITY aHR 1.91 (1.39–2.64).**
+**THE DESIGN DECISION WORTH COPYING: mortality counted DAYS 366–547, AFTER the exposure window closed. That
+removes the reverse-causation artefact in which dying patients accumulate prescriptions on the way out.**
+**AUTHORS EXPLICITLY DECLINE THE CAUSAL READING — "a marker of psychological distress rather than a causal
+agent". Right, and worth praising.**
+**THE NUMBER THEY DO NOT INTERPRET AND I DID: MALE SEX OR 0.67 HAS TWO OPPOSITE READINGS — less distress, or
+less distress RECOGNISED AND TREATED. When the exposure is A DISPENSED PRESCRIPTION, UNDER-TREATMENT AND
+ABSENCE OF ILLNESS ARE INDISTINGUISHABLE BY CONSTRUCTION. Same ascertainment problem as the voluntary
+registries (9 Dec methadone, 13 Dec webAIRS) in a new guise: THE MEASURED QUANTITY IS A CLINICAL RESPONSE.**
+**ACTIONABLE: ICU stay >7 days is the only risk factor visible at the bedside without a register linkage, and
+it is as large as psychiatric comorbidity.** 1-day gap.
+
+**HELD AS A LEAD, WITH ITS IDENTIFIER:** `10.1186/s12873-026-01790-7` — **ONSD for neurological prognostication
+after cardiac arrest, SR/MA, 17 studies / 1,157 patients (≈68 per study). OR 8.97 (5.51–14.61), AUC 0.82
+(0.79–0.86), sens 72%, spec 81%. DEEKS' TEST FOR PUBLICATION BIAS P = 0.01, trim-and-fill stable.
+82-DAY PUBLICATION-TO-INDEX GAP.** **LAG SERIES NOW: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83.** Monitoring
+thread candidate; decide whether to publish or keep as a lead.
+
+**STILL OUTSTANDING:** **re-read 14 Dec whole-db PMC (baseline 545) — AND LOOK FOR A SMALL-COHORT WEEKDAY to
+separate cohort size from day of week** · **decide on the ONSD meta-analysis (`10.1186/s12873-026-01790-7`)** ·
+**the eight captured Curr Opin / BMC Pulm Med leads — triage, several are consensus-statement reviews that may
+belong to the WATCH not the brief** · **check HAS systematically; decide whether a has-sante.fr route belongs
+in the watch** · **are there other HAS-labelled SFAR/SRLF/SFMU documents adopted in 2026 and not held?** ·
+**EXTEND the strength-profile comparison, counted BLIND, before generalising the subject-matter claim** ·
+**OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM
+pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set; labelled set
+4 FP + 2 TP** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January ·
+paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits
+Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes (SFAR/SFCTCV/SFMU) · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec, not revisited 13 Dec either); `asaio j` (10 Dec);
+`standards` (11 Dec); positional classifier rule.** **DO NOT RECONCILE the brief query's terms with the
+filter's.** **Pre-coverage backlog five, unchanged.** **OLDER-BUT-POPULAR: discharged 12 Dec (MENDS2); next
+due within a week or so.**

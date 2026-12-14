@@ -16068,3 +16068,125 @@ behind a JavaScript bot wall. Document links are absent from the rendered text b
 hrefs from source rather than from text. RECORDED AS A WORKING ROUTE FOR has-sante.fr.**
 **`verify_page.py` FAILED first run — body line 45 at 113 visible chars; rewrapped, PASS. Eighth consecutive
 day the line-length rule caught something.**
+
+---
+
+## 2026-12-14 — the cost of generalising from two observations, counted
+
+### TWO RULES WRITTEN YESTERDAY, BOTH FALSIFIED TODAY — AND THE PATTERN IS THE POINT
+
+**13 December re-read, 24 h after the baseline: MED 5,065 → 5,066 (+1) · PMC 520 → 468 (−52, −10%) ·
+PPR 176 → 176 (0).**
+
+**CLAIM (a), WRITTEN YESTERDAY: "MEDLINE IS FIXED TO THE RECORD FROM THE FIRST READING ONWARDS." FALSE.**
+It moved by one record in 5,065 — 0.02%, practically nothing. **But it was written as an ABSOLUTE, and an
+absolute is falsified by one counterexample. The claim the data actually supported, and which I should have
+written, is that the MEDLINE component is STABLE TO WITHIN A RECORD OR TWO.** The difference is not pedantry:
+a reader who trusts "fixed to the record" will treat any movement as a fault in the instrument.
+
+**CLAIM (b), WRITTEN YESTERDAY: "RETENTION AFTER ONE DAY IS ROUGHLY A QUARTER TO A THIRD." FALSE, AND WORSE.**
+10 December fell 67%. 12 December fell 75%. 13 December fell 10%. **A quantity taking values of 10%, 67% and
+75% has no characteristic value at all, and quoting a range derived from the first two observations was
+exactly the 11 December error repeated: a generalisation built on too little, stated with more confidence than
+its base.**
+
+**THE TALLY, BECAUSE IT IS THE ARGUMENT: THREE RETRACTIONS IN SIX DAYS, ALL THE SAME SHAPE.**
+**8–9 Dec "the guidance route cannot see today" (falsified 10 Dec) · 10 Dec "a re-reading of 10 December will
+be substantially smaller" (falsified 11 Dec) · 13 Dec the two above (falsified today).**
+**EVERY ONE WAS A RULE INFERRED FROM ONE OR TWO OBSERVATIONS AND WRITTEN IN THE LANGUAGE OF A MECHANISM.**
+**THE EXISTING RULE — GREP THE NOTES BEFORE PREDICTING — IS NECESSARY AND WAS NOT SUFFICIENT, BECAUSE NONE OF
+THESE FAILED FOR WANT OF A PRIOR OBSERVATION. THEY FAILED FOR WANT OF ENOUGH OF THEM.**
+**COMPANION RULE, ADDED TODAY: BEFORE WRITING A RULE, COUNT THE OBSERVATIONS IT RESTS ON AND PUT THE COUNT IN
+THE SENTENCE. TWO IS NOT A RULE. "TWICE NOW, X" IS AN HONEST SENTENCE; "X HAPPENS" IS NOT.**
+
+**THE REPLACEMENT HYPOTHESIS, LABELLED AS ONE AND NOT AS A FINDING.** The three falls track the size of the
+starting cohort: 3,045 → 996, 4,871 → 1,206, 520 → 468. **A large same-day PMC cohort loses most of itself; a
+small one loses little. That fits a large PROVISIONAL same-day batch being re-dated rather than a uniform
+daily decay, and it would explain all three observations with one mechanism.**
+**WHY IT IS NOT YET A FINDING: two large observations and one small one, and 13 DECEMBER WAS A SUNDAY. Cohort
+size and day of week are CONFOUNDED in this data and cannot be separated by it. THE TEST IS A SMALL-COHORT
+WEEKDAY, and until one appears the hypothesis stays a hypothesis.** 14 December's PMC component is 545.
+
+### THE LEADS FAULT IS DISCHARGED — THE FIX WORKED ON FIRST APPLICATION
+
+**For four consecutive days (10, 11, 12, 13 December) this archive wrote placeholder or missing identifiers
+into its notes for documents it had seen and not resolved. The diagnosis recorded on 12 December was ORDERING,
+NOT RESOLVE: pull every lead's DOI in one query BEFORE drafting the leads paragraph.**
+**TODAY THAT WAS DONE FIRST, BEFORE A SINGLE ITEM WAS WRITTEN, and the three leads left unidentified yesterday
+resolved into eight identifiers in three queries. All eight were then dedupe-checked; all new.**
+**THE GENERAL LESSON IS ABOUT WHERE A FIX GOES: the defect was never ignorance of how to resolve a DOI. It was
+that resolution came after drafting, when the draft had already created pressure to write something.
+A PROCESS FAULT NEEDS A PROCESS FIX — A DIFFERENT ORDER OF OPERATIONS, NOT MORE CARE AT THE SAME STEP.**
+
+### A METHOD SENTENCE THAT WAS THE HEADLINE (ITEM 3)
+
+`10.1016/j.jagp.2026.11.007`: delirium severity κ 0.82 → 0.93 after consensus; delirium PRESENCE κ 0.75 → 0.79.
+**THE AVAILABLE HEADLINE — "raters agree more about how severe a delirium is than about whether it exists" —
+IS A STRIKING INVERSION AND MOSTLY AN ARTEFACT. The abstract's own method sentence says severity used
+QUADRATIC AGREEMENT WEIGHTS, giving partial credit for near-misses on a 0–10 scale, while presence counted
+ONLY IDENTICAL RATINGS. A quadratically weighted κ and an unweighted binary κ are not the same statistic and
+comparing them directly overstates the contrast.**
+**THIS IS THE THIRD TIME IN A WEEK THAT QUOTING A SENTENCE VERBATIM RATHER THAN PARAPHRASING IT HAS CHANGED
+WHAT THE PAPER SAYS (12 Dec truncated ASA date, 13 Dec hydrocortisone P = 0.964, today). THE RULE IS EARNING
+ITS KEEP: QUOTE THE METHOD SENTENCE, NOT ONLY THE RESULT SENTENCE.**
+**WHAT SURVIVES THE CORRECTION AND IS WORTH HAVING: consensus discussion moved severity a long way and
+presence almost not at all. DISCUSSION CALIBRATED THE SCALE AND DID NOT RESOLVE THE THRESHOLD — and if the
+threshold problem were informational, identical packets plus a Delphi meeting should have fixed it.**
+**FIRST DIRECT MEASUREMENT IN THIS ARCHIVE OF THE DEFINITIONAL COMPONENT IN THE SIX-FIGURE DELIRIUM TALLY. The
+standing note said part of the spread is definitional and not only ascertainment; trained reviewers with
+identical information disagreeing about presence at κ 0.75 supports it. NOT ICU PATIENTS, so it bounds the
+claim rather than settling it.**
+
+### TWO PAPERS ON THE SAME PROBLEM AT DIFFERENT SCALES
+
+**`10.64898/2026.12.11.26370210` (medRxiv, NOT PEER REVIEWED, stated as such on the page): a 15-minute
+intraoperative hypotension quality indicator computed two defensible ways agrees at κ 0.935–0.950, but
+FIVE-MINUTE MEDIAN AGGREGATION MOVES THE FLAGGED PROPORTION BY 6.3–11.6 PERCENTAGE POINTS in arterial-line
+cases (κ 0.740–0.835). AND 18–22% OF COHORT CASES WERE INDETERMINATE YET COUNTED AS UNFLAGGED — an unmeasured
+interval treated as a measured-normal one, WITH A NON-RANDOM DIRECTION, since the patchiest monitoring records
+are not the calmest operations.**
+**WHAT SAVES IT FROM BEING A DATA-QUALITY COMPLAINT: the association is real (OR 1.12 per 10 min <65 mmHg,
+1.06–1.19) AND minutes add almost nothing beyond the binary indicator (1.07, 1.00–1.14) — an argument FOR the
+simple threshold. Hypothesis registered after discovery and before unpermuting confirmation outcomes; much of
+the detail is AUTHOR-LABELLED POST HOC; the risk in patients who lost the flag REMAINED UNCERTAIN, so the paper
+shows RECLASSIFICATION, not misclassification of the patients who matter.**
+**THE CONNECTION TO YESTERDAY'S LEAD, WHICH IS WHY BOTH ARE WORTH HOLDING TOGETHER: the SSC analysis found a
+uniform format concealing a well-evidenced core inside a larger conditional body. THIS IS THE SAME DEFECT ONE
+LEVEL DOWN — a single reported hypotension rate conceals a computation rule, a coverage assumption and a fifth
+of its cases that nobody could classify. In both cases the remedy is the same and cheap: STATE THE RULE.**
+
+### THE COUNTERPOINT WORTH NAMING (ITEM 1)
+
+`10.1053/j.jvca.2026.11.033`: ULTV through CPB vs complete apnoea, **participant- and assessor-blinded** —
+which matters when the endpoint is a human-made ultrasound measurement. **DE adjusted MD 0.71 cm (0.55–0.87),
+extubation shorter, atelectasis less severe, ICU LENGTH OF STAY UNCHANGED — AND THE CONCLUSION SAYS SO AND
+ASKS FOR A LARGER MULTICENTRE TRIAL.**
+**PUT BESIDE YESTERDAY'S HYDROCORTISONE ABSTRACT (P = 0.964 reported as "hastened shock resolution") THESE ARE
+THE SAME STRUCTURE WITH OPPOSITE DISCIPLINE, AND NAMING BOTH IS MORE USEFUL THAN PRAISING OR CRITICISING
+EITHER ALONE.**
+**MONITORING THREAD, SIXTH ENTRY, AND THE FIRST THAT IS AN INTERVENTION RATHER THAN A MONITOR — so here the
+surrogate-to-outcome gap IS settleable by a bigger trial, which is not true of a measurement device.**
+
+### AN ASCERTAINMENT PROBLEM IN A NEW GUISE (ITEM 4)
+
+`10.1016/j.hrtlng.2026.103036`, 27,006 Swedish cardiothoracic ICU survivors. **Mortality counted DAYS 366–547,
+after the 12-month exposure window closed — which removes the reverse-causation artefact where dying patients
+accumulate prescriptions on the way out. A DESIGN DECISION WORTH COPYING.** aHR 1.91 (1.39–2.64); authors
+explicitly read initiation as a MARKER, not an agent.
+**THE NUMBER THEY LEAVE UNINTERPRETED: MALE SEX OR 0.67 (0.61–0.75) FOR STARTING AN ANTIDEPRESSANT. Two
+opposite readings — less distress, or less distress RECOGNISED AND TREATED. WHEN THE EXPOSURE IS A DISPENSED
+PRESCRIPTION, UNDER-TREATMENT AND ABSENCE OF ILLNESS ARE INDISTINGUISHABLE BY CONSTRUCTION.**
+**THIS IS THE VOLUNTARY-REGISTRY DENOMINATOR PROBLEM (9 Dec methadone, 13 Dec webAIRS) GENERALISED: whenever
+the measured quantity is A CLINICAL RESPONSE rather than a clinical state, the measurement carries the
+clinicians' biases, not only the patients' risks. WORTH CARRYING AS A STANDING CHECK.**
+
+### PROCESS
+
+**Sweep: title 67, journal 6, both shortfall zero, 70 unique (57 MED, 11 PMC, 2 PPR), 14 zero-abstract.
+THE SCOPE FILTER KEPT ALL 70 — the first time this month it has dropped nothing, which is a property of a
+narrow sweep query meeting a thin weekend cohort, not of the filter.**
+**`verify_page.py`: FOUR failures across three runs — three over-long lines, then a FOURTH CREATED BY MY OWN
+REWRAP, which merged a sentence onto the following line and pushed it to 123 chars. NOTE FOR NEXT TIME: a
+rewrap that edits across a line boundary must include the whole following line in the replacement, or it
+lengthens what it was meant to shorten.** PASS on the fourth run.
+**Lag series extended: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83. Today's four items: 1, 18, 26 and 1 days.**
