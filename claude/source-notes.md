@@ -16402,6 +16402,17 @@ so rather than assuming either way.**
 **Sweep: title 240, journal 55, both shortfall zero, 280 unique (192 MED, 70 PMC, 18 PPR), 120 zero-abstract,
 filter kept 277 of 280 — a large Tuesday after two thin days.** 134 MED records with abstract > 900 read by
 title.
+**A NEW FAILURE MODE, CAUGHT ONLY BY `scan_rendered.py` AND WORTH THE FILE IT IS WRITTEN IN.**
+`verify_page.py` passed, the page published, and the rendered scan returned ASTERISKS=4. **Cause: item 2's
+blockquote quoted a risk difference written by the journal as "- 2.0% points", and the rewrap put that at the
+START of a blockquote line. Markdown read `> - 2.0% points` AS A LIST ITEM, which split the enclosing `**`
+span and printed four literal asterisks on the live page.**
+**NEITHER CHECK COULD HAVE CAUGHT IT ALONE: `verify_page.py` counts `**` and finds them BALANCED, because they
+are; the breakage is in how the renderer nests a list inside emphasis. ONLY THE RENDERED SCAN SEES IT.**
+**RULE ADDED: NO BLOCKQUOTE LINE MAY BEGIN WITH `- `, `* `, `+ ` OR A DIGIT-DOT. When a quoted passage has a
+leading minus sign — which journals use for negative risk differences constantly — WRAP SO THE SIGN ENDS THE
+PREVIOUS LINE. Fixed by moving the wrap point one token left and republished.**
+**THIS IS WHY THE RENDERED SCAN RUNS AFTER PUBLICATION AND NOT INSTEAD OF IT.**
 **`verify_page.py` PASSED FIRST RUN — the first time this month. The nine-day run of line-length failures is
 broken, and the reason is mechanical: the blockquotes were wrapped at roughly 105 characters while writing
 rather than at the limit, leaving margin for the invisible-character count.**
