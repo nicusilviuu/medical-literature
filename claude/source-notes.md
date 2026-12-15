@@ -16305,3 +16305,104 @@ document). The inference recorded yesterday was right; it is now evidence rather
 SFAR DOCUMENTS, NOT A MISSING ONE. The value of adding a has-sante.fr route is therefore much lower than
 yesterday's entry claimed. It may still be worth having for documents HAS labels from societies that do not
 publish them as prominently — but that is now a question, not a conclusion.**
+
+---
+
+## 2026-12-15 — a prediction from fourteen weeks ago came true, and grepping found it
+
+### THE THING THAT WENT RIGHT, AND WHY IT IS THE SAME RULE THAT KEPT GOING WRONG
+
+**Before drafting item 1 I searched the archive for "PEITHO". It returned `_briefs/2026-09-01.md`, the
+PRAGUE-26 entry, which had already stated the exact question PEITHO-3 answers.**
+That entry wrote that the haemorrhage trade-off has been *the central problem with lytic therapy in submassive
+PE since PEITHO (NEJM 2014)*, that *the whole promise of the catheter-directed approach is that lower doses
+avoid that trade-off*, and that PRAGUE-26 was **"consistent with that promise without demonstrating it."**
+**PEITHO-3 tests the systemic reduced-dose version of that promise, double-blind rather than open-label, and it
+did not hold: six major bleeds against none, two intracranial, in 795 patients, with no efficacy to set against
+them.**
+**THE RULE THAT PRODUCED THIS IS THE SAME ONE WHOSE ABSENCE PRODUCED FOUR RETRACTIONS BETWEEN 8 AND 14
+DECEMBER — GREP THE ARCHIVE BEFORE WRITING. Used before predicting, it prevents a false claim. Used before
+drafting an item, IT FINDS A TRUE ONE THAT WOULD OTHERWISE HAVE BEEN MISSED. The same ten seconds of work;
+the difference is only whether it happens before or after the sentence is written.**
+**THIS IS THE ARGUMENT FOR THE DISCIPLINE, AND IT IS STRONGER THAN THE ARGUMENT FROM THE RETRACTIONS. An
+archive that is only grepped defensively is a liability register. One grepped before every item is a
+hypothesis generator.**
+
+### THE STAGING HYPOTHESIS PASSED A TEST CHOSEN BEFORE THE DATA
+
+**Yesterday: retracted "retention is roughly a quarter to a third", kept the cohort-size hypothesis AS a
+hypothesis, and named the test — A SMALL COHORT ON A WEEKDAY, because 13 December confounded small cohort with
+Sunday. 14 December was a Monday at PMC 545.**
+**RESULT: MED 1,821 → 1,821 (ZERO) · PMC 545 → 450 (−17.4%) · PPR 104 → 104 (ZERO).**
+
+| Date | Day | PMC baseline | Next day | Fall |
+| --- | --- | --- | --- | --- |
+| 10 December | Thursday | 3,045 | 996 | −67% |
+| 12 December | Saturday | 4,871 | 1,206 | −75% |
+| 13 December | Sunday | 520 | 468 | −10% |
+| 14 December | Monday | 545 | 450 | −17% |
+
+**TWO LARGE FALLS ON A THURSDAY AND A SATURDAY; TWO SMALL ON A SUNDAY AND A MONDAY. DAY OF WEEK IS CROSSED
+AGAINST THE OUTCOME. COHORT SIZE IS NOT. The confound 13 December could not resolve is resolved.**
+**FOUR OBSERVATIONS, AND THE COUNT IS IN THE SENTENCE — the rule added yesterday, applied. STILL NOT A LAW:
+four is four.**
+**MED MOVED BY EXACTLY ZERO ON BOTH SOURCES, consistent with the corrected "stable to within a record or two"
+and not with the retracted "fixed to the record".**
+**NEXT PREDICTION, PUBLISHED SO IT CAN FAIL: 15 Dec PMC = 1,616, an INTERMEDIATE cohort. The hypothesis
+requires a fall materially greater than 17% and less than 75%. A result at either end falsifies it and makes
+the ordering coincidence. One intermediate cohort is the cheapest available test and it arrives tomorrow.**
+
+### THE BOUNDARY BETWEEN BRIEF AND WATCH, DECIDED EXPLICITLY
+
+**`10.1111/anae.70465` — ICAROS recommendations on neuraxial versus general anaesthesia for hip fracture
+surgery — was found by today's brief sweep and deliberately NOT published in the brief.** It is a systematic
+review of 133 studies with a meta-analysis of 108 **and it issues practice recommendations through a 71-member
+Delphi panel with GRADE certainty ratings.**
+**THAT MAKES IT GUIDANCE. It is the exact inverse of 13 December's Surviving Sepsis Campaign analysis, which
+was a research article ABOUT guidelines and therefore went to the brief. THE TEST THAT SEPARATES THEM: does
+the document ISSUE recommendations, or STUDY them? ICAROS issues; the SSC paper studies.**
+**Recorded because the boundary will come up again and the archive should decide it the same way twice.**
+
+### A PUBLICATION-TO-INDEX GAP OF 84 DAYS, THE LONGEST YET
+
+`10.1186/s12937-026-01392-w`: firstPub 22 September, indexed 15 December. **SERIES NOW: ILCOR 33 · ISHLT 36 ·
+ONSD 82 · SSC 83 · PHOSPHATE 84.** The three longest are all from the last four days of sweeps.
+**WHAT THAT MEANS FOR THE WATCH, RESTATED BECAUSE IT KEEPS MATTERING: a same-day zero from any route is
+uninformative, and THE LOOKBACK WINDOW IS THE MECHANISM BY WHICH ANYTHING IS SEEN AT ALL.**
+
+### THREE WAYS A RESULT CAN BE SELECTED BY ITS OWN OUTCOME — ALL THREE IN ONE WEEK
+
+**13 Dec, webAIRS paediatric incidents: a VOLUNTARY REGISTRY records what people chose to report, so it gives
+a shape and no incidence.**
+**14 Dec, Swedish antidepressant cohort: THE EXPOSURE IS A CLINICAL RESPONSE (a dispensed prescription), so
+under-treatment and absence of illness are indistinguishable by construction.**
+**15 Dec, plasma exchange phase 1: THE COMPARISON GROUP IS DEFINED BY THE OUTCOME — blood pressure rose "in
+patients who survived and who did not experience an AE", a subgroup selected on two post-exposure events.
+Excluding everyone whose haemodynamics did not recover makes the haemodynamic improvement partly a restatement
+of the selection.**
+**GENERAL FORM WORTH CARRYING: ASK WHAT DEFINES THE DENOMINATOR, THE EXPOSURE AND THE COMPARISON GROUP, AND
+WHETHER ANY OF THE THREE IS FIXED AFTER THE EXPOSURE OCCURRED. The three cases above are the three answers.**
+
+### THE SURROGATE-DISCIPLINE RUN CONTINUES, AND ONSD APPEARS TWICE IN TWO DAYS
+
+**`10.12659/msm.954477` closes its own abstract with "Direct intracranial pressure benefit and clinical
+outcome benefit were not established." SECOND CONSECUTIVE DAY (14 Dec ULTV through bypass declined an ICU
+length-of-stay benefit it did not find).**
+**AND THE SURROGATE IS YESTERDAY'S HELD LEAD. `10.1186/s12873-026-01790-7` shows the ONSD prognostication
+literature has a significant Deeks' publication-bias test (P = 0.01); `10.12659/msm.954477` uses ONSD as a
+randomised trial's primary endpoint. TWO USES OF ONE MEASUREMENT ON CONSECUTIVE DAYS, AND THE SECOND DOES NOT
+INVALIDATE THE FIRST — publication bias in a prognostic literature says nothing about whether a within-trial
+difference is real. BOTH WERE PUT IN FRONT OF THE READER RATHER THAN ONE.**
+**THE UNANSWERED QUESTION IN ITEM 3 IS THE DECIDING ONE AND THE ABSTRACT DOES NOT ANSWER IT: WAS THE ONSD
+SONOGRAPHER BLINDED? For an operator-dependent ultrasound primary outcome nothing else matters as much. Said
+so rather than assuming either way.**
+
+### PROCESS
+
+**Sweep: title 240, journal 55, both shortfall zero, 280 unique (192 MED, 70 PMC, 18 PPR), 120 zero-abstract,
+filter kept 277 of 280 — a large Tuesday after two thin days.** 134 MED records with abstract > 900 read by
+title.
+**`verify_page.py` PASSED FIRST RUN — the first time this month. The nine-day run of line-length failures is
+broken, and the reason is mechanical: the blockquotes were wrapped at roughly 105 characters while writing
+rather than at the limit, leaving margin for the invisible-character count.**
+**LEAD DOIs PULLED BEFORE DRAFTING FOR THE SECOND DAY RUNNING. The fix is holding.**

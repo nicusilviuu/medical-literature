@@ -9868,3 +9868,159 @@ European landiolol Delphi consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
 classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
 five, unchanged.**
+
+---
+
+## 2026-12-15 — BRIEF: a prediction from 1 September came true, and the staging test passed
+
+**SWEEP:** title 240, journal 55, **both shortfall zero**, 280 unique (192 MED, 70 PMC, 18 PPR), 120
+zero-abstract, filter kept 277. 134 MED with abstract > 900 read by title. **Big Tuesday.**
+
+### THE STAGING HYPOTHESIS SURVIVED THE TEST I SPECIFIED YESTERDAY
+
+**14 DECEMBER (A MONDAY — THE SMALL-COHORT WEEKDAY TEST): MED 1,821 → 1,821 (ZERO) · PMC 545 → 450 (−95,
+−17.4%) · PPR 104 → 104 (ZERO).**
+**FOUR OBSERVATIONS, AND THE COUNT IS IN THE SENTENCE PER YESTERDAY'S RULE:**
+10 Dec Thu 3,045 → 996 (−67%) · 12 Dec Sat 4,871 → 1,206 (−75%) · 13 Dec Sun 520 → 468 (−10%) ·
+**14 Dec MON 545 → 450 (−17%).**
+**A WEEKDAY WITH A SMALL COHORT BEHAVED LIKE THE SUNDAY, NOT LIKE THE LARGE-COHORT DAYS. COHORT SIZE PREDICTS
+THE SPLIT; DAY OF WEEK DOES NOT — the two large falls are a Thursday and a Saturday, the two small a Sunday and
+a Monday. DAY OF WEEK IS CROSSED AGAINST THE OUTCOME.**
+**AND THE TEST WAS CHOSEN BEFORE THE DATA WERE SEEN. That is the opposite of 8–13 December, where claims were
+made and retracted. SAID SO ON THE PAGE, including that four observations are not many.**
+**MED moved by EXACTLY ZERO on both sources — consistent with the corrected form "stable to within a record or
+two", not with the retracted "fixed to the record".**
+**NEXT PREDICTION, STATED SO IT CAN FAIL: 15 Dec PMC = 1,616 (3× yesterday, ⅓ of 12 Dec). If the fall tracks
+cohort size, TOMORROW'S RE-READ SHOULD FALL SUBSTANTIALLY MORE THAN 17% AND LESS THAN 75%. IF IT COMES BACK AT
+10% OR 75%, THE HYPOTHESIS IS WRONG AND THE ORDERING IS COINCIDENCE.**
+**15 Dec baselines: MED 6,758 · PMC 1,616 · PPR 1,048.**
+
+### ITEM 1 — THE 1 SEPTEMBER PREDICTION, FOUND BY GREPPING BEFORE WRITING
+
+**`10.1016/s0140-6736(26)02412-8` PEITHO-3**, *Lancet*, 58 hospitals / 10 countries, **double-blind,
+placebo-controlled**, reduced-dose alteplase 0.6 mg/kg (max 50 mg) over 15 min vs placebo, both with
+therapeutic anticoagulation. 800 randomised Aug 2021 – Mar 2026, **798 ITT.**
+**PRIMARY: 14 (4%) vs 20 (5%). Adjusted ARD −1.5 pp (95.1% CI −4.3 to +1.3), OR 0.69 (0.34–1.38), p = 0.29.**
+**BLEEDING: 6/395 vs 0/400, OR 13.39 (0.82–217.59). TWO INTRACRANIAL HAEMORRHAGES, four bleeds causing
+haemodynamic compromise, NONE fatal.** **"The number of events in both treatment groups was lower than
+expected."**
+**THE ARCHIVE CALLED THIS ON 1 SEPTEMBER AND I FOUND IT BY GREPPING "PEITHO" BEFORE DRAFTING.**
+`_briefs/2026-09-01.md` on PRAGUE-26 (558 patients, composite 0.7% vs 6.8%, RR 0.10, **two intracranial bleeds
+vs none**) wrote: *the central problem with lytic therapy in submassive PE since PEITHO (NEJM 2014)* is the
+haemorrhage trade-off; *the whole promise of the catheter-directed approach is that lower doses avoid that
+trade-off*; and PRAGUE-26 is **"consistent with that promise without demonstrating it."**
+**PEITHO-3 TESTS THE SYSTEMIC LOW-DOSE VERSION, DOUBLE-BLIND, AND THE PROMISE DID NOT HOLD. HALVING THE DOSE
+DID NOT REMOVE THE INTRACRANIAL SIGNAL, AND THE EFFICACY THAT WOULD HAVE JUSTIFIED ACCEPTING IT DID NOT
+APPEAR.**
+**THE ASYMMETRY IS THE CLINICAL POINT: the efficacy interval (−4.3 to +1.3 on 34 total events) says THE TRIAL
+COULD NOT TELL. The bleeding is not uncertain in the same way — ACROSS PEITHO 2014, PRAGUE-26 AND PEITHO-3,
+EVERY TRIAL OF LYSIS IN THIS POPULATION HAS PRODUCED ICH IN THE LYTIC ARM AND NONE IN THE COMPARATOR, AT THREE
+DOSES AND TWO ROUTES. Three small signals the same way beat any one p-value.**
+**CONSEQUENCE: reduced-dose systemic alteplase NOT SUPPORTED; and the burden of proof for catheter-directed
+lysis is HIGHER than in September, because the mechanism PRAGUE-26 relied on has now been tested systemically
+and did not deliver. PRAGUE-26 is still the better result AND is open-label with 19 total events.**
+**DISCLOSURE ON THE PAGE: part-funded by BOEHRINGER INGELHEIM, the alteplase manufacturer — and the trial is
+NEGATIVE, the direction least likely to reflect sponsor influence.**
+
+### ITEM 2 — TWO MORTALITY POINTS AND FEWER DAYS AT HOME, BOTH REPORTED
+
+**`10.1186/s12937-026-01392-w`**, *Nutrition Journal* 25. **firstPub 22 Sept → idate 15 Dec = 84-DAY GAP, THE
+LONGEST THIS ARCHIVE HAS MEASURED. LAG SERIES: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83 · PHOSPHATE 84.**
+MIMIC-IV v3.1 target trial emulation, **age ≥65, first phosphate < 2.5 mg/dL within 48 h, TIME ZERO = RESULT
+AVAILABILITY** (the clinician's actual decision point — a good and easily-botched choice), clone-censor IPW.
+**7,535 patients, 2,764 (36.7%) treated within 24 h. 28-day mortality 14.8% (13.5–16.2) vs 16.8% (15.7–18.0);
+RD −2.0 pp (−3.6 to −0.3); RR 0.88 (0.79–0.98); weighted Cox HR 0.87 (0.78–0.98).**
+**ICU-free days no clear difference; HOSPITAL-FREE DAYS LOWER UNDER PHOSPHATE, −0.57 d (−1.01 to −0.13).**
+**THE TWO FINDINGS DISAGREE AND THE PAPER REPORTS BOTH. Simplest reconciliation: more survivors spend longer
+in hospital. THE PAPER DOES NOT CLAIM THAT AND NEITHER DID I.**
+**THE NUMBER THAT BOUNDS EVERYTHING: 56.7% — barely half of monitored treated patients reached ≥2.5 mg/dL. So
+the exposure is "phosphate given, with a 43% chance the deficit persisted", over unstandardised route,
+formulation and dose. IF PROMPT HETEROGENEOUS REPLACEMENT WITH A COIN-FLIP SUCCESS RATE IS WORTH TWO MORTALITY
+POINTS, THE MECHANISM IS PROBABLY NOT THE PHOSPHATE CONCENTRATION — the obvious alternative is that clinicians
+who replace promptly do other things promptly too. That is residual confounding in a sentence.**
+**AUTHORS SAY ALL OF IT: "plausible residual confounding limit clinical interpretation"; timing "exploratory
+and do not establish an optimal window"; "randomized trials should test standardized, monitored strategies."**
+
+### ITEM 3 — A SURROGATE MOVED AND THE CONCLUSION SAYS IT PROVED NOTHING
+
+**`10.12659/msm.954477`**, *Med Sci Monit* 32, firstPub+idate 15 Dec. **80 randomised**, retrograde intrarenal
+surgery in the healthy-side running position: **PCV-VG (40) vs low tidal volume with apnoeic episodes (40)**,
+primary outcome **ONSD** at five time points.
+**ONSD rose in BOTH (all P<0.001), lower with PCV-VG at 1 h (P<0.05); higher PaO2 and oxygenation index, lower
+PaCO2 and EtCO2 at 1 h; no difference in haemodynamics or complications.**
+**THE CONCLUSION'S OWN LAST SENTENCE: "Direct intracranial pressure benefit and clinical outcome benefit were
+not established." SECOND CONSECUTIVE DAY A TRIAL HAS DONE THE READER'S WORK (14 Dec ULTV declined an ICU LOS
+benefit it did not find).**
+**AND THE SURROGATE IS YESTERDAY'S HELD LEAD: `10.1186/s12873-026-01790-7`, ONSD for post-arrest
+prognostication, 17 studies / 1,157 patients, AUC 0.82, DEEKS' PUBLICATION-BIAS TEST P = 0.01. SO ON
+CONSECUTIVE DAYS: ONE PAPER USING ONSD AS AN ENDPOINT, ANOTHER SHOWING THE ONSD PROGNOSTICATION LITERATURE IS
+PROBABLY MISSING ITS NEGATIVE STUDIES. Different uses; the second does not invalidate the first; a reader
+weighing a 1-hour ONSD difference should know both.**
+**INTERNAL CONSISTENCY BETTER THAN USUAL: lower PaCO2/EtCO2 moved WITH the smaller ONSD rise, so the
+mechanism's intermediate variable tracked the surrogate.**
+**LIMITS, MOSTLY UNSTATED BY THE AUTHORS: 80 patients, single centre, AND THE ABSTRACT DOES NOT SAY WHETHER
+THE ONSD SONOGRAPHER WAS BLINDED — for an operator-dependent ultrasound primary outcome that is THE question.
+ONSD rose in both arms, so this is more-versus-less of an effect both strategies produce.**
+
+### ITEM 4 — SEVEN YEARS TO AN MTD IN SEVENTEEN PATIENTS
+
+**`10.1007/s12630-026-03252-x`**, *Can J Anaesth*. Single-centre, open-label, nonrandomised **phase 1
+3 + 3 dose escalation**, Nov 2020 – Dec 2023, **17 enrolled / 16 treated. NCT04057872 FIRST SUBMITTED 2 AUGUST
+2019.**
+**No AE at 100% PVE, one at 125%, one at 150%, all mild-to-moderate. THREE OPERATIONAL ERRORS REPORTED
+EXPLICITLY — counting mechanical failures separately from patient harm is how a feasibility study earns the
+word. MTD = 125% PVE.**
+**THE EFFICACY SENTENCE IS NOT ONE, AND ITS OWN WORDING SAYS WHY: SBP and MAP rose and noradrenaline fell "in
+patients WHO SURVIVED AND WHO DID NOT EXPERIENCE AN AE" — A SUBGROUP DEFINED BY TWO POST-EXPOSURE OUTCOMES.
+SELECTING ON SURVIVAL EXCLUDES EVERYONE WHOSE HAEMODYNAMICS DID NOT RECOVER, SO THE IMPROVEMENT IS PARTLY A
+RESTATEMENT OF THE SELECTION. Related to 14 Dec's antidepressant cohort (exposure = a clinical response); here
+it is the COMPARISON GROUP that is defined by the outcome. THE AUTHORS CALL IT "preliminary clinical efficacy
+signs" — correct weight.**
+**TIMELINE: registered Aug 2019, enrolled Nov 2020 – Dec 2023, published Dec 2026. SEVEN YEARS TO A 17-PATIENT
+REPORT, FOUR OF THEM BETWEEN LAST PATIENT AND PUBLICATION. Pandemic plus 3+3 plus surrogate consent at the
+worst moment. IT IS ALSO WHY TPE IN SEPTIC SHOCK STILL HAS NO PHASE 3 — and supports the archive's standing
+observation that guideline evidence thins in time-pressured unselected populations as a claim about WHAT IS
+FEASIBLE TO STUDY, not anyone's diligence.**
+
+### BOUNDARY CALL, AND HELD LEADS (DOIs PULLED BEFORE DRAFTING — SECOND DAY RUNNING)
+
+**NOT PUBLISHED HERE, HELD FOR TODAY'S WATCH: `10.1111/anae.70465` — "Neuraxial vs. general anaesthesia for
+patients undergoing hip fracture surgery: recommendations from the ICAROS Group, based on a systematic review
+and meta-analysis", *Anaesthesia*. 133 studies (38 RCT, 95 observational), primary meta-analysis of 108, GRADE,
+**71-MEMBER DELPHI PANEL**. Pooled RCTs n = 9,749: AKI OR 0.54 (0.36–0.82) · pneumonia 0.56 (0.32–0.96) · DVT
+0.26 (0.14–0.48) · blood loss −109 mL. Observational n = 1,422,735: in-hospital mortality 0.78 (0.72–0.84) ·
+30-day 0.93 (0.88–0.98) · respiratory failure 0.64 · AKI 0.81 · sepsis 0.80 · delirium 0.90 · transfusion 0.64
+· DVT 0.78. GA not favoured for ANY outcome. Overall certainty MODERATE, with HIGH-certainty randomised
+evidence for AKI, pneumonia, DVT and blood loss.**
+**IT ISSUES RECOMMENDATIONS FROM A CONSENSUS GROUP → GUIDANCE, NOT A RESEARCH ARTICLE. The inverse of 13
+December's SSC paper, which was a research article ABOUT guidelines and went to the brief. BOUNDARY STATED ON
+THE PAGE.**
+**OTHER LEADS:** `10.1136/bmjopen-2026-127842` (**PAN-AKI** — angiotensin II vs noradrenaline for CSA-AKI,
+phase 3, ~1,022 adaptive to 1,222, MAP 65–75 to 72 h, primary KDIGO 2–3 or death at 72 h, interim at 464,
+NCT06615102 — **PROTOCOL ONLY**) · `10.1080/07853890.2026.2772721` (BMI-based PEEP + SpO2-guided O2 in OLV,
+2×2 factorial, n = 196 — **PROTOCOL ONLY**) · `10.1055/a-3027-1091` (**non-interruptive CDS alert across 11
+hospitals: shown in 2,349 encounters, acted on in 1,043 (45.7%), SUP discontinued 38.6% of those; IV PPI
+administrations 17.37 → 10.52 per 1,000 inpatient days, p < 0.001. PRE-POST QI, so no concurrent control —
+but a real system-level effect and the only POSITIVE intervention in a day of nulls. STRONG BRIEF CANDIDATE
+IF A SLOT IS FREE.**)
+
+**STILL OUTSTANDING:** **RE-READ 15 DEC PMC TOMORROW (baseline 1,616) — THE INTERMEDIATE-COHORT TEST, AND THE
+PREDICTION IS ON THE PAGE** · **publish or drop `10.1055/a-3027-1091`** · **decide on the ONSD meta-analysis
+`10.1186/s12873-026-01790-7` — now MORE interesting given item 3** · **OLDER-BUT-POPULAR NOW DUE** ·
+**RESOLVE the UVIH recommendation-count discrepancy (36 on 30 Sept vs 39 on 13 Dec)** · **OBTAIN the ESICM
+circulatory shock guidelines `10.1007/s00134-025-08137-z` — highest-value not-held document** · **decide
+whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** · **triage
+the eight Curr Opin / BMC Pulm Med leads of 14 Dec** · **EXTEND the strength-profile table AND CITE the
+existing nine-document table in `_guidelines/2026-10-02.md` and `2026-10-04.md`** · **OBTAIN the two ASA
+advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position
+paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · next
+lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January · paediatric empyema thoracis
+(`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits Lancet Oncology — count 1 · HAS
+note de cadrage on acute aortic syndromes · SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi
+proportion · the twelve revised/reaffirmed ASA statements of 20 October · paediatric regional anaesthesia RFE
+gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 · `--alias --record` wording · check whether the European landiolol
+Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
+classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
+five, unchanged.**
