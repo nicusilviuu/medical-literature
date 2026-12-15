@@ -10024,3 +10024,111 @@ Delphi consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
 classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
 five, unchanged.**
+
+---
+
+## 2026-12-15 — GUIDELINES: ICAROS, and a title year that disagrees with its own abstract
+
+**ROUTES: pubType 49, title 19, 66 unique, filter kept 24, classifier 22 PRIMARY / 2 SECONDARY. Recall fixture
+37 → 8, true positives 6/6. THREE records not already held; 21 confirmed by OPENING the matching entry.**
+
+### PUBLISHED (one item) — `10.1111/anae.70465`, ICAROS
+
+**Neuraxial vs general anaesthesia for hip fracture surgery, recommendations from the International Consensus
+on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group.** *Anaesthesia*, firstPub + idate 15 Dec 2026.
+**FOUND BY THIS MORNING'S BRIEF SWEEP AND DELIBERATELY HELD FOR THE WATCH — the boundary rule written today:
+does the document ISSUE recommendations or STUDY them? ICAROS issues. CONFIRMED it is NOT an item in
+`_briefs/2026-12-15.md` (items block count = 0; it appears only in that page's method note).**
+**133 studies (38 RCT, 95 observational), primary meta-analysis of 108, GRADE, 71-MEMBER DELPHI PANEL.**
+**POOLED RCTs n = 9,749: AKI OR 0.54 (0.36–0.82) · pneumonia 0.56 (0.32–0.96) · DVT 0.26 (0.14–0.48) ·
+blood loss MD −109 mL (−209 to −9). NO MORTALITY.**
+**OBSERVATIONAL n = 1,422,735: in-hospital mortality 0.78 (0.72–0.84) · 30-day mortality 0.93 (0.88–0.98) ·
+respiratory failure 0.64 · AKI 0.81 · sepsis 0.80 · delirium 0.90 (0.83–0.98) · transfusion 0.64 · DVT 0.78.**
+**GA not consistently favoured for ANY outcome. Overall certainty MODERATE, with HIGH-CERTAINTY RANDOMISED
+evidence for AKI, pneumonia, DVT and blood loss.**
+
+**THE READING THAT MATTERS: MORTALITY IS OBSERVATIONAL-ONLY. The outcome patients care about most is the one
+the randomised arm does not deliver. A 30-day OR of 0.93 (0.88–0.98) is a 7% relative reduction that excludes
+no effect ONLY BECAUSE n = 1.4 MILLION — at that scale a narrow interval says almost nothing about
+confounding, and the allocation is not random (frailer, anticoagulated and uncooperative patients get GA).
+THE AUTHORS SAY IT: benefits "most evident in large observational cohorts, although the certainty of evidence
+was lower in these studies."**
+**DELIRIUM OR 0.90 (0.83–0.98) MEASURED AGAINST ITS OWN DENOMINATOR, FROM 14 DEC: trained reviewers with
+IDENTICAL packets agreed on delirium PRESENCE at κ 0.75 (0.79 after consensus). A 10% RELATIVE EFFECT ON AN
+OUTCOME WHOSE EXPERT ASCERTAINMENT AGREEMENT IS κ 0.75 IS AT OR BELOW WHAT THE MEASUREMENT RESOLVES —
+especially in retrospective cohorts coding delirium rather than assessing it. Direction plausible, magnitude
+NOT recoverable.**
+**FOUR HIGH-CERTAINTY RANDOMISED OUTCOMES IS UNUSUAL HERE: SSC 2026 reached high certainty on 2.3% of
+statements; AMIB (14 Dec) on 4 of 26; the best French document in the nine-document table on 11 of 40.**
+**AND IT QUALIFIES THE ARCHIVE'S STANDING ORDERING (4 Oct: "the more time-pressured and unselected the
+clinical situation, the less randomised evidence exists"). HIP FRACTURE IS UNSELECTED IN THE PATIENT AND NOT
+TIME-PRESSURED IN THE DECISION — technique is chosen hours ahead, with time to consent, by a specialist, with
+an obvious comparator and unambiguous allocation. THAT IS WHY 38 TRIALS EXIST. Emergency procedural sedation
+(1 high-quality rec in 33) is unselected AND decided in minutes.**
+**SHARPER FORM OF THE CLAIM, TESTABLE AGAINST THE REST OF THE TABLE: WHAT PREDICTS RANDOMISABILITY IS THE
+DECISION, NOT THE PATIENT.**
+**ACTIONABLE: neuraxial is the recommended technique on four high-certainty randomised outcomes; THE MORTALITY
+CASE IS OBSERVATIONAL AND SHOULD NOT BE THE REASON GIVEN.**
+
+### FLAGGED, NOT PUBLISHED — A NEW VARIETY OF DATE HAZARD, IN THE TITLE
+
+**`10.1161/cir.0000000000001499` — "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of
+Hypertrophic Cardiomyopathy", *Circulation*, Crossref-issued 14 Dec 2026, 22 authors, NO volume/issue/pages,
+NO correction or update-to relation. On its face a major new core-cardiology guideline.**
+**ITS ABSTRACT IS WORD-FOR-WORD THE 2024 GUIDELINE'S APART FROM THE YEAR IN SENTENCE ONE.** 2024 =
+`10.1161/cir.0000000000001250`, *Circulation* 149(23):e1239–e1311, issued 4 Jun 2024, same six societies, same
+22 authors. **BOTH say the literature search ran 14 Sept – 22 Nov 2022, extended to 23 May 2023, and BOTH say
+the 2020 guideline's recommendations "have been updated with new evidence". A GENUINE 2026 REVISION WOULD NOT
+CITE A 2022 CUT-OFF, AND WOULD NAME THE 2024 DOCUMENT AS ITS PREDECESSOR, NOT THE 2020 ONE.**
+**ESTABLISHED: DOI, registered title and year, issue date, identical abstract (verified by fetching BOTH from
+Crossref and comparing), no correction/update relation.**
+**NOT ESTABLISHED: whether the published content differs from 2024 at all. ahajournals.org returns HTTP 403 to
+automated fetches (already a recorded blocked route). Web search finds NO announcement of a 2026 HCM guideline
+and reports the 2024 one judged current as of May 2025 — ALONGSIDE an AHA science-news page whose URL SLUG
+reads `2026-guideline-...` while its PAGE TITLE reads "2024 Guideline".**
+**NEW VARIETY, AND I GREPPED BEFORE SAYING SO: the recorded hazards are DATE FIELDS (nominal 1 January index
+date; `firstPublicationDate` in the future for a print issue). THIS ONE IS THE TITLE YEAR — publisher-controlled
+metadata the index copies, which can disagree with the document's own evidence cut-off and stated predecessor.
+A WATCH THAT TRUSTS A TITLE YEAR REPORTS A THREE-YEAR-OLD GUIDELINE AS NEW; ONE THAT ASSUMES EVERY YEAR BUMP IS
+SPURIOUS MISSES A REAL REVISION. Neither is available, so: FLAGGED, IDENTIFIED, LEFT OPEN.**
+**AND SEPARATELY: THE 2024 AHA/ACC HCM GUIDELINE IS NOT HELD BY THIS ARCHIVE AT ALL — a pre-coverage gap in
+core cardiology, now logged. (The 28 Oct Inter-American/SIAC HCM consensus `10.24875/acm.26000187` IS held and
+is a different document.)**
+
+### OUT OF SUBJECT, RECORDED FOR DEDUPE
+
+**`10.1001/jama.2026.26764`** — "Iron Deficiency and Related Anemia in Females Under 2026 American Society of
+Hematology Guidelines", **zero abstract, JAMA, haematology. OUT OF SUBJECT. Another weak-self-naming catch of
+the same class as `jama.2026.24064` (WHO T1D) and `jama.2026.27277` (WMA Rotterdam).**
+
+### OTHER SOCIETIES — NOTHING NEW
+
+**SFAR/SPILF/SRLF:** French route returned only held documents — Sept airway/UVIH/nutrition, April cardiogenic
+shock, pleural drainage, and **SFAR/SOFMER withholding-or-withdrawing LST in adult ICU
+`10.1016/j.accpm.2026.101892`, CONFIRMED an ITEM on 19 October** (prose-only on 10 and 12 Nov).
+**ESAIC/ESC/ESICM** nothing · **EACTS/STS/SCCM** nothing · **ESPEN** website-only · **IACTS** no readable
+source · **ASA** nothing beyond 11–12 December.
+
+**STILL OUTSTANDING:** **RE-READ 15 DEC PMC (baseline 1,616) — THE INTERMEDIATE-COHORT TEST; the prediction is
+published on today's brief** · **RESOLVE the HCM title-year record — needs the Circulation text, and
+ahajournals.org is 403; a PDF route or a library copy is the only way** · **OBTAIN the 2024 AHA/ACC HCM
+guideline `10.1161/cir.0000000000001250` — pre-coverage gap in core cardiology** · **publish or drop
+`10.1055/a-3027-1091` (stress-ulcer alert)** · **decide on the ONSD meta-analysis
+`10.1186/s12873-026-01790-7`** · **OLDER-BUT-POPULAR NOW DUE** · **TEST THE SHARPENED ORDERING — "what predicts
+randomisability is the DECISION, not the patient" — against the nine-document table in
+`_guidelines/2026-10-02.md` and `2026-10-04.md`, AND CITE THAT TABLE** · **RESOLVE the UVIH recommendation-count
+discrepancy (36 on 30 Sept vs 39 on 13 Dec)** · **OBTAIN the ESICM circulatory shock guidelines
+`10.1007/s00134-025-08137-z`** · **decide whether the ESAIC mitigation consensus
+`10.1097/eja.0000000000002420` gets a retrospective item** · **triage the eight Curr Opin / BMC Pulm Med leads
+of 14 Dec** · **OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the
+ESICM pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR
+recommendations (`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT
+set** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January · paediatric
+empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits Lancet Oncology
+— count 1 · HAS note de cadrage on acute aortic syndromes · SCCM paediatric/neonatal end-of-life 2026 · SCARTD
+Delphi proportion · the twelve revised/reaffirmed ASA statements of 20 October · paediatric regional
+anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 · `--alias --record` wording · check whether the
+European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
+classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog now
+SIX with the 2024 HCM guideline.**

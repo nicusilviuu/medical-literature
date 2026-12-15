@@ -16417,3 +16417,108 @@ PREVIOUS LINE. Fixed by moving the wrap point one token left and republished.**
 broken, and the reason is mechanical: the blockquotes were wrapped at roughly 105 characters while writing
 rather than at the limit, leaving margin for the invisible-character count.**
 **LEAD DOIs PULLED BEFORE DRAFTING FOR THE SECOND DAY RUNNING. The fix is holding.**
+
+---
+
+## 2026-12-15, guidelines watch — a title year is metadata, and a sharper version of the archive's own ordering
+
+### A NEW VARIETY OF DATE HAZARD, AND IT IS IN THE TITLE
+
+**`10.1161/cir.0000000000001499` presents as "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of
+Hypertrophic Cardiomyopathy", Crossref-issued 14 December 2026, *Circulation*, 22 authors, no volume, issue or
+pages, and registered with NO correction or update-to relation. On its face: a major new core-cardiology
+guideline, and the kind of thing this watch exists to catch.**
+**ITS ABSTRACT IS WORD-FOR-WORD THE 2024 GUIDELINE'S EXCEPT FOR THE YEAR IN THE FIRST SENTENCE.** Verified by
+fetching both from Crossref and comparing: `10.1161/cir.0000000000001250`, *Circulation* 149(23):e1239–e1311,
+issued 4 June 2024, same six societies, same 22-author count.
+**BOTH state the literature search ran 14 September to 22 November 2022, extended to 23 May 2023. BOTH state
+that the 2020 guideline's recommendations "have been updated with new evidence". A GENUINE 2026 REVISION WOULD
+NOT DESCRIBE A 2022 EVIDENCE CUT-OFF AND WOULD NAME THE 2024 DOCUMENT, NOT THE 2020 ONE, AS WHAT IT UPDATES.**
+
+**WHY THIS IS A NEW VARIETY AND NOT ONE ON FILE — GREPPED BEFORE CLAIMING IT, per the clause added yesterday.**
+The recorded hazards are about date FIELDS: the nominal 1 January index date (three varieties, 29 October), and
+`firstPublicationDate` set in the future for a print issue (recorded in three journal families).
+**THIS ONE IS THE TITLE YEAR. It is publisher-controlled metadata that the index copies verbatim, and it can
+disagree with the document's own evidence cut-off and its own stated predecessor.**
+**THE TRAP CUTS BOTH WAYS, WHICH IS WHY IT IS DANGEROUS: a watch that trusts a title year will report a
+three-year-old guideline as new, and a watch that treats every year bump as spurious will miss a real revision.
+NEITHER DEFAULT IS SAFE, so the only correct action is to check the abstract against the title and, when they
+disagree, FLAG RATHER THAN PUBLISH.**
+**ESTABLISHED / NOT ESTABLISHED, KEPT SEPARATE ON THE PAGE.** Established: DOI, registered title and year,
+issue date, identical abstract, no update relation. **Not established: whether the published content differs
+from 2024 at all.** *ahajournals.org* returns HTTP 403 to automated fetches behind a JavaScript wall — already
+a recorded blocked route for AHA — so the text cannot be read from here.
+**ONE MORE PIECE OF EVIDENCE, AND IT IS AMBIGUOUS IN BOTH DIRECTIONS: an AHA science-news page whose URL SLUG
+reads `2026-guideline-for-the-management-of-hypertrophic-cardiomyopathy` while its PAGE TITLE reads "2024
+Guideline for the Management of Hypertrophic Cardiomyopathy", and a search result stating the 2024 guideline
+was reviewed and judged current as of May 2025. Consistent with a 2026 re-issue AND with a mislabelled record.
+REPORTED AS AMBIGUOUS RATHER THAN RESOLVED IN FAVOUR OF EITHER.**
+**AND A PLAIN GAP FOUND WHILE CHECKING: THE 2024 AHA/ACC HCM GUIDELINE IS NOT HELD BY THIS ARCHIVE AT ALL.
+Pre-coverage backlog goes from five to six. The 28 October SIAC Inter-American HCM consensus
+(`10.24875/acm.26000187`) IS held and is a different document — checked, not assumed.**
+
+### THE ARCHIVE'S OWN ORDERING, SHARPENED BY A COUNTEREXAMPLE THAT IS NOT QUITE ONE
+
+**ICAROS (`10.1111/anae.70465`) reaches HIGH-CERTAINTY RANDOMISED evidence on FOUR outcomes — AKI, pneumonia,
+DVT, blood loss — from 38 trials and 9,749 patients. That is more high-certainty evidence than most guidance
+documents in this archive manage in total: SSC 2026 reached high certainty on 2.3% of statements, AMIB
+circulatory shock on 4 of 26, and the best French document in the nine-document table on 11 of 40.**
+**AND HIP FRACTURE SURGERY IS OLD, FRAIL, COMORBID AND SEMI-URGENT — exactly the setting the archive's standing
+ordering (4 October) says yields the thinnest randomised evidence.**
+**THE ORDERING IS NOT REFUTED, BUT IT WAS IMPRECISE, AND THE PRECISE VERSION IS BETTER. Hip fracture anaesthesia
+is UNSELECTED IN THE PATIENT AND NOT TIME-PRESSURED IN THE DECISION: the technique is chosen hours before a
+scheduled operation, with time to consent, by a specialist, with an obvious comparator and an unambiguous
+allocation. THAT IS WHY 38 TRIALS EXIST. Emergency procedural sedation — one high-quality recommendation in 33,
+the archive's thinnest document — is unselected AND decided in minutes.**
+**SHARPENED CLAIM, AND IT IS TESTABLE AGAINST THE REST OF THE TABLE RATHER THAN JUST ASSERTED: WHAT PREDICTS
+RANDOMISABILITY IS THE DECISION, NOT THE PATIENT. Specifically: how much time there is between recognising the
+question and having to answer it, whether a comparator is obvious, and whether allocation can be made
+unambiguous. ACTION LOGGED: test it against the nine documents already tabulated, and CITE THAT TABLE.**
+
+### WHERE A GUIDELINE'S RANDOMISED AND OBSERVATIONAL ARMS DISAGREE, THE SPLIT IS THE FINDING
+
+**ICAROS randomised arm: AKI, pneumonia, DVT, blood loss. NO MORTALITY. Observational arm (n = 1,422,735):
+in-hospital mortality 0.78, 30-day mortality 0.93, respiratory failure, AKI, sepsis, delirium, transfusion.**
+**SO THE OUTCOME PATIENTS CARE ABOUT MOST IS THE ONE THE RANDOMISED EVIDENCE DOES NOT SUPPORT, and the
+observational number that does support it is a 7% relative reduction whose interval (0.88–0.98) excludes no
+effect ONLY BECAUSE THE DENOMINATOR IS 1.4 MILLION. At that scale interval width says almost nothing about
+confounding — and the allocation is systematically non-random: frailer, anticoagulated and uncooperative
+patients receive general anaesthesia.**
+**THE AUTHORS SAY IT THEMSELVES — "benefits were most evident in large observational cohorts, although the
+certainty of evidence was lower in these studies" — AND THAT SENTENCE IS DOING MOST OF THE WORK IN THE
+DOCUMENT. Quoted rather than paraphrased.**
+**PRACTICAL FORM: neuraxial IS the right recommendation, on four high-certainty randomised outcomes. THE
+MORTALITY CASE IS OBSERVATIONAL AND SHOULD NOT BE THE REASON GIVEN. The patients excluded from neuraxial in
+practice are exactly those who make the observational comparison look as good as it does.**
+
+### AN EFFECT SIZE MEASURED AGAINST ITS OWN MEASUREMENT ERROR
+
+**ICAROS reports observational delirium at OR 0.90 (0.83–0.98). On 14 December the brief reported
+`10.1016/j.jagp.2026.11.007`: seven trained independent reviewers, IDENTICAL standardised information packets,
+agreement on delirium PRESENCE at κ 0.75, rising only to 0.79 after a Delphi consensus meeting.**
+**A 10% RELATIVE EFFECT ON AN OUTCOME WHOSE EXPERT ASCERTAINMENT AGREEMENT IS κ 0.75 IS AT OR BELOW WHAT THE
+MEASUREMENT CAN RESOLVE — and the ICAROS figure comes from retrospective cohorts that identify delirium from
+CODING rather than from any assessment at all. Direction plausible; MAGNITUDE NOT RECOVERABLE FROM THESE DATA.**
+**THIS IS THE FIRST TIME THIS ARCHIVE HAS BEEN ABLE TO PUT A RELIABILITY FIGURE NEXT TO AN EFFECT SIZE ON THE
+SAME OUTCOME, ONE DAY APART. WORTH DOING DELIBERATELY WHEREVER THE PAIR IS AVAILABLE: an effect size without
+its outcome's inter-rater reliability is a number without a resolution.**
+
+### THE BRIEF/WATCH BOUNDARY, APPLIED FOR THE FIRST TIME
+
+**ICAROS was found by THIS MORNING'S BRIEF SWEEP and held for this watch, under the test written in today's
+brief: DOES THE DOCUMENT ISSUE RECOMMENDATIONS, OR STUDY THEM? ICAROS issues (71-member Delphi panel, a
+practice recommendation); 13 December's Surviving Sepsis Campaign analysis studied, and went to the brief.**
+**AND THE DEDUPE WAS DONE THE WAY FRIDAY'S FAILURE TAUGHT: the grep hit `_briefs/2026-12-15.md`, so THE ITEMS
+BLOCK WAS OPENED AND COUNTED — zero occurrences, the DOI appears only in that page's method note. A HIT IS NOT
+A REPORT.**
+
+### PROCESS
+
+**pubType 49, title 19, 66 unique, filter kept 24, classifier 22 PRIMARY / 2 SECONDARY / 0 OTHER; recall
+fixture 37 → 8 with 6/6. Three records not held; 21 confirmed by opening the matching entry.**
+**`verify_page.py` PASSED FIRST RUN, and the blockquote list-marker rule added hours ago was CHECKED
+PROGRAMMATICALLY rather than by eye: a regex over every blockquote line for a leading `-`, `*`, `+` or
+digit-dot-SPACE returned zero. Note that `> 0.32-0.96);` is NOT a hazard — an ordered-list marker needs a
+SPACE after the dot — so the naive pattern over-reports and the check must include the space.**
+**Crossref rate-limits hard (HTTP 429 on consecutive single-DOI lookups): sleep ~25–30 s between calls, and the
+empty body parses as a JSON error rather than reporting the status, so CAPTURE THE STATUS CODE EXPLICITLY.**
