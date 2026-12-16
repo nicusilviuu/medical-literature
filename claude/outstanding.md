@@ -10132,3 +10132,151 @@ European landiolol Delphi consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
 classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog now
 SIX with the 2024 HCM guideline.**
+
+---
+
+## 2026-12-16 — BRIEF: the staging prediction held a second time, and a near-duplicate caught before publishing
+
+**SWEEP:** title 109, journal 4, **both shortfall zero**, 113 unique (40 MED, 55 PMC, 18 PPR), 60 zero-abstract,
+**filter kept all 113.** **THIN MEDLINE DAY — today's MED component is only 1,128 against yesterday's 6,758, so
+MEDLINE is still filling; that is why 3 of 4 items are PREPRINTS, all labelled as such.**
+
+### THE INTERMEDIATE-COHORT PREDICTION, PUBLISHED YESTERDAY, HELD
+
+**15 DEC RE-READ: MED 6,758 → 6,739 (−19, −0.28%) · PMC 1,616 → 741 (−875, −54.1%) · PPR 1,048 → 1,047 (−1).**
+**PREDICTION WAS: substantially more than 17%, less than 75%. RESULT 54.1%. INSIDE THE INTERVAL.**
+**FIVE OBSERVATIONS, NOW STRICTLY MONOTONIC IN COHORT SIZE: 520 Sun −10% · 545 Mon −17% · 1,616 Tue −54% ·
+3,045 Thu −67% · 4,871 Sat −75%. THREE WEEKDAYS, TWO WEEKEND DAYS, NO SCATTER.**
+**SECOND PRE-REGISTERED TEST PASSED. Five points with no scatter is a different class of evidence from four
+with a gap in the middle — said so on the page.**
+
+**AND THE SAME READING FORCED A SECOND LOOSENING OF A CLAIM I HAD ALREADY LOOSENED ONCE.**
+**13 Dec: "MEDLINE is fixed to the record" → RETRACTED → "stable to within a record or two".**
+**TODAY MED MOVED BY 19 AND PPR BY 1. "Within a record or two" IS THE SECOND BOUND I HAVE STATED MORE TIGHTLY
+THAN THE DATA SUPPORT, ON THE SAME QUANTITY, IN THREE DAYS.**
+**LICENSED FORM, FROM FOUR READINGS (+1, 0, −19, −1): STABLE TO WITHIN A FRACTION OF A PERCENT, IN EITHER
+DIRECTION.**
+**THE PATTERN IS MINE, NOT THE DATABASE'S: given a quantity that barely moves, I keep describing it as not
+moving, and the next reading keeps falsifying the stronger word.**
+**NEW RULE, COMPANION TO "COUNT THE OBSERVATIONS AND PUT THE COUNT IN THE SENTENCE": WHEN A QUANTITY IS NEARLY
+CONSTANT, STATE THE BOUND AS A PROPORTION WITH THE NUMBER OF READINGS BEHIND IT, NOT AS AN ABSOLUTE.**
+**16 Dec baselines: MED 1,128 (still filling) · PMC 1,751 · PPR 1,220. NO PREDICTION OFFERED FOR TOMORROW —
+1,751 is too close to 1,616 for the test to add anything.**
+
+### THE NEAR-DUPLICATE CAUGHT BEFORE PUBLISHING — FRIDAY'S FAILURE MODE, PREVENTED
+
+**`10.26502/acc.0114` (GLP-1 RAs and perioperative aspiration risk, narrative review, *Anesth Crit Care*, vol 8,
+firstPub 20 Nov, idate 16 Dec) WAS THE DAY'S MOST ATTRACTIVE ITEM AND WAS NOT PUBLISHED.**
+**The DOI was new. THE ARGUMENT WAS NOT. Grepping "GLP-1" returned FOUR prior briefs, and opening them showed:**
+**· 26 Oct — `10.7759/cureus.116901`, systematic review, SIXTEEN studies (seven observational, NINE CASE
+REPORTS), published as an item, and the entry already made today's exact point: "the surrogate comes from
+studies with denominators and the actual aspiration events come almost entirely from case reports."**
+**· 20 Sept GUIDELINES — the *Anaesthesia* multidisciplinary consensus statement on GLP-1 RAs, GIP agonists and
+SGLT2 inhibitors, plus a SPAQI SGLT2 consensus.**
+**· 17 Sept — GLIMPSE, national prospective multicentre cohort, item.**
+**· 9 Sept — delayed gastric emptying in adolescents on GLP-1 RAs with standard fasting, item.**
+**SO TODAY'S IS THE FIFTH GLP-1 PERIOPERATIVE DOCUMENT HERE AND THE FIRST THAT ADDS NOTHING. Publishing it
+would have re-published the archive's own 26 October finding as news — EXACTLY FRIDAY'S FAILURE (the two SFAR
+documents), caught this time because the grep came BEFORE the draft and the hits were OPENED.**
+**HELD AS A LEAD WITH THE RELATIONSHIP STATED ON THE PAGE.**
+
+### PUBLISHED (four items, three preprints)
+
+**ITEM 1 — `10.64898/2026.12.11.26370282`, medRxiv PREPRINT.** Frozen Universal Brain Model embeddings vs 18
+qEEG features for poor neurological outcome after cardiac arrest. **I-CARE, 1,020 patients, PhysioNet 2023
+partitions (dev 714 / test 306). ANALYSIS PLAN DEPOSITED BEFORE TESTING; authors disclose a simpler
+configuration was tested earlier.**
+**72 h AUROC 0.893 (0.856–0.925) UBM+clinical vs 0.859 (0.817–0.897) qEEG+clinical, diff 0.034, bootstrap
+P = 0.092 — PRIMARY HYPOTHESIS NOT CONFIRMED, SAID SO IN THE ABSTRACT.** Secondary favoured UBM at 24 h
+(0.908 vs 0.807, Holm P<0.001) and 48 h (0.910 vs 0.862, P=0.045). Calibration slope 0.97.
+**72-h FALSE-POSITIVE RATE 2.9% (0.6–8.2%). CONCLUSION: "false-positive rates preclude treatment-limitation
+use."**
+**THE ARCHIVE-EARNED PAIRING: 1 NOVEMBER published `10.1007/s10548-026-01267-7`, outcome-blind EEG microstate
+topography ON THE SAME I-CARE DATABASE, STANDALONE AUC 0.59 (0.54–0.64). DISCRIMINATION WENT 0.59 → 0.89 AND
+THE CLINICAL VERDICT DID NOT CHANGE.**
+**THE PRINCIPLE: POST-ARREST PROGNOSTICATION IS NOT A DISCRIMINATION PROBLEM, IT IS A FALSE-POSITIVE PROBLEM,
+because the action it licenses is WITHDRAWAL and a false positive is a patient who would have recovered. At
+66% poor outcome, the FPR upper bound of 8.2% means roughly ONE IN TWELVE FLAGGED PATIENTS MIGHT HAVE DONE
+WELL. NO AUROC REPAIRS THAT.**
+**REPORTING DISCIPLINE NAMED AS THE OPPOSITE OF 13 DEC'S HYDROCORTISONE ABSTRACT (P = 0.964 reported as
+"hastened shock resolution").**
+**TO FOLLOW: the 24-hour result, where clinical examination is least informative and sedation most
+confounding — IF it survives external validation. It has not. The paper says so.**
+
+**ITEM 2 — `10.64898/2026.12.11.26370280`, medRxiv PREPRINT, SAME SERVER AND ALMOST CERTAINLY THE SAME GROUP AS
+15 DEC's HYPOTENSION-INDICATOR PAPER.** Postoperative respiratory failure (invasive ventilation > 48 cumulative
+hours after anaesthesia handoff), LASSO logistic, **Epic vs OMOP representations of the SAME 31,439 encounters**,
+single centre, Oct 2015 – Sep 2025.
+**AUROC 0.850 (Epic) vs 0.852 (OMOP), paired diff +0.0027 (−0.0006 to +0.0161). Of 173 PRF cases flagged by
+either, 165 (95.4%) by both.**
+**BUT AT A FIXED 10% ALERT RATE, 2,917/3,144 (92.8%) SHARED AND 454 ON ONLY ONE LIST. A unit that validated the
+Epic model and deployed the OMOP one would see the same AUROC and a materially different ward alert list.**
+**THE SENTENCE THAT SHOULD TRAVEL, AND IT IS ARITHMETIC NOT DATA ENGINEERING: 90% SENSITIVITY REQUIRED FLAGGING
+52.1% (Epic) / 49.3% (OMOP) OF ENCOUNTERS = 68 AND 65 EVALUATIONS PER CASE DETECTED. At that threshold the
+model is not a risk score, it is a second look at every other patient, AND THE STAFF COST IS THE WHOLE
+INTERVENTION. AUROC 0.85 is a good model; EVALUATIONS PER CASE CAUGHT decides whether anyone can use it — and
+the two are routinely reported as though the first implied the second.**
+**15 DEC WAS "THE COMPUTATION RULE DECIDES THE RESULT"; THIS IS "THE DATA REPRESENTATION DECIDES WHO GETS
+FLAGGED". Same hospital, same patients, same years.**
+**LIMITS: single centre, retrospective, ALERT WORKLOAD HYPOTHETICAL (nobody was alerted), and it CANNOT say
+which representation is right — only that the choice is consequential.**
+
+**ITEM 3 — `10.20944/preprints202612.1485.v1`, Preprints.org PREPRINT.** Lactate, ScvO2 and the venous-arterial
+CO2 gap in sepsis; literature 2000–2026; **four proposed phenotypes: low-flow hypoperfusion ·
+flow–extraction discordance · metabolic-predominant hyperlactataemia · possible occult or early
+hypoperfusion. EXPLICITLY "hypothesis-generating and require prospective validation".**
+**READ BESIDE MONDAY'S AMIB GUIDELINE, WHOSE DOMAIN 1 IS EXACTLY THESE MARKERS: AMIB made LACTATE for risk
+stratification (#7) and LACTATE CLEARANCE for prognostication (#8) its ONLY STRONG recommendations there, both
+moderate certainty; graded the CO2 GAP adjunctive, CONDITIONAL/LOW (#6); and recommended AGAINST ScvO2/SvO2 for
+prognostication, CONDITIONAL/LOW (#5). SO A PANEL READING THE SAME LITERATURE KEPT ONE SIGNAL AND MOSTLY
+DISCARDED TWO — and this review's contribution is WHAT TO DO WHEN THEY DISAGREE, which the guideline grades
+variable-by-variable and barely addresses.**
+**THE SOLID PART, WHICH NEEDS NO VALIDATION: LACTATE RISES FOR AT LEAST FOUR REASONS, ONLY ONE OF WHICH IS
+HYPOPERFUSION (adrenergic stimulation, altered cellular metabolism, impaired clearance). A LACTATE THAT WILL
+NOT FALL IS NOT EVIDENCE THAT PERFUSION IS STILL INADEQUATE — and treating it as such is how patients get fluid
+they do not need.**
+
+**ITEM 4 — `10.5812/aapm-173084`**, *Anesthesiology and Pain Medicine* 16, firstPub 30 Oct → idate 16 Dec,
+**47-DAY GAP.** Prospective observational, supraglottic mass surgery, ASA I–II, all had transnasal fibreoptic
+laryngoscopy. **72 enrolled.**
+**TWO PROVENANCE DISCLOSURES IN THE ABSTRACT, WHICH I HAVE NOT SEEN BEFORE: "(P < 0.001, RECALCULATED FROM
+GROUP SUMMARIES)" and "Bedside composite scores are reported descriptively BECAUSE THE ORIGINAL TEST RESULT
+COULD NOT BE VERIFIED." A paper that cannot verify its own reported test AND SAYS SO IN THE ABSTRACT is more
+trustworthy than one that reports it silently — worth saying even though it is also an admission.**
+**THE STRUCTURAL PROBLEM IS THE DESIGN, NOT AN ADMISSION: 12 OF 72 — THE GRADE-4 VIEWS, THE WORST AIRWAYS —
+WENT TO AWAKE TRACHEOSTOMY AND WERE EXCLUDED FROM THE INTUBATION-DIFFICULTY ANALYSIS. The hardest airways are
+removed from the study of airway difficulty. SAME FAMILY AS 15 DEC's PLASMA EXCHANGE ("in patients who survived
+and who did not experience an AE") — the comparison set fixed by a post-exposure outcome. THIRD INSTANCE THIS
+WEEK.**
+**WHAT SURVIVES: among the 60 intubated, mean visualisation 3.90 / 2.76 / 2.33 across easy / moderately
+difficult / very difficult. AND THE CONCLUSION DECLINES THE TWO QUESTIONS A DEPARTMENT WOULD ASK — diagnostic
+accuracy, and whether endoscopy changed the awake-intubation rate. DECLINING IS BETTER THAN APPEARING TO
+ANSWER.**
+
+**HELD AS LEADS WITH IDENTIFIERS:** `10.26502/acc.0114` (GLP-1, near-duplicate — see above) ·
+`10.7717/peerj.22025` (SR/MA of risk factors for reduced tracheal tube tolerance in PACU, 11 studies / 3,546
+patients, all NOS ≥ 6, advanced age OR 1.25 (1.12–1.40); **PROPOSES A UNIFIED OPERATIONAL DEFINITION THE FIELD
+LACKS — that is the interesting part, not the ORs**) · `10.5863/jppt-25-00122` (aminoglycoside vs
+third-generation cephalosporin for neonatal sepsis, **prompted by the 2023 lowering of aminoglycoside
+breakpoints for Enterobacterales — a guideline-relevant question with no head-to-head trial**).
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR IS NOW OVERDUE — fill it tomorrow** · **decide on the three leads
+above** · **decide on the ONSD meta-analysis `10.1186/s12873-026-01790-7`** · **publish or drop
+`10.1055/a-3027-1091` (stress-ulcer alert)** · **RESOLVE the HCM title-year record
+`10.1161/cir.0000000000001499` — needs the Circulation text; ahajournals.org is 403** · **OBTAIN the 2024
+AHA/ACC HCM guideline `10.1161/cir.0000000000001250` — pre-coverage gap** · **TEST "what predicts
+randomisability is the DECISION, not the patient" against the nine-document table in `_guidelines/2026-10-02.md`
+and `2026-10-04.md`, AND CITE IT** · **RESOLVE the UVIH recommendation-count discrepancy (36 vs 39)** ·
+**OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z`** · **decide whether the ESAIC
+mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** · **triage the eight Curr Opin /
+BMC Pulm Med leads of 14 Dec** · **OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`,
+`...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN
+the ILCOR CoSTR recommendations (`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass
+on a HELD-OUT set** · next lagged window ~6 Dec – 5 Jan, early January, TILED · ESC next look early January ·
+paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet` substring admits
+Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes · SCCM paediatric/neonatal
+end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements of 20 October ·
+paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 · `--alias --record` wording ·
+check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
+classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**

@@ -16522,3 +16522,131 @@ digit-dot-SPACE returned zero. Note that `> 0.32-0.96);` is NOT a hazard — an 
 SPACE after the dot — so the naive pattern over-reports and the check must include the space.**
 **Crossref rate-limits hard (HTTP 429 on consecutive single-DOI lookups): sleep ~25–30 s between calls, and the
 empty body parses as a JSON error rather than reporting the status, so CAPTURE THE STATUS CODE EXPLICITLY.**
+
+---
+
+## 2026-12-16 — a second pre-registered test passed, and the same bound loosened twice in three days
+
+### THE PREDICTION HELD, AND FIVE POINTS ARE MONOTONIC
+
+**Published yesterday so it could fail: 15 December's PMC component was 1,616, an intermediate cohort, and the
+cohort-size hypothesis required a fall substantially greater than 17% and less than 75%. A result at either end
+would have made the ordering coincidence.**
+**RESULT: 1,616 → 741, a fall of 54.1%. Inside the interval.**
+
+| PMC at baseline | Day | Fall |
+| --- | --- | --- |
+| 520 | Sunday | −10% |
+| 545 | Monday | −17% |
+| 1,616 | Tuesday | −54% |
+| 3,045 | Thursday | −67% |
+| 4,871 | Saturday | −75% |
+
+**FIVE OBSERVATIONS, STRICTLY MONOTONIC, ACROSS THREE WEEKDAYS AND TWO WEEKEND DAYS. SECOND PRE-REGISTERED
+TEST PASSED.** The first (14 December, the small-cohort weekday) broke the confound between cohort size and day
+of week; this one filled the gap in the middle of the range.
+**SAID ON THE PAGE, AND WORTH REPEATING HERE: FIVE POINTS WITH NO SCATTER IS A DIFFERENT CLASS OF EVIDENCE FROM
+FOUR WITH A GAP. The mechanism it implies — a large provisional same-day PMC batch that is re-dated rather
+than a uniform daily decay — is now the best available account, and it is still an account, not a measurement
+of the pipeline.**
+
+### THE SAME BOUND, STATED TOO TIGHTLY, TWICE IN THREE DAYS
+
+**13 December: "MEDLINE is fixed to the record from the first reading onwards." RETRACTED on 14 December when
+it moved by one, and replaced with "stable to within a record or two."**
+**16 December: MEDLINE moved by 19 and the preprint count by 1.**
+**SO THE REPLACEMENT WAS ALSO TOO TIGHT. Nineteen out of 6,758 is 0.28% and changes nothing anyone would use
+the number for — but that is not the point. THE POINT IS THAT I STATED A TIGHTER BOUND THAN THE DATA SUPPORTED
+ON THE SAME QUANTITY TWICE, AND BOTH TIMES THE NEXT READING FALSIFIED IT.**
+**FOUR READINGS: +1, 0, −19, −1. LICENSED FORM: STABLE TO WITHIN A FRACTION OF A PERCENT, IN EITHER
+DIRECTION.**
+**THE DIAGNOSIS IS ABOUT HOW I WRITE, NOT ABOUT THE DATABASE: GIVEN A QUANTITY THAT BARELY MOVES, THE
+TEMPTATION IS TO DESCRIBE IT AS NOT MOVING, AND THE STRONGER WORD IS WHAT KEEPS BREAKING.**
+**RULE ADDED, COMPANION TO 14 DECEMBER'S "COUNT THE OBSERVATIONS AND PUT THE COUNT IN THE SENTENCE": WHEN A
+QUANTITY IS NEARLY CONSTANT, STATE THE BOUND AS A PROPORTION WITH THE NUMBER OF READINGS BEHIND IT, NOT AS AN
+ABSOLUTE. "Stable to within 0.3% over four readings" cannot be falsified by a single record the way "fixed" and
+"a record or two" both were.**
+**NOTE THE ASYMMETRY IN MY OWN ERRORS THIS WEEK: the cohort-size hypothesis was stated CAUTIOUSLY, tested, and
+held twice. The MEDLINE bound was stated CONFIDENTLY, twice, and broke twice. THE CAUTIOUS CLAIM WAS ABOUT
+SOMETHING INTERESTING AND THE OVERCONFIDENT ONE ABOUT SOMETHING INCIDENTAL — which is exactly backwards from
+where care is usually spent.**
+
+### FRIDAY'S FAILURE MODE, PREVENTED RATHER THAN REPEATED
+
+**`10.26502/acc.0114` — GLP-1 receptor agonists and perioperative aspiration risk, narrative review — was the
+day's most attractive item. THE DOI WAS NEW. THE ARGUMENT WAS NOT, AND GREPPING BEFORE DRAFTING FOUND THAT.**
+**"GLP-1" returned four prior briefs. OPENING THEM (not just reading the hit list, which is what failed on
+12 December) showed the archive holds:**
+**· 26 Oct — `10.7759/cureus.116901`, SYSTEMATIC review, sixteen studies, seven observational and NINE CASE
+REPORTS, published as an item, with the entry already making today's exact argument: the surrogate comes from
+studies with denominators and the aspiration events come almost entirely from case reports.**
+**· 20 Sept GUIDELINES — the *Anaesthesia* multidisciplinary consensus statement on GLP-1 RAs, GIP agonists and
+SGLT2 inhibitors, plus a SPAQI SGLT2 consensus.**
+**· 17 Sept — GLIMPSE, national prospective multicentre cohort. · 9 Sept — adolescent delayed gastric emptying
+under standard fasting.**
+**TODAY'S IS THE FIFTH GLP-1 PERIOPERATIVE DOCUMENT HERE AND THE FIRST THAT ADDS NOTHING. A NARRATIVE REVIEW
+RESTATING A SYSTEMATIC REVIEW THE ARCHIVE PUBLISHED SEVEN WEEKS AGO.**
+**PUBLISHING IT WOULD HAVE BEEN 12 DECEMBER AGAIN — re-publishing the archive's own finding as news. THE
+DIFFERENCE IS ENTIRELY THE ORDER OF OPERATIONS: grep first, open every hit, then draft. HELD AS A LEAD WITH THE
+RELATIONSHIP STATED ON THE PAGE RATHER THAN SILENTLY DROPPED, so the next run does not re-litigate it.**
+
+### DISCRIMINATION IS NOT THE BINDING CONSTRAINT IN PROGNOSTICATION
+
+**1 November, published here: `10.1007/s10548-026-01267-7`, outcome-blind EEG microstate topography on the
+I-CARE database, STANDALONE AUC 0.59 (0.54–0.64).**
+**16 December: `10.64898/2026.12.11.26370282`, frozen Universal Brain Model embeddings plus clinical variables
+on the SAME database, 72-hour AUROC 0.893 (0.856–0.925).**
+**DISCRIMINATION WENT 0.59 → 0.89 AND THE CLINICAL CONCLUSION DID NOT MOVE: "false-positive rates preclude
+treatment-limitation use."**
+**THE PRINCIPLE, AND IT GENERALISES BEYOND EEG: POST-ARREST PROGNOSTICATION IS NOT A DISCRIMINATION PROBLEM, IT
+IS A FALSE-POSITIVE PROBLEM, because the action the prediction licenses is WITHDRAWAL OF LIFE-SUSTAINING
+THERAPY and a false positive is a patient who would have recovered. At 66% poor outcome, the 72-hour FPR of
+2.9% has an upper bound of 8.2% — ROUGHLY ONE IN TWELVE FLAGGED PATIENTS MIGHT HAVE DONE WELL. NO AUROC
+REPAIRS THAT.**
+**COROLLARY FOR READING ANY PROGNOSTIC PAPER IN THIS ARCHIVE: ASK WHAT ACTION THE PREDICTION LICENSES, AND
+WHICH ERROR THAT ACTION MAKES IRREVERSIBLE. Discrimination answers neither.**
+**AND THE REPORTING IS THE WEEK'S BEST: pre-specified primary endpoint, analysis plan DEPOSITED BEFORE TESTING,
+"the primary hypothesis was not confirmed" IN THE ABSTRACT, secondaries Holm-adjusted and labelled as needing
+external validation, and a DISCLOSURE THAT A SIMPLER CONFIGURATION HAD BEEN TESTED EARLIER — which normally
+never reaches an abstract. Exact opposite of 13 December's hydrocortisone conclusion at P = 0.964.**
+
+### "THE RULE DECIDES THE RESULT" HAS A SECOND INSTANCE, ONE LEVEL DEEPER
+
+**15 December: a quality indicator's value depends on the COMPUTATION RULE (five-minute median aggregation
+moved the flagged proportion by 6.3–11.6 points).**
+**16 December, same medRxiv server and almost certainly the same group: a prediction model's output depends on
+WHICH REPRESENTATION OF THE SAME HOSPITAL'S DATA it was fitted to. Epic vs OMOP, the SAME 31,439 encounters.
+AUROC 0.850 vs 0.852 — indistinguishable. 165 of 173 actual cases found by both. AND YET 454 OF 3,144 FLAGGED
+ENCOUNTERS DIFFER.**
+**A UNIT THAT VALIDATED THE EPIC MODEL AND DEPLOYED THE OMOP ONE WOULD SEE THE SAME AUROC IN ITS VALIDATION
+REPORT AND A DIFFERENT ALERT LIST ON THE WARD.**
+**AND THE ARITHMETIC THAT SHOULD TRAVEL FURTHEST IS NOT ABOUT DATA ENGINEERING AT ALL: 90% SENSITIVITY REQUIRED
+FLAGGING ~HALF OF ALL ELECTIVE SURGICAL ENCOUNTERS — 68 AND 65 EVALUATIONS PER CASE DETECTED. At that threshold
+the model is a second look at every other patient and THE STAFF COST IS THE WHOLE INTERVENTION.**
+**STANDING CHECK ADDED: FOR ANY DEPLOYED PREDICTION MODEL, ASK FOR EVALUATIONS PER CASE DETECTED AT THE
+OPERATING THRESHOLD. AUROC does not imply it and the two are routinely reported as though it did.**
+
+### A THIRD INSTANCE THIS WEEK OF A COMPARISON SET FIXED AFTER THE EXPOSURE
+
+**13 Dec webAIRS — voluntary registry, no denominator. 14 Dec Swedish antidepressants — the EXPOSURE is a
+clinical response. 15 Dec plasma exchange — the COMPARISON GROUP is defined by survival and by not having an
+AE. 16 Dec `10.5812/aapm-173084` — THE 12 PATIENTS WITH GRADE-4 FIBREOPTIC VIEWS WENT TO AWAKE TRACHEOSTOMY AND
+WERE EXCLUDED FROM THE INTUBATION-DIFFICULTY ANALYSIS. THE HARDEST AIRWAYS ARE REMOVED FROM THE STUDY OF AIRWAY
+DIFFICULTY.**
+**THE STANDING CHECK FROM 15 DECEMBER HELD UP FOUR DAYS RUNNING: ASK WHAT DEFINES THE DENOMINATOR, THE EXPOSURE
+AND THE COMPARISON GROUP, AND WHETHER ANY OF THE THREE IS FIXED AFTER THE EXPOSURE OCCURRED.**
+**AND THE SAME ABSTRACT DID SOMETHING I HAVE NOT SEEN: IT REPORTED THE PROVENANCE OF ITS OWN STATISTICS —
+"(P < 0.001, recalculated from group summaries)" and "reported descriptively because the original test result
+could not be verified." A PAPER THAT CANNOT VERIFY ITS OWN REPORTED TEST AND SAYS SO IN THE ABSTRACT IS MORE
+TRUSTWORTHY THAN ONE THAT REPORTS IT SILENTLY. Worth saying even though it is also an admission.**
+
+### PROCESS
+
+**Sweep: title 109, journal 4, both shortfall zero, 113 unique (40 MED, 55 PMC, 18 PPR), 60 zero-abstract,
+filter kept ALL 113 — second time this month it has dropped nothing.**
+**THIN MEDLINE DAY, AND THE INSTRUMENT SECTION EXPLAINS IT RATHER THAN HIDING IT: today's MED component is 1,128
+against yesterday's 6,758, so MEDLINE is still filling. THREE OF FOUR ITEMS ARE PREPRINTS AS A RESULT, each
+labelled in the item list AND in its heading. That is a property of the day, not a change of standard.**
+**`verify_page.py` PASSED FIRST RUN, and the blockquote list-marker check (added yesterday after the rendered
+scan caught four literal asterisks) was run PROGRAMMATICALLY with the corrected pattern — leading `-`, `*`, `+`
+or digit-dot-SPACE — and returned zero.**
