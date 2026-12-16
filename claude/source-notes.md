@@ -16650,3 +16650,103 @@ labelled in the item list AND in its heading. That is a property of the day, not
 **`verify_page.py` PASSED FIRST RUN, and the blockquote list-marker check (added yesterday after the rendered
 scan caught four literal asterisks) was run PROGRAMMATICALLY with the corrected pattern — leading `-`, `*`, `+`
 or digit-dot-SPACE — and returned zero.**
+
+---
+
+## 2026-12-16, guidelines watch — a reaffirmation that no registry calls one, and the window's first proven miss
+
+### THE TITLE-YEAR HAZARD RESOLVED, AND IT IS A REAFFIRMATION
+
+**Yesterday this watch flagged `10.1161/cir.0000000000001499` — registered as the "2026 AHA/ACC/AMSSM/HRS/
+PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy", with an abstract word-for-word
+identical to the 2024 guideline's — and declined to publish it as new guidance.**
+**THE ACC'S OWN GUIDELINES HUB SETTLES IT IN ONE WORD: "2026 Hypertrophic Cardiomyopathy [Reaffirmed]", listed
+beside "2026 Primary Prevention" and "2026 Perioperative Cardiovascular Management", NEITHER OF WHICH CARRIES
+A LABEL. The bracketed tag is how the society distinguishes a reaffirmation from a revision, AND IT APPEARS
+NOWHERE BUT ON THE SOCIETY'S OWN PAGE.**
+**IT EXPLAINS EVERY ANOMALY AT ONCE, WHICH IS THE TEST OF AN EXPLANATION:** identical abstract · 2022 evidence
+cut-off · names the 2020 guideline as predecessor · no volume, issue or pages · and the AHA science-news URL
+slug reading `2026-guideline-...` beneath a page titled "2024 Guideline", which is not an inconsistency but a
+2026 reaffirmation pointing at a 2024 document.
+
+**TWO ADDITIONAL CHECKS FOUND TODAY, BOTH AVAILABLE FROM THE INDEX WITHOUT THE PUBLISHER:**
+**(a) `PublicationType`. PubMed types the 2026 record (PMID 43186068) as Journal Article + Review. It types the
+2024 record (PMID 38718139) as Journal Article + PRACTICE GUIDELINE. NLM indexers assign Practice Guideline to
+guidelines. They did not assign it here.**
+**(b) Update relations. The 2024 record was REVISED on 7 December 2026 — a week before the 2026 record appeared
+— and carries NO `UpdateIn` pointing to it; its only linked record is the August 2024 erratum. Crossref
+registers no update relation in either direction.**
+
+**THE RULE, WRITTEN AS A RULE BECAUSE IT WILL RECUR: A YEAR IN A GUIDELINE'S TITLE CAN MARK A REAFFIRMATION
+RATHER THAN A REVISION, AND NEITHER CROSSREF NOR PUBMED RECORDS THE DIFFERENCE ANYWHERE. Both hand a watch a
+new DOI, a new PMID, a 2026 title and a 2026 publication date, with nothing to indicate the content is three
+years old.**
+**DISCRIMINATING SIGNALS, NONE SUFFICIENT ALONE: an abstract identical to the earlier document's · a
+`PublicationType` that omits Practice Guideline · no update relation in either registry · a missing volume and
+page range. WHAT SETTLED IT WAS THE SOCIETY'S OWN DOCUMENT INDEX, WHICH IS WHY THE MANUAL LEG OF THIS WATCH
+EXISTS.**
+**OPERATIONAL FORM: WHEN A GUIDELINE'S TITLE YEAR ADVANCES BUT ITS ABSTRACT DOES NOT, CHECK THE SOCIETY'S
+DOCUMENT INDEX BEFORE PUBLISHING, AND EXPECT A REAFFIRMATION.**
+**AND THE DECISION NOT TO PUBLISH IT YESTERDAY WAS CORRECT — WORTH RECORDING BECAUSE THE WEEK'S OTHER FLAG WENT
+THE OTHER WAY. On 12 December two SFAR documents were published as new discoveries and turned out to be held
+since 30 September. The difference between the two outcomes is entirely that yesterday the anomaly was NAMED
+AND LEFT OPEN rather than explained away in the direction that made a better story.**
+**PUBLISHED AS AN ITEM, with its character in the title field: a reaffirmation IS a real event — the 2024
+guideline stands as current in December 2026 — and recording it makes the DOI dedupe-visible against its next
+appearance.**
+
+### THE ROLLING TEN-DAY WINDOW HAS LOST A DOCUMENT, AND THE DIAGNOSIS DECIDES THE FIX
+
+**`10.1161/cir.0000000000001497`, the 2026 ACC/AHA/HFSA/SCAI Advanced Training Statement on Critical Care
+Cardiology, was INDEXED ON 3 DECEMBER. Today's sweeps ran 7–16 December; yesterday's 6–15. A DOCUMENT INDEXED
+THIRTEEN DAYS AGO FALLS OUTSIDE A ROLLING TEN-DAY WINDOW AND WILL NEVER BE SEEN BY IT AGAIN.**
+**THIS IS NOT THE LAG PROBLEM. The lag problem — ILCOR 33 days, ISHLT 36, ONSD 82, SSC 83, phosphate 84 — is
+about documents arriving in the index long after publication, and it is solved by LOOKING BACK FURTHER on each
+run. THIS IS THE OPPOSITE FAILURE: a document that arrived promptly and then aged out between runs. IT IS
+SOLVED BY TILING — making sure every date is covered by SOME run, rather than by the last ten runs and then by
+none.**
+**FIRST MISS ATTRIBUTABLE TO THE WINDOW ITSELF. The "lagged window ~6 Dec – 5 Jan, early January, TILED not
+overlapped" item has been on the outstanding list for weeks as a guard against precisely this, and now has a
+concrete instance behind it. PRIORITY RAISED.**
+**HOW IT WAS ACTUALLY FOUND IS NOT A METHOD AND IS RECORDED AS LUCK: resolving the HCM flag required the ACC
+document index, and the training statement sat four lines below the record being checked. A DOCUMENT BOTH
+ROUTES MISSED WAS FOUND BY CHASING A DOCUMENT THAT TURNED OUT NOT TO BE NEW.**
+
+### A SECOND PUBLISHER ROUTE BLOCKED, AND AN ENTRY WRITTEN WITHOUT THE TEXT
+
+**The training statement has a ZERO-CHARACTER ABSTRACT in Europe PMC AND in PubMed, in BOTH the Circulation and
+the JACC version. Both publisher sites — ahajournals.org and jacc.org — return HTTP 403 behind the same
+JavaScript bot wall (Atypon). JACC IS NOW RECORDED AS A BLOCKED ROUTE ALONGSIDE AHA JOURNALS.**
+**SO THE ENTRY COVERS EXISTENCE, CLASS AND PROVENANCE AND SAYS NOTHING ABOUT CONTENT, BECAUSE NOTHING ABOUT
+CONTENT WAS OBTAINABLE. Stated on the page rather than worked around, with the note that a reader holding the
+PDF can supply it.**
+**THIS IS THE ABSTRACT-FREE GUIDANCE CLASS THAT BUILT THE TITLE ROUTE ON 1 DECEMBER (the two ESC guidelines,
+ehag098/ehag099, both zero-abstract and invisible to the pubType route). The title route found neither of
+today's documents either — not because of the query but because of the WINDOW. Two different failure modes
+that both present as "the routes returned nothing".**
+
+### WHY A TRAINING STATEMENT BELONGS IN A WATCH ABOUT EVIDENCE STRENGTH
+
+**It is not a clinical practice guideline and makes no treatment recommendations — stated plainly on the page.**
+**But the archive's sharpened claim of 15 December is that WHAT PREDICTS RANDOMISABILITY IS THE DECISION, NOT
+THE PATIENT. A TRAINING STATEMENT IS THE OTHER HALF OF THAT PROBLEM: WHERE THE EVIDENCE CANNOT SAY WHAT TO DO,
+THE SOCIETIES SPECIFY WHO SHOULD BE DOING IT.** Four societies jointly defining competence for the cardiac ICU
+is a substantive act precisely where the clinical evidence is conditional — compare the SRLF/SFC cardiogenic
+shock recommendations (1 October) and the AMIB circulatory shock guidelines (14 December), both heavily
+conditional in the same clinical territory.
+**WORTH WATCHING AS A CLASS: competence and training statements may be where societies act when guidance
+cannot.**
+
+### PROCESS
+
+**pubType 49, title 18, 65 unique, filter kept 23, classifier 21 PRIMARY / 2 SECONDARY / 0 OTHER; recall
+fixture 6/6. ALL 23 HELD OR ALREADY FLAGGED — checked PROGRAMMATICALLY this time, one grep per DOI stem over
+the briefs, the guidelines archive and both notes files, rather than by a hand-written list of candidates.
+That is faster and it cannot skip a record.**
+**`verify_page.py` caught a real fault in the banner added to yesterday's page: SINGLE ASTERISKS NESTED INSIDE A
+BOLD SPAN IN A BLOCKQUOTE (`**… *Journal Article* …**`). Replaced the italics with backticks. THE RULE ALREADY
+IN THE CHECKER, EARNED AGAIN — and note it fired on an EDIT TO AN OLDER PAGE, so re-verify every page an edit
+touches, not only the new one.**
+**Crossref rate-limits single-DOI lookups hard; NCBI efetch does not, and gives `PublicationType`,
+`DateRevised` and `CommentsCorrections` (UpdateIn / UpdateOf / ErratumIn), WHICH CROSSREF DOES NOT.
+FOR GUIDELINE-PROVENANCE QUESTIONS, EFETCH IS THE BETTER FIRST CALL.**

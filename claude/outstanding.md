@@ -10280,3 +10280,104 @@ paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028
 check whether the European landiolol Delphi consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
 classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
+
+---
+
+## 2026-12-16 — GUIDELINES: yesterday's flag resolved, and the rolling window's first proven miss
+
+**ROUTES: pubType 49, title 18, 65 unique, filter kept 23, classifier 21 PRIMARY / 2 SECONDARY. Recall fixture
+37 → 8, 6/6. ALL 23 ALREADY HELD OR FLAGGED — checked DOI by DOI programmatically, every record.**
+
+### RESOLVED — `10.1161/cir.0000000000001499` IS A REAFFIRMATION, NOT A REVISION
+
+**THE ACC'S OWN GUIDELINES HUB LISTS IT AS "2026 Hypertrophic Cardiomyopathy [Reaffirmed]", beside
+"2026 Primary Prevention" and "2026 Perioperative Cardiovascular Management" WHICH CARRY NO LABEL.**
+**THAT EXPLAINS EVERY ANOMALY AT ONCE — the test of an explanation: identical abstract · 2022 evidence cut-off ·
+names the 2020 guideline as predecessor · no volume/issue/pages (online-first republication) · AHA
+science-news slug `2026-guideline-...` under a page titled "2024 Guideline".**
+**TWO FURTHER CHECKS GATHERED TODAY, BOTH DOABLE FROM THE INDEX ALONE:**
+**(a) PubMed types the 2026 record (PMID 43186068) `Journal Article` + `Review`. It types the 2024 record
+(PMID 38718139) `Journal Article` + `PRACTICE GUIDELINE`. NLM indexers assign Practice Guideline to guidelines;
+they did not assign it here.**
+**(b) The 2024 record was REVISED 7 Dec 2026 — a week before the 2026 record appeared — and carries NO
+`UpdateIn` to it; its only linked record is the Aug 2024 erratum. Crossref registers no update relation either
+way.**
+**THE RULE, NOT THE CURIOSITY: A YEAR IN A GUIDELINE'S TITLE CAN MARK A REAFFIRMATION RATHER THAN A REVISION,
+AND NEITHER CROSSREF NOR PUBMED RECORDS THE DIFFERENCE. Both hand you a new DOI, a new PMID, a 2026 title and a
+publication date, with nothing saying the content is three years old.**
+**DISCRIMINATING SIGNALS, NONE CONCLUSIVE ALONE: abstract identical to the earlier document · `PublicationType`
+omits Practice Guideline · no update relation in either registry · missing volume and pages. WHAT SETTLED IT
+WAS THE SOCIETY'S OWN DOCUMENT LIST.**
+**OPERATIONAL RULE: WHEN A GUIDELINE'S TITLE YEAR ADVANCES BUT ITS ABSTRACT DOES NOT, CHECK THE SOCIETY'S
+DOCUMENT INDEX BEFORE PUBLISHING, AND EXPECT A REAFFIRMATION.**
+**PUBLISHED AS AN ITEM with its character spelled out in the title field — a reaffirmation IS a real event (the
+2024 guideline stands as current in Dec 2026) and recording it makes the DOI dedupe-visible next time.**
+**YESTERDAY'S PAGE ANNOTATED with a RESOLVED banner. THE DECISION NOT TO PUBLISH IT AS NEW GUIDANCE WAS
+CORRECT — worth noting because the week's other flag (12 Dec SFAR) went the other way.**
+**STILL TRUE: `10.1161/cir.0000000000001250`, the 2024 HCM guideline itself, IS NOT HELD. It is now a REAFFIRMED
+CURRENT guideline in core cardiology that this watch has never reported. Stays on the pre-coverage list.**
+
+### PUBLISHED (second item) — A DOCUMENT BOTH ROUTES MISSED
+
+**`10.1161/cir.0000000000001497` — 2026 ACC/AHA/HFSA/SCAI Advanced Training Statement on Critical Care
+Cardiology, a report of the ACC Competency Management Committee.** *Circulation*, **idate 3 December**; also
+*JACC* as `10.1016/j.jacc.2026.09.003`, idate 5 December. **NEW — not held.**
+**TEXT COULD NOT BE READ, AND SAID SO ON THE PAGE RATHER THAN WORKED AROUND: ZERO-CHARACTER ABSTRACT in Europe
+PMC AND PubMed, in BOTH the Circulation and JACC versions. ahajournals.org AND jacc.org both return HTTP 403
+behind the same JavaScript bot wall — JACC NOW RECORDED AS A BLOCKED ROUTE ALONGSIDE AHA JOURNALS.** So the
+entry covers existence, class and provenance and NOTHING about content.
+**CLASS STATED HONESTLY: a TRAINING AND COMPETENCE document, NOT a clinical practice guideline; it makes no
+treatment recommendations. Four societies; the cardiac ICU constituency is squarely in subject (cf. SRLF/SFC
+cardiogenic shock 1 Oct, AMIB circulatory shock 14 Dec).**
+**WHY IT MATTERS WITHOUT HAVING READ IT: the archive's sharpened claim (15 Dec) is that WHAT PREDICTS
+RANDOMISABILITY IS THE DECISION, NOT THE PATIENT. A TRAINING STATEMENT IS THE OTHER HALF — WHERE THE EVIDENCE
+CANNOT SAY WHAT TO DO, THE SOCIETIES SPECIFY WHO SHOULD BE DOING IT. Four societies jointly defining cardiac-ICU
+competence is substantive even where the clinical evidence is conditional.**
+**VERIFIED NOT A DUPLICATE: the 28 Aug "Critical Care Cardiology" hit is prose (the Trials Network, inside the
+vasoactive-agent item), not this document. Checked, not assumed.**
+
+### THE ROLLING WINDOW'S FIRST PROVEN MISS
+
+**NEITHER ROUTE RETURNED IT, AND THE CAUSE IS NOT INDEXING LAG OR A FILTER FAULT. Indexed 3 December; today's
+sweeps ran 7–16 Dec and yesterday's 6–15. A DOCUMENT INDEXED THIRTEEN DAYS AGO FALLS OUTSIDE A ROLLING TEN-DAY
+WINDOW AND WILL NEVER BE SEEN BY IT AGAIN.**
+**THIS IS THE FIRST MISS ATTRIBUTABLE TO THE WINDOW ITSELF RATHER THAN TO PUBLICATION-TO-INDEX LAG, AND THE
+DISTINCTION DECIDES THE FIX: lag is solved by looking back FURTHER each run; this is solved by TILING, so every
+date is covered by some run rather than by the last ten runs and then by none.**
+**THE LAGGED WINDOW ("~6 Dec – 5 Jan, early January, TILED not overlapped") HAS BEEN ON THIS LIST FOR WEEKS AND
+NOW HAS A CONCRETE JUSTIFICATION. RAISE ITS PRIORITY.**
+**AND HOW IT WAS ACTUALLY FOUND IS NOT A METHOD: resolving the HCM flag required the ACC document index, and
+the training statement was four lines below the record being checked. A DOCUMENT BOTH ROUTES MISSED WAS FOUND
+BY CHASING A DOCUMENT THAT TURNED OUT NOT TO BE NEW. That is luck, not coverage.**
+
+### OTHER SOCIETIES — NOTHING NEW
+
+**SFAR/SPILF/SRLF:** only held documents (Sept airway / UVIH / nutrition; SPILF–SPLF CAP update 2025; April
+cardiogenic shock). **ESAIC/ESC/ESICM** nothing · **EACTS/STS/SCCM** nothing · **ESPEN** website-only ·
+**IACTS** no readable source · **ASA** nothing beyond 11–12 Dec.
+**SEEN ON THE ACC LIST AND NOT PURSUED: 2026 scientific statement on lipid-lowering strategies in the era of
+early atherosclerosis detection (OUT OF SUBJECT) and a focused update on leadership and administrative
+competencies (NOT CLINICAL).**
+
+**STILL OUTSTANDING:** **RUN THE TILED LAGGED WINDOW — priority raised, now has a concrete miss behind it** ·
+**OBTAIN the Critical Care Cardiology training statement text (`10.1161/cir.0000000000001497` /
+`10.1016/j.jacc.2026.09.003`) — zero abstract both registries, both publishers 403; user PDF is the route** ·
+**OBTAIN the 2024 AHA/ACC HCM guideline `10.1161/cir.0000000000001250` — now a REAFFIRMED CURRENT guideline
+never reported here** · **OLDER-BUT-POPULAR OVERDUE** · **decide the three brief leads of 16 Dec
+(`10.26502/acc.0114` GLP-1 near-duplicate, `10.7717/peerj.22025`, `10.5863/jppt-25-00122`)** · **decide on the
+ONSD meta-analysis `10.1186/s12873-026-01790-7`** · **publish or drop `10.1055/a-3027-1091`** · **TEST "what
+predicts randomisability is the DECISION, not the patient" against the nine-document table in
+`_guidelines/2026-10-02.md` and `2026-10-04.md`, AND CITE IT** · **RESOLVE the UVIH recommendation-count
+discrepancy (36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z`** ·
+**decide whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** ·
+**triage the eight Curr Opin / BMC Pulm Med leads of 14 Dec** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · ESC next
+look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet`
+substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
+classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
