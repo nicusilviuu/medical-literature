@@ -16743,6 +16743,20 @@ cannot.**
 fixture 6/6. ALL 23 HELD OR ALREADY FLAGGED — checked PROGRAMMATICALLY this time, one grep per DOI stem over
 the briefs, the guidelines archive and both notes files, rather than by a hand-written list of candidates.
 That is faster and it cannot skip a record.**
+**A SECOND RENDER FAULT THAT `verify_page.py` CANNOT SEE, CAUGHT ONLY BY `scan_rendered.py` — AND IT IS A NEW
+CLASS.** The page published, then the rendered scan returned ASTERISKS=4. **Cause: BOLD NESTED INSIDE BOLD IN
+BODY PROSE — `**… and **Practice Guideline**.**`. The outer span could not close and four literal asterisks
+reached the live page.**
+**WHY THE CHECKER MISSED IT: `verify_page.py` DOES test for nested `**` inside a BLOCKQUOTE, and that rule
+fired correctly today on the banner added to yesterday's page. IT DOES NOT TEST BODY PROSE, where the markers
+still balance (96 of them, even) and only the renderer knows the nesting is illegal.**
+**RULE ADDED: NEVER NEST `**` INSIDE `**`, ANYWHERE, AND NEVER PUT `*italics*` INSIDE A BOLD SPAN EITHER — USE
+BACKTICKS FOR THE INNER TERM. Checked with a regex over every `**…**` span for an inner asterisk; that check is
+cheap and should run before publishing, not after.**
+**THAT IS TWO CONSECUTIVE DAYS WHERE A PAGE PASSED `verify_page.py` AND THEN FAILED THE RENDERED SCAN — 15
+December's blockquote list marker, today's nested bold. BOTH WERE EMPHASIS-NESTING FAULTS INVISIBLE TO A
+MARKER-COUNTING CHECK. THE RENDERED SCAN IS NOT REDUNDANT WITH THE STATIC ONE AND MUST KEEP RUNNING AFTER
+PUBLICATION.**
 **`verify_page.py` caught a real fault in the banner added to yesterday's page: SINGLE ASTERISKS NESTED INSIDE A
 BOLD SPAN IN A BLOCKQUOTE (`**… *Journal Article* …**`). Replaced the italics with backticks. THE RULE ALREADY
 IN THE CHECKER, EARNED AGAIN — and note it fired on an EDIT TO AN OLDER PAGE, so re-verify every page an edit
