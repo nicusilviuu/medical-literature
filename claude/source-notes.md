@@ -16764,3 +16764,150 @@ touches, not only the new one.**
 **Crossref rate-limits single-DOI lookups hard; NCBI efetch does not, and gives `PublicationType`,
 `DateRevised` and `CommentsCorrections` (UpdateIn / UpdateOf / ErratumIn), WHICH CROSSREF DOES NOT.
 FOR GUIDELINE-PROVENANCE QUESTIONS, EFETCH IS THE BETTER FIRST CALL.**
+
+---
+
+## 2026-12-17 — the fifth correction, and all five have the same shape
+
+### THE PATTERN, NAMED PROPERLY THIS TIME
+
+**Yesterday's page asserted that 16 December's MEDLINE component of 1,128, set against 15 December's 6,758,
+"means the MEDLINE component for today is still filling". TODAY IT READS 1,127 — one record LOWER, not
+thousands higher. 16 December simply had a small MEDLINE cohort, and no reason for that is known or offered.**
+**THE CONSEQUENCE DRAWN FROM IT — that a thin MEDLINE day is why three of four items were preprints — HAPPENS TO
+BE TRUE. THE EXPLANATION GIVEN FOR IT WAS FALSE. That combination is the most dangerous kind of error, because
+the conclusion survives and validates the reasoning that did not earn it.**
+
+**FIVE CORRECTIONS IN TEN DAYS, AND THE SHAPE IS IDENTICAL IN EVERY ONE: THE OBSERVATION WAS REAL AND THE
+MECHANISM ATTACHED TO IT WAS INVENTED.**
+**8–9 Dec "the guidance route cannot see today" · 10 Dec "a re-reading will be substantially smaller" ·
+13 Dec "MEDLINE is fixed to the record" · 15 Dec "stable to within a record or two" · 16 Dec "still filling".**
+**MEANWHILE THE COHORT-SIZE HYPOTHESIS HAS NOW SURVIVED TWO PRE-REGISTERED TESTS AND SIX MONOTONIC
+OBSERVATIONS. The difference is not that one subject is easier. IT IS THAT THE HYPOTHESIS WAS LABELLED AS ONE
+AND GIVEN A WAY TO FAIL, WHILE THE FIVE RETRACTED CLAIMS WERE EXPLANATORY ASIDES WRITTEN IN PASSING — never
+tested, never counted, and all reading as findings.**
+**THIRD RULE, COMPLETING THE SET: (1) GREP BEFORE PREDICTING, GENERALISING OR CLAIMING NOVELTY. (2) COUNT THE
+OBSERVATIONS A CLAIM RESTS ON AND PUT THE COUNT IN THE SENTENCE; STATE A NEAR-CONSTANT BOUND AS A PROPORTION.
+(3) AN EXPLANATION OFFERED IN PASSING IS STILL A CLAIM — IT SHOULD EITHER CARRY ITS OBSERVATION COUNT OR BE
+WRITTEN AS A QUESTION.**
+**THE THIRD IS THE ONE THAT WOULD HAVE CAUGHT ALL FIVE. None of them was a prediction or a generalisation; each
+was a clause explaining something already observed, written with the confidence of the observation rather than
+of the explanation.**
+
+### SIX POINTS, AND A BETTER DESCRIPTION THAN THE PROPORTIONAL ONE
+
+| PMC baseline | Fall | Retained |
+| --- | --- | --- |
+| 520 | −10% | 468 |
+| 545 | −17% | 450 |
+| 1,616 | −54% | 741 |
+| 1,751 | −66.5% | 587 |
+| 3,045 | −67.3% | 996 |
+| 4,871 | −75% | 1,206 |
+
+**STRICTLY MONOTONIC ACROSS SIX POINTS, AND THE 1,751 / 3,045 GAP IS NOW 66.5% AGAINST 67.3% — THE CURVE IS
+FLATTENING AT THE TOP.**
+**THE RETAINED COLUMN IS THE MORE INFORMATIVE ONE AND IT WAS NOT LOOKED AT UNTIL TODAY: BASELINES SPAN A FACTOR
+OF 9.4; RETAINED COUNTS SPAN A FACTOR OF 2.7. A ROUGHLY BOUNDED NUMBER SURVIVES AND EVERYTHING ABOVE IT IS
+PROVISIONAL — which would PRODUCE the proportional ordering as a consequence rather than being the mechanism.**
+**BOTH DESCRIPTIONS FIT SIX OBSERVATIONS. The retained-count one is preferred ONLY because its output has 3.5×
+less spread than its input, WHICH IS A WEAK REASON AND IS LABELLED AS ONE. SEPARATING THEM NEEDS A COHORT MUCH
+LARGER THAN 4,871; 17 December's 2,262 is a near-duplicate of 1,751 and WILL NOT DISCRIMINATE. SAID ON THE PAGE
+RATHER THAN DRESSED UP AS A TEST — which is the same discipline that produced the two passes.**
+
+### A TRIAL STOPPED FOR HARM, AND TWO FINDINGS OF VERY DIFFERENT STRENGTH IN ONE ABSTRACT
+
+**`10.1016/s0140-6736(26)02249-x`, REMAP-CAP oseltamivir. SEPARATING THE TWO CLAIMS IS THE WHOLE JOB.**
+**(a) INEFFECTIVE — SOLID. 442 patients, a predefined inferiority threshold crossed on both durations, a
+platform design built for the question. Oseltamivir is routine in critically ill influenza and has never had
+randomised support in them. THAT IS THE PRACTICE-RELEVANT RESULT.**
+**(b) HARM — A SIGNAL, AND THE TRIAL'S OWN STRUCTURE ARGUES FOR CAUTION. Credible intervals touch 1.03 and
+1.05. THE TRIAL IS OPEN-LABEL, so with a 90-day mortality endpoint in patients on organ support, allocation
+reaches the outcome through escalation and withdrawal decisions. AND IT STOPPED EARLY AT AN ADAPTIVE ANALYSIS,
+WHICH SYSTEMATICALLY INFLATES WHATEVER TRIGGERED THE STOP. A 98% posterior probability of harm is a statement
+about this dataset under this model, NOT A FREQUENCY.**
+**THE LANCET'S OWN COMPANION COMMENT IS TITLED "a quandary, not a verdict" (`10.1016/s0140-6736(26)02448-7`,
+zero abstract — only the title was reportable). WHEN A JOURNAL PUBLISHES ITS OWN HEDGE ALONGSIDE A TRIAL, THAT
+HEDGE IS DATA ABOUT HOW TO READ IT, AND ADOPTING IT IS BETTER THAN INVENTING A FRAMING.**
+**STRUCTURAL ASYMMETRY WORTH A STANDING CHECK: a three-arm platform trial puts its SMALLEST group where the
+comparison is anchored — 124 controls against 318 treated, and the 14% control mortality rests on SEVENTEEN
+DEATHS. ALWAYS FIND THE NUMERATOR OF THE REFERENCE ARM.**
+**AND THE ENROLMENT WINDOW IS PART OF THE INTERPRETATION: six years for 442 patients because influenza vanished
+for two of them. A TRIAL THAT SLOW WILL NOT BE REPEATED QUICKLY, SO THIS RESULT WILL BE ACTED ON OR IGNORED ON
+ITS OWN TERMS RATHER THAN CONFIRMED.**
+
+### THE LAYER UNDERNEATH THE SSC STRENGTH FINDING
+
+**13 December: SSC strong recommendations 69.7% → 18.0%, high-certainty evidence 15.8% → 2.3%. The reading
+offered then was DILUTION BY SCOPE EXPANSION.**
+**17 December, `10.1136/bmjopen-2026-124570`: 150 sepsis systematic reviews, 95% 'CRITICALLY LOW' methodological
+confidence, NONE 'high' — AND ALL 22 THAT INFORMED RECOMMENDATIONS (7 German S3, 4 SSC paediatric, 11 SSC adult)
+RATED CRITICALLY LOW.**
+**SO THE PANELS' WEAK GRADES ARE NOT ONLY ABOUT THIN PRIMARY EVIDENCE. THE SYNTHESES THEY GRADED FROM ARE
+THEMSELVES OF CRITICALLY LOW CONFIDENCE BY STANDARDISED APPRAISAL. That is a second, independent mechanism and
+it does not replace the dilution reading — IT SITS UNDER IT.**
+**THE SELF-REPORT GAP IS THE HARD-TO-DISMISS PART: 82% DECLARED PRISMA 2020 ADHERENCE WHILE 76.7% MET ONLY A
+QUARTER TO A HALF OF ITS ITEMS. A PANEL SELECTING SYNTHESES BY DECLARED METHODS IS SELECTING ON A SIGNAL THAT
+DOES NOT TRACK WHAT IT NAMES.**
+**TWO COUNTERWEIGHTS PUT ON THE PAGE RATHER THAN LEFT OUT: AMSTAR 2 IS SEVERE BY CONSTRUCTION (one critical
+domain fails the whole rating, so 'critically low' is a FLOOR, not a verdict), AND THE PAPER MEASURES THE COST
+OF DOING BETTER — median 35 min per review, so APPRAISING THE ELEVEN ADULT-GUIDELINE REVIEWS WOULD HAVE TAKEN
+ABOUT SEVEN HOURS. THAT NUMBER TURNS STRUCTURED APPRAISAL FROM AN IDEAL INTO AN AFTERNOON AND IS THE MOST
+ACTIONABLE THING IN THE PAPER.**
+**LIMIT THE PAPER DOES NOT STATE AND THE PAGE DOES: AMSTAR 2 HAS KNOWN INTER-RATER VARIABILITY AND THIS STUDY
+DOES NOT REPORT ITS OWN RELIABILITY. An appraisal instrument applied by two reviewers IS ITSELF A MEASUREMENT —
+the same question raised on 14 December about delirium presence at κ 0.75.**
+
+### THE SELF-FULFILLING PROPHECY, MEASURED — AND THE ANSWER IS COUNTER-INTUITIVE
+
+**`10.1016/j.resuscitation.2026.111430`, 4,715 post-arrest patients, causal mediation of PCAC → mortality.**
+**WLST rose with PCAC (p<0.0001); WLST-exposed had OR 0.04 (0.03–0.06) for survival. THE DIRECT EFFECT ROSE
+SUBSTANTIALLY WITH PCAC WHILE THE INDIRECT EFFECT STAYED CONSTANT, SO THE PROPORTION MEDIATED BY WITHDRAWAL
+*FELL* AS SEVERITY ROSE.**
+**THAT IS THE OPPOSITE OF THE INTUITION. One would expect prophecy-fulfilment to be worst where the prognosis
+looks worst. INSTEAD: IN THE SICKEST PATIENTS THE SCORE MOSTLY TRACKS BIOLOGY; IN THE MIDDLE OF THE RANGE, WHERE
+THE DECISION IS GENUINELY UNCERTAIN, WITHDRAWAL ACCOUNTS FOR PROPORTIONALLY MORE OF THE ASSOCIATION.**
+**DIRECT COMPLEMENT TO 16 DECEMBER'S ITEM 1 — the brain foundation model at AUROC 0.893 whose authors wrote that
+false-positive rates preclude treatment-limitation use. TODAY'S PAPER QUANTIFIES WHY THAT SENTENCE IS
+NECESSARY: A SEVERITY SCORE THAT INFLUENCES WITHDRAWAL WILL LOOK ACCURATE BECAUSE IT HELPED CAUSE THE OUTCOME
+IT PREDICTED. THE ARCHIVE NOW HOLDS BOTH HALVES OF THE ARGUMENT, TWO DAYS APART.**
+**THE IRREDUCIBLE LIMIT, STATED: MEDIATION ANALYSIS CANNOT DISTINGUISH A SCORE THAT CAUSES WITHDRAWAL FROM ONE
+THAT CORRECTLY IDENTIFIES PATIENTS WHO WERE GOING TO DIE — BOTH PRODUCE THE SAME INDIRECT PATH. The adjustment
+set is good (initial brain CT features included, which is where an unadjusted analysis would be weakest) and NO
+ADJUSTMENT SET SETTLES THIS. The authors hedge correctly and the page quotes them rather than smoothing it.**
+**PRACTICAL FORM: AN EARLY SEVERITY SCORE IS SAFE FOR RESOURCE ALLOCATION AND UNSAFE AS AN ARGUMENT IN A
+WITHDRAWAL CONVERSATION.**
+
+### THE INTRAOPERATIVE HYPOTENSION THREAD NOW HAS THREE PAPERS IN FOUR DAYS
+
+**14 Dec (medRxiv, MOVER + VitalDB): THE COMPUTATION RULE decides who is flagged; 18–22% indeterminate counted
+as unflagged. · 16 Dec (medRxiv, Epic vs OMOP): THE DATA REPRESENTATION decides who is flagged; 454 of 3,144
+differ. · 17 Dec (`10.1186/s12871-026-04430-6`, peer-reviewed, VitalDB again): THE MEASUREMENT ITSELF.**
+**ART SAMPLING EVERY 180 s → MAP<55 PREVALENCE 20.1–21.3% AGAINST 60.7% IN FULL RECORDS. A THREEFOLD DIFFERENCE
+FROM HOW OFTEN YOU LOOK. ANY DEPARTMENT COMPARING ITS HYPOTENSION RATE WITH A PUBLISHED FIGURE IS COMPARING
+SAMPLING INTERVALS AT LEAST AS MUCH AS PRACTICE.**
+**EXTENDING THE WINDOW TO THE ANAESTHESIA PERIOD: 60.7% → 97.6%. AT THAT POINT THE MEASURE HAS STOPPED
+DISCRIMINATING — almost every patient dips below 55 between induction and emergence, WHICH IS A FACT ABOUT
+INDUCTION, NOT ABOUT INTRAOPERATIVE MANAGEMENT.**
+**AND THE NUMBER THAT SHOULD END A CERTAIN KIND OF PAPER: PREDICTION INCREMENT 0.00020 AUROC (−0.00038 to
++0.00079) ALONGSIDE A REAL ASSOCIATION, ADJUSTED OR 1.31 (1.20–1.44) PER DOUBLING OF CUMULATIVE MINUTES <55.
+TWO TEN-THOUSANDTHS OF AN AUROC. THE CLEAREST ILLUSTRATION THIS ARCHIVE HAS PUBLISHED OF THE DIFFERENCE BETWEEN
+AN ASSOCIATION AND A USEFUL PREDICTION, and the same distinction 14 December made about minutes versus the
+binary indicator.**
+**STANDING CHECK REINFORCED (from 16 Dec): FOR ANY DEPLOYED MEASURE, ASK WHAT IT ADDS AT THE OPERATING
+THRESHOLD, NOT WHETHER IT IS ASSOCIATED WITH THE OUTCOME.**
+
+### PROCESS
+
+**LARGEST SWEEP THIS ARCHIVE HAS RUN: title 369, journal 102, both shortfall zero, 426 unique (348 MED, 69 PMC,
+9 PPR), 158 zero-abstract, filter kept 423. Against 458 on 6 December — NOTE THAT 458 WAS ITSELF ESTABLISHED BY
+CORRECTING A FALSE "LARGEST EVER" CLAIM MADE ON 10 DECEMBER, SO THIS COMPARISON WAS CHECKED BEFORE IT WAS
+WRITTEN.**
+**`verify_page.py` FIRED A RULE I HAD NOT SEEN BEFORE: "blockquote continuation line opens an ordered-list
+marker" on a line beginning `55)` — the wrap had put `55)` from "cumulative minutes < 55)" at the start of a
+blockquote line, and KRAMDOWN ENDS THE PARAGRAPH THERE. SO THE LIST-MARKER HAZARD IS NOT ONLY `-` AND
+DIGIT-DOT: A DIGIT FOLLOWED BY A CLOSING PARENTHESIS IS ALSO AN ORDERED-LIST MARKER, AND NUMERIC RANGES AND
+PARENTHETICAL THRESHOLDS PRODUCE IT CONSTANTLY.**
+**ALL THREE CHECKS NOW RUN PROGRAMMATICALLY BEFORE PUBLISHING: over-long lines, blockquote list markers
+(`-`/`*`/`+`/digit-dot-space/digit-paren-space) and NESTED EMPHASIS SPANS. Today: 0, 0, 0 after two rewraps.**
+**LEAD DOIs CAPTURED BEFORE DRAFTING FOR THE FOURTH CONSECUTIVE DAY.**

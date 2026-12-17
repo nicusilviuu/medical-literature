@@ -10381,3 +10381,164 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 `--alias --record` wording · check whether the European landiolol Delphi consensus is held.
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec); `standards` (11 Dec); positional
 classifier rule.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
+
+---
+
+## 2026-12-17 — BRIEF: the largest sweep yet, a platform trial stopped for harm, and a fifth correction
+
+**SWEEP:** title 369, journal 102, **both shortfall zero**, 426 unique (348 MED, 69 PMC, 9 PPR), 158
+zero-abstract, filter kept 423. **LARGEST SWEEP THIS ARCHIVE HAS RUN — against 458 on 6 December (that figure
+was itself the correction of a false "largest ever" claim on 10 Dec).** 234 MED with abstract > 1,200 read by
+title.
+
+### SIX POINTS STILL MONOTONIC, AND A BETTER DESCRIPTION OF THE MECHANISM
+
+**16 DEC RE-READ: MED 1,128 → 1,127 (−1) · PMC 1,751 → 587 (−1,164, −66.5%) · PPR 1,220 → 1,220 (0).**
+**SIX OBSERVATIONS, STRICTLY MONOTONIC: 520 −10% (ret 468) · 545 −17% (450) · 1,616 −54% (741) ·
+1,751 −66.5% (587) · 3,045 −67.3% (996) · 4,871 −75% (1,206).**
+**THE GAP BETWEEN 1,751 AND 3,045 IS NOW TIGHT (66.5% vs 67.3%) — THE CURVE IS FLATTENING.**
+**AND THE RETAINED COLUMN IS A BETTER DESCRIPTION THAN THE PROPORTIONAL ONE: BASELINES SPAN 9.4×, RETAINED
+COUNTS SPAN 2.7×. A ROUGHLY BOUNDED NUMBER SURVIVES AND EVERYTHING ABOVE IT IS PROVISIONAL — which would
+PRODUCE the proportional ordering as a consequence rather than being the mechanism.**
+**SIX OBSERVATIONS; BOTH DESCRIPTIONS FIT; the retained-count version is preferred ONLY because its output has
+3.5× less spread than its input. SEPARATING THEM NEEDS A COHORT MUCH LARGER THAN 4,871.**
+**17 Dec baselines: MED 10,176 · PMC 2,262 · PPR 2,383. PMC 2,262 IS ANOTHER NEAR-DUPLICATE OF 1,751 —
+TOMORROW WILL NOT DISCRIMINATE, AND THE PAGE SAYS SO RATHER THAN DRESSING IT UP AS A TEST.**
+
+### FIFTH CORRECTION IN TEN DAYS, AND THEY ALL HAVE THE SAME SHAPE
+
+**YESTERDAY'S PAGE SAID 16 December's MED component of 1,128 "means the MEDLINE component for today is still
+filling". IT WAS NOT. Today it reads 1,127 — ONE LOWER, not thousands higher. 16 December simply had a small
+MEDLINE cohort. NO REASON OFFERED, BECAUSE NONE IS KNOWN.**
+**THE CONSEQUENCE DRAWN FROM IT (thin MED day → preprint-heavy brief) HAPPENS TO BE TRUE; THE EXPLANATION GIVEN
+FOR IT WAS FALSE.**
+**THE PATTERN ACROSS ALL FIVE: THE OBSERVATION WAS REAL AND THE MECHANISM ATTACHED TO IT WAS INVENTED.
+8–9 Dec "the guidance route cannot see today" · 10 Dec "a re-reading will be substantially smaller" ·
+13 Dec "MEDLINE is fixed to the record" · 15/16 Dec "within a record or two" · 16 Dec "still filling".**
+**THE COHORT-SIZE HYPOTHESIS HAS SURVIVED TWO PRE-REGISTERED TESTS PRECISELY BECAUSE IT WAS OFFERED AS A
+HYPOTHESIS AND GIVEN A WAY TO FAIL. THE CLAIMS THAT BREAK ARE THE EXPLANATORY ASIDES WRITTEN IN PASSING, NONE
+OF WHICH WAS EVER TESTED AND ALL OF WHICH READ AS FINDINGS.**
+**THIRD RULE, ADDED TODAY: AN EXPLANATION OFFERED IN PASSING IS STILL A CLAIM. IT SHOULD EITHER CARRY ITS
+OBSERVATION COUNT OR BE WRITTEN AS A QUESTION.**
+
+### PUBLISHED (four items)
+
+**ITEM 1 — `10.1016/s0140-6736(26)02249-x` REMAP-CAP OSELTAMIVIR**, *Lancet*, firstPub 16 Dec → idate 17 Dec.
+**Open-label Bayesian adaptive platform; 442 patients, 139 sites, 18 countries, 1 Mar 2020 – 13 Mar 2026;
+oseltamivir 5 d (162) vs 10 d (156) vs NO ANTIVIRAL (124); primary 90-day mortality.**
+**BOTH DURATIONS CROSSED A PREDEFINED INFERIORITY THRESHOLD (<0.2% probability of being optimal), STOPPING
+RECRUITMENT. 90-day mortality 17/124 (14%) no antiviral · 32/162 (20%) 5 d · 30/155 (19%) 10 d. Adjusted OR
+2.13 (1.03–4.52) and 2.17 (1.05–4.64) FAVOURING NO ANTIVIRAL. POSTERIOR PROBABILITY OF HARM 98.0% / 98.2%.**
+**TWO FINDINGS OF VERY DIFFERENT STRENGTH AND THE PAGE SEPARATES THEM. (a) INEFFECTIVE: solid, and the
+practice-relevant result — oseltamivir is routine in critically ill influenza and has never had randomised
+support in them. (b) HARM: a SIGNAL. Intervals touch 1.03 and 1.05; the trial is OPEN-LABEL so allocation
+reaches a 90-day mortality endpoint through escalation and withdrawal decisions; AND IT STOPPED EARLY AT AN
+ADAPTIVE ANALYSIS, WHICH INFLATES WHATEVER TRIGGERED THE STOP. A 98% posterior probability is a statement about
+this dataset under this model, not a frequency.**
+**THE LANCET'S OWN COMPANION COMMENT IS TITLED "Oseltamivir for critically ill patients with influenza: a
+quandary, not a verdict" (`10.1016/s0140-6736(26)02448-7`, ZERO ABSTRACT — only its title reported). THAT IS
+THE RIGHT FRAMING AND THE PAGE ADOPTS IT.**
+**STRUCTURAL ASYMMETRY: 124 CONTROLS vs 318 TREATED. The 14% control mortality rests on SEVENTEEN DEATHS —
+shift three and the harm signal moves substantially.**
+**SIX YEARS FOR 442 PATIENTS because influenza vanished for two of them. THIS WILL NOT BE REPEATED QUICKLY, so
+it will be acted on or ignored on its own terms rather than confirmed.**
+
+**ITEM 2 — `10.1136/bmjopen-2026-124570` SEPSIS SYSTEMATIC REVIEWS**, *BMJ Open* 16. **150 interventional
+sepsis SRs 2015–2025, two reviewers, PRISMA 2020 + AMSTAR 2 + ROBIS.**
+**95% RATED 'CRITICALLY LOW' METHODOLOGICAL CONFIDENCE; NONE 'HIGH'. 76.7% met 25–50% of PRISMA items and 11.3%
+fewer than 25% — DESPITE 82% SELF-REPORTING PRISMA ADHERENCE.**
+**AND THE KICKER: 7 SRs informed recommendations in the German S3-Guideline 2025; 4 and 11 informed
+recommendations in the SSC 2026 guidelines for children and adults. ALL OF THEM RATED 'CRITICALLY LOW'.**
+**THIS IS THE LAYER UNDERNEATH 13 DECEMBER'S SSC ANALYSIS (strong recs 69.7%→18.0%, high-certainty evidence
+15.8%→2.3%). THE PANELS GRADED THEIR EVIDENCE WEAK; THIS SAYS THE SYNTHESES THEY GRADED IT FROM ARE CRITICALLY
+LOW BY STANDARDISED APPRAISAL.**
+**THE SELF-REPORT GAP IS WHAT MAKES IT HARD TO DISMISS: a panel selecting syntheses by DECLARED methods is
+selecting on a signal that does not track what it names.**
+**TWO THINGS KEEP IT FROM BEING DESPAIR: (a) AMSTAR 2 IS SEVERE BY DESIGN — one critical-domain failure forces
+'critically low', so the rating is a FLOOR not a verdict; (b) THE COST OF CHECKING IS MEASURED: median 35 min
+per review (IQR 29–43) excluding the initial read, SO APPRAISING THE ELEVEN ADULT-GUIDELINE REVIEWS WOULD HAVE
+TAKEN ABOUT SEVEN HOURS. THAT IS THE ACTIONABLE NUMBER.**
+**LIMIT STATED: one team's appraisal; AMSTAR 2 has known inter-rater variability AND THE PAPER DOES NOT REPORT
+ITS OWN RELIABILITY — the same question raised on 14 Dec about delirium presence at κ 0.75.**
+
+**ITEM 3 — `10.1016/j.resuscitation.2026.111430` WLST AS MEDIATOR**, *Resuscitation*. **4,715 post-arrest
+patients, median age 62, 40% female, 79% OHCA. Causal mediation of PCAC → in-hospital mortality into DIRECT
+biological and INDIRECT (through withdrawal of life-sustaining therapy) paths; adjusted for age, Charlson,
+duration, location, rhythm, witnessed, bystander CPR, aetiology AND INITIAL BRAIN CT FEATURES.**
+**WLST proportion rose with PCAC (p<0.0001); WLST-exposed had OR 0.04 (0.03–0.06) for survival.**
+**DIRECT EFFECT ROSE SUBSTANTIALLY WITH PCAC WHILE THE INDIRECT EFFECT STAYED CONSTANT, SO THE PROPORTION
+MEDIATED BY WLST *DECREASED* AS SEVERITY ROSE — THE OPPOSITE OF THE INTUITION THAT PROPHECY-FULFILMENT WOULD BE
+WORST WHERE THE PROGNOSIS LOOKS WORST. In the sickest the score mostly tracks biology; IN THE MIDDLE OF THE
+RANGE, WHERE THE DECISION IS GENUINELY UNCERTAIN, WITHDRAWAL ACCOUNTS FOR PROPORTIONALLY MORE.**
+**DIRECT COMPLEMENT TO 16 DECEMBER'S ITEM 1 (brain foundation model, AUROC 0.893, "false-positive rates
+preclude treatment-limitation use"). THIS PAPER QUANTIFIES THE MECHANISM THAT MAKES THAT SENTENCE NECESSARY: a
+severity score that influences withdrawal LOOKS ACCURATE BECAUSE IT HELPED CAUSE THE OUTCOME IT PREDICTED.
+THE ARCHIVE NOW HOLDS BOTH HALVES.**
+**AUTHORS' HEDGING QUOTED NOT SMOOTHED: "plausible that WLST mediated some"; "unlikely that propensity for WLST
+explains" it. MEDIATION CANNOT DISTINGUISH A SCORE THAT CAUSES WITHDRAWAL FROM ONE THAT CORRECTLY IDENTIFIES
+PATIENTS WHO WERE GOING TO DIE — both produce the same indirect path, and no adjustment set settles it.**
+**PRACTICAL: AN EARLY SEVERITY SCORE IS SAFE FOR RESOURCE ALLOCATION AND UNSAFE AS AN ARGUMENT IN A WITHDRAWAL
+CONVERSATION — in numbers rather than in principle.**
+
+**ITEM 4 — `10.1186/s12871-026-04430-6` IOH MEASUREMENT, VitalDB**, *BMC Anesthesiology* 26, firstPub 14 Nov →
+idate 17 Dec, **33-DAY GAP. 5,825 cases / 5,587 patients; 3,510 ART, 2,315 NIBP.**
+**THIRD PAPER IN FOUR DAYS ON THIS ONE MEASUREMENT, AND TWO OF THE THREE USED VitalDB: 14 Dec (computation
+rule; 18–22% indeterminate counted as unflagged) · 16 Dec (Epic vs OMOP; 454 of 3,144 flagged encounters
+differ) · TODAY (the measurement itself, peer-reviewed).**
+**ART SAMPLING EVERY 180 s → MAP<55 PREVALENCE 20.1–21.3%, AGAINST 60.7% IN FULL OPERATIVE RECORDS. A
+THREEFOLD DIFFERENCE PRODUCED ENTIRELY BY HOW OFTEN YOU LOOK. Any department comparing its hypotension rate
+with a published figure is comparing SAMPLING INTERVALS at least as much as practice.**
+**EXTENDING THE WINDOW TO THE ANAESTHESIA PERIOD TAKES ANY MAP<55 FROM 60.7% TO 97.6% — at which point the
+measure has stopped discriminating; ALMOST EVERY PATIENT DIPS BELOW 55 BETWEEN INDUCTION AND EMERGENCE, WHICH
+IS A FACT ABOUT INDUCTION.**
+**AND THE FINDING THAT SHOULD END A CERTAIN KIND OF PAPER: PREDICTION INCREMENT 0.00020 AUROC (CI −0.00038 to
++0.00079) ALONGSIDE A REAL ASSOCIATION (adjusted OR 1.31, 1.20–1.44, per doubling of cumulative minutes <55).
+TWO TEN-THOUSANDTHS OF AN AUROC IS THE CLEAREST ILLUSTRATION THIS ARCHIVE HAS PUBLISHED OF THE DIFFERENCE
+BETWEEN AN ASSOCIATION AND A USEFUL PREDICTION — same distinction as 14 Dec's "minutes add almost nothing
+beyond the binary indicator".**
+**LIMITS, AUTHORS' OWN AND STATED FIRST: single-centre selection; ONLY 44 NIBP CASES HAD ICU USE; the waveform
+screen was a TECHNICAL-QUALITY filter, not a validated artefact classifier; much of the detail is
+author-labelled exploratory.**
+
+### DEDUPE — THREE APPARENT HITS OPENED, NOT COUNTED
+
+**REMAP-CAP** → briefs of 5–6 Oct, the ANAKINRA immune modulation domain. **PCAC** → 25 Nov, a COHORT
+DESCRIPTOR in a temperature-control study (median PCAC 4), not an item. **VitalDB** → 14 Dec, the hypotension
+indicator preprint. **THREE DIFFERENT DOCUMENTS. Checked, not assumed.**
+
+### LEADS CAPTURED BEFORE DRAFTING (fourth consecutive day — the fix is holding)
+
+**HELD FOR TODAY'S WATCH:** `10.1097/mat.0000000000002936` AND `10.1097/ta.0000000000005245` (**ELSO/AAST 2026
+GRADE CONSENSUS GUIDELINE ON ECMO FOR TRAUMA PATIENTS — DUAL PUBLICATION IN ASAIO J AND J TRAUMA ACUTE CARE
+SURG, firstPub 15 Dec; the archive holds other ELSO documents but NOT this one**) · `10.1093/annalsats/aaoag377`
+(**consensus recommendations on home ventilation transition and weaning in BRONCHOPULMONARY DYSPLASIA**,
+firstPub 16 Dec, NOT HELD) · `10.1159/000546843` (**GERMAN NATIONAL GUIDELINE, chronic respiratory failure with
+NIV**, firstPub 1 Nov, NOT HELD) · `10.1136/tsaco-2026-002569` (**delirium in surgical and trauma ICU patients,
+AAST**, firstPub 4 Dec — CHECK ITS CLASS: could be a guideline or a survey).
+**HELD AS A BRIEF LEAD:** `10.1016/j.jcrc.2026.155865` (**"What constitutes a low-resource setting in the 2026
+Surviving Sepsis Campaign guidelines?" — probably a letter; SSC thread**).
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR OVERDUE TWO DAYS — fill it tomorrow** · **RUN THE TILED LAGGED
+WINDOW (priority raised 16 Dec; the ACC training statement indexed 3 Dec was its first proven miss)** ·
+**OBTAIN the Critical Care Cardiology training statement text (`10.1161/cir.0000000000001497`) — zero abstract
+both registries, ahajournals.org AND jacc.org both 403** · **OBTAIN the 2024 AHA/ACC HCM guideline
+`10.1161/cir.0000000000001250` — a REAFFIRMED CURRENT guideline never reported here** · **decide the 16 Dec
+leads (`10.26502/acc.0114` GLP-1 near-duplicate, `10.7717/peerj.22025`, `10.5863/jppt-25-00122`)** · **decide on
+the ONSD meta-analysis `10.1186/s12873-026-01790-7`** · **publish or drop `10.1055/a-3027-1091`** · **TEST "what
+predicts randomisability is the DECISION, not the patient" against the nine-document table in
+`_guidelines/2026-10-02.md` and `2026-10-04.md`, AND CITE IT** · **RESOLVE the UVIH recommendation-count
+discrepancy (36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z`** ·
+**decide whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** ·
+**triage the eight Curr Opin / BMC Pulm Med leads of 14 Dec** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · ESC next
+look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet`
+substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `asaio j` (10 Dec) — NOTE TODAY'S ELSO/AAST GUIDELINE
+IS IN ASAIO J AND WAS FOUND BY THE BRIEF SWEEP, WHICH DOES NOT OVERTURN THAT REJECTION (it was measured on the
+GUIDANCE route) BUT IS WORTH RE-EXAMINING · `standards` (11 Dec); positional classifier rule.**
+**DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
