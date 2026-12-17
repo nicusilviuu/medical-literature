@@ -16911,3 +16911,105 @@ PARENTHETICAL THRESHOLDS PRODUCE IT CONSTANTLY.**
 **ALL THREE CHECKS NOW RUN PROGRAMMATICALLY BEFORE PUBLISHING: over-long lines, blockquote list markers
 (`-`/`*`/`+`/digit-dot-space/digit-paren-space) and NESTED EMPHASIS SPANS. Today: 0, 0, 0 after two rewraps.**
 **LEAD DOIs CAPTURED BEFORE DRAFTING FOR THE FOURTH CONSECUTIVE DAY.**
+
+---
+
+## 2026-12-17, guidelines watch — the journal list is the binding constraint, and I nearly explained it wrongly
+
+### FOUR OF FIVE GUIDANCE DOCUMENTS WERE INVISIBLE TO BOTH GUIDANCE ROUTES
+
+**Five formal guidance documents today. The routes returned ONE. Four were found by the morning's LITERATURE
+sweep and held for the watch.**
+**CAUSE ESTABLISHED, NOT INFERRED — and after five retractions in ten days that distinction is the point:**
+**(a) NONE of the five carries a guidance pubType. Verified by running THE ROUTE'S EXACT QUERY against each
+DOI.**
+**(b) Of the five journals, ONLY `anesth analg` is among the THIRTY in `JOURNALS_GUIDANCE`. ASAIO J, J Trauma
+Acute Care Surg, Annals ATS, Respiration and Trauma Surg Acute Care Open are not.**
+**(c) Verified UPSTREAM OF THE FILTER: all four were `collected=False` in the merged route output — NEVER
+GATHERED, not gathered-then-dropped. That distinction decides whether the fix is the query or the filter.**
+**SO THE pubType ROUTE CANNOT SEE ANY OF THEM AND THE TITLE ROUTE CANNOT SEE FOUR. THE ONE THAT CAME THROUGH IS
+THE ONE IN A LISTED JOURNAL.**
+
+### THE TRAP I CAUGHT IN MYSELF, ONE HOUR AFTER RETRACTING A MECHANISM FOR THE SAME REASON
+
+**A first test appeared to show `10.1159/000546843` carrying a guidance pubType — one hit on a query combining
+its DOI with the four guidance pubTypes. THAT WOULD HAVE MEANT THE pubType ROUTE SHOULD HAVE FOUND IT, AND I
+WAS ABOUT TO WRITE THAT THE WINDOW OR SOMETHING ELSE WAS AT FAULT.**
+**RUNNING THE ROUTE'S EXACT QUERY RETURNED 0, AND THE RECORD'S OWN `pubTypeList` IS `['Journal Article']`
+ALONE.**
+**`PUB_TYPE:"Guideline"` IN A EUROPE PMC QUERY CAN MATCH THE WORD "Guideline" IN A TITLE. The title is "German
+National GUIDELINE for Treating Chronic Respiratory Failure with Noninvasive Ventilation."**
+**RULE: A HAND-BUILT APPROXIMATION OF A ROUTE'S QUERY IS NOT THE ROUTE'S QUERY. WHEN ASKING WHY A ROUTE MISSED
+SOMETHING, RUN THE ROUTE'S QUERY VERBATIM WITH THE DOI ANDed ON — NOT A RECONSTRUCTION OF IT.**
+**AND THE DEEPER POINT, WHICH IS THE SAME ONE AS THIS MORNING'S RETRACTION: THE FIRST TEST GAVE A RESULT I
+COULD HAVE BUILT A MECHANISM ON. The only thing that stopped it was checking `pubTypeList` directly — a second,
+independent signal. TWO SIGNALS AGREEING IS WHAT THE FRAGMENT RULE ACTUALLY ASKS FOR, AND IT APPLIES TO QUERIES
+AS WELL AS TO PDFs.**
+
+### WHAT THIS CHANGES
+
+**THE THIRTY-JOURNAL GUIDANCE LIST IS NOW THE BINDING CONSTRAINT ON THE TITLE ROUTE.** The title route was
+built on 1 December because the pubType route could not see two abstract-free ESC guidelines. **It fixed the
+pubType blindness and inherited a journal restriction, and today that restriction cost four documents in one
+day.**
+**MEASURING CANDIDATE JOURNALS IS NOW THE HIGHEST-VALUE INSTRUMENT WORK OUTSTANDING, ahead of the tiled lagged
+window identified yesterday. Candidates from today alone: ASAIO J · J Trauma Acute Care Surg · Annals ATS ·
+Respiration · Trauma Surg Acute Care Open. THE STANDING TERM RULE APPLIES — MEASURE YIELD **AND** SUBJECT
+PRECISION, ON THE ROUTE THE JOURNAL WOULD ACTUALLY JOIN.**
+**AND A REJECTION HAS TO BE RE-OPENED. `asaio j` was MEASURED AND REJECTED on 10 December because it returned
+no guidance records. Today's ELSO/AAST GRADE consensus guideline is in ASAIO Journal. ONE DOCUMENT DOES NOT
+OVERTURN A MEASUREMENT — BUT THAT MEASUREMENT WAS TAKEN ON THE GUIDANCE ROUTE, WHICH IS THE ROUTE THAT CANNOT
+SEE THIS DOCUMENT. IT ANSWERED A DIFFERENT QUESTION THAN THE ONE IT WAS ASKED, so its premise is invalid and it
+moves from REJECTED to RE-OPEN.**
+**NOTE THE SHAPE: this is the same error I made on 13 December with the nutrition terms, in reverse. Then I
+correctly refused to overturn a rejection measured on indexed records using a document that was not indexed.
+TODAY THE REJECTION ITSELF WAS MEASURED ON THE WRONG INSTRUMENT. THE QUESTION TO ASK OF ANY REJECTION IS WHICH
+INSTRUMENT MEASURED IT AND WHETHER THAT INSTRUMENT CAN SEE THE THING BEING ASKED ABOUT.**
+
+### A NEW VARIANT OF THE ABSTRACT-FREE GUIDANCE CLASS: BOILERPLATE IN THE ABSTRACT FIELD
+
+**The ELSO/AAST ECMO trauma guideline is dual-published. The ASAIO record has NO abstract. The J Trauma record
+HAS one, AND IT IS THE ELSO LEGAL DISCLAIMER — 240 words of educational-use language and limitation of
+liability, with no aim, methods, recommendations or grades.**
+**A ZERO-LENGTH ABSTRACT IS AT LEAST VISIBLE AS MISSING. A DISCLAIMER IN THE ABSTRACT FIELD SATISFIES ANY
+AUTOMATED "HAS AN ABSTRACT" CHECK WHILE CONVEYING NOTHING — and an archive that summarised it would publish a
+paragraph about liability as though it were the guideline's content.**
+**CHECK TO ADD: when an abstract is present but contains no aim, method or result, treat it as ABSENT and say
+so, rather than quoting it.**
+
+### A GUIDANCE DOCUMENT REACHING THE ARCHIVE'S OWN CONCLUSION ABOUT MEASUREMENT
+
+**`10.1136/tsaco-2026-002569`, the AAST consensus document, contains: "Routine delirium screening may serve as a
+process quality metric, whereas DELIRIUM INCIDENCE SHOULD NOT BE USED IN ISOLATION TO COMPARE ICU
+PERFORMANCE."**
+**THE ARCHIVE REACHED THE SAME PLACE FROM THE MEASUREMENT SIDE: 14 December, trained reviewers with IDENTICAL
+packets agreed on delirium PRESENCE at κ 0.75 (0.79 after consensus); 15 December, ICAROS reported an
+observational delirium OR of 0.90 (0.83–0.98), which this watch noted sits at or below what that reliability
+can resolve.**
+**A COMMITTEE GOT THERE FROM CLINICAL GROUNDS AND WROTE IT AS A RECOMMENDATION. THAT IS BETTER EVIDENCE FOR THE
+CLAIM THAN ANYTHING THE ARCHIVE COULD ASSEMBLE ITSELF, and it is the second time in four days that a guidance
+document has independently contained a conclusion this archive had been building (the first being AMIB grading
+strength and certainty separately).**
+
+### THE END-OF-LIFE PATTERN, NAMED
+
+**THREE DOCUMENTS FROM THREE COUNTRIES IN THREE MONTHS, EACH ADDING OR REVISING A SECTION ON HOW TREATMENT
+ENDS: the German NIV guideline's "completely revised section dedicated to ethical issues… recommendations for
+end-of-life care" (today) · the 2026 ESAIC consensus on end-of-life care, palliative medicine and the
+anaesthetist (`10.1097/eja.0000000000002462`, 5 December) · SFAR/SOFMER on withholding or withdrawing
+life-sustaining treatments in the adult ICU (`10.1016/j.accpm.2026.101892`, 19 October).**
+**SECOND TIME THIS MONTH THAT THE MOST SUBSTANTIVE REVISION IN A GUIDELINE WAS IN ITS ETHICS SECTION RATHER
+THAN ITS THERAPEUTICS. WORTH WATCHING AS A CLASS — it may be where societies act when the therapeutic evidence
+will not move.**
+
+### PROCESS
+
+**Routes: pubType 45, title 21, 64 unique, filter kept 23, classifier 20 PRIMARY / 3 SECONDARY / 0 OTHER;
+recall 6/6. FIVE ITEMS PUBLISHED — the largest guidance day in weeks.**
+**`verify_page.py` fired THREE times, and MY OWN nested-emphasis check fired TWICE MORE on things it does not
+test: `***ASAIO Journal***` (bold-italic triple asterisks) and TWO cases of `*italics*` INSIDE a bold span.
+Replaced with plain text. AFTER TWO CONSECUTIVE DAYS OF EMPHASIS-NESTING RENDER FAULTS, THE POLICY IS NOW: NO
+ITALICS INSIDE A BOLD SPAN AND NO TRIPLE ASTERISKS, EVER — journal names inside a bold sentence go in plain
+text.**
+**ALL THREE PRE-PUBLICATION CHECKS NOW RUN EVERY TIME: over-long lines, blockquote list markers
+(`-`/`*`/`+`/digit-dot-space/digit-paren-space), nested emphasis spans. Today: 0/0/0 after four rewraps.**

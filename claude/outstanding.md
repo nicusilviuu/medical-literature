@@ -10542,3 +10542,138 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 IS IN ASAIO J AND WAS FOUND BY THE BRIEF SWEEP, WHICH DOES NOT OVERTURN THAT REJECTION (it was measured on the
 GUIDANCE route) BUT IS WORTH RE-EXAMINING · `standards` (11 Dec); positional classifier rule.**
 **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
+
+---
+
+## 2026-12-17 — GUIDELINES: five documents, four invisible to both guidance routes, and the cause established
+
+**ROUTES: pubType 45, title 21, 64 unique, filter kept 23, classifier 20 PRIMARY / 3 SECONDARY. Recall 6/6.
+THE ROUTES RETURNED ONE OF TODAY'S FIVE DOCUMENTS. THE OTHER FOUR CAME FROM THIS MORNING'S BRIEF SWEEP.**
+
+### THE COVERAGE FINDING, ESTABLISHED NOT INFERRED
+
+**NONE OF THE FIVE CARRIES A GUIDANCE pubType — verified by running THE ROUTE'S EXACT QUERY against each DOI,
+not a hand-built approximation. AND OF THE FIVE JOURNALS, ONLY `anesth analg` IS AMONG THE THIRTY ON
+`JOURNALS_GUIDANCE`. ASAIO J, J Trauma Acute Care Surg, Annals ATS, Respiration and Trauma Surg Acute Care Open
+ARE NOT.**
+**SO: THE pubType ROUTE CANNOT SEE ANY OF THEM (Europe PMC has not typed them as guidance) AND THE TITLE ROUTE
+CANNOT SEE FOUR OF THEM (journals off the list). THE ONE THAT CAME THROUGH IS THE ONE IN A LISTED JOURNAL.**
+**VERIFIED UPSTREAM OF THE FILTER: all four were `collected=False` in the merged route output — NEVER GATHERED,
+not filtered out.**
+
+**A TRAP CAUGHT IN MYSELF WITHIN AN HOUR OF THIS MORNING'S RETRACTION, AND IT NEARLY PRODUCED A WRONG
+MECHANISM: a first test appeared to show `10.1159/000546843` carrying a guidance pubType (1 hit). RUNNING THE
+ROUTE'S EXACT QUERY RETURNED 0, AND ITS `pubTypeList` IS `['Journal Article']` ALONE.**
+**`PUB_TYPE:"Guideline"` IN A EUROPE PMC QUERY CAN MATCH THE WORD "Guideline" IN A TITLE — and that title is
+"German National GUIDELINE for Treating Chronic Respiratory Failure". A HAND-BUILT APPROXIMATION OF A ROUTE'S
+QUERY IS NOT THE ROUTE'S QUERY. RECORDED AS A STANDING TRAP.**
+
+**CONSEQUENCES:** **(a) THE THIRTY-JOURNAL GUIDANCE LIST IS NOW THE BINDING CONSTRAINT ON THE TITLE ROUTE, and
+the BRIEF SWEEP IS FINDING FORMAL GUIDANCE THE GUIDANCE ROUTES STRUCTURALLY CANNOT.** **(b) MEASURING CANDIDATE
+JOURNALS FOR THE LIST IS NOW THE HIGHEST-VALUE INSTRUMENT WORK OUTSTANDING, AHEAD OF THE TILED LAGGED WINDOW.**
+**(c) `asaio j` (MEASURED AND REJECTED 10 DEC, "0 guidance records") MUST BE REVISITED — today's ELSO/AAST
+guideline is in ASAIO J, AND THE REJECTION WAS MEASURED ON THE GUIDANCE ROUTE, WHICH IS THE ROUTE THAT CANNOT
+SEE THIS DOCUMENT. The measurement answered a different question than the one it was asked. ONE DOCUMENT DOES
+NOT OVERTURN A MEASUREMENT — but this one invalidates the measurement's premise.**
+
+### PUBLISHED (five items)
+
+**1. `10.1136/tsaco-2026-002569` — AAST CRITICAL CARE COMMITTEE CONSENSUS DOCUMENT, delirium in surgical and
+trauma ICU.** *Trauma Surg Acute Care Open*, firstPub 4 Dec. Structured narrative review, consensus ≥80%.
+**THE SENTENCE THE ARCHIVE HAS BEEN BUILDING TOWARD FROM THE OTHER DIRECTION, FOUND INSIDE A GUIDANCE DOCUMENT:
+"Routine delirium screening may serve as a process quality metric, whereas DELIRIUM INCIDENCE SHOULD NOT BE
+USED IN ISOLATION TO COMPARE ICU PERFORMANCE."** Pair with 14 Dec (reviewers agree on delirium PRESENCE at
+κ 0.75, 0.79 after consensus) and 15 Dec (ICAROS observational delirium OR 0.90, 0.83–0.98, at or below what
+that reliability resolves). **A COMMITTEE REACHED THE SAME CONCLUSION FROM CLINICAL GROUNDS: SCREEN, AND DO NOT
+BENCHMARK.**
+Substantive recs conventional: twice-daily validated assessment (CAM-ICU / ICDSC) with sedation-arousal
+assessment · multimodal non-pharmacological prevention as the foundation · analgesia-first, opioid-sparing,
+light sedation · **AVOID ROUTINE BENZODIAZEPINES** · **NO ROUTINE PHARMACOLOGICAL PREVENTION OR TREATMENT**,
+reserved for short-term control of severe agitation. **TBI-SPECIFIC: delirium assessment requires
+individualised interpretation — the one place general ICU delirium guidance cannot be imported, because the
+instruments assume a baseline the injury has altered.**
+**LIMIT: a structured narrative review with ≥80% agreement IS NOT A GRADE PROCESS and does not claim to be.
+NO CERTAINTY RATINGS, SO THE STRENGTH-AND-CERTAINTY PROFILE CANNOT BE COMPUTED FOR IT — a consensus document
+without grades cannot be audited from outside.**
+
+**2. `10.1097/ta.0000000000005245` + `10.1097/mat.0000000000002936` — ELSO/AAST 2026 GRADE CONSENSUS GUIDELINE
+ON ECMO FOR TRAUMA, with ESTES. DUAL PUBLICATION, both firstPub 15 Dec.**
+**CONTENT UNOBTAINABLE, AND A NEW VARIANT OF THE ABSTRACT-FREE CLASS: the ASAIO record has NO abstract; the
+J Trauma record HAS one AND IT IS THE ELSO LEGAL DISCLAIMER — 240 words of "intended for educational use" and
+limitation of liability. NO AIM, METHODS, RECOMMENDATIONS OR GRADES.**
+**A ZERO-LENGTH ABSTRACT IS AT LEAST VISIBLE AS MISSING. A DISCLAIMER IN THE ABSTRACT FIELD SATISFIES ANY
+AUTOMATED "HAS AN ABSTRACT" CHECK WHILE CONVEYING NOTHING — and an archive that summarised it would produce a
+paragraph about liability. RECORDED AS A CLASS.**
+Reported as an event: who wrote it, that it claims GRADE, and nothing about what it says.
+
+**3. `10.1159/000546843` — GERMAN NATIONAL GUIDELINE, chronic respiratory failure with NIV.** *Respiration*,
+firstPub 1 Nov → idate 17 Dec, **46-DAY GAP. REPLACES THE 2017 EDITION.** COPD, thoraco-restrictive, OHS,
+neuromuscular.
+**NINE YEARS BETWEEN EDITIONS AND THE FEATURES THE ABSTRACT SINGLES OUT ARE NOT VENTILATOR SETTINGS: TREATMENT
+PATHWAYS AND A COMPLETELY REVISED SECTION ON ETHICS AND END-OF-LIFE CARE.**
+**PATTERN NAMED: THIRD DOCUMENT FROM THREE COUNTRIES IN THREE MONTHS ADDING OR REVISING A SECTION ON HOW
+TREATMENT ENDS — 2026 ESAIC end-of-life consensus (`10.1097/eja.0000000000002462`, reported 5 Dec) and
+SFAR/SOFMER withholding/withdrawing LST (`10.1016/j.accpm.2026.101892`, reported 19 Oct). SECOND TIME THIS
+MONTH THAT THE MOST SUBSTANTIVE REVISION IN A GUIDELINE IS IN ITS ETHICS SECTION.**
+**LIMIT: the abstract describes STRUCTURE, not content. No recommendation or threshold quoted because none is
+in the record; full guideline in German.**
+
+**4. `10.1093/annalsats/aaoag377` — BPD COLLABORATIVE DELPHI, home ventilation transition and weaning in severe
+bronchopulmonary dysplasia.** *Annals ATS*, firstPub 16 Dec. **3 rounds, 31 experts from 19 CENTRES, 91%
+participation, consensus a priori ≥80%, built on a case vignette.**
+**MOST IMMEDIATELY USABLE OF THE FIVE — IT GIVES NUMBERS WHERE THERE WERE NONE: transition to a portable/home
+ventilator after ≥2 WEEKS stability on PEEP ≤15 cmH2O and FiO2 ≤0.40, with growth, comfortable work of
+breathing and stable/improving pulmonary hypertension · A COMPLETE ONE-STEP TRANSITION PREFERRED · discharge
+needs structured caregiver education, simulation training, AN OBSERVED 24-HOUR "IN-HOUSE" CAREGIVER PERIOD,
+home assessment and ≥1–2 weeks without ventilator changes · outpatient review EVERY 1–3 MONTHS · sprinting off
+the ventilator in wakeful hours once minimal settings reached · decannulation needs stability, growth, daytime
+capping tolerance and AIRWAY ENDOSCOPY.**
+**THE TWO NON-CONSENSUSES ARE THE MOST INFORMATIVE PART AND ARE REPORTED AS FINDINGS: NO SINGLE
+VENTILATOR-WEANING PROTOCOL REACHED 80%, AND USE OF POLYSOMNOGRAPHY BEFORE DECANNULATION VARIED. Those are the
+two decisions with the most at stake. A DELPHI THAT REPORTS WHERE IT FAILED IS DOING WHAT A DELPHI IS FOR.**
+**LIMIT: expert opinion formalised, not evidence — every threshold is a number 31 people agreed on, not one a
+trial established. DIRECTLY ILLUSTRATES 15 DEC's SHARPENED CLAIM: discharging an infant on home ventilation is
+a decision made over WEEKS, which ought to be randomisable, and is not, because the outcome is years away and
+the population is small. CONSENSUS IS WHAT REMAINS.**
+
+**5. `10.1213/ane.0000000000008453` — "Preoperative Anemia Management: A Practice Advisory", *Anesth Analg*.**
+**NO ABSTRACT. firstPub 2027-01-01 — THE FUTURE PRINT DATE HAZARD IN A FOURTH JOURNAL FAMILY** (after Acta
+Anaesthesiol Scand and the two recorded on 2026-11-28). Core subject, names itself as guidance, **AND THE
+ARCHIVE HOLDS NO PREVIOUS PRACTICE ADVISORY ON PREOPERATIVE ANAEMIA.** Content not reported.
+
+### OTHER SOCIETIES
+
+**SFAR/SPILF/SRLF** nothing new · **ESAIC/ESC/ESICM** nothing · **EACTS/STS/SCCM** nothing · **ESPEN**
+website-only · **IACTS** no readable source · **ASA** nothing beyond 11–12 Dec.
+**NONE OF TODAY'S FIVE IS FROM A TRACKED SOCIETY** — AAST, ELSO, ESTES, the BPD Collaborative and the German
+guideline group are all outside the twelve, reported on the same basis as the Italian MICS consensus and AMIB.
+**Recorded for dedupe, not pursued: `10.1001/jama.2026.28272`, JAMA news on the new CVD prevention guidelines —
+commentary on a guideline already held.**
+
+**STILL OUTSTANDING:** **MEASURE CANDIDATE JOURNALS FOR `JOURNALS_GUIDANCE` — NOW THE TOP INSTRUMENT ITEM.
+Candidates from today alone: ASAIO J · J Trauma Acute Care Surg · Annals ATS · Respiration · Trauma Surg Acute
+Care Open. MEASURE YIELD **AND** SUBJECT PRECISION ON THE ROUTE EACH WOULD JOIN, per the standing term rule** ·
+**RE-MEASURE `asaio j` — the 10 Dec rejection answered the wrong question** · **RUN THE TILED LAGGED WINDOW** ·
+**OBTAIN the ELSO/AAST ECMO trauma guideline text — both records carry no usable abstract** · **OBTAIN the
+A&A preoperative anaemia practice advisory text** · **OBTAIN the Critical Care Cardiology training statement
+(`10.1161/cir.0000000000001497`)** · **OBTAIN the 2024 AHA/ACC HCM guideline
+(`10.1161/cir.0000000000001250`)** · **OLDER-BUT-POPULAR OVERDUE TWO DAYS** · **decide the 16 Dec brief leads
+(`10.26502/acc.0114`, `10.7717/peerj.22025`, `10.5863/jppt-25-00122`) and today's
+(`10.1016/j.jcrc.2026.155865`)** · **decide on the ONSD meta-analysis `10.1186/s12873-026-01790-7`** ·
+**publish or drop `10.1055/a-3027-1091`** · **TEST "what predicts randomisability is the DECISION, not the
+patient" against the nine-document table in `_guidelines/2026-10-02.md` and `2026-10-04.md`, AND CITE IT —
+today's BPD Delphi is a fresh data point for it** · **RESOLVE the UVIH recommendation-count discrepancy
+(36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z`** · **decide
+whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** · **triage
+the eight Curr Opin / BMC Pulm Med leads of 14 Dec** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · ESC next
+look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet`
+substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
+**`asaio j` (10 Dec) MOVED FROM REJECTED TO RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the
+filter's.** **Pre-coverage backlog SIX.**
