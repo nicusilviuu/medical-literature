@@ -10830,3 +10830,139 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
 **`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
 SIX.**
+
+---
+
+## 2026-12-18 — GUIDELINES: a major guideline recovered from a commentary on it, and the safety net failed
+
+**ROUTES: pubType 44, title 23, 64 unique, filter kept 25, classifier 21 PRIMARY / 4 SECONDARY. Recall 6/6.**
+
+### THE AHA/ASA ICH GUIDELINE WAS INVISIBLE TO ALL THREE SWEEPS
+
+**`10.1161/str.0000000000000541` — 2026 AHA/ASA GUIDELINE FOR THE MANAGEMENT OF SPONTANEOUS INTRACEREBRAL
+HEMORRHAGE, *Stroke*, firstPub 17 Dec → idate 18 Dec. REPLACES THE 2022 EDITION.**
+**RETURNED BY NEITHER GUIDANCE ROUTE AND NOT BY THE LITERATURE SWEEP EITHER — verified `collected=False` in all
+three. CAUSE ESTABLISHED WITH THE ROUTE'S OWN QUERY, NOT A RECONSTRUCTION: pubTypeList is
+`['Review','Journal Article']` (NO guidance pubType; route query + DOI = 0 hits) AND *Stroke* IS NOT AMONG THE
+THIRTY ON `JOURNALS_GUIDANCE`. Same two causes as yesterday, CONFIRMED A SECOND DAY.**
+**TODAY IS WORSE THAN YESTERDAY AND THAT IS THE FINDING: yesterday's four missed documents WERE caught by the
+brief sweep, whose subject terms reach all journals. TODAY'S WAS NOT, because "intracerebral hemorrhage" is not
+among the sweep's subject terms. THE SAFETY NET THAT HELD YESTERDAY DID NOT HOLD TODAY.**
+**WHAT SAVED IT: the pubType route returned `10.1161/circulationaha.126.084245`, "New Guidelines Usher in the
+Era of 'Code ICH'", in *Circulation* — WHICH IS ON THE LIST. Searching for the underlying document by title
+found the guideline in *Stroke*, which is not.**
+**THAT IS THE ARCHIVE'S OWN RULE OF 25 NOVEMBER WORKING — "for a secondary record, search for the underlying
+document by title" — WRITTEN AFTER THE ARCHIVE HELD THREE ERRATA TO TWO ESC GUIDELINES WITHOUT ASKING WHETHER
+THE GUIDELINES THEMSELVES WERE HELD. TODAY IT RECOVERED A MAJOR GUIDELINE FROM A COMMENTARY.**
+**CONVERTS YESTERDAY'S PRIORITY INTO AN URGENCY: measuring candidate journals for `JOURNALS_GUIDANCE` was
+already the top instrument item. TODAY ADDS *Stroke* AND *Mol Genet Metab* TO THE CANDIDATES AND ESTABLISHES
+THAT THE BRIEF SWEEP CANNOT BE THE BACKSTOP. Two routes sharing one journal restriction plus a subject-term
+sweep that does not cover neurology leaves a gap ONLY LUCK CLOSED TODAY.**
+
+### PUBLISHED (three items)
+
+**1. `10.1161/str.0000000000000541` — 2026 AHA/ASA SPONTANEOUS ICH GUIDELINE.** Literature search May–Jul 2025
+plus high-impact studies through Jun 2026. **Audience EXPLICITLY INCLUDES HOSPITAL ADMINISTRATORS.**
+**FOUR OF FIVE NAMED UPDATES ARE ABOUT ORGANISING CARE, NOT A NEW TREATMENT: standardized "CODE ICH" BUNDLED
+CARE PROTOCOLS (time-sensitive coordination of neuroimaging, anticoagulation reversal, neurosurgical
+consultation, BP management) · prophylactic therapies for medical complications · MACE risk after ICH ·
+secondary prevention with COMBINATION BP MEDICATIONS. THE ONE THERAPEUTIC UPDATE IS SURGICAL: eligibility for
+MINIMALLY INVASIVE EVACUATION OF LOBAR ICH.**
+**MOST INTERESTING: MACE AFTER ICH. A patient who has bled into their brain is now to be managed as a
+CARDIOVASCULAR patient as well as a neurological one — which changes who follows them up and for how long.**
+**FOUR COMPANION "GUIDELINES IN ACTION" CASE PIECES published alongside: `10.1161/strokeaha.126.057417`
+(early transfer for haematoma evacuation in lobar ICH) · `...057415` (restarting antithrombotics in AF) ·
+`...057413` (bundled care protocols) · `...057414` (secondary ischaemic prevention). RECORDED, NOT PURSUED.**
+**SCOPE STATED RATHER THAN ASSUMED: not anaesthesia or cardiothoracic, but NEUROCRITICAL CARE — prehospital
+through acute treatment and early in-hospital complications, where the archive already holds post-arrest
+temperature control, trauma-ICU delirium and TBI.**
+**LIMIT: abstract is a STRUCTURAL summary — domains that changed, NO recommendation, class or level. ahajournals
+403. STRENGTH-AND-CERTAINTY PROFILE CANNOT BE COMPUTED, which is a pity for a guideline that itself
+"highlights gaps in knowledge".**
+
+**2. `10.1016/j.redare.2026.502210` — GTIPO-SEDAR, SEVERE NOSOCOMIAL PERITONITIS FROM MDR GRAM-NEGATIVES.**
+*Rev Esp Anestesiol Reanim* (Eng ed), firstPub 17 Dec. Perioperative Infections Task Force of the Spanish
+Society of Anaesthesiology, Critical Care and Pain Medicine; multidisciplinary panel; critical appraisal.
+**FIVE DOMAINS: epidemiology · diagnostic approaches · risk assessment · SOURCE CONTROL · STRATEGIES TO IMPROVE
+OUTCOMES WHILE REDUCING ANTIMICROBIAL DURATION. The last is the live question — source control plus a short
+course against prolonged therapy, where the organisms are already resistant and selection pressure IS the
+problem.**
+**SECOND SEDAR DOCUMENT IN CORE SUBJECT (archive holds Sept and Oct ones). A NATIONAL ANAESTHESIA SOCIETY
+MAINTAINING A STANDING PERIOPERATIVE INFECTIONS TASK FORCE IS A MODEL OTHERS DO NOT HAVE — and it produces
+documents exactly where anaesthesia, ICU and ID meet, which is where this watch repeatedly finds no single
+society's guidance reaches.**
+**LIMIT: SELF-DESCRIBED "EXPERT OPINION-BASED RECOMMENDATIONS" — in the title. No certainty ratings available;
+the title's framing taken at face value.**
+
+**3. `10.1016/j.ymgme.2026.110762` — FRENCH NATIONAL CONSENSUS, PERI-ANAESTHETIC MANAGEMENT IN
+MUCOPOLYSACCHARIDOSIS.** *Mol Genet Metab*, firstPub 14 Dec. **HELD FROM THIS MORNING'S BRIEF SWEEP.**
+Anaesthetists + ENT + intensivists + neurologists + metabolic specialists, French Reference Network for MPS;
+MEDLINE/Embase review + iterative consensus; **OXFORD CEBM GRADING; multidisciplinary meetings EVERY TWO MONTHS
+SINCE 2021.**
+**RECOMMENDS: systematic pre-anaesthetic assessment (ENT FIBROSCOPY, difficult airway assessment, airway and
+thoracic imaging, cardiopulmonary evaluation) · PRIORITISES INDIRECT AIRWAY TECHNIQUES · ENT PRESENCE DURING
+INDUCTION AND EXTUBATION · formalised multidisciplinary review meetings · CARE CENTRALISATION IN EXPERT
+CENTRES.**
+**THINNEST EVIDENCE PROFILE THIS ARCHIVE HAS RECORDED, AND THE DOCUMENT STATES IT ITSELF: "ONLY the preference
+for indirect intubation techniques is supported by consistent MPS-specific observational data (GRADE C); MOST
+OTHER RECOMMENDATIONS RELY ON EXPERT CONSENSUS (GRADE D)." Compare: French table Oct ranged 1/33 to 11/40 high
+quality; SSC 2026 reached high certainty on 2.3%. THIS DOCUMENT REACHES HIGH CERTAINTY ON NOTHING.**
+**NOT A CRITICISM — MPS IS RARE. There will never be an RCT of videolaryngoscopy vs direct laryngoscopy in MPS
+because no one country has enough patients. A NETWORK MEETING EVERY TWO MONTHS SINCE 2021 IS THE
+EVIDENCE-GENERATING MECHANISM AVAILABLE, AND GRADE D IS ITS OUTPUT.**
+**THIRD BINDING CONSTRAINT IDENTIFIED, AND THE CLAIM NOW NEEDS REWRITING: 15 Dec said WHAT PREDICTS
+RANDOMISABILITY IS THE DECISION, NOT THE PATIENT. 17 Dec added the EVENT RATE (TIVA: 385 trials, mortality
+question 99.1% unanswered, baseline 0.6%). TODAY ADDS POPULATION SIZE (rarity). SO: THREE BINDING CONSTRAINTS —
+DECISION STRUCTURE, EVENT RATE, RARITY — AND A GUIDANCE DOCUMENT'S GRADE PROFILE IS LARGELY DETERMINED BY WHICH
+ONE IT IS UP AGAINST. NONE IS REMEDIABLE BY A BETTER PANEL.**
+**MOST CONSEQUENTIAL RECOMMENDATION IS THE ONE ABOUT NOT OPERATING: "general anesthesia MAY BE FORMALLY
+CONTRAINDICATED" when peri-anaesthetic risk outweighs surgical benefit, with palliative discussion — AND IN THE
+SAME BREATH "no validated objective threshold currently exists for this decision". A CONSENSUS THAT AUTHORISES
+REFUSING ANAESTHESIA AND ADMITS IT CANNOT DEFINE WHEN IS GIVING PERMISSION WITHOUT PRETENDING TO GIVE A RULE.**
+
+### SECONDARY RECORDS AND ONE FAILED ATTEMPT
+
+**RECORDED FOR DEDUPE, NOT ITEMS:** `10.1093/eurheartj/ehag950` ("10 commandments" for the 2026 ESC cardiac
+rehabilitation guideline — COMPANION SUMMARY, same class as the Chinese CAP key-updates of 8 Dec) ·
+`10.1161/circulationaha.126.084245` (the Code ICH commentary that led to today's lead) ·
+`10.1016/j.healun.2026.08.023` (authors' perspective on the ISHLT consensus reported 10 Dec).
+**ATTEMPT MADE AND FAILED, REPORTED NOT OMITTED: the archive has carried "ESC cardiac rehabilitation guideline
+text UNREAD — classes and levels unverified and therefore unreported" since 1 December. THE "10 COMMANDMENTS"
+COMPANION LOOKED LIKE AN ACCESSIBLE ROUTE. It has NO ABSTRACT and academic.oup.com returned HTTP 403 — the same
+block recorded for that publisher on the guideline itself. THE ITEM REMAINS OPEN.**
+
+### OTHER SOCIETIES
+
+**SFAR/SPILF/SRLF** nothing new (today's French consensus is from a METABOLIC-DISEASE NETWORK, not a tracked
+society) · **ESAIC/ESC/ESICM** nothing beyond the ESC companion · **EACTS/STS/SCCM** nothing · **ESPEN**
+website-only · **IACTS** no readable source · **ASA** nothing beyond 11–12 Dec.
+**NONE OF TODAY'S THREE IS FROM A TRACKED SOCIETY.**
+
+**STILL OUTSTANDING:** **MEASURE CANDIDATE JOURNALS FOR `JOURNALS_GUIDANCE` — NOW URGENT, NOT MERELY TOP
+PRIORITY. Candidates: *Stroke* · *Mol Genet Metab* · ASAIO J · J Trauma Acute Care Surg · Annals ATS ·
+Respiration · Trauma Surg Acute Care Open. MEASURE YIELD **AND** SUBJECT PRECISION ON THE ROUTE EACH WOULD
+JOIN** · **CONSIDER ADDING NEURO TERMS TO THE BRIEF SWEEP — "intracerebral h", "subarachnoid", "stroke" — BUT
+MEASURE FIRST; a body-part/disease term can catch an entire literature (the standing term rule)** ·
+**RE-MEASURE `asaio j`** · **RUN THE TILED LAGGED WINDOW** · **OBTAIN the ICH guideline's graded
+recommendations (`10.1161/str.0000000000000541`, ahajournals 403)** · **ESC cardiac rehabilitation text STILL
+UNREAD — the 10-commandments route also 403** · **OBTAIN the ELSO/AAST ECMO trauma guideline text** · **OBTAIN
+the A&A preoperative anaemia practice advisory (`10.1213/ane.0000000000008453`)** · **OBTAIN the Critical Care
+Cardiology training statement (`10.1161/cir.0000000000001497`)** · **OBTAIN the 2024 AHA/ACC HCM guideline
+(`10.1161/cir.0000000000001250`)** · **OLDER-BUT-POPULAR OVERDUE THREE DAYS** · **REWRITE the randomisability
+claim with all THREE constraints and test it against the nine-document table in `_guidelines/2026-10-02.md` and
+`2026-10-04.md`, AND CITE THAT TABLE** · **decide the brief leads of 16–18 Dec** · **decide on the ONSD
+meta-analysis `10.1186/s12873-026-01790-7`** · **publish or drop `10.1055/a-3027-1091`** · **RESOLVE the UVIH
+recommendation-count discrepancy (36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines
+`10.1007/s00134-025-08137-z`** · **decide whether the ESAIC mitigation consensus
+`10.1097/eja.0000000000002420` gets a retrospective item** · **triage the eight Curr Opin / BMC Pulm Med leads
+of 14 Dec** · **OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the
+ESICM pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR
+recommendations (`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT
+set** · ESC next look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline,
+decide · `lancet` substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
+**`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
+SIX.**

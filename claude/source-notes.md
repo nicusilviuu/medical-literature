@@ -17132,3 +17132,100 @@ REWRITE THE WHOLE PARAGRAPH WITH EVERY LINE WRAPPED DELIBERATELY. Four failed pa
 rewrite would have.**
 **All three pre-publication checks clean on the final version: over-long lines 0, blockquote list markers 0,
 nested emphasis 0. LEAD DOIs CAPTURED BEFORE DRAFTING FOR THE FIFTH CONSECUTIVE DAY.**
+
+---
+
+## 2026-12-18, guidelines watch — a guideline recovered from a commentary, and the backstop failed
+
+### ALL THREE SWEEPS MISSED A MAJOR GUIDELINE; A COMMENTARY ON IT SAVED IT
+
+**`10.1161/str.0000000000000541` — the 2026 AHA/ASA Guideline for the Management of Spontaneous Intracerebral
+Hemorrhage, replacing the 2022 edition — was returned by NEITHER guidance route AND NOT BY THE LITERATURE SWEEP.
+Verified `collected=False` in all three.**
+**CAUSE ESTABLISHED WITH THE ROUTE'S OWN QUERY, PER THE RULE ADDED YESTERDAY: pubTypeList is
+`['Review','Journal Article']`; the pubType route's exact query with that DOI ANDed returns 0; and *Stroke* is
+not among the thirty on `JOURNALS_GUIDANCE`. SAME TWO CAUSES AS YESTERDAY, SECOND CONSECUTIVE DAY.**
+
+**AND TODAY IS WORSE, WHICH IS THE FINDING. Yesterday's four missed guidance documents were all caught by the
+BRIEF sweep, whose subject-term query reaches every journal. TODAY'S WAS NOT — "intracerebral hemorrhage" is
+not among the sweep's subject terms. THE SAFETY NET THAT HELD YESTERDAY DID NOT HOLD.**
+**WHAT SAVED IT: the pubType route returned `10.1161/circulationaha.126.084245`, "New Guidelines Usher in the
+Era of 'Code ICH'", in *Circulation*, WHICH IS ON THE LIST. Searching for the underlying document by title
+found the guideline in *Stroke*, which is not.**
+**THIS IS THE ARCHIVE'S OWN RULE OF 25 NOVEMBER DOING EXACTLY WHAT IT WAS WRITTEN FOR — "for a secondary record,
+search for the underlying document by title." It was written after the archive held three errata to two ESC
+guidelines (ehag887, zwag550, ehag884) without ever asking whether the guidelines they corrected were held.
+TODAY IT RECOVERED A MAJOR GUIDELINE FROM A COMMENTARY. A RULE WRITTEN FROM A FAILURE PAID FOR ITSELF
+THREE WEEKS LATER.**
+**AND IT IS LUCK, NOT COVERAGE: had the commentary appeared in *Stroke* alongside the guideline rather than in
+*Circulation*, nothing would have seen either. SAID SO ON THE PAGE.**
+
+**CONSEQUENCE — YESTERDAY'S PRIORITY BECOMES AN URGENCY.** Measuring candidate journals for
+`JOURNALS_GUIDANCE` was recorded yesterday as the top instrument item. **Today adds Stroke and Molecular
+Genetics and Metabolism to the candidate list AND ESTABLISHES THAT THE BRIEF SWEEP CANNOT BE THE BACKSTOP.
+Two routes sharing one journal restriction, plus a subject-term sweep that does not cover neurology, leaves a
+gap that only an accident closed.**
+**SECOND ACTION LOGGED, WITH ITS OWN CAUTION: consider adding neuro terms to the brief sweep — "intracerebral
+h", "subarachnoid", "stroke" — BUT MEASURE FIRST. The standing term rule is that a body-part or disease term
+can catch an entire literature; "stroke" is exactly that kind of term, and the 7 December measurement of the
+wider infection set (18 records, zero extra recoveries, REJECTED) is the precedent for how this goes wrong.**
+
+### THE THIRD BINDING CONSTRAINT ON RANDOMISED EVIDENCE
+
+**The claim sharpened on 15 December was: WHAT PREDICTS RANDOMISABILITY IS THE DECISION, NOT THE PATIENT.**
+**17 December added a second constraint: THE EVENT RATE. 385 randomised trials of TIVA against volatile agents,
+62,300 participants, and the mortality question is 99.1% unanswered because the baseline rate is 0.6% and the
+required sample is 435,417.**
+**18 December adds a third: POPULATION SIZE. `10.1016/j.ymgme.2026.110762`, the French MPS consensus, reports
+ONE recommendation at Oxford Grade C and ALL THE REST at Grade D — the thinnest profile this archive has
+recorded — and the reason is that mucopolysaccharidoses are rare enough that no single country can randomise
+anything in them.**
+**SO THERE ARE THREE BINDING CONSTRAINTS — DECISION STRUCTURE, EVENT RATE, RARITY — AND A GUIDANCE DOCUMENT'S
+GRADE PROFILE IS LARGELY DETERMINED BY WHICH ONE IT IS UP AGAINST. ORGANISATIONAL GUIDANCE SCORES ZERO STRONG
+RECOMMENDATIONS (UVIH, 0/39). COMMON LOW-RISK DECISIONS STALL ON EVENT RATE (TIVA). RARE DISEASE STALLS ON
+NUMBERS (MPS). NONE OF THE THREE IS REMEDIABLE BY A BETTER PANEL.**
+**ACTION: REWRITE THE CLAIM WITH ALL THREE AND TEST IT AGAINST THE NINE-DOCUMENT TABLE IN
+`_guidelines/2026-10-02.md` AND `2026-10-04.md`, CITING THAT TABLE. It has now been extended twice in three
+days by papers that arrived independently, which is the pattern of a claim worth testing properly rather than
+extending again.**
+
+### A CONSENSUS THAT AUTHORISES REFUSAL AND ADMITS IT CANNOT DEFINE WHEN
+
+**The MPS consensus states that "when peri-anesthetic risk outweighs surgical benefit, general anesthesia may
+be formally contraindicated, with appropriate palliative discussion, although NO VALIDATED OBJECTIVE THRESHOLD
+CURRENTLY EXISTS FOR THIS DECISION."**
+**THAT IS A DOCUMENT GIVING A CLINICIAN PERMISSION WITHOUT PRETENDING TO GIVE THEM A RULE, and it is the more
+honest of the two things it could have done. The alternative — inventing a threshold to make the
+recommendation actionable — would have produced a number with no evidence behind it that would then be cited
+as though it had some.**
+**WORTH WATCHING AS A CLASS alongside the end-of-life pattern recorded yesterday (German NIV, ESAIC, SFAR/
+SOFMER): guidance is increasingly explicit about WHEN NOT TO TREAT, and increasingly explicit that it cannot
+say exactly when.**
+
+### WHAT A GUIDELINE'S UPDATE LIST REVEALS ABOUT WHAT CHANGED
+
+**The ICH guideline names five key updates. FOUR ARE ABOUT ORGANISING CARE, NOT ABOUT A NEW TREATMENT:
+standardized "Code ICH" bundled protocols; prophylaxis for medical complications; MACE risk after ICH;
+secondary prevention with combination BP medications. THE ONE THERAPEUTIC UPDATE IS SURGICAL — eligibility for
+minimally invasive evacuation of lobar ICH.**
+**AND THE AUDIENCE LINE IS THE TELL: it explicitly includes HOSPITAL ADMINISTRATORS. A clinical practice
+guideline that names administrators in its intended audience is a guideline that expects to change a pathway
+rather than a prescription.**
+**THE UPDATE WORTH FOLLOWING CLINICALLY IS MACE AFTER ICH: a patient who has bled into their brain is now to be
+managed as a CARDIOVASCULAR patient as well as a neurological one, which changes who follows them up and for
+how long.**
+**LIMIT, AS WITH EVERY AHA DOCUMENT HERE: the abstract is a structural summary with NO recommendation, class or
+level, and ahajournals.org is 403. The strength-and-certainty profile CANNOT be computed — a pity for a
+guideline that itself "highlights gaps in knowledge".**
+
+### PROCESS
+
+**Routes: pubType 44, title 23, 64 unique, filter kept 25, classifier 21 PRIMARY / 4 SECONDARY / 0 OTHER;
+recall 6/6. THREE ITEMS PUBLISHED, one of them held from the morning's brief sweep.**
+**AN ATTEMPT MADE AND FAILED, REPORTED RATHER THAN OMITTED: the ESC cardiac rehabilitation guideline text has
+been an open item since 1 December. The "10 commandments" companion (`10.1093/eurheartj/ehag950`) looked like
+an accessible route; it has NO abstract and academic.oup.com returned HTTP 403 — the same block already recorded
+for that publisher on the guideline itself. ITEM REMAINS OPEN. REPORTING A FAILED ATTEMPT IS WORTH A LINE
+BECAUSE THE NEXT RUN WOULD OTHERWISE TRY THE SAME ROUTE.**
+**All three pre-publication checks run: over-long lines 0, blockquote list markers 0, nested emphasis 1 then 0
+(italic journal names inside a bold span — the flat rule adopted yesterday caught it again).**
