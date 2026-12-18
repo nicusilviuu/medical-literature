@@ -17013,3 +17013,122 @@ ITALICS INSIDE A BOLD SPAN AND NO TRIPLE ASTERISKS, EVER — journal names insid
 text.**
 **ALL THREE PRE-PUBLICATION CHECKS NOW RUN EVERY TIME: over-long lines, blockquote list markers
 (`-`/`*`/`+`/digit-dot-space/digit-paren-space), nested emphasis spans. Today: 0/0/0 after four rewraps.**
+
+---
+
+## 2026-12-18 — the mirror image of this week's error: declaring a measurement uninformative
+
+### THE SEVENTH OBSERVATION BREAKS THE ORDERING, AND I HAD DISMISSED IT IN ADVANCE
+
+**17 December re-read: PMC 2,262 → 654, a fall of 71.1%. THE STRICT MONOTONICITY REPORTED YESTERDAY OVER SIX
+POINTS IS FALSE: 2,262 fell 71.1% while 3,045 — a LARGER cohort — fell 67.3%.**
+
+| PMC baseline | Fall | Retained |
+| --- | --- | --- |
+| 520 | −10% | 468 |
+| 545 | −17% | 450 |
+| 1,616 | −54% | 741 |
+| 1,751 | −66.5% | 587 |
+| 2,262 | −71.1% | 654 |
+| 3,045 | −67.3% | 996 |
+| 4,871 | −75% | 1,206 |
+
+**WHAT SURVIVES: the broad relationship (small cohorts lose a tenth to a fifth, large ones two thirds to three
+quarters) AND THE RETAINED-COUNT DESCRIPTION — retained 450–1,206 across baselines 520–4,871, a 2.7× output
+spread against a 9.4× input spread, with 2,262's 654 sitting between 1,751's 587 and 3,045's 996. NOT
+CONTRADICTED BY ANY OF SEVEN READINGS. THE PROPORTIONAL ONE NOW HAS BEEN.**
+**THE SEVENTH POINT IS EXACTLY WHAT SEPARATED THE TWO DESCRIPTIONS — AND YESTERDAY I WROTE THAT IT WOULD NOT.**
+
+**THE ERROR IS THE MIRROR IMAGE OF THIS WEEK'S OTHER FIVE, AND IT IS WORSE.**
+**Five corrections between 8 and 17 December were all the same shape: A REAL OBSERVATION WITH AN INVENTED
+MECHANISM ATTACHED. Today's is the opposite: AN OBSERVATION DECLARED IN ADVANCE TO CARRY NO INFORMATION.**
+**BOTH ARE THE SAME OVERCONFIDENCE — a claim about something not yet established. BUT AN INVENTED MECHANISM
+GETS RETRACTED WHEN THE NEXT READING ARRIVES, WHEREAS A MEASUREMENT DECLARED UNINFORMATIVE MIGHT SIMPLY NOT
+HAVE BEEN TAKEN. The self-correcting property depends on the reading happening.**
+**FOURTH RULE, COMPLETING THE SET: (1) GREP BEFORE PREDICTING, GENERALISING OR CLAIMING NOVELTY. (2) COUNT THE
+OBSERVATIONS AND PUT THE COUNT IN THE SENTENCE. (3) AN EXPLANATION OFFERED IN PASSING IS STILL A CLAIM.
+(4) DO NOT PREDICT THAT A MEASUREMENT WILL BE UNINFORMATIVE. TAKE IT AND FIND OUT. THE COST OF A READING IS ONE
+QUERY.**
+**NOTE WHAT ACTUALLY SAVED IT: the reading was taken anyway, because the routine takes it every day regardless
+of what the previous page said about it. A HABIT SURVIVED A BAD JUDGEMENT. That is an argument for keeping
+instrument readings unconditional rather than deciding each day whether one is worth taking.**
+
+### FOUR PAPERS IN ONE DAY ON WHETHER A FINDING SURVIVES BEING MOVED
+
+**Today's four items share one structure and it was not planned: a treatment-effect question that nobody has
+powered (TIVA), a prediction model that does not travel (domain shift), phenotypes applied unchanged to new
+databases (OIM), and an emulated trial replicated in a second database (anaerobic coverage). THREE OF THE FOUR
+USE MIMIC-IV AND eICU-CRD.**
+**THAT IS WORTH NAMING AS A PROPERTY OF THE FIELD RIGHT NOW: the critical-care literature has two large public
+databases, and a substantial fraction of what gets published is an answer derived in one and checked in the
+other. THE ARCHIVE SHOULD EXPECT CROSS-DATABASE TRANSPORTABILITY PAPERS AT THIS RATE AND SHOULD READ THEM FOR
+THE CALIBRATION FIGURES, NOT THE DISCRIMINATION FIGURES.**
+
+### THE NUMBER OF THE MONTH: 0.9% OF 435,417
+
+**`10.1097/aln.0000000000006547`: 385 randomised trials of propofol TIVA against volatile agents, 62,300
+participants. THIRTY-DAY MORTALITY REPORTED IN FOURTEEN TRIALS — 5,187 participants, 40 DEATHS — WHICH IS 0.9%
+OF THE 435,417 REQUIRED TO CONFIRM OR EXCLUDE A 10% RELATIVE DIFFERENCE.**
+**THE QUESTION IS NOT UNRESOLVED BECAUSE THE TRIALS DISAGREE. IT IS UNRESOLVED BECAUSE ALMOST NONE OF THEM
+MEASURED IT. Of 385 trials, 152 REPORTED NAUSEA AND 14 REPORTED MORTALITY — which describes what trials of
+anaesthetic technique have been DESIGNED to detect.**
+**THE BAYESIAN RANGE IS THE HONEST FORM: P(≥10% increase with TIVA) = 0.37 TO 0.76 ACROSS THREE PRIORS. A
+POSTERIOR THAT CROSSES THE MIDPOINT ACCORDING TO THE PRIOR CARRIES ALMOST NO INFORMATION — and saying so is the
+analysis working, not failing.**
+**ARCHIVE CONNECTION FOUND BY GREPPING BEFORE DRAFTING (fourth time this month the habit has paid): 24
+SEPTEMBER published the UK pragmatic JAMA trial, 2,508 patients, 49 NHS hospitals, primary outcome DAYS ALIVE
+AND AT HOME AT 30 DAYS. TODAY'S REVIEW REPORTS THAT OUTCOME AS NO DIFFERENT AND EXPLAINS WHY ONE MORE TRIAL OF
+2,508 CANNOT CLOSE A QUESTION NEEDING 435,417.**
+**AND THIS IS THE STRONGEST DATA POINT YET FOR THE 15 DECEMBER CLAIM THAT WHAT PREDICTS RANDOMISABILITY IS THE
+DECISION, NOT THE PATIENT. The TIVA-vs-volatile decision is made thousands of times a day, is trivially
+randomisable, and HAS BEEN RANDOMISED 385 TIMES — and the mortality question is still 99.1% unanswered, because
+the EVENT RATE is 0.6% and no funder builds a 435,417-patient trial. RANDOMISABILITY IS NECESSARY AND NOT
+SUFFICIENT; THE BINDING CONSTRAINT FOR COMMON, LOW-RISK DECISIONS IS THE EVENT RATE. That extends the claim
+rather than contradicting it, and it should be written into the next version of it.**
+
+### WHY MEASUREMENT FREQUENCY PREDICTS DEATH, AND WHY THAT IS THE PROBLEM
+
+**`10.1371/journal.pdig.0001372`: adding measurement counts improved internal discrimination (LR AUROC
+0.821 → 0.836) AND WORSENED EXTERNAL TRANSFER (AUROC change −0.039 without counts vs −0.059 with). EXTERNAL
+CALIBRATION SLOPE FELL FROM 1.009 TO 0.344 AS THE SPECIFICATION GREW, MONOTONICALLY.**
+**THE MECHANISM IS NOT MYSTERIOUS AND THAT IS WHAT MAKES IT DANGEROUS: A PATIENT MEASURED EVERY FIVE MINUTES IS
+A PATIENT SOMEBODY IS WORRIED ABOUT. THE FREQUENCY ENCODES CLINICAL CONCERN — genuinely prognostic AND a
+property of the unit's staffing, monitoring policy and charting software. MOVE THE MODEL AND THE PHYSIOLOGY
+COMES WITH IT; THE CONCERN DOES NOT.**
+**CALIBRATION IS THE NUMBER, NOT DISCRIMINATION. AUROC fell modestly; THE SLOPE FELL TO 0.344, WHICH MEANS
+RISKS ARE WILDLY OVERCONFIDENT AT THE EXTREMES — EXACTLY WHERE A MODEL IS USED TO DECIDE.**
+**QUALIFICATIONS THE PAPER SUPPLIES AND THE PAGE KEPT: in XGBoost counts lowered NEITHER external AUROC nor
+slope, so the effect is SPECIFICATION-DEPENDENT; and most of the first-step fall was carried by TWO predictors,
+URINE OUTPUT and the COMORBIDITY CATEGORY.**
+**STATEABLE NOW FROM FOUR INDEPENDENT PAPERS IN FIVE DAYS (14, 16, 17, 18 Dec): A PREDICTION MODEL'S INTERNAL
+PERFORMANCE IS PARTLY A MEASUREMENT OF THE INSTITUTION THAT BUILT IT. INTERNAL VALIDATION CANNOT DETECT THAT,
+BECAUSE THE INSTITUTION IS HELD CONSTANT. EXTERNAL CALIBRATION CAN, AND IS THE THING TO ASK FOR.**
+
+### TWO PAPERS THAT CONSTRAIN THEMSELVES, AND ONE INDEX ODDITY
+
+**`10.1177/20503121261510268` tested its own phenotypes by APPLYING THEM UNCHANGED rather than re-deriving them
+— the harder question — and reported the split honestly: OIM-III transported (41.7% / 52.6% / 55.6% mortality
+in three databases) while OIM-I AND OIM-II, 8.4 POINTS APART IN DERIVATION, CAME WITHIN 0.15 AND 0.21 POINTS OF
+EACH OTHER EXTERNALLY. AND "ADDING PHENOTYPE TO SOFA DID NOT SIGNIFICANTLY IMPROVE DISCRIMINATION" — WHICH IS
+THE CENTRAL CRITICISM OF THE SEPSIS PHENOTYPE LITERATURE, TESTED BY ITS OWN AUTHORS.**
+**`10.3389/fmed.2026.2010973` CONSTRAINED ITS OWN TITLE IN ITS OWN ABSTRACT: the regimens "differed in overall
+antimicrobial spectrum beyond anaerobic activity; thus, the comparison reflects alternative empiric treatment
+strategies RATHER THAN THE ISOLATED EFFECT OF ANAEROBIC COVERAGE." PAPERS THAT TELL YOU THEIR TITLE OVERSTATES
+THEM ARE RARE ENOUGH TO NAME.**
+**INDEX ODDITY WORTH WATCHING: TWO of today's four items appear in Europe PMC TWICE — once WITH a DOI and once
+WITH `doi: None` (one of them carrying firstPub 2026-01-01, the nominal 1 January date). The merge collapsed
+them on TITLE. A DOI-LESS DUPLICATE WOULD DEFEAT A DOI-KEYED DEDUPE, AND THE ARCHIVE'S DEDUPE IS DOI-KEYED.
+NOT A FAULT TODAY BECAUSE THE MERGE FALLS BACK TO TITLE — BUT IT IS ONE QUERY AWAY FROM BEING ONE.**
+
+### PROCESS
+
+**Sweep: title 257, journal 64, both shortfall zero, 300 unique (243 MED, 51 PMC, 6 PPR), 115 zero-abstract,
+filter kept ALL 300 — third time this month it has dropped nothing.**
+**`verify_page.py` FAILED FOUR TIMES ON ONE PARAGRAPH, AND THE CAUSE WAS MY OWN PATCHING: each rewrap fixed the
+named line and pushed the overflow onto the NEXT line, which the next run then flagged. THIS IS THE 14 DECEMBER
+FAULT REPEATING — a rewrap that edits across a line boundary must include the whole following line.**
+**THE FIX THAT WORKED, AND THE RULE: WHEN TWO CONSECUTIVE REWRAPS OF THE SAME PARAGRAPH FAIL, STOP PATCHING AND
+REWRITE THE WHOLE PARAGRAPH WITH EVERY LINE WRAPPED DELIBERATELY. Four failed patches cost more than one
+rewrite would have.**
+**All three pre-publication checks clean on the final version: over-long lines 0, blockquote list markers 0,
+nested emphasis 0. LEAD DOIs CAPTURED BEFORE DRAFTING FOR THE FIFTH CONSECUTIVE DAY.**

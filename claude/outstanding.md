@@ -10677,3 +10677,156 @@ of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · 
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
 **`asaio j` (10 Dec) MOVED FROM REJECTED TO RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the
 filter's.** **Pre-coverage backlog SIX.**
+
+---
+
+## 2026-12-18 — BRIEF: the monotonicity is broken, and I had declared today's test uninformative
+
+**SWEEP:** title 257, journal 64, **both shortfall zero**, 300 unique (243 MED, 51 PMC, 6 PPR), 115
+zero-abstract, **filter kept all 300.** 161 MED with abstract > 1,400 read by title.
+
+### THE SEVENTH OBSERVATION FALSIFIES THE STRICT ORDERING — AND I SAID IT WOULD NOT
+
+**17 DEC RE-READ: MED 10,176 → 10,160 (−16, −0.16%) · PMC 2,262 → 654 (−1,608, −71.1%) · PPR 2,383 → 2,383 (0).**
+**SEVEN OBSERVATIONS: 520 −10% (ret 468) · 545 −17% (450) · 1,616 −54% (741) · 1,751 −66.5% (587) ·
+2,262 −71.1% (654) · 3,045 −67.3% (996) · 4,871 −75% (1,206).**
+**2,262 FELL 71.1% AND 3,045 — A LARGER COHORT — FELL 67.3%. THE STRICT MONOTONICITY REPORTED YESTERDAY OVER
+SIX POINTS IS FALSE.** The broad relationship survives (small cohorts lose a tenth to a fifth, large cohorts
+two thirds to three quarters); **THE STRICT ORDERING DOES NOT, AND IT WAS STATED AS A FINDING.**
+**THE RETAINED-COUNT DESCRIPTION SURVIVES AND THE SEVENTH POINT IS WHAT SEPARATES THEM: retained 450–1,206
+across baselines 520–4,871 — 2.7× output spread against 9.4× input spread, with 2,262 retaining 654, between
+1,751's 587 and 3,045's 996. NOT CONTRADICTED BY ANY OF THE SEVEN; the proportional one has been.**
+
+**AND THE WORSE ERROR: YESTERDAY I WROTE THAT 2,262 WAS "ANOTHER NEAR-DUPLICATE POINT, SO TOMORROW WILL AGAIN
+NOT DISCRIMINATE." IT DISCRIMINATED DECISIVELY — it is the point that falsifies one description and leaves the
+other standing.**
+**FOR TEN DAYS THE CORRECTIONS HERE HAVE BEEN ABOUT INVENTING MECHANISMS FOR REAL OBSERVATIONS. THIS IS THE
+MIRROR IMAGE: DECLARING IN ADVANCE THAT AN OBSERVATION WOULD CARRY NO INFORMATION. BOTH ARE THE SAME
+OVERCONFIDENCE, AND THE SECOND IS WORSE — an invented mechanism gets retracted when the next reading arrives,
+while A MEASUREMENT DECLARED UNINFORMATIVE MIGHT SIMPLY NOT HAVE BEEN TAKEN.**
+**FOURTH RULE: DO NOT PREDICT THAT A MEASUREMENT WILL BE UNINFORMATIVE. TAKE IT AND FIND OUT. THE COST OF A
+READING IS ONE QUERY.**
+**18 Dec baselines: MED 7,315 · PMC 2,382 · PPR 1,259. NO PREDICTION OFFERED AND NO DISMISSAL EITHER — the
+reading will be taken tomorrow regardless.**
+
+### PUBLISHED (four items) — ALL FOUR ARE ABOUT WHETHER A FINDING SURVIVES BEING MOVED
+
+**ITEM 1 — `10.1097/aln.0000000000006547`, TIVA vs VOLATILE, *Anesthesiology*, firstPub+idate 17 Dec.**
+**385 TRIALS, 62,300 PARTICIPANTS. 30-DAY MORTALITY REPORTED IN FOURTEEN OF THEM (5,187 participants,
+40 DEATHS): 0.9% TIVA vs 0.6% volatile, OR 1.52 (0.75–3.06), GRADE LOW.**
+**THE NUMBER OF THE MONTH: THOSE PARTICIPANTS ARE 0.9% OF THE 435,417 REQUIRED TO CONFIRM OR EXCLUDE A 10%
+RELATIVE DIFFERENCE. The question is unresolved NOT BECAUSE THE TRIALS DISAGREE BUT BECAUSE ALMOST NONE OF
+THEM MEASURED IT.**
+**BAYESIAN RANGE ACROSS THREE PRIORS: P(≥10% mortality increase with TIVA) = 0.37 TO 0.76. A POSTERIOR THAT
+CROSSES THE MIDPOINT ACCORDING TO THE PRIOR CARRIES ALMOST NO INFORMATION — and that is the analysis correctly
+reporting that the data do not speak.**
+**CARDIAC SURGERY: 1.9% both arms, OR 0.98 (0.73–1.33). PONV: OR 0.44 (0.39–0.49) FROM 152 TRIALS, MODERATE
+CERTAINTY — the only well-supported clinically meaningful difference. Major complications, delirium, LOS and
+days alive and at home: no difference.**
+**ARCHIVE CONNECTION, FOUND BY GREPPING BEFORE DRAFTING: 24 SEPTEMBER published the UK pragmatic trial in
+*JAMA* (`10.1001/jama.2026.11065`, 2,508 patients, 49 NHS hospitals, PRIMARY OUTCOME DAYS ALIVE AND AT HOME AT
+30 DAYS); 20 September a living-donor hepatectomy cohort. TODAY'S REVIEW SYNTHESISES THEM RATHER THAN
+DUPLICATING THEM — and explains why one more trial of 2,508 cannot close a question needing 435,417.**
+**STRUCTURAL POINT: OF 385 TRIALS, 152 REPORTED NAUSEA AND 14 REPORTED MORTALITY. That describes what trials of
+anaesthetic technique have been DESIGNED to detect. The TSA converts "we do not know" into "here is the size
+of the thing nobody has built."**
+
+**ITEM 2 — `10.1371/journal.pdig.0001372`, OBSERVATION-PROCESS FEATURES AND DOMAIN SHIFT**, *PLOS Digital
+Health*, firstPub+idate 17 Dec. **MIMIC-IV (n=30,218, 16.3% mortality) → eICU-CRD (n=31,403, 13.9%). SEVEN
+PRESPECIFIED specifications, each WITH and WITHOUT measurement counts, logistic regression and XGBoost.**
+**FOURTH PAPER IN FIVE DAYS ON THE SAME PROBLEM AND THE ONE THAT NAMES THE MECHANISM: 14 Dec computation rule ·
+16 Dec data representation · 17 Dec sampling interval · TODAY MEASUREMENT FREQUENCY ITSELF.**
+**INTERNALLY counts IMPROVED discrimination (LR AUROC 0.821 → 0.836). EXTERNALLY they made it WORSE
+(AUROC change −0.039 without vs −0.059 with). AND THE CALIBRATION SLOPE FELL FROM 1.009 (simplest) TO 0.344
+(most complex), MONOTONICALLY.**
+**WHY FREQUENCY PREDICTS DEATH, AND WHY THAT IS DANGEROUS: a patient measured every five minutes is a patient
+SOMEBODY IS WORRIED ABOUT. THE FREQUENCY ENCODES CLINICAL CONCERN — real prognostic information AND a property
+of the unit's staffing, monitoring policy and charting software. MOVE THE MODEL AND THE PHYSIOLOGY COMES; THE
+CONCERN DOES NOT.**
+**CALIBRATION IS THE NUMBER TO CARRY, NOT DISCRIMINATION: a slope of 0.344 means risks are wildly overconfident
+AT THE EXTREMES, WHICH IS WHERE A MODEL IS USED TO DECIDE.**
+**TWO HONEST QUALIFICATIONS THE PAPER SUPPLIES: in XGBoost counts lowered NEITHER external AUROC nor slope — so
+the effect is SPECIFICATION-DEPENDENT, not a law about counts. AND most of the first-step calibration fall was
+carried by TWO predictors, URINE OUTPUT and the COMORBIDITY CATEGORY — a checkable attribution.**
+**STATEABLE NOW FROM FOUR INDEPENDENT PAPERS: A PREDICTION MODEL'S INTERNAL PERFORMANCE IS PARTLY A MEASUREMENT
+OF THE INSTITUTION THAT BUILT IT. Internal validation cannot detect that because the institution is held
+constant. EXTERNAL CALIBRATION CAN, AND IS THE THING TO ASK FOR.**
+
+**ITEM 3 — `10.1177/20503121261510268`, OIM SEPSIS PHENOTYPES APPLIED WITHOUT RE-DERIVATION**, *SAGE Open
+Medicine*, firstPub 23 Nov → idate 18 Dec, **25-DAY GAP.** Consensus clustering of 24-h SOFA + NLR + lactate in
+2,334 MIMIC-IV adults; **CENTROIDS AND SCALING APPLIED UNCHANGED by nearest-centroid to eICU (12,144,
+208 hospitals) and NWICU (275). 14,331 at the 24-hour landmark.**
+**THE DESIGN IS THE UNCOMMON AND CORRECT ONE: re-deriving clusters in a new database almost guarantees three
+clusters appear; APPLYING FIXED DEFINITIONS asks whether the ones you have mean anything elsewhere. Most
+phenotype papers do the first and call it validation.**
+**THE ANSWER IS A SPLIT AND IS REPORTED AS ONE: OIM-III (highest SOFA + lactate) carried highest mortality in
+ALL THREE (41.7% / 52.6% / 55.6%). OIM-I AND OIM-II DIFFERED BY 8.4 POINTS IN DERIVATION AND BY 0.15 POINTS IN
+eICU AND 0.21 IN NWICU — THE NLR DISTINCTION DID NOT SURVIVE THE MOVE.**
+**AND THE DECIDING SENTENCE: "ADDING PHENOTYPE TO SOFA DID NOT SIGNIFICANTLY IMPROVE DISCRIMINATION." A
+phenotype that reproduces the severity ordering SOFA already gives IS A RELABELLING OF SEVERITY, NOT A
+DISCOVERY OF SUBTYPES — the central criticism of this literature, TESTED HERE BY ITS OWN AUTHORS.**
+**LIMITS NOT SOFTENED: NWICU HAD NINE OIM-III PATIENTS (HR 3.353, 0.985–11.420) and the authors say
+transportability "rests mainly on eICU". AND MORTALITY IS REPORTED TO THREE DECIMAL PLACES on cohorts of a few
+hundred — precision the denominators cannot support.**
+**PAIRS WITH YESTERDAY: 17 Dec published four discordant-perfusion phenotypes labelled HYPOTHESIS-GENERATING.
+TODAY A DIFFERENT SET WENT THROUGH SOMETHING CLOSE TO VALIDATION AND CAME BACK ONE-THIRD INTACT. THAT IS THE
+REALISTIC PRIOR FOR THE NEXT SET.**
+
+**ITEM 4 — `10.3389/fmed.2026.2010973`, ANAEROBIC COVERAGE TARGET TRIAL EMULATION**, *Frontiers in Medicine*,
+firstPub 2 Dec. **MIMIC-IV 11,182 + eICU-CRD 1,734; regimen classified by antibiotics in the FIRST 60 MINUTES;
+propensity overlap weights with competing events.**
+**THE MOST UNUSUAL SENTENCE IN TODAY'S BRIEF IS THE PAPER CONSTRAINING ITS OWN TITLE IN ITS OWN ABSTRACT:
+"COVER and SPARE regimens differed in overall antimicrobial spectrum beyond anaerobic activity; thus, THE
+COMPARISON REFLECTS ALTERNATIVE EMPIRIC TREATMENT STRATEGIES RATHER THAN THE ISOLATED EFFECT OF ANAEROBIC
+COVERAGE."**
+**MIMIC-IV: 21.35% vs 21.24%, RD +0.12 pp (−1.44 to +1.67) — NARROW ENOUGH TO EXCLUDE ANYTHING IMPORTANT.
+eICU: 14.19% vs 13.95%, RD +0.23 pp (−4.57 to +5.03) — WIDE ENOUGH TO CONTAIN A MAJOR EFFECT EITHER WAY. The
+replication confirms the DIRECTION, not the PRECISION, and REPORTING BOTH RATHER THAN POOLING IS RIGHT.**
+**AKI POINTS THE OTHER WAY AND IS WORTH A GLANCE: +0.46 pp MIMIC, +3.76 pp eICU (−0.62 to +8.14). Not a
+finding, not nothing — broader empiric regimens mean more nephrotoxic exposure, and ~4 pp of stage 2–3 AKI IS
+THE KIND OF SIGNAL A LARGER REPLICATION SHOULD BE POWERED TO SETTLE.**
+**THE "OVERLAP POPULATION" CAVEAT IS THE REAL BOUNDARY: propensity overlap weighting answers the question for
+patients who COULD PLAUSIBLY HAVE RECEIVED EITHER REGIMEN — the right population for the decision, and not the
+whole of sepsis.**
+
+### DEDUPE AND LEADS (DOIs CAPTURED BEFORE DRAFTING — FIFTH CONSECUTIVE DAY)
+
+**TIVA returned four prior briefs; OPENED THEM: 24 Sept holds the UK pragmatic JAMA trial and 20 Sept a
+living-donor hepatectomy cohort. TODAY'S REVIEW SYNTHESISES, NOT DUPLICATES. Checked, not assumed.**
+**INDEX ODDITY: two of today's four items appear in Europe PMC TWICE, once WITH a DOI and once WITHOUT (doi
+None, firstPub 2026-01-01 in one case — the 1 January nominal date). The merge collapsed them on title. WORTH
+WATCHING: a DOI-less duplicate would defeat a DOI-keyed dedupe.**
+**HELD FOR TODAY'S WATCH:** `10.1016/j.ymgme.2026.110762` — **FRENCH NATIONAL CONSENSUS on peri-anaesthetic
+management of children and young adults with MUCOPOLYSACCHARIDOSIS**, *Mol Genet Metab*, firstPub 14 Dec.
+**NOT in a guidance-list journal — ANOTHER INSTANCE OF YESTERDAY'S JOURNAL-LIST FINDING.**
+**HELD AS BRIEF LEADS:** `10.1016/j.bjane.2026.844870` (lower vs higher threshold potassium supplementation for
+post-cardiac-surgery AF) · `10.3389/fmed.2026.1986703` (structured-assessment-defined PACU delirium → ward
+delirium, SR/MA — DELIRIUM THREAD) · `10.1016/j.athoracsur.2026.11.029` (prophylactic LAA occlusion, STS adult
+cardiac database).
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR OVERDUE THREE DAYS — fill it tomorrow** · **MEASURE CANDIDATE
+JOURNALS FOR `JOURNALS_GUIDANCE` (top instrument item since 17 Dec; today adds *Mol Genet Metab* to the
+evidence that the list is binding)** · **RE-MEASURE `asaio j`** · **RUN THE TILED LAGGED WINDOW** · **decide
+the three leads above and the 16–17 Dec leads (`10.26502/acc.0114`, `10.7717/peerj.22025`,
+`10.5863/jppt-25-00122`, `10.1016/j.jcrc.2026.155865`)** · **decide on the ONSD meta-analysis
+`10.1186/s12873-026-01790-7`** · **publish or drop `10.1055/a-3027-1091`** · **OBTAIN the ELSO/AAST ECMO trauma
+guideline text** · **OBTAIN the A&A preoperative anaemia practice advisory text
+(`10.1213/ane.0000000000008453`)** · **OBTAIN the Critical Care Cardiology training statement
+(`10.1161/cir.0000000000001497`)** · **OBTAIN the 2024 AHA/ACC HCM guideline
+(`10.1161/cir.0000000000001250`)** · **TEST "what predicts randomisability is the DECISION, not the patient"
+against the nine-document table in `_guidelines/2026-10-02.md` and `2026-10-04.md`, AND CITE IT — TODAY'S TSA
+NUMBER (435,417) IS A STRONG NEW DATA POINT FOR IT** · **RESOLVE the UVIH recommendation-count discrepancy
+(36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines `10.1007/s00134-025-08137-z`** · **decide
+whether the ESAIC mitigation consensus `10.1097/eja.0000000000002420` gets a retrospective item** · **triage
+the eight Curr Opin / BMC Pulm Med leads of 14 Dec** · **OBTAIN the two ASA advisory texts
+(`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the ESICM pharmacotherapy position paper
+(`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR recommendations
+(`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT set** · ESC next
+look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline, decide · `lancet`
+substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
+**`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
+SIX.**
