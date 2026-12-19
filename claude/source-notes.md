@@ -17229,3 +17229,87 @@ for that publisher on the guideline itself. ITEM REMAINS OPEN. REPORTING A FAILE
 BECAUSE THE NEXT RUN WOULD OTHERWISE TRY THE SAME ROUTE.**
 **All three pre-publication checks run: over-long lines 0, blockquote list markers 0, nested emphasis 1 then 0
 (italic journal names inside a bold span — the flat rule adopted yesterday caught it again).**
+
+---
+
+## 2026-12-19 — instruments
+
+**SWEEP:** title 118, journal 27, shortfall ZERO on both, 134 unique (110 MED, 20 PMC, 4 PPR), 44 zero-abstract,
+`scope_filter.py` kept 133. 81 records with abstract > 1,300 chars read by title. Saturday-shaped: thin.
+
+### THE STAGING EXPERIMENT, EIGHTH READING — BOTH DESCRIPTIONS FAIL
+
+| re-read of | MED before → after | PMC before → after | PPR |
+|---|---|---|---|
+| 11 Dec | 1,264 → 1,265 (+1) | 520 → 468 (−10.0%) | — |
+| 12 Dec | 1,100 → 1,100 (0) | 545 → 450 (−17.4%) | — |
+| 15 Dec | 1,147 → 1,128 (−19) | 1,616 → 741 (−54.1%) | — |
+| 16 Dec | 1,128 → 1,127 (−1) | 1,751 → 587 (−66.5%) | — |
+| 17 Dec | 1,245 → 1,229 (−16) | 3,045 → 996 (−67.3%) | — |
+| 17 Dec (2) | 1,310 → 1,309 (−1) | 4,871 → 1,206 (−75.2%) | — |
+| 18 Dec | 1,293 → 1,292 (−1) | 2,262 → 654 (−71.1%) | — |
+| **19 Dec** | **7,315 → 6,474 (−841, −11.5%)** | **2,382 → 1,928 (−19.1%)** | **1,259 → 1,259 (0)** |
+
+**TWO DESCRIPTIONS DIE AT ONCE.**
+**(1) "MEDLINE IS STABLE TO WITHIN A FRACTION OF A PERCENT, IN EITHER DIRECTION" — FALSIFIED BY −841 (−11.5%).
+This was ALREADY the second attempt: "fixed to the record" (13 Dec) was retracted on 14 Dec by +1, then "stable
+to within a record or two" (15/16 Dec) was retracted on 16 Dec by −19. A THIRD BOUND IS NOT OFFERED. THREE
+FAILED BOUNDS IS THE SIGNAL THAT THE QUANTITY IS NOT WHAT THE BOUND WAS DESCRIBING.**
+**(2) "RETAINED COUNTS CLUSTER IN A NARROW BAND (450–1,206)" — FALSIFIED BY 1,928, SIXTY PERCENT ABOVE THE
+PREVIOUS MAXIMUM.**
+**AND THE COHORT-SIZE HYPOTHESIS, OFFERED 17 DEC AND ALREADY BROKEN 18 DEC (2,262 fell 71.1% while the LARGER
+3,045 fell only 67.3%), IS BROKEN AGAIN IN THE OPPOSITE DIRECTION: 2,382 FELL ONLY 19.1%, LESS THAN EVERY
+COHORT ABOVE 1,000 AND BARELY MORE THAN THE 520 AND 545 COHORTS.**
+**NO DESCRIPTION THIS ARCHIVE HAS OFFERED FITS ALL EIGHT OBSERVATIONS. THE PAGE SAYS SO AND OFFERS NOTHING IN
+ITS PLACE.**
+**WHAT SURVIVES (weaker, and the only thing the experiment was ever needed for): a same-day per-date count is
+NOT A STABLE QUANTITY, and the PMC component can shed anywhere from a tenth to three quarters of itself
+overnight. THAT IS ENOUGH TO FORBID TREATING A SAME-DAY READING AS A MEASUREMENT.**
+**METHOD NOTE WORTH KEEPING: the hypothesis was published AS a hypothesis with the test that would kill it
+NAMED IN ADVANCE, and the test killed it in two days. The six retractions this month were all claims ASSERTED
+IN PASSING. A claim built to break costs a paragraph when it breaks; a claim asserted in passing costs a
+correction banner.**
+**19 Dec baselines recorded for tomorrow: MED 4,795 · PMC 1,441 · PPR 782.**
+
+### LAG RECORD BROKEN BY A FACTOR OF FOURTEEN
+
+**`10.1177/27536386231207055`, *Paramedicine* vol 21, "Prehospital antibiotics for suspected sepsis": FIRST
+PUBLISHED 11 OCTOBER 2023, FIRST INDEXED 19 DECEMBER 2026. 1,165 DAYS.**
+**SERIES: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83 · phosphate 84 · THIS 1,165.**
+**INSTRUMENT CONSEQUENCE: a FIRST_IDATE-filtered sweep is NOT a recency filter. It answers "what entered the
+index today", which for three years of back-indexing is a different question. The brief's own recency judgement
+— applied by hand, on every candidate — is the ONLY thing that keeps a 2023 systematic review out of today's
+page. WORTH STATING because the sweep's date filter LOOKS like a recency guarantee and is not one.**
+**NOT PUBLISHED. Content recorded only so a future run does not re-investigate: 5 studies, 2 RCTs, no evidence
+from low-RoB studies of a mortality or LOS benefit, certainty LOW at 90 days and VERY LOW at 28/30 days.**
+
+### DEDUPE — THREE HITS, ALL THREE OPENED (the 13 Dec rule, applied)
+
+- **ATHOS** → `_briefs/2026-08-23.md`: PROSE mention only, no item. Clear.
+- **Clinical Frailty Scale** → `_briefs/2026-11-17.md`: a sepsis cohort, outcome survival to ICU discharge
+  without IMV. DIFFERENT QUESTION from incremental value over SAPS II. Clear.
+- **nurse staffing** → `_briefs/2026-12-06.md`: **A PUBLISHED ITEM** (`10.3389/fmed.2026.2003086`, 2,322,348
+  patients, 26 studies, OR 0.62, prediction interval crossing one). **NOT CLEAR — and today's paper is
+  published AGAINST it rather than as a discovery.**
+**THE RULE EARNED ITS KEEP: a grep hit that is only prose is not a duplicate, and a grep hit that is an item is
+not necessarily a bar to publishing — but you cannot know which without OPENING THE ENTRY. Two of three hits
+were prose or a different question; the third changed the whole shape of today's item 2.**
+
+### JOURNAL VERIFIED AGAINST CROSSREF BECAUSE THE PREFIX DISAGREED
+
+**`10.1016/j.aicoj.2026.100214` carries ELSEVIER's prefix (10.1016) while *Annals of Intensive Care* has been a
+SPRINGER title. Checked Crossref directly: container-title *Annals of Intensive Care*, volume 17, publisher
+Elsevier. THE JOURNAL IS WHAT EUROPE PMC SAYS; the publisher changed. RECORDED so a future run does not spend
+the same lookup — and because the general rule holds: WHEN A DOI PREFIX CONTRADICTS WHAT YOU KNOW ABOUT A
+JOURNAL, ASK CROSSREF, DO NOT ASSUME EITHER SIDE.**
+
+### VERIFICATION
+
+**`verify_page.py` FAILED ONCE: body line 157, 112 visible chars (the frailty blockquote). Rewrapped the whole
+blockquote deliberately rather than patching the one line — the 14/18 Dec rewrap-across-boundary rule. SECOND
+RUN PASS.**
+**All three custom checks: over-long lines 0 · blockquote list markers 0 · NESTED EMPHASIS 0 on the first pass
+(the flat rule is now being applied at drafting time rather than caught at verification — third day).**
+**Method note rewritten before publishing: the draft carried placeholder text where the captured leads belong.
+FOUR REAL DOIs now named on the page. A placeholder that survives to publication is indistinguishable from a
+fabrication, which is why the method note is re-read last every day.**

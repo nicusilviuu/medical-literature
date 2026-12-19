@@ -10966,3 +10966,155 @@ statements of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Se
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
 **`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
 SIX.**
+
+---
+
+## 2026-12-19 — BRIEF: the eighth staging reading breaks BOTH descriptions, and a near-duplicate turned into the item
+
+**SWEEP:** title 118, journal 27, **both shortfall zero**, 134 unique (110 MED, 20 PMC, 4 PPR), 44
+zero-abstract, filter kept 133. 81 records with abstract > 1,300 read by title. **Saturday — thin.**
+
+### EIGHTH READING: BOTH DESCRIPTIONS NOW FAIL, AND NO REPLACEMENT IS OFFERED
+
+**18 DEC RE-READ: MED 7,315 → 6,474 (−841, −11.5%) · PMC 2,382 → 1,928 (−454, −19.1%) · PPR 1,259 → 1,259 (0).**
+**(a) MEDLINE FELL BY 841. Every previous reading moved it by AT MOST 19 (+1, 0, −19, −1, −16, −1). "STABLE TO
+WITHIN A FRACTION OF A PERCENT, IN EITHER DIRECTION" — ITSELF THE SECOND LOOSENING AFTER "FIXED TO THE RECORD"
+WAS RETRACTED ON 14 DEC — IS NOW FALSIFIED TOO. A THIRD ATTEMPT AT A BOUND IS NOT OFFERED.**
+**(b) PMC fell only 19.1% FROM THE THIRD-LARGEST BASELINE IN THE SERIES. Ordering by fall: 520 −10% · 545 −17% ·
+**2,382 −19.1%** · 1,616 −54% · 1,751 −66.5% · 2,262 −71.1% · 3,045 −67.3% · 4,871 −75%.**
+**THE PROPORTIONAL ORDERING BROKE YESTERDAY (2,262 vs 3,045). THE RETAINED-COUNT DESCRIPTION BREAKS TODAY:
+retained had spanned 450–1,206 across seven readings; 1,928 IS 60% ABOVE THAT MAXIMUM.**
+**EIGHT OBSERVATIONS AND NO DESCRIPTION THIS ARCHIVE HAS OFFERED FITS ALL EIGHT. THE HONEST POSITION IS THAT
+THERE IS NO WORKING ACCOUNT, AND NONE IS OFFERED ON THE PAGE.**
+**WHAT SURVIVES, WEAKER AND STILL USEFUL: a same-day per-date count is NOT a stable quantity, and the PMC
+component can lose anywhere between a tenth and three quarters of itself overnight. ENOUGH TO STOP ANYONE
+TREATING A SAME-DAY READING AS A MEASUREMENT — the original purpose.**
+**AND THE WEEK'S RULE IS WHAT MAKES THIS REPORTABLE RATHER THAN EMBARRASSING: the cohort-size hypothesis was
+OFFERED AS ONE, GIVEN TESTS IT COULD FAIL, AND HAS NOW FAILED ONE. The claims that cost retractions were the
+ones ASSERTED IN PASSING. This one was built to break and it broke — THE CHEAPER WAY TO BE WRONG.**
+**19 Dec baselines: MED 4,795 · PMC 1,441 · PPR 782.**
+
+### NEW RECORD PUBLICATION-TO-INDEX LAG, AND IT IS NOT CLOSE
+
+**`10.1177/27536386231207055` — systematic review of prehospital antibiotics for suspected sepsis,
+*Paramedicine* 21, FIRST PUBLISHED 11 OCTOBER 2023, FIRST INDEXED TODAY: 1,165 DAYS.** Previous longest
+measured: 84 days (phosphate, 15 Dec). **LAG SERIES: ILCOR 33 · ISHLT 36 · ONSD 82 · SSC 83 · phosphate 84 ·
+PREHOSPITAL ANTIBIOTICS 1,165.**
+**NOT PUBLISHED AS AN ITEM — it is a three-year-old paper. BUT IT IS A USEFUL BOUNDARY: A DATE-FILTERED SWEEP
+IS NOT A RECENCY FILTER, AND THE BRIEF'S OWN RECENCY RULE IS THE ONLY THING PREVENTING A 2023 REVIEW FROM
+APPEARING AS TODAY'S NEWS.** (Content, for the record: 5 studies, 2 RCTs; NO evidence from low-risk-of-bias
+studies that prehospital antibiotics reduce mortality at 28/30/90 days or LOS; certainty LOW at 90 days and
+VERY LOW at 28/30.)
+
+### THE DEDUPE THAT BECAME THE ITEM
+
+**`10.1111/jan.70837` (nurse staffing SR/MA) grepped to `_briefs/2026-12-06.md`. OPENED IT: the archive
+PUBLISHED AS AN ITEM `10.3389/fmed.2026.2003086`, "Nurse-to-patient ratios, nursing workload, and patient
+outcomes in adult intensive care", 2,322,348 PATIENTS ACROSS 26 STUDIES, OR 0.62, WITH A PREDICTION INTERVAL
+THAT CROSSES ONE.**
+**TODAY'S POOLS FIVE STUDIES TO 0.69, I² = 74%, AND REPORTS NO PREDICTION INTERVAL — then concludes the
+protective effect "is robust". THOSE TWO STATEMENTS ARE IN TENSION, and the instrument that resolves them is
+exactly what the EARLIER analysis supplied and this one omits.**
+**SO NOT A DUPLICATE AND NOT A DISCOVERY — THE COMPARISON IS THE ITEM. Two independent teams thirteen days
+apart reaching 0.62 and 0.69 is reassuring about direction and size; THE ARCHIVE'S OWN EARLIER ITEM IS THE
+BETTER EVIDENCE AND THE PAGE SAYS SO.**
+**WHAT TODAY'S ADDS THAT POOLING CANNOT: a narrative synthesis of 25 studies linking understaffing to HAIs,
+hypoxaemia, hypotension, medication errors, cardiac arrest, readmissions and LOS — each individually more
+plausible than a direct mortality effect, and each countable by a unit. FIVE STUDIES POOLED FOR MORTALITY
+AGAINST A NARRATIVE SYNTHESIS OF TWENTY-FIVE TELLS YOU WHERE THE MEASURABLE EVIDENCE IS.**
+**FOURTH RANDOMISABILITY CATEGORY IDENTIFIED: nurse staffing CANNOT be randomised at all — the unit of
+allocation is an INSTITUTION and the intervention is ITS BUDGET. After decision structure (15 Dec), event rate
+(17 Dec) and rarity (18 Dec). 74% HETEROGENEITY IS WHAT THAT PRODUCES.**
+
+### PUBLISHED (four items)
+
+**ITEM 1 — `10.1016/j.aicoj.2026.100214`, ATHOS-3 POST-HOC: VASOPRESSIN AS EFFECT MODIFIER FOR ANGIOTENSIN II.**
+*Annals of Intensive Care* 17 (**journal verified in Crossref because the DOI prefix is Elsevier's while Ann
+Intensive Care was a Springer title — Crossref confirms journal and volume**), firstPub 1 Dec.
+**215/321 (67%) on vasopressin at baseline. MORTALITY: 48.6% vs 63.5% among vasopressin patients, adj-HR 0.60
+(0.40–0.90), p=0.0133; 40.4% vs 35.2% among non-vasopressin, adj-HR 1.40 (0.75–2.62); INTERACTION p = 0.0290.**
+**THE DISSOCIATION IS THE FINDING: MAP ROSE 7 mmHg MORE WITH ANGIOTENSIN II IN **BOTH** STRATA AND EARLY NED
+REDUCTION WAS SIMILAR. So whatever separates the groups is NOT the pressor effect, because that did not
+differ.** Plausible mechanism the authors gesture at: RENIN — a patient escalated onto vasopressin has already
+failed catecholamines, which marks the phenotype in which the renin argument applies, NOT a pharmacological
+synergy.
+**RENAL RESULT IS LARGER THAN THE MORTALITY RESULT: RRT liberation by Day 7, 38.2% vs 7.7%, difference +30.5 pp
+(+12.7 to +48.4), p=0.0008 — BUT 13 EVENTS AGAINST 4, in a post-hoc substratum of a post-hoc stratification,
+interaction p = 0.059. A HYPOTHESIS.**
+**CONNECTS TO THE 17 DEC LEAD: PAN-AKI (`10.1136/bmjopen-2026-127842`), phase 3 angiotensin II vs noradrenaline
+in 1,022 cardiac surgery patients, primary endpoint KDIGO 2–3 AKI or death. TODAY'S RENAL SIGNAL IS IN THE SAME
+DIRECTION AS THAT TRIAL'S HYPOTHESIS — a reason to read its result carefully, not to believe it now.**
+
+**ITEM 3 — `10.1053/j.jvca.2026.11.035`, INTRAOPERATIVE EEG AND POD AFTER CARDIAC SURGERY, SR.** *JVCA*,
+firstPub 27 Nov → idate 19 Dec, **22-day gap.** PRISMA 2020, registered protocol, JBI + RoB 2, GRADE.
+**24 reports from 20 cohorts.**
+**SUPPRESSION/BURST SUPPRESSION related to POD in ALL 5 cohorts measuring it, adjusted in 3 (LOW certainty).
+Lower frontal alpha NOT consistent after adjustment for age and baseline cognition (LOW). C-STATISTICS
+0.62–0.74 AND **NO MODEL EXTERNALLY VALIDATED**. IN 3 RANDOMISED TRIALS, EEG-GUIDED ANAESTHESIA DID NOT REDUCE
+POD, **EVEN WHERE IT REDUCED SUPPRESSION**; 2 observational analyses found no association between processed EEG
+use and POD.**
+**THE MONITORING THREAD'S THESIS STATED AS THE CONCLUSION OF A REGISTERED SR RATHER THAN ASSEMBLED PAPER BY
+PAPER — NOW EIGHT ENTRIES. "EVEN WHERE IT REDUCED SUPPRESSION" IS THE WHOLE ARGUMENT IN FIVE WORDS: if burst
+suppression CAUSED delirium, reducing it would reduce delirium. THE EEG IS READING THE PATIENT, NOT THE
+ANAESTHETIC — "a marker of a vulnerable brain", the review's own framing.**
+**AND IT CLOSES THE PREDICTION DOOR TOO: c-statistics in the 0.6s with NO external validation puts this BEHIND
+where the sepsis models were when their calibration collapsed (18 Dec).**
+**LIMIT: certainty LOW throughout; 5 cohorts measured suppression, 3 adjusted for anything. The review says so
+rather than rounding up.**
+
+**ITEM 4 — `10.1016/j.rmed.2026.109369`, FRAILTY INCREMENTAL VALUE BEYOND SAPS II.** *Respir Med*, firstPub
+18 Dec. **153 ICU episodes, age ≥65, one unit in southern Portugal. CFS ≥5 vs <5.**
+**OR 4.33 (1.62–11.58, p=0.004) ALONGSIDE ΔAUC 0.018 (−0.012 to +0.048, p=0.232) AND NRI 0.088 (−0.046 to
++0.220). LIKELIHOOD-RATIO TEST SIGNIFICANT (p=0.003) WHILE ΔAUC WAS NOT — different things, and the paper
+REPORTS BOTH AND LETS THEM DISAGREE.**
+**FIFTH PAPER IN SIX DAYS SEPARATING ASSOCIATION FROM INCREMENTAL PREDICTION — NAME THE RUN: 14 Dec minutes vs
+binary indicator · 17 Dec OR 1.31 with 0.0002 AUROC increment · 18 Dec counts improve internal and destroy
+external calibration · TODAY OR 4.33 with ΔAUC 0.018. FOUR CLINICAL QUESTIONS, ONE STATISTICAL LESSON,
+REPORTED INDEPENDENTLY WITHIN A WEEK.**
+**PRACTICAL: frailty is worth recording BECAUSE IT DESCRIBES THE PATIENT AND INFORMS CONVERSATIONS ABOUT WHAT
+RECOVERY WOULD LOOK LIKE — not because it improves mortality prediction over SAPS II, which in 153 patients it
+did not. DIFFERENT REASONS TO MEASURE SOMETHING.**
+
+### DEDUPE — THREE HITS OPENED
+
+**ATHOS** → 23 Aug, PROSE only, not an item. **Clinical Frailty Scale** → 17 Nov, a sepsis cohort asking a
+DIFFERENT question (survival to ICU discharge without IMV). **nurse staffing** → 6 Dec, A PUBLISHED ITEM — see
+above. **Checked, not assumed.**
+
+### LEADS CAPTURED BEFORE DRAFTING (sixth consecutive day)
+
+`10.1093/ajrccm/aamag681` (ventilator adjustments during VV-ECMO initiation and mortality in ARDS) ·
+`10.1111/jpc.70682` (maternal anaesthesia/analgesia and 5-year FSIQ in extremely preterm infants) ·
+`10.1002/pan.70375` (effects of early anaesthesia exposure on brain volumes — **TWO developmental-neurotoxicity
+papers on one day**) · `10.21203/rs.3.rs-11857891/v1` (**PREPRINT** — arterial-to-end-tidal CO2 gradient and
+in-hospital mortality, **belongs beside the perfusion-signal items of 17 and 18 Dec**) ·
+`10.1177/27536386231207055` (the 2023 prehospital antibiotics review — instruments note).
+**NO GUIDANCE DOCUMENT APPEARED IN TODAY'S SWEEP TO HOLD FOR THE WATCH.**
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR OVERDUE FOUR DAYS** · **MEASURE CANDIDATE JOURNALS FOR
+`JOURNALS_GUIDANCE` — URGENT since 18 Dec. Candidates: *Stroke* · *Mol Genet Metab* · ASAIO J · J Trauma Acute
+Care Surg · Annals ATS · Respiration · Trauma Surg Acute Care Open** · **CONSIDER NEURO TERMS FOR THE BRIEF
+SWEEP, BUT MEASURE FIRST (the standing term rule)** · **RE-MEASURE `asaio j`** · **RUN THE TILED LAGGED
+WINDOW** · **decide the leads of 16–19 Dec** · **decide on the ONSD meta-analysis
+`10.1186/s12873-026-01790-7`** · **publish or drop `10.1055/a-3027-1091`** · **OBTAIN the ICH guideline's
+graded recommendations (`10.1161/str.0000000000000541`)** · **ESC cardiac rehabilitation text STILL UNREAD** ·
+**OBTAIN the ELSO/AAST ECMO trauma guideline text** · **OBTAIN the A&A preoperative anaemia advisory
+(`10.1213/ane.0000000000008453`)** · **OBTAIN the Critical Care Cardiology training statement
+(`10.1161/cir.0000000000001497`)** · **OBTAIN the 2024 AHA/ACC HCM guideline
+(`10.1161/cir.0000000000001250`)** · **REWRITE the randomisability claim with ALL FOUR constraints — decision
+structure, event rate, rarity, INSTITUTIONAL UNIT OF ALLOCATION — and test it against the nine-document table
+in `_guidelines/2026-10-02.md` and `2026-10-04.md`, CITING THAT TABLE** · **RESOLVE the UVIH
+recommendation-count discrepancy (36 vs 39)** · **OBTAIN the ESICM circulatory shock guidelines
+`10.1007/s00134-025-08137-z`** · **decide whether the ESAIC mitigation consensus
+`10.1097/eja.0000000000002420` gets a retrospective item** · **triage the eight Curr Opin / BMC Pulm Med leads
+of 14 Dec** · **OBTAIN the two ASA advisory texts (`10.1097/aln.0000000000006371`, `...6370`)** · **OBTAIN the
+ESICM pharmacotherapy position paper (`10.1007/s00134-026-08668-z`)** · **OBTAIN the ILCOR CoSTR
+recommendations (`10.1161/cir.0000000000001473`)** · **weak-self-naming FP class — scored pass on a HELD-OUT
+set** · ESC next look early January · paediatric empyema thoracis (`10.1007/s13312-026-00439-9`) borderline,
+decide · `lancet` substring admits Lancet Oncology — count 1 · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Sep 2026) · NCT07309393 ~2028 ·
+`--alias --record` wording · check whether the European landiolol Delphi consensus is held.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
+**`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
+SIX.**
