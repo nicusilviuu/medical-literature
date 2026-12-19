@@ -11118,3 +11118,102 @@ statements of 20 October · paediatric regional anaesthesia RFE gap (SFAR, 11 Se
 **MEASURED AND REJECTED: nutrition/burns terms (9 Dec); `standards` (11 Dec); positional classifier rule.**
 **`asaio j` RE-OPEN.** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog
 SIX.**
+
+## 2026-12-19 — GUIDELINES WATCH: the candidate-journal measurement contradicts the 17 December claim
+
+**QUIET DAY. No new guidelines from tracked societies.** pubType route 64 (shortfall 0) → filter 7; title route
+24 (shortfall 0) → filter 24; 28 unique; **all 26 in-subject records already held.**
+**Only ONE record carries today's index date: `10.1053/j.jvca.2026.11.032`, an EDITORIAL on the 2026 STS POAF
+guideline, no abstract. The 25 Nov secondary-record rule fired and found the underlying document ALREADY HELD
+(14 Nov in full, 26 Oct against APHRS). FIRST TIME THAT RULE HAS COME BACK CLEAN.**
+**One unreported document in the window, OUT OF SUBJECT: `10.1097/spv.0000000000001957`, AUGS Clinical
+Consensus Statement, perioperative strategies to prevent urogenital fistula after hysterectomy, 26 statements
+in 7 areas by modified Delphi, indexed 18 Dec, typed Consensus Statement. Recorded as found-and-out-of-subject
+rather than published. THAT IS A JUDGEMENT, NOT A MEASUREMENT, and the page says so.**
+
+### THE URGENT MEASUREMENT, RUN — AND IT DOES NOT SAY WHAT 17 DECEMBER SAID
+
+**Seven candidate journals crossed with the title route's EXACT title-phrase block, FIRST_IDATE 17 Aug – 19 Dec
+(the route's own 125-day measurement window). All 39 returned records read.**
+
+| journal | recs | in-subject guidance | already held |
+|---|---|---|---|
+| Stroke | 16 | 1 guideline + 2 AHA scientific statements | **all 3** |
+| Trauma Surg Acute Care Open | 7 | 2 AAST Critical Care Committee docs | **both** |
+| J Trauma Acute Care Surg | 4 | 1 (same doc as ASAIO J) | **yes** |
+| Mol Genet Metab | 4 | 1 French peri-anaesthetic consensus | **yes, 18 Dec** |
+| Respiration | 4 | 3 guidelines, 2 out of subject | 1 of 3 |
+| ASAIO J | 2 | 1 ELSO/AAST consensus guideline | **yes** |
+| Ann Am Thorac Soc | 2 | 1 paediatric home-ventilation Delphi | no, adjacent |
+
+**EVERY IN-SUBJECT GUIDANCE DOCUMENT THESE SEVEN JOURNALS CARRIED IN 125 DAYS IS ALREADY IN THE ARCHIVE, AND
+EACH ARRIVED ON OR NEAR ITS INDEX DATE.** PICS `10.1136/tsaco-2026-002496` → 25 Oct (index date). AAST delirium
+`10.1136/tsaco-2026-002569` → 17 Dec (index date). ELSO/AAST ECMO `10.1097/mat.0000000000002936` → 17 Dec
+(index date). ICH `10.1161/str.0000000000000541` → 18 Dec (index date, via a Circulation commentary).
+**SO THE JOURNAL LIST'S HOLES HAVE COST LATENCY AND LUCK, NOT COVERAGE. NOT ONE DOCUMENT WAS LOST. What caught
+them was the brief's journal arm, a commentary and hand-reading — NEVER a guidance route.**
+**YESTERDAY'S ENTRY SAID THE SAFETY NET FAILED. IT DID NOT FAIL; IT HELD, THROUGH THE COMMENTARY. CORRECTED ON
+TODAY'S PAGE.**
+**THE 17 DEC CLAIM "THE JOURNAL LIST IS THE BINDING CONSTRAINT ON THE TITLE ROUTE" IS WEAKENED: a constraint on
+THAT ROUTE, and over these 125 days NOT BINDING ON THE ARCHIVE'S COVERAGE AT ALL.**
+**THE CAVEAT, STATED ON THE PAGE, IS A SELECTION EFFECT: these seven became candidates BECAUSE documents from
+them reached the archive — that is how they were noticed. A JOURNAL WHOSE GUIDANCE WAS NEVER CAUGHT COULD NOT
+BECOME A CANDIDATE, so this measurement CANNOT SEE THE HOLES IT MOST NEEDS TO SEE. It establishes that the
+KNOWN holes were covered and NOTHING about unknown ones. Reading it as reassurance would be the staging
+mistake again.**
+
+### MECHANISM FOUND IN THE FILTER'S OWN CODE — `in_scope` IS A DISJUNCTION
+
+**Two guidelines in the SAME JOURNAL on the SAME INDEX DATE with IDENTICAL pubType lists, and the filter kept
+one and dropped the other:** German bronchiectasis `10.1159/000551643` and German NIV `10.1159/000546843`, both
+*Respiration*, both 17 Dec, both `['Practice Guideline','Journal Article']`.
+**`scope_filter.in_scope(r, journals)` admits a record if its TITLE matches one of 39 TERMS **OR** its JOURNAL
+matches the list. NIV matched the term `ventilation`. BRONCHIECTASIS MATCHED NO TERM and `respiration` is not
+on the list. THE JOURNAL LIST IS ONLY ONE OF TWO ARMS.**
+**THE FIRST ATTEMPT AT THIS CHECK WAS WRONG AND IS RECORDED AS SUCH: `in_scope(r,'guidance')` passed the STRING
+instead of the list, so `any(x in j for x in journals)` iterated CHARACTERS and matched the letter `a` in
+`Respiration`. BOTH records came back in scope. IT LOOKED LIKE A FINDING AND WAS AN ARTEFACT. The 17 Dec rule
+(a hand-built approximation of a route's query is not the route's query) APPLIES TO A ROUTE'S CODE EXACTLY AS
+TO ITS QUERY. Caught before it reached a page.**
+
+**TWO CONSEQUENCES THAT CHANGE WHAT THE CANDIDATE QUESTION ASKS:**
+**(1) `JOURNALS_GUIDANCE` DOES TWO DIFFERENT JOBS IN TWO PLACES. In `guidance_title.sh` it is a COLLECTION
+clause — a journal absent from it is NEVER FETCHED. In `scope_filter.in_scope` it is an ADMISSION clause beside
+39 subject terms. A CANDIDATE CAN BE WORTH ADDING FOR ONE JOB AND WORTHLESS FOR THE OTHER. The 18 Dec
+instruction to "measure yield and subject precision on the route each would join" ASSUMED THERE WAS ONE ROUTE
+TO JOIN.**
+**(2) THREE OF THE FOUR KEY DOCUMENTS ALREADY PASS THE FILTER ON SUBJECT TERMS WITH THEIR JOURNALS OFF THE
+LIST** — ECMO on `extracorporeal membrane oxygenation`, both AAST docs on `intensive care`/`critical
+care`/`delirium`. **THE JOURNAL LIST NEVER EXCLUDED THEM; THE TITLE ROUTE'S `JOURNAL:` CLAUSE DID, BECAUSE THEY
+WERE NEVER COLLECTED. THE ONE EXCEPTION IS THE ICH GUIDELINE, WHICH MATCHES NONE OF THE 39 TERMS (no `stroke`,
+`intracerebral` or `haemorrhage` among them) — SO THAT DOCUMENT ALONE NEEDED BOTH ARMS, AND IT IS THE ONE ALL
+THREE SWEEPS MISSED YESTERDAY.**
+
+### DECISIONS TAKEN ON EVIDENCE
+
+- **`respiration` REJECTED ON SUBJECT.** Its guidance is ALREADY COLLECTED by the pubType route (both German
+  guidelines were in today's raw 64); the list would add only the bronchiectasis guideline, which the subject
+  terms DELIBERATELY EXCLUDE. **A JOURNAL CAN LOOK IDEAL ON YIELD AND ADD NOTHING, BECAUSE THE ROUTE IT WOULD
+  JOIN IS NOT THE ROUTE THAT WAS MISSING THE DOCUMENT.**
+- **`j trauma acute care surg` REJECTED AS REDUNDANT** — its one in-subject document is the same ELSO/AAST
+  guideline *ASAIO J* carries, at 4 records against 2.
+- **`ann am thorac soc` REJECTED AS ADJACENT** (paediatric home ventilation).
+- **`asaio j` ACCEPT for the TITLE ROUTE'S COLLECTION CLAUSE** (not needed in the filter — already passes on
+  `extracorporeal membrane oxygenation`). **THE 10 DEC REJECTION IS FORMALLY ANSWERED: it was measured on the
+  pubType route, which cannot see a document typed `['Journal Article']` alone.**
+- **`trauma surg acute care open` ACCEPT for the collection clause** (both AAST docs already pass the filter).
+- **`stroke` ACCEPT FOR BOTH ARMS** — the only candidate needing the filter too.
+- **`mol genet metab`: 1 of 4 in subject and already held; NOT DECIDED — leave open.**
+**NONE OF THE THREE ACCEPTS WOULD HAVE RECOVERED AN UNHELD DOCUMENT IN THE MEASURED WINDOW. WHAT THEY CHANGE IS
+THAT THE GUIDANCE ROUTES WOULD FIND THESE DOCUMENTS THEMSELVES RATHER THAN DEPENDING ON A RESEARCH-PAPER SWEEP
+OR A COMMENTARY. SMALLER CLAIM THAN 17 DECEMBER'S, AND THE ONE THE MEASUREMENT SUPPORTS.**
+**NOT YET IMPLEMENTED — the three accepts are decisions, not edits. `guidance_title.sh`'s JOURNAL clause and
+`scope_filter.JOURNALS_GUIDANCE` are UNCHANGED, and a recall test must be run before and after any edit.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **IMPLEMENT the three accepted journals and re-run `--recall-test`** ·
+**RUN THE TILED LAGGED WINDOW (~6 Dec – 5 Jan) in early January** · **DECIDE `mol genet metab`** · **CONSIDER
+whether the 39 TERMS need a neuro entry — the ICH guideline matched none of them, and `stroke` as a TERM would
+do what adding the journal does, more widely and at unmeasured cost. MEASURE FIRST.** · German bronchiectasis
+guidelines `10.1159/000551643` — unreported, judged out of subject, recorded in case that judgement is revisited
+· AUGS consensus statement `10.1097/spv.0000000000001957` — same · ESC cardiac rehabilitation text STILL UNREAD
+(403) · the OBTAIN list of guideline texts is unchanged.
