@@ -11217,3 +11217,133 @@ do what adding the journal does, more widely and at unmeasured cost. MEASURE FIR
 guidelines `10.1159/000551643` — unreported, judged out of subject, recorded in case that judgement is revisited
 · AUGS consensus statement `10.1097/spv.0000000000001957` — same · ESC cardiac rehabilitation text STILL UNREAD
 (403) · the OBTAIN list of guideline texts is unchanged.
+
+---
+
+## 2026-12-20 — BRIEF: the first empty sweep in this archive's history, and a PMC count that went UP
+
+**BOTH SWEEP ROUTES RETURNED ZERO FOR FIRST_IDATE 2026-12-20. title 0, journal 0, shortfall zero on both.
+FIRST TIME. A brief has been published on EVERY DAY of December; smallest previous sweep was 70 unique (8 Dec).**
+**TESTED BEFORE CONCLUDING ANYTHING — the 16 Dec retraction was exactly an invented "the index is still filling"
+mechanism. Bare Europe PMC query, no filter but the index date: MED 0 · PMC 0 · PPR 195 · ALL 195.**
+**SO THE SWEEP IS NOT BROKEN. Europe PMC holds NO MEDLINE AND NO PMC RECORDS AT ALL for today's index date, and
+the 195 preprints matched none of the title terms and none of the journal list. The 4 Dec note (`hitCount=0` can
+be a CORRECT reading) now holds at the scale of a whole day.**
+**SUNDAY DOES NOT EXPLAIN IT: bare MED for the three previous Sundays = 5,059 (13 Dec) · 4,035 (6 Dec) · 948
+(29 Nov). BUT THOSE ARE RETROSPECTIVE COUNTS AND TODAY'S IS SAME-DAY — the staging experiment exists to prove
+those are NOT the same measurement, SO THAT COMPARISON SETTLES NOTHING AND THE PAGE SAYS SO.**
+**THE CLEAN COMPARISON: yesterday at this hour the same-day MED count for 19 Dec was 4,795; today at this hour
+the same-day MED count for 20 Dec is 0. NO MECHANISM OFFERED.**
+
+### NINTH STAGING READING — THE SURVIVING CLAIM FAILS TOO, AND IN A NEW DIRECTION
+
+**19 Dec re-read: MED 4,795 → 4,795 (ZERO) · PMC 1,441 → 1,467 (+26, +1.8%) · PPR 782 → 782 (0).**
+**PMC WENT UP. In the previous EIGHT readings it fell EVERY TIME, by 10% to 75%. Yesterday's page, having
+abandoned two descriptions, kept one weaker statement — that PMC "can lose anywhere between a tenth and three
+quarters of itself overnight". THAT IS NOW WRONG AS WELL: not in magnitude, IN DIRECTION. IT CAN ALSO GAIN.**
+**MED SERIES ACROSS NINE READINGS: +1, 0, −19, −1, −16, −1, −841, 0.**
+**THE EXPERIMENT HAS OUTLIVED EVERY DESCRIPTION OFFERED OF IT — THE OUTCOME IT WAS BUILT FOR. What it was ever
+needed for survives intact and is enough: A SAME-DAY PER-DATE COUNT IS NOT A MEASUREMENT. Nine readings
+establish that far more firmly than any description would have.**
+**20 Dec baselines: MED 0 · PMC 0 · PPR 195.**
+
+### PUBLISHED (four sections, five papers, ALL FROM THE LEAD LIST — the sweep supplied nothing)
+
+**1. `10.1093/ajrccm/aamag681` — VV-ECMO VENTILATOR ADJUSTMENTS, AJRCCM, firstPub 18 Dec.** 484 of 1,095
+analysed (only own-centre cannulations). **U-SHAPED: moderate driving-pressure reduction → lower mortality,
+NADIR −5.4 cmH2O, P=.006, almost exactly the median adjustment made (−5.0). REDUCTIONS IN PEEP → HIGHER
+MORTALITY (P=.018) while the median patient had PEEP LEFT ALONE. RR (P=.71) and mechanical power (P=.14) NULL.**
+**THE AUTHORS' OWN CLOSING AMBIGUITY IS THE ARCHIVE'S WEEK IN ONE SENTENCE: "may reflect modifiable treatment
+effects OR IDENTIFY PROGNOSTICALLY DIFFERENT PHYSIOLOGICAL PHENOTYPES" — SAME STRUCTURE AS YESTERDAY'S EEG
+REVIEW. A patient whose driving pressure is cut by 12 is a patient whose driving pressure WAS ENORMOUS.**
+**RETENTION 484/1,095 = 56% EXCLUDED (retrieval/transfer patients). Right call for measurement, wrong one for
+generalisability, BOTH TRUE AT ONCE.**
+
+**2. `10.1016/j.athoracsur.2026.11.029` — PROPHYLACTIC LAAO, STS ACSD + Medicare, Ann Thorac Surg, firstPub
+17 Dec. 463,539 PATIENTS, NO PREOPERATIVE AF.** **UPTAKE 0.4% (2011) → 19.9% (2023); MVr 2.3% → 35.3%. THE
+PRACTICE MULTIPLIED BY FIFTY BEFORE ANYONE SHOWED IT DOES ANYTHING.**
+**MVr 6.2% vs 8.8%, aSDHR 0.78 (0.65–0.94) — REAL. CABG 9.2% vs 9.1%, aSDHR 1.04 (0.96–1.13) — ABSENT, NOT
+WEAK, AND CABG IS 377,186 OF 463,539 = FOUR-FIFTHS OF EVERYTHING. AVR aSDHR 0.83 (0.69–1.00), UPPER BOUND
+EXACTLY 1.00 → read as null. SURVIVAL SIMILAR IN ALL THREE.**
+**UPTAKE TRACKS BENEFIT (MVr highest on both) — so the practice was NOT random; plausibly a correct read of who
+fibrillates. BUT THE GREAT MAJORITY OF OCCLUSIONS ARE IN THE GROUP WITH NO SIGNAL.**
+**SITS EXACTLY IN THE GAP THE GUIDELINES LEFT: 14 Nov STS POAF guideline (8 of 15 recs Class IIb) and 26 Oct
+STS-vs-APHRS disagreement on anticoagulation after POAF.**
+
+**3a/3b. THE ARCHIVE'S FIRST DEVELOPMENTAL-NEUROTOXICITY ITEMS, both firstPub 18 Dec, reported as ONE SECTION.**
+**`10.1002/pan.70375` (Paediatr Anaesth): 361 enrolled / 351 volumetric, exposure before age 4, MRI at 12–16.
+EARLIER FIRST EXPOSURE → DECREASED CEREBRAL WHITE MATTER, parietal and occipital. SURGERY SEVERITY DID NOT
+MODERATE — which is the confounder that has undermined this field for twenty years, so that is a point FOR the
+exposure mattering. NO EVIDENCE THE DIFFERENCE HAS ANY CONSEQUENCE, and the authors say so in the CONCLUSION,
+not in a limitations paragraph.**
+**`10.1111/jpc.70682` (J Paediatr Child Health): <27 weeks, 345 with anaesthesia data, 239 (69.3%) with FSIQ.
+Means 88/90/92/89. Posterior means vs systemic opioids −1 (−6 to 4), −1 (−6 to 5), +3 (−3 to 9). NO
+BETWEEN-GROUP DIFFERENCE AND INTERVALS TOO WIDE TO EXCLUDE ONE — ±6 points on SD 15 CANNOT EXCLUDE A THIRD OF
+AN SD EITHER WAY.**
+**THE PAIR IS THE ITEM AND THE SHAPES ARE OPPOSITE: imaging FINDS A DIFFERENCE AND CANNOT SAY IT MEANS
+ANYTHING; IQ FINDS NO DIFFERENCE AND CANNOT SAY ONE ISN'T THERE. Neither is null, neither is positive.**
+**THE RIGHT FRAME FOR A PARENT, FROM THE FSIQ PAPER'S OWN COVARIATES: gestational age +6 and maternal smoking
+−5 ARE BOTH LARGER THAN ANY ANAESTHETIC CONTRAST MEASURED.**
+**FLAGGED, NOT ASSERTED: the imaging study reports partial Spearman correlations across many regional volumes
+and the abstract states NO multiple-comparison correction. The page asks the question and does not answer it.**
+
+**4. `10.21203/rs.3.rs-11857891/v1` — PREPRINT, NOT PEER REVIEWED. Arterial-to-end-tidal CO2 gradient and
+in-hospital mortality. MIMIC-IV 3,084 derivation, eICU-CRD 2,753 external. OR 1.46 (1.29–1.66) and 1.26
+(1.10–1.44) per 10 mmHg.**
+**ADJUSTING FOR PaCO2 STRENGTHENED THE ASSOCIATION, ROUGHLY DOUBLING IT (2.94 and 2.65). A confounder removed
+usually WEAKENS an effect; strengthening means gradient and level were PULLING AGAINST EACH OTHER — the sickest
+dead-space patients are the ones whose PaCO2 has been normalised by cranking minute ventilation, so THE LEVEL
+LOOKS REASSURING WHILE THE GRADIENT DOES NOT.**
+**THE FINDING THIS ARCHIVE WAS BEST PLACED TO SEE: MONOTONIC IN MIMIC-IV, U-SHAPED IN eICU-CRD, while effect
+sizes did NOT differ (P=0.570). THREE DAYS AGO (17 Dec, published 18 Dec) THIS BRIEF REPORTED
+`10.1371/journal.pdig.0001372`, WHOSE WHOLE SUBJECT IS THAT THESE TWO DATABASES DO NOT TRANSPORT
+OBSERVATION-PROCESS FEATURES (counts improved internal AUROC 0.821→0.836 and ENLARGED domain shift −0.039 →
+−0.059; external calibration slope 1.009 → 0.344).**
+**A PAIRED ETCO2-AND-ARTERIAL-GAS-WITHIN-30-MINUTES IS AN OBSERVATION PROCESS. Someone decided to draw that gas.
+SO THE COHORT WHERE THE DOSE-RESPONSE SHAPE CHANGED IS THE ONE WITH 208 HOSPITALS' WORTH OF DIFFERENT HABITS
+ABOUT WHEN TO DRAW A GAS. THE EFFECT SURVIVED; THE FUNCTIONAL FORM DID NOT. Reporting both is to the authors'
+credit, and CALLING eICU "EXTERNAL VALIDATION" IS DOING A LOT OF WORK when the thing validated depends on a
+measurement habit.**
+**THE CO2 CLUSTER, SIXTEEN DAYS: 5 Dec dynamic EtCO2 for FLUID RESPONSIVENESS · 16 Dec discordant perfusion
+preprint (VENOUS-ARTERIAL CO2 gap) · 20 Dec arterial-to-end-tidal gradient as a DEAD-SPACE PROGNOSTIC. Three
+uses of one signal.**
+
+### DEDUPE — FIVE HITS, ALL FIVE OPENED
+
+LAAO → 14 Sep is SEDATION-vs-GA for the PERCUTANEOUS procedure, a different question · VV-ECMO → 10 Dec is an
+ELSO registry SEIZURES analysis · end-tidal → 5 Dec FLUID RESPONSIVENESS and 16 Dec VENOUS-ARTERIAL gap,
+different gaps/questions · driving pressure → 15 Nov unrelated. **No developmental-neurotoxicity item anywhere
+in the archive, which is why 3a/3b are called the first.**
+
+### TWO INSTRUMENT NOTES FROM TODAY'S OWN MISTAKES
+
+**(1) `epmc` WAS CALLED WRONGLY AND IT COST A HUNG BACKGROUND COMMAND. `claude/tools/epmc.sh` defines
+`epmc QUERY RESULTTYPE PAGESIZE` AND WRITES TO `$EPMC_OUT`, NOT STDOUT. The call `epmc "query" 1 idlist` sent
+`resultType=1` and `pageSize=idlist`. CORRECT: `EPMC_OUT=/path/out.json epmc "query" idlist 1`. RECORDED ON THE
+PAGE so the next run does not repeat it.**
+**(2) THE CRUDE OVER-LONG-LINE CHECK DISAGREED WITH `verify_page.py` AND THE TOOL WAS RIGHT. My regex flagged
+body line 152 at 118 RAW chars; it is a two-link line whose VISIBLE text is ~44 chars, and verify_page.py
+measures VISIBLE characters and passed it. THE AUTHORITY IS THE COMMITTED TOOL, NOT THE AD-HOC CHECK — and a
+hand-written approximation of a tool is not the tool, which is the 19 December lesson again, this time in the
+harmless direction.**
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR OVERDUE FIVE DAYS — the honest reason is that it keeps being
+deferred, and TODAY THE SWEEP RETURNED NOTHING, WHICH REMOVED THE EXCUSE AND DID NOT PRODUCE THE ITEM. Recorded
+as unfilled rather than explained.** · **IMPLEMENT the three journals accepted yesterday (`asaio j`,
+`trauma surg acute care open`, `stroke`) and re-run `--recall-test` — STILL NOT DONE, and a question about it
+is pending with the user** · **RUN THE TILED LAGGED WINDOW (~6 Dec – 5 Jan) in early January** · **DECIDE
+`mol genet metab`** · **MEASURE whether the 39 TERMS need a neuro entry (the ICH guideline matched none)** ·
+remaining leads: `10.26502/acc.0114`, `10.7717/peerj.22025`, `10.5863/jppt-25-00122`,
+`10.1016/j.bjane.2026.844870`, `10.3389/fmed.2026.1986703`, `10.1186/s12873-026-01790-7`,
+`10.1055/a-3027-1091`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec · **OBTAIN** the ICH graded
+recommendations, the critical care cardiology training statement, the 2024 HCM guideline, the ESICM shock
+guidelines, the ESICM pharmacotherapy position paper, the ILCOR CoSTR, the two ASA advisory texts, the A&A
+anaemia advisory and the ELSO/AAST ECMO trauma text · ESC cardiac rehabilitation text STILL UNREAD (403) ·
+**REWRITE the randomisability claim with all four constraints and test it against the nine-document table** ·
+RESOLVE the UVIH 36-vs-39 discrepancy · weak-self-naming FP class · ESC next look early January ·
+`lancet` substring admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes · SCCM
+paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements
+of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record` wording ·
+European landiolol Delphi consensus. **MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards`
+(11 Dec) · positional classifier rule · `respiration`, `j trauma acute care surg`, `ann am thorac soc`
+(19 Dec).** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
