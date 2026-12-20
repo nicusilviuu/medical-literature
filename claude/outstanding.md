@@ -11347,3 +11347,95 @@ of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 ·
 European landiolol Delphi consensus. **MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards`
 (11 Dec) · positional classifier rule · `respiration`, `j trauma acute care surg`, `ann am thorac soc`
 (19 Dec).** **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog SIX.**
+
+## 2026-12-20 — GUIDELINES WATCH: a national guideline both routes could see, and the term rule run over the whole lifetime
+
+**QUIET DAY, AND FOR ONCE THE CAUSE IS MEASURED.** pubType route 10–20 Dec: 69 (shortfall 0) → 7; title route
+23 (shortfall 0) → 23; 27 unique, ALL read yesterday. **NOT ONE RECORD IN EITHER RAW SET CARRIES INDEX DATE
+2026-12-20 — consistent with this morning's bare read (MED 0 · PMC 0 · PPR 195). The routes returned nothing
+because NOTHING WAS INDEXED TODAY.**
+**CLARIFICATION RECORDED: a zero on a GUIDANCE route is ORDINARY — 13 Oct records the pubType sweep at zero for
+TWELVE CONSECUTIVE DAYS. What is unusual is the empty BRIEF sweep, a different instrument.**
+
+### PRE-COVERAGE #7, AND IT IS THE FIRST BOTH ROUTES WOULD HAVE CAUGHT ON THE DAY
+
+**`10.1007/s12630-026-03075-w` — CAS GUIDELINES TO THE PRACTICE OF ANESTHESIA, REVISED EDITION 2026,
+*Can J Anaesth* 73(1), INDEXED 13 MARCH 2026. NOT HELD.**
+**EVERY REASON IT SHOULD HAVE BEEN IS IN PLACE: typed `['Practice Guideline','Journal Article']` (the pubType
+route asks for that BY NAME) and journal `can j anaesth` has been ON THE GUIDANCE LIST FROM THE START. BOTH
+ROUTES COULD SEE IT.**
+**THE ARCHIVE MISSED IT BECAUSE THE WATCH DID NOT EXIST YET — first entry 28 Aug 2026, document indexed 168
+DAYS EARLIER. A STRUCTURALLY DIFFERENT HOLE FROM YESTERDAY'S: A ROLLING WINDOW CANNOT REACH BACKWARDS AT ALL,
+HOWEVER WIDENED OR TILED. No route work closes it; only working the backlog does.**
+**IT WILL NOT RECUR: CAS revises annually and EPMC shows the pattern — 2023 ed. indexed 24 Jan 2023, 2024 ed.
+23 Jan 2024, 2025 ed. 4 Feb 2025, 2026 ed. 13 Mar 2026, each with a matching editorial announcement and twice a
+correction. A DAILY WATCH WITH A TEN-DAY WINDOW WILL CATCH THE 2027 EDITION. Forward fix: nothing.**
+
+**NEW FAILURE MODE, AND IT IS WORTH MORE THAN THE DOCUMENT: THE CONTENTLESS ABSTRACT.** The CAS abstract is
+**913 CHARACTERS AND CONTAINS NO RECOMMENDATIONS** — publication policy, revision scope, liability disclaimer.
+**EVERY SWEEP COUNTS ZERO-ABSTRACT RECORDS AS A TRACKED QUANTITY (44 of them yesterday). A 913-CHARACTER
+ABSTRACT PASSES ANY LENGTH TEST AND TELLS YOU NOTHING. NOT A MISSING ABSTRACT — A CONTENTLESS ONE, and a
+NATIONAL PRACTICE GUIDELINE IS EXACTLY THE CLASS THAT HAS ONE, because its abstract is a copyright notice.**
+**NOT CHARACTERISED FROM ITS TITLE. Goes on the OBTAIN list.**
+
+### THE STANDING TERM RULE, RUN OVER THE WATCH'S ENTIRE LIFETIME
+
+**pubType route over 28 Aug – 20 Dec: 828 RECORDS, shortfall zero. Filter currently keeps 82, REJECTS 746.
+Each candidate tested as a word-boundary title match against the 746 REJECTS.**
+
+| term | admits | in subject |
+|---|---|---|
+| `stroke` | **2** | see below |
+| `traumatic brain injury` | 4 | 1–2 at best (mass-casualty + cold-weather Chinese guidelines, blast-injury CPG, first-responder consensus) |
+| `hemorrhage` | 2 | 1 of 2 (endovascular haemorrhage control YES, postpartum haemorrhage NO) |
+| `intracerebral` · `subarachnoid` · `intracranial` · `neurocritical` · `haemorrhage` | **0 each** | — |
+
+**FIVE OF EIGHT CANDIDATES ADMIT NOTHING AT ALL IN 115 DAYS.**
+**`stroke` ADMITS EXACTLY TWO, AND BOTH WERE OPENED, NOT COUNTED:**
+**(1) `10.1161/str.0000000000000536`, 2026 AHA/ASA ADULT STROKE REHABILITATION AND RECOVERY GUIDELINE, indexed
+30 AUG — two days after the watch began. THE ARCHIVE HOLDS IT: item 1 of `_guidelines/2026-10-13.md`, reported
+there as FORTY-SEVEN DAYS OLD, recovered from the backlog. SO THE TERM WOULD NOT HAVE FOUND A LOST DOCUMENT —
+IT WOULD HAVE FOUND IT FORTY-FOUR DAYS EARLIER, ON ITS INDEX DATE.**
+**(2) `10.1161/strokeaha.126.056028`, prehospital stroke treatment trials expert consensus, indexed 29 Sept.
+NOT A MISS EITHER: `_guidelines/2026-09-30.md` EXAMINED IT AND REJECTED IT IN WRITING — "a consensus on trial
+design methodology, not on patient management, so it falls outside a clinical-guideline watch". THAT JUDGEMENT
+STANDS and the term would hand the same document back to be rejected again.**
+**THE TRADE: ONE LINE OF CODE AGAINST 115 DAYS OF DATA — one real AHA guideline 44 DAYS SOONER, and one
+already-triaged document returning for re-triage. GOOD TRADE, SMALL ONE. AND IT IS THE FIRST CANDIDATE CHANGE
+IN THIS WHOLE EXERCISE THAT TOUCHES A DOCUMENT THE ARCHIVE ACTUALLY GOT LATE — yesterday's seven journals all
+turned out to have been covered ON TIME by other routes.**
+
+### AN INFERENCE YESTERDAY'S ENTRY INVITED, FORECLOSED TODAY
+
+**Yesterday: the ICH guideline "matches none of the 39 terms ... so that document alone needed both arms".
+EVERY CLAUSE TRUE, AND IT INVITES A FALSE CONCLUSION.**
+**A TERM IN `scope_filter` CAN ONLY ADMIT A RECORD A ROUTE ALREADY COLLECTED. The ICH guideline is typed
+`['Review','Journal Article']`, so THE pubType ROUTE NEVER COLLECTED IT, and NO SUBJECT TERM COULD EVER HAVE
+ADMITTED IT FROM THAT ROUTE. It is reachable ONLY through the title route's JOURNAL clause — which is why
+`stroke` was accepted yesterday for the COLLECTION arm. ADDING `stroke` TO THE 39 TERMS, WHICH IS WHAT TODAY
+MEASURED, WOULD HAVE DONE NOTHING FOR THE DOCUMENT THAT PROMPTED THE QUESTION. It earns its place on a
+different document entirely.**
+**SAME SHAPE AS THIS MONTH'S RETRACTIONS — A TRUE OBSERVATION WITH A FALSE IMPLICATION ATTACHED — AND THE
+DIFFERENCE IS THAT IT WAS MEASURED THE NEXT DAY RATHER THAN ASSERTED FOR A WEEK.**
+
+### A CORRECTION TO TODAY'S OWN BRIEF PAGE, MADE THE SAME DAY
+
+**`_briefs/2026-12-20.md` said the smallest previous brief sweep was "70 unique records on 8 DECEMBER". IT WAS
+14 DECEMBER.** Checking the ATTRIBUTION rather than the number also showed that `source-notes.md` records a
+sweep size in that phrasing FOR SEVEN DAYS ONLY (13–19 Dec), so "smallest previous" is established over THAT
+SET and not over the archive's whole life. **BOTH the wrong date AND the overreach corrected on the brief page
+itself, same day, rather than in a later entry.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **IMPLEMENT the three journals accepted 19 Dec (`asaio j`,
+`trauma surg acute care open`, `stroke` → title route collection clause; `stroke` also → `JOURNALS_GUIDANCE`)
+AND NOW ALSO `stroke` → `scope_filter.TERMS`, then re-run `--recall-test` before and after. STILL NOT DONE —
+A QUESTION ABOUT IT IS PENDING WITH THE USER AND NOTHING HAS BEEN EDITED.** · **WORK THE PRE-COVERAGE BACKLOG
+DELIBERATELY — it is now SEVEN and a rolling window will never reach it** · **OBTAIN the CAS 2026 guideline
+text (`10.1007/s12630-026-03075-w`) — abstract is contentless** · **CONSIDER counting CONTENTLESS abstracts
+alongside zero-abstract ones in the sweep reports; needs a definition before it needs code** · **RUN THE TILED
+LAGGED WINDOW (~6 Dec – 5 Jan) in early January** · **DECIDE `mol genet metab`** · German bronchiectasis
+guidelines `10.1159/000551643` and the AUGS statement `10.1097/spv.0000000000001957` — both unreported and
+judged out of subject on 19 Dec · ESC cardiac rehabilitation text STILL UNREAD (403) · the OBTAIN list of
+guideline texts is otherwise unchanged. **MEASURED AND REJECTED TODAY: `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage` (zero each) · `traumatic brain injury` (4, out of subject) ·
+`hemorrhage` (2, half out of subject).**
