@@ -11439,3 +11439,162 @@ judged out of subject on 19 Dec · ESC cardiac rehabilitation text STILL UNREAD 
 guideline texts is otherwise unchanged. **MEASURED AND REJECTED TODAY: `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage` (zero each) · `traumatic brain injury` (4, out of subject) ·
 `hemorrhage` (2, half out of subject).**
+
+---
+
+## 2026-12-21 — BRIEF: a zero that became 3,743, and seven unrelated groups with one study design
+
+**SWEEP: title 19, journal 0, shortfall zero on both; filter kept 18. FIFTEEN OF 18 ARE PREPRINTS; three MED,
+two of those with ZERO abstract.** 20 Dec baselines were MED 0 · PMC 0 · PPR 195. **21 Dec baselines: MED 540 ·
+PMC 264 · PPR 371.**
+
+### TENTH STAGING READING — THE ERROR CHANGES SIGN, AT EXTREME MAGNITUDE
+
+**20 Dec re-read: MED 0 → 3,743 (+3,743) · PMC 0 → 224 (+224) · PPR 195 → 195 (0).**
+**A SAME-DAY PER-DATE COUNT OF ZERO BECAME 3,743 WITHIN TWENTY-FOUR HOURS. The nine readings before this all
+showed same-day counts HOLDING OR FALLING, sometimes by three quarters. THIS ONE SHOWS A SAME-DAY COUNT THAT
+WAS A NEAR-TOTAL UNDERCOUNT — SO THE DIRECTION OF THE ERROR IS NOT FIXED EITHER.**
+**STRONGEST RESULT THE EXPERIMENT HAS PRODUCED, AND IT SETTLES WHAT THE SERIES IS FOR: a same-day reading can be
+75% TOO HIGH (PMC, 17 Dec) OR ARBITRARILY TOO LOW (MED, 20 Dec). NOTHING CAN BE INFERRED FROM ONE, IN EITHER
+DIRECTION, AT ANY MAGNITUDE. Ten readings establish that.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743.**
+**AND IT VINDICATES NOT GUESSING YESTERDAY. The obvious explanation available then was "Sunday's MEDLINE load is
+skipped". HAD THAT BEEN WRITTEN DOWN IT WOULD BE TODAY'S RETRACTION — the records existed by this morning, they
+simply were not there when the count was taken. SIX RETRACTIONS THIS MONTH ALL BEGAN AS A REAL OBSERVATION WITH
+AN INVENTED MECHANISM ATTACHED, AND THE ONLY REASON THIS IS NOT THE SEVENTH IS THAT THE PAGE SAID "NO MECHANISM
+IS OFFERED FOR THAT" AND STOPPED.**
+**ONE COMPONENT HAS BEEN STABLE IN EVERY READING THAT MEASURED IT: PPR. 1,259→1,259 · 782→782 · 195→195. THREE
+OBSERVATIONS, THREE ZEROES — too few to be a finding, ENOUGH TO BE WORTH WATCHING as the one source whose
+same-day count may mean something.**
+
+### SEVEN UNRELATED GROUPS, ONE STUDY DESIGN, ONE DAY — AUTHOR LISTS CHECKED
+
+| preprint | variable | databases |
+|---|---|---|
+| phosphate change, cirrhosis | serum phosphate | MIMIC-IV |
+| phosphate trajectories, cardiogenic shock | serum phosphate | MIMIC-IV + eICU-CRD |
+| pre-discharge sodium, sepsis survivors | serum sodium | MIMIC-IV + eICU-CRD |
+| glycaemic variability, ischaemic stroke | glucose | MIMIC-IV + external |
+| Naples Prognostic Score, ischaemic stroke | composite score | parallel cohorts |
+| D-dimer/lymphocyte ratio, COVID-19 | ratio of routine labs | single cohort |
+| PaCO2 by RV function, sepsis | arterial CO2 | MIMIC-IV + local |
+
+**SEVEN PAPERS, SEVEN ENTIRELY DISTINCT AUTHOR LISTS, SAME DAY, SAME DESIGN: a public ICU database, a routinely
+measured variable, a claim of prognostic information beyond conventional risk factors. THE AUTHOR LISTS WERE
+CHECKED PRECISELY BECAUSE ONE GROUP MASS-POSTING WOULD HAVE BEEN THE DULL EXPLANATION, AND IT IS NOT THAT.**
+**THREE OF THE SEVEN NAME eICU-CRD AS THEIR EXTERNAL ARM. ONE CALLS ITS 236-PATIENT RESULT *EXPLORATORY*, ONE
+CALLS IT A *DIRECTION CHECK*, ONE CALLS IT *EXTERNAL VALIDATION*. The 18 Dec paper
+(`10.1371/journal.pdig.0001372`) showed MIMIC→eICU models lose MORE external performance the MORE elaborate
+their features, external calibration slope 1.009 → 0.344.**
+**HONEST READING, AND NOTHING STRONGER IS CLAIMED ON THE PAGE: not that these papers are wrong, but that A GENRE
+HAS FORMED FASTER THAN THE METHODOLOGICAL WORK ON WHETHER IT GENERALISES, and the papers describing their
+external cohort MOST MODESTLY are the ones whose description matches what 18 Dec measured. NOTHING CLAIMED ABOUT
+THE SEVEN PAPERS' CONCLUSIONS, WHICH WERE NOT ASSESSED BEYOND THEIR ABSTRACTS.**
+
+### PUBLISHED (four sections, five papers, FOUR OF THEM PREPRINTS)
+
+**1. THE PHOSPHATE PAIR — ONE VARIABLE, ONE DAY, TWO GROUPS, TWO ANSWERS, AND BOTH ARE RIGHT.**
+**`10.21203/rs.3.rs-11651141/v1` (Wang & Feng, CIRRHOSIS, MIMIC-IV, 1,432 pts, 37.6% died): asks whether
+phosphate CHANGE adds anything once CURRENT phosphate and severity are known. FLAT NO — corrected Brier
+improvement −0.000263 (−0.000392 to 0.000611), AUC difference −0.000620, conditional OR per mg/dL 1.022
+(0.945–1.105), sensitivity analyses established no stable gain. AND IT SAYS SO ITSELF: "does not establish that
+historical phosphate has no value or imply a treatment effect" — forecloses BOTH misreadings its abstract
+invites.**
+**`10.21203/rs.3.rs-11653964/v1` (Zhang et al., CARDIOGENIC SHOCK, MIMIC-IV + eICU): asks whether TRAJECTORIES
+are ASSOCIATED with mortality. CLEAR YES — four groups, 28-day mortality 28.2% / 38.5% / 45.8% / 53.8%,
+P<0.001; moderately-elevated-INCREASING HR 1.43 (1.08–1.90), markedly-elevated-INCREASING HR 1.72 (1.12–2.64).**
+**THE SHARPEST RESULT IS NOT IN EITHER TITLE: MARKEDLY ELEVATED PHOSPHATE THAT THEN FELL CARRIED HR 1.09 —
+NOTHING — WHILE MODERATELY ELEVATED PHOSPHATE THAT ROSE CARRIED 1.43. A patient starting at 6 mg/dL and coming
+down does better than one starting at 4.5 and climbing. DIRECTION DOMINATING LEVEL — which the cirrhosis model
+COULD NOT SEE, because it adjusted for the current value and asked only what the change added on top.**
+**SO: ASSOCIATION vs INCREMENTAL PREDICTION, AS TWO PAPERS ON ONE VARIABLE ON ONE DAY, ONE EACH SIDE OF THE
+LINE. The run named on 19 Dec after five instances in six days now arrives AS A MATCHED PAIR.**
+**DESIGN NOTE WORTH KEEPING: the cirrhosis model includes MEASUREMENT-PROCESS VARIABLES as covariates — i.e.
+treats them as NUISANCE rather than signal, two days after the 18 Dec paper. Right instinct, rarely seen.**
+**SELECTION CONSTRAINT, DIFFERENT IN EACH: cirrhosis required survival to 72 h; shock required 4 days AND a
+phosphate IN EACH OF FOUR CONSECUTIVE DAYS — WHICH SELECTS FOR PATIENTS WHOSE CLINICIANS KEPT CHECKING, exactly
+the observation process the first paper adjusted for.**
+
+**2. `10.21203/rs.3.rs-11758349/v1` — PaCO2 × RV FUNCTION, PREPRINT. MIMIC-IV 2,051 + local 209. Reduced RV
+systolic function 38.0% / 39.2%.** **RV-by-PaCO2 INTERACTION P=0.028. NONLINEAR in patients WITHOUT RV
+reduction (P=0.021); NO evidence of nonlinearity in those WITH it (P=0.954) — TWO DIFFERENT FUNCTIONAL FORMS IN
+TWO STRATA IS A STRONGER CLAIM THAN TWO DIFFERENT EFFECT SIZES: for a failing RV, more CO2 is simply worse, NO
+SAFE PLATEAU.** **THE NUMBER TO CARRY: for the 30→40 mmHg contrast the standardized mortality risk change was
+9.24 PERCENTAGE POINTS GREATER in the reduced-function group (1.83–16.65) — a very large difference for a
+ten-millimetre move well inside the normal range, and a reason to look at the echo before setting a minute
+ventilation target.** **HONESTY IS IN THE LOCAL COHORT: 209 patients, INTERACTION NOT SIGNIFICANT (P=0.111),
+described as "partially similar" NOT replicated. A paper wanting the headline would have POOLED.**
+**LIMIT: RV function is a GLOBAL QUALITATIVE eyeball read, not TAPSE or strain, and the PaCO2 pairing window is
+TWELVE HOURS either side of the echo.**
+**CO2 CLUSTER NOW FOUR PAPERS IN SIXTEEN DAYS: 5 Dec EtCO2 for fluid responsiveness · 16 Dec venous-arterial
+CO2 gap · 20 Dec arterial-to-end-tidal gradient · 21 Dec absolute PaCO2 as RV AFTERLOAD. TODAY'S IS THE ONLY ONE
+PROPOSING A MECHANISM LINKING THE GAS TO A SPECIFIC ORGAN'S FAILURE.**
+
+**3. `10.1111/jgs.70889` — TELE-CAM, J Am Geriatr Soc, PEER-REVIEWED, THE ONLY SUBSTANTIVE ONE TODAY.**
+Prospective, Aug 2023 – May 2025, in-person AND telemedicine assessment in hospital and at home within 72 h of
+discharge; reference standard in-person 3D-CAM. **144 approached, 80 ENROLLED (56%). Mean age 79.9 ± 7.9.**
+**32/67 (47.7%) delirious in hospital; 20/64 (33.3%) DELIRIOUS AT HOME WITHIN 72 HOURS OF DISCHARGE — that is
+the finding underneath the diagnostic one.** **In-home TELE-CAM sensitivity 1.00 (0.82–1.00), specificity 0.95
+(0.84–0.99), median 5:00 minutes. A SENSITIVITY OF 1.00 SHOULD BE READ AS ITS INTERVAL: 20 delirious patients,
+all caught, LOWER BOUND 0.82.**
+**THE DESIGN CHOICE THAT MAKES IT WORK IS THE ONE THAT LIMITS IT: EVERY PARTICIPANT REQUIRED A DEDICATED CARE
+PARTNER. Someone has to set up the call and a delirious patient cannot — SO THE TOOL IS VALIDATED IN PRECISELY
+THE POPULATION THAT HAS SOMEBODY AT HOME, and those at highest risk of unrecognised post-discharge delirium are
+disproportionately THE ONES LIVING ALONE. The paper states the requirement in its methods; it does not
+overclaim.**
+**CLOSES A GAP RATHER THAN REPEATING ONE: the archive's delirium thread (remimazolam, dexmedetomidine, burst
+suppression, processed EEG, esketamine, yesterday's EEG SR) is ALL PREVENTION AND PREDICTION. THIS ONE ASKS HOW
+TO SEE IT IN SOMEBODY'S LIVING ROOM, which is where a third of it still is three days after discharge.**
+
+**4. `10.21203/rs.3.rs-12047072/v1` — PRE-DISCHARGE SODIUM, sepsis survivors, PREPRINT. MIMIC-IV 18,467; 847
+(4.6%) died within 30 days. U-SHAPED, NADIR 139.4 mmol/L.** **>145: OR 3.30 (2.47–4.40). <136: OR 1.78
+(1.46–2.17). 142–145: 1.45 (1.17–1.79). DIRECT CONTRAST: >145 carries 1.85× the odds of <136 (1.38–2.50).**
+**THE ASYMMETRY IS THE NON-OBVIOUS PART: hyponatraemia is what clinicians chase; HYPERNATRAEMIA ABOVE 145 IN A
+PATIENT BEING SENT HOME CARRIES NEARLY TWICE THE ODDS, and the authors checked that DISCHARGE UREA NITROGEN DOES
+NOT ACCOUNT FOR IT. Plausible reading: still volume-depleted or not drinking — a different and MORE FIXABLE
+problem than a low sodium.**
+**AND IT REPORTS THE INCREMENT ALONGSIDE THE OR AND LETS THEM DISAGREE: C-statistic 0.754 → 0.764 (ONE
+HUNDREDTH), 0.771 with a spline; eICU 0.731 → 0.744. Its own closing clause is "with only a small gain in
+discrimination".**
+**SEVENTH PAPER IN EIGHT DAYS SEPARATING A STRONG ASSOCIATION FROM A NEGLIGIBLE PREDICTION INCREMENT. AT SOME
+POINT THE REPETITION STOPS BEING A COINCIDENCE ABOUT PAPERS AND BECOMES A FACT ABOUT PHYSIOLOGICAL VARIABLES:
+MOST ARE REAL MARKERS OF RISK AND ALMOST NONE IMPROVES A MODEL THAT ALREADY CONTAINS SEVERITY OF ILLNESS. THAT
+IS THE GENERALISATION THIS WEEK SUPPORTS — OFFERED AS ONE TO TEST, NOT TO ASSUME, which is the 19 December
+rule.**
+
+### DEDUPE — FIVE HITS, ALL FIVE OPENED
+
+phosphate → 15 Dec is `10.1186/s12937-026-01392-w`, a TARGET TRIAL EMULATION OF SUPPLEMENTATION — a TREATMENT
+question, today's are PROGNOSTIC · 3D-CAM → 30 Oct, PROSE only inside a burst-suppression item · delirium
+assessment → 12 Dec, a processed-EEG SCOPING REVIEW · hypernatr → 13 Dec, NO sodium item · right ventricular →
+2 Dec, a PEEP-test PRELOAD study. **All clear.**
+
+### VERIFICATION
+
+**`verify_page.py` FAILED ONCE on body line 303 (112 visible chars, the method-note lead list). THE WHOLE
+PARAGRAPH TAIL WAS REWRAPPED DELIBERATELY rather than the one line patched — the 14/18 Dec
+rewrap-across-boundary rule. SECOND RUN PASS. All three custom checks: over-long 0 · blockquote list markers 0 ·
+nested emphasis 0 on the first pass.**
+
+**STILL OUTSTANDING:** **OLDER-BUT-POPULAR OVERDUE SIX DAYS** · **IMPLEMENT the three journals accepted 19 Dec
+and the `stroke` TERM measured 20 Dec, with `--recall-test` before and after — STILL NOT DONE; A QUESTION ABOUT
+IT HAS BEEN PENDING WITH THE USER FOR THREE DAYS AND NOTHING HAS BEEN EDITED** · **WORK THE PRE-COVERAGE
+BACKLOG (SEVEN) DELIBERATELY** · **TEST THE "most variables are markers, almost none improve a model containing
+severity" GENERALISATION against the archive rather than accumulating more instances** · **RUN THE TILED LAGGED
+WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts alongside
+zero-abstract ones; needs a definition before code** · leads: `10.26502/acc.0114`, `10.7717/peerj.22025`,
+`10.5863/jppt-25-00122`, `10.1016/j.bjane.2026.844870`, `10.3389/fmed.2026.1986703`,
+`10.1186/s12873-026-01790-7`, `10.1055/a-3027-1091`, `10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin /
+BMC Pulm Med leads of 14 Dec · **OBTAIN** the CAS 2026 text, the ICH graded recommendations, the critical care
+cardiology training statement, the 2024 HCM guideline, the ESICM shock guidelines, the ESICM pharmacotherapy
+position paper, the ILCOR CoSTR, the two ASA advisory texts, the A&A anaemia advisory, the ELSO/AAST ECMO
+trauma text · ESC cardiac rehabilitation text STILL UNREAD (403) · **REWRITE the randomisability claim with all
+four constraints and test it against the nine-document table** · RESOLVE the UVIH 36-vs-39 discrepancy ·
+weak-self-naming FP class · ESC next look early January · `lancet` substring admits Lancet Oncology · HAS note
+de cadrage on acute aortic syndromes · SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion ·
+the twelve revised/reaffirmed ASA statements of 20 October · paediatric regional anaesthesia RFE gap ·
+NCT07309393 ~2028 · `--alias --record` wording · European landiolol Delphi consensus.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
