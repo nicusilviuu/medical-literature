@@ -11598,3 +11598,97 @@ NCT07309393 ~2028 · `--alias --record` wording · European landiolol Delphi con
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-21 — GUIDELINES WATCH: a correction, the tool that should have prevented it, and TWO PAPERS PUBLISHED TWICE
+
+**QUIET DAY.** pubType route 11–21 Dec: 60 (shortfall 0) → 6; title route 20 (shortfall 0) → 20; 24 unique.
+**EXACTLY ONE RECORD HAS ENTERED EITHER ROUTE SINCE YESTERDAY: `10.1016/j.idnow.2026.105406`, a RAPID SCOPING
+REVIEW OF 13 HIV CLINICAL GUIDELINES on ART initiation timing, *Infect Dis Now* (ON the guidance list), idate
+20 Dec, `['Review','Journal Article']`. A REVIEW OF GUIDANCE, NOT GUIDANCE; subject is ambulatory HIV care;
+authors a Montreal research group, not a society. NOT REPORTED AS AN ITEM.**
+**WORTH ONE SENTENCE BECAUSE ITS SUBJECT IS THIS ARCHIVE'S OWN METHOD: across 13 guidelines, "as soon as
+possible/feasible" in 11 (85%) and "immediate(ly)" in 9 (69%) OFTEN WITH NO OPERATIONAL DEFINITION; only 6
+(46%) used an overall timing term; 10 (77%) graded at least one timing recommendation BUT THE GRADING SYSTEMS
+DIVERGED. SAME INSTRUMENT PROBLEM THIS WATCH HAS MEASURED BY HAND ALL MONTH (26 Oct STS-vs-APHRS inversion,
+13 Dec SFAR grade profiles, 14 Dec AMIB grades, 13 Dec brief's sepsis-guideline meta-research). A PAPER DOING
+IT SYSTEMATICALLY IN ANOTHER SPECIALTY IS A USEFUL EXTERNAL CHECK THAT THE PHENOMENON IS REAL AND NOT AN
+ARTEFACT OF HOW THIS ARCHIVE READS.**
+
+### CORRECTION TO 19 DECEMBER — AND IT IS THE THIRD INSTANCE OF THE SAME FAILURE
+
+**19 Dec said three SFAR documents "were each confirmed already held". TWO WERE. THE THIRD WAS NOT.**
+- `101892` SFAR/SOFMER life-sustaining treatment → **HELD, item of 19 October.** Claim correct.
+- SFAR/SFPC preventing medication errors → **HELD, item of 22 October.** Claim correct.
+- **`10.1016/j.accpm.2026.101867` SFAR/SFA PERIOPERATIVE IMMEDIATE HYPERSENSITIVITY → NOT HELD. Recorded as a
+  PRE-COVERAGE ABSENCE in `_guidelines/2026-11-24.md` §6, headed "Two more absences found while checking, both
+  pre-coverage": "Not in this archive. Published 23 June 2026, before coverage began."**
+**CAUSE: grep returned a hit for `101867` in the 24 Nov entry AND THAT HIT WAS TAKEN AS SETTLING THE QUESTION.
+THE ARCHIVE'S OWN RECORD THAT A DOCUMENT IS MISSING WAS READ AS EVIDENCE THAT IT IS PRESENT.**
+**THIRD INSTANCE: 10 Nov ("the check returned two hits and both were MY OWN ROUTING NOTES") · 13 Dec (airway
+hit read as settling, and THE RULE WRITTEN THAT DAY WAS BROKEN SIX DAYS LATER BY THE SAME MECHANISM) · 19 Dec.**
+**CORRECTION WRITTEN ONTO THE 19 DECEMBER PAGE ITSELF.**
+**13 DEC AIRWAY LOOP CLOSED TODAY, AND THE ANSWER IS THE UNCOMFORTABLE ONE: the SFAR adult airway
+recommendations ARE held — item 1 of `_guidelines/2026-09-30.md`, full CHAMP structure and difficult-airway
+certificate. SO THAT SHORTCUT REACHED THE RIGHT ANSWER. A METHOD DEFECT THAT HAPPENS TO BE RIGHT IS LUCK, AND
+UNTIL TODAY NOBODY HAD CHECKED WHICH IT WAS.**
+
+### NEW TOOL: `claude/tools/held_check.py` — READS ONLY `items:` BLOCKS
+
+**A GREP OVER A WHOLE FILE PROVES A DOI IS *MENTIONED*. Mentions include routing notes, dedupe traces, backlog
+records, comparisons against held documents, and prose in a neighbouring item. THE ONLY THING THAT MEANS HELD
+IS APPEARING IN AN ENTRY'S `items:` BLOCK.**
+**Reads ONLY items blocks, nothing else in any file. Reports which entry holds a DOI. EXITS NON-ZERO when any
+DOI given is not held, so it can GATE A WRITE. MATCHES CASE-INSENSITIVELY.**
+**SELF-TEST HAS CASES ON BOTH SIDES, WHICH MATTERS MORE THAN THE TOOL: a check that only ever CONFIRMS holdings
+CANNOT DETECT THE FAILURE IT WAS BUILT FOR. Fixtures: `101892` and `101879` MUST come back HELD; `101867` (whose
+absence is recorded in PROSE) and `10.1007/s00134-025-08137-z` MUST come back NOT HELD. ALL FOUR PASS.
+ARCHIVE HOLDS 797 ITEM LINKS.**
+**Usage: `python3 -I claude/tools/held_check.py <DOI> [DOI ...]` or `--selftest`.**
+
+### FIRST USE FOUND TWO PAPERS PUBLISHED TWICE AS ITEMS — BOTH CONFIRMED BY PRINTING BOTH BLOCKS IN FULL
+
+**`10.1136/rapm-2026-108372` — "Do-not-resuscitate status and regional analgesia utilization for fracture pain:
+a comfort paradox?", Reg Anesth Pain Med. ITEM ON 12 SEPTEMBER **AND** 26 SEPTEMBER, FOURTEEN DAYS APART, SAME
+DOI, SAME TITLE, SAME STATED PUBLICATION DATE (4 Sept). Only difference: "and" vs "&" in the journal name.**
+**`10.1097/aln.0000000000006393` — "Oxygen Delivery during Cardiopulmonary Bypass and Postoperative Mortality",
+Anesthesiology. ITEM ON 29 SEPTEMBER (stated pub date 28 Sept) **AND** 13 NOVEMBER (stated pub date 12 Nov) —
+FORTY-FIVE DAYS APART. THE TWO ITEM LINES DIFFER IN THE CAPITALISATION OF THE TITLE AND OF THE DOI:
+`10.1097/aln.…` in September, `10.1097/ALN.…` in November.**
+**TWO SEPARATE CAUSES IN THE SECOND ONE: (a) A CASE-SENSITIVE CHECK WOULD NOT HAVE MATCHED THOSE TWO DOIs —
+which is why the tool lowercases; (b) THE LATER ENTRY GAVE A NOVEMBER PUBLICATION DATE, so the run that
+published it HAD SEEN THE PRINT ISSUE / VERSION-OF-RECORD DATE AND TREATED IT AS A NEW PAPER.**
+**AND THE ARCHIVE ALREADY KNEW ABOUT THAT TRAP, TWICE IN THE SAME WEEK: the watches of 10 AND 12 NOVEMBER both
+recorded the society route surfacing the print issue of an already-held document and called it "a known
+property of the route, not a surprise". ON 13 NOVEMBER THE BRIEF PUBLISHED ONE AS NEW.**
+**RATE IS TWO IN 797 ITEM LINES — SMALL, AND THE RATE IS NOT THE POINT. BOTH WERE INVISIBLE TO EVERY DEDUPE
+THIS ARCHIVE HAS RUN FOR THREE MONTHS, because those dedupes GREP WHOLE FILES and so see absence-records,
+routing notes and prose as readily as holdings — and in the case that mattered, MATCHED CASE-SENSITIVELY.**
+**NEITHER DUPLICATE UNPUBLISHED; the entries stand as published, with the record on today's page.**
+
+### PRE-COVERAGE BACKLOG, NOW CARRIED AS A LIST RATHER THAN A NUMBER
+
+**A NUMBER CANNOT BE AUDITED, AND IT DRIFTED. Enumerating gives SEVEN still outstanding after yesterday's CAS
+guideline was published, where the running count said seven would remain after a sixth. WHICH DOCUMENT THE
+COUNT OMITTED CANNOT NOW BE RECONSTRUCTED AND NO GUESS IS OFFERED.** Every DOI below tested with the new check:
+1. **SCCM paediatric & neonatal ICU end of life 2026** — NO RETRIEVABLE IDENTIFIER — named and unread
+2. **SCCM heat stroke** — `10.1097/ccm.0000000000006551`
+3. **SCCM/ASHP stress-related GI bleeding** — `10.1097/ccm.0000000000006330`
+4. **SFAR/SFA perioperative immediate hypersensitivity** — `10.1016/j.accpm.2026.101867`
+5. **ESICM circulatory shock & haemodynamic monitoring** — `10.1007/s00134-025-08137-z`
+6. **AHA/ACC 2024 hypertrophic cardiomyopathy guideline** — `10.1161/cir.0000000000001250`
+7. **EACTS perioperative myocardial infarction consensus** — `10.1093/ejcts/ezad415`
+**THE LIST REPLACES THE NUMBER FROM HERE.**
+**THE "(now 51)" ODDITY IN source-notes IS RESOLVED, NOT LEFT FOR THE NEXT READER: it is QUOTED INSIDE THE
+RECORD OF AN ALREADY-RETRACTED CLAIM (the ASA fascial plane block guideline wrongly called a gap on 23 Nov when
+it had been published 22 Aug). NOT A RIVAL COUNT. Checked precisely because an unexplained 51 beside a running
+count of seven LOOKS like a contradiction.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **USE `held_check.py` FOR EVERY DEDUPE FROM NOW ON — and consider making the
+brief and watch runs call it rather than grepping** · **CONSIDER a periodic full duplicate scan (it is the same
+797-link pass) as a standing check** · **WORK THE SEVEN BACKLOG DOCUMENTS** · **IMPLEMENT the three journals
+accepted 19 Dec and the `stroke` TERM measured 20 Dec, with `--recall-test` before and after — STILL NOT DONE;
+THE QUESTION HAS BEEN PENDING WITH THE USER FOR THREE DAYS AND NOTHING HAS BEEN EDITED** · **RUN THE TILED
+LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts
+alongside zero-abstract ones** · **OBTAIN the CAS 2026 text** · German bronchiectasis `10.1159/000551643` and
+AUGS `10.1097/spv.0000000000001957` — unreported, judged out of subject 19 Dec · ESC cardiac rehabilitation
+text STILL UNREAD (403) · the OBTAIN list otherwise unchanged.
