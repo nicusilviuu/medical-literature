@@ -11848,3 +11848,101 @@ wording · European landiolol Delphi consensus.
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog: SEE THE LIST OF SEVEN
 IN THE 21 DECEMBER NOTE — carried as a list, not a number.**
+
+## 2026-12-22 — GUIDELINES WATCH: five documents called "already held" on 25 November, and NONE of them was
+
+**QUIET DAY.** pubType route 12–22 Dec: 49 (shortfall 0); title route 14 (shortfall 0). **NOT ONE RECORD IN
+EITHER RAW SET CARRIES AN INDEX DATE OF 21 OR 22 DECEMBER**, matching this morning's bare read (MED 0 · PMC 0 ·
+PPR 0). Totals fell from 60/20 only because 11 Dec dropped out of the window. Society searches used phrasings
+differing again from the previous three days; nothing dated December 2026.
+
+### THE 25 NOVEMBER "ALREADY HELD" SENTENCE — FIVE DOCUMENTS, FIVE WRONG
+
+**`_guidelines/2026-11-25.md` says: "Already held: the EACTS, STS and AATS guidelines on temporary mechanical
+circulatory support; the EACTS Ross procedure statement; the ESC 2026 guidelines on cardiac rehabilitation and
+on cardiovascular disease with chronic kidney disease; and the 2025 ESC and EACTS valvular heart disease
+guidelines." ALL FIVE TESTED TODAY WITH `held_check.py`. NONE WAS HELD ON 25 NOVEMBER.**
+| document | identifier | actually |
+|---|---|---|
+| EACTS/STS/AATS temporary mechanical circulatory support | 4 deposits | **NEVER PUBLISHED HERE** |
+| EACTS Ross procedure statement | `10.1093/ejcts/ezaf295` | **NEVER PUBLISHED HERE** |
+| 2025 ESC/EACTS valvular heart disease | `10.1093/eurheartj/ehaf194` | **NEVER PUBLISHED HERE** |
+| ESC 2026 cardiac rehabilitation | `10.1093/eurheartj/ehag099` | **published 4 DECEMBER, NINE DAYS LATER** |
+| ESC 2026 CVD with CKD | `10.1093/eurheartj/ehag098` | **published 4 DECEMBER, NINE DAYS LATER** |
+**tMCS TESTED ON ALL FOUR DEPOSITS — `10.1016/j.athoracsur.2025.09.005`, `10.1016/j.jtcvs.2025.09.046`,
+`10.1093/ejcts/ezaf330`, `10.1053/j.jvca.2026.09.028` — NONE IN ANY ITEMS BLOCK. AND THE ARCHIVE HAS ANALYSED
+THAT DOCUMENT AT LENGTH: source-notes carries its FOUR-JOURNAL DEPOSIT TABLE with the empty-md5 finding. A
+DOCUMENT CAN BE STUDIED HERE IN DETAIL AND NEVER REPORTED.**
+**THE VALVULAR ONE IS THE SUBTLEST: what the archive holds is `_guidelines/2026-09-03.md`, item "Surgical
+Implications of the 2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease" — A COMMENTARY ON
+THE GUIDELINE, NOT THE GUIDELINE. A TITLE SEARCH MATCHES; A HOLDINGS TEST DOES NOT.**
+
+**HOW, IN THE ENTRY'S OWN WORDS: it says the documents were "checked over `_guidelines/`, `_briefs/` and
+`claude/*.md`". SEARCHING THE NOTES FILES AND COUNTING A HIT AS A HOLDING IS EXACTLY THE CONFUSION
+`held_check.py` WAS BUILT TO END — and here it produced FIVE WRONG STATEMENTS IN ONE SENTENCE, four weeks
+before the tool existed.**
+**FOURTH AND LARGEST INSTANCE: 10 Nov ("hits were MY OWN ROUTING NOTES") · 13 Dec (airway) · 19 Dec
+(hypersensitivity, corrected yesterday) · TODAY. AND TODAY'S IS THE SAME ERROR IN THE OPPOSITE DIRECTION AND AT
+FIVE TIMES THE SCALE: not one missing document recorded as present, but FIVE DOCUMENTS DECLARED PRESENT BY A
+METHOD THAT COULD NOT DISTINGUISH A HOLDING FROM A MENTION.**
+**NO CORRECTION BANNER ADDED TO THE 25 NOVEMBER PAGE, AND THE DECISION IS STATED ON TODAY'S PAGE RATHER THAN
+LEFT IMPLICIT: the three never-held documents go to the backlog, where their absence IS the record; the two
+published on 4 December are held now, so a banner would correct a statement that has since become true.**
+
+### THE BACKLOG LIST, AUDITED ON ITS FIRST DAY, GOES FROM SEVEN TO TEN
+
+**Three join, all pre-coverage (watch began 28 Aug 2026):**
+8. **EACTS/STS/AATS temporary mechanical circulatory support** — `10.1093/ejcts/ezaf330` + 3 — **first deposits
+   9 OCTOBER 2025**
+9. **EACTS Ross procedure statement** — `10.1093/ejcts/ezaf295`
+10. **2025 ESC/EACTS valvular heart disease** — `10.1093/eurheartj/ehaf194` — **November 2025**
+**THAT A LIST GREW ON ITS FIRST AUDIT IS NOT AN ARGUMENT AGAINST LISTS — IT IS THE ARGUMENT FOR THEM. A count
+of seven could not have produced these three; the list could, because each entry NAMES A DOCUMENT THAT CAN BE
+TESTED.**
+
+### LAG SERIES RECOMPUTED — FOUR OF SIX EXACT, TWO UNCHECKABLE
+
+| entry | identifier | firstPub | idate | recomputed | claimed |
+|---|---|---|---|---|---|
+| ILCOR | `10.1161/cir.0000000000001473` | 2026-11-05 | 2026-12-08 | **33** | 33 |
+| ONSD | `10.1186/s12873-026-01790-7` | 2026-09-23 | 2026-12-14 | **82** | 82 |
+| phosphate | `10.1186/s12937-026-01392-w` | 2026-09-22 | 2026-12-15 | **84** | 84 |
+| prehospital antibiotics | `10.1177/27536386231207055` | 2023-10-11 | 2026-12-19 | **1,165** | 1,165 |
+| ISHLT | **none recorded** | — | — | **CANNOT BE CHECKED** | 36 |
+| SSC | **none recorded** | — | — | **CANNOT BE CHECKED** | 83 |
+**FOUR OF SIX RECOMPUTE EXACTLY, TO THE DAY. The two that cannot be checked are the two FOR WHICH NO DOCUMENT
+IDENTIFIER WAS EVER WRITTEN DOWN BESIDE THE NUMBER.**
+
+### THE RULE THE WEEK'S THREE AUDITS PRODUCE — WORTH MORE THAN THE CORRECTIONS
+
+**A RUNNING NUMBER IS AUDITABLE EXACTLY TO THE EXTENT THAT EACH INCREMENT WAS RECORDED WITH THE THING IT
+COUNTS.** Pre-coverage count: a bare number, drifted by one. Older-but-popular counter: counted something it
+never named, four days out. Lag series: records a retrievable document beside four of six entries, AND THOSE
+FOUR ARE EXACT. **THREE COUNTERS AUDITED, AND THE ONE THAT HELD IS THE ONE WHOSE ENTRIES CAN BE LOOKED UP.**
+**STILL UNAUDITED AND NOT MECHANICALLY AUDITABLE, because they are thematic groupings asserted in prose rather
+than lists: the retraction count (SIX), the monitoring thread (EIGHT), the CO2 cluster (FOUR), the
+association-vs-prediction run (SEVEN in eight days), the staging reading count (ELEVEN). THE FIX IS NOT TO
+RECOUNT THEM BUT TO NAME THEIR MEMBERS WHEN THEY ARE NEXT CITED.**
+
+### VERIFICATION — AND A PATCHING FAULT CAUGHT IN THE ACT
+
+**One nested-emphasis hit: `claude/*.md` inside a bold span. Backticks protect it from Markdown and
+`verify_page.py` passed, BUT THE FLAT RULE OF 17 DECEMBER IS STRICT, so it was rewritten out.**
+**THEN I PATCHED THE SAME SENTENCE TWICE WITHOUT LOOKING AT THE FILE, and the over-long count GREW from 139 to
+160 chars because the replacement JOINED LINES. THAT IS THE 14/18 DECEMBER REWRAP-ACROSS-BOUNDARY FAULT, AND I
+WAS DOING IT BLIND. Fixed by READING body lines 45–56 and rewriting the whole paragraph with deliberate
+wrapping. SECOND LESSON, SAME AS THE DEDUPE ONE: LOOK AT THE THING, DO NOT PATCH FROM MEMORY.**
+**Final: verify_page PASS · nested emphasis 0 · blockquote list markers 0 · triple asterisks 0 · raw over-long
+0. NOTE verify_page's reported line number was 49 while the long line was 50 — ITS NUMBERING IS OFF BY ONE
+AGAINST A RAW SPLIT, worth knowing before hunting the wrong line.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **WORK THE TEN BACKLOG DOCUMENTS** · **USE `held_check.py` FOR EVERY HOLDINGS
+CLAIM — four instances of the mention-vs-holding error are now on record** · **NAME THE MEMBERS of the thematic
+counters when next cited rather than recounting** · **IMPLEMENT the three journals accepted 19 Dec and the
+`stroke` TERM measured 20 Dec, with `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN
+PENDING WITH THE USER FOR FOUR DAYS** · **CONSIDER a standing periodic duplicate scan** · **RUN THE TILED
+LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** ·
+**CHECK the EACTAIC "Monitoring in Thoracic Anesthesia" consensus and the EACTS/EACTAIC/EBCP cardiopulmonary
+bypass and perfusion guideline — both surfaced in today's searches, NEITHER in any items block, dates not yet
+established** · German bronchiectasis `10.1159/000551643` and AUGS `10.1097/spv.0000000000001957` — unreported,
+judged out of subject 19 Dec · ESC cardiac rehabilitation TEXT still unread (403) · OBTAIN list unchanged.
