@@ -11692,3 +11692,159 @@ LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER c
 alongside zero-abstract ones** · **OBTAIN the CAS 2026 text** · German bronchiectasis `10.1159/000551643` and
 AUGS `10.1097/spv.0000000000001957` — unreported, judged out of subject 19 Dec · ESC cardiac rehabilitation
 text STILL UNREAD (403) · the OBTAIN list otherwise unchanged.
+
+---
+
+## 2026-12-22 — BRIEF: a second empty day, a reading where nothing moved, and a SECOND drifted counter
+
+**BOTH ROUTES ZERO FOR FIRST_IDATE 2026-12-22 — SECOND TIME IN THREE DAYS. Bare query run before concluding
+anything: MED 0 · PMC 0 · PPR 0. TODAY IS EMPTIER THAN 20 DEC — EUROPE PMC HOLDS NO RECORDS AT ALL WITH TODAY'S
+INDEX DATE, PREPRINTS INCLUDED. FIRST TIME.**
+**NO MECHANISM OFFERED, AND THE REASON IS 20 DECEMBER: that day's MED count went 0 → 3,743 OVERNIGHT. The only
+defensible statement is that the records for 22 Dec had not arrived by 14:03 UTC, and whether they arrive WILL
+BE MEASURED TOMORROW RATHER THAN PREDICTED NOW.**
+
+### ELEVENTH STAGING READING — NOTHING MOVED AT ALL, AND IT KILLS YESTERDAY'S INFERENCE
+
+**21 Dec re-read: MED 540 → 540 (0) · PMC 264 → 264 (0) · PPR 371 → 371 (0). FIRST READING IN ELEVEN WHERE NONE
+OF THE THREE MOVED.**
+**AND IT UNDERCUTS WHAT YESTERDAY'S PAGE SAID. Yesterday noted PPR had not moved in any reading (1,259→1,259,
+782→782, 195→195) and offered it as "the one source whose same-day count MAY MEAN SOMETHING". TODAY ADDS A
+FOURTH PPR ZERO, WHICH STRENGTHENS THE OBSERVATION AND DESTROYS THE INFERENCE — because MED AND PMC ALSO HELD
+EXACTLY. A DAY ON WHICH EVERYTHING IS STABLE IS NO EVIDENCE THAT ONE COMPONENT IS DISTINCTIVELY STABLE. The PPR
+claim now rests on four readings, THREE OF WHICH SAY NOTHING ABOUT WHETHER IT DIFFERS FROM THE OTHERS.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0.**
+**22 Dec baselines: MED 0 · PMC 0 · PPR 0.**
+
+### A SECOND RUNNING COUNTER FOUND TO HAVE DRIFTED, IN AS MANY DAYS
+
+**Yesterday the pre-coverage backlog count was replaced with a LIST because it had drifted by one. CHECKING A
+DIFFERENT RUNNING NUMBER TODAY FOUND THE SAME PROBLEM.**
+**The brief reported the older-but-popular slot "OVERDUE FOUR DAYS" on 19 Dec, FIVE on 20 Dec, SIX on 21 Dec.
+THE METHOD NOTE OF 14 DECEMBER STATES PLAINLY: "No older-but-popular item appears today; the debt was
+discharged on 12 December with MENDS2." 12 → 22 DECEMBER IS TEN DAYS, SO THE SLOT WAS EIGHT, NINE AND TEN DAYS
+OVERDUE ON THOSE PAGES, NOT FOUR, FIVE AND SIX. The counter was counting SOMETHING — most likely days since the
+archive started SAYING it was overdue — and whatever it was counting, IT WAS NOT WHAT THE PAGES SAID IT WAS.**
+**FILLED TODAY WITH CLOVERS, so the number is zero. LESSON, SAME AS YESTERDAY'S: CARRY THE DATE, NOT THE COUNT.**
+**TWO RUNNING NUMBERS AUDITED ON TWO CONSECUTIVE DAYS AND BOTH WERE WRONG — A REASON TO LOOK AT THE OTHERS
+RATHER THAN TO ASSUME THESE WERE THE ONLY TWO. Candidates to audit: the lag series, the retraction count (SIX),
+the monitoring thread count (EIGHT entries), the CO2 cluster count (FOUR), the association-vs-prediction run
+(SEVEN in eight days), the staging reading count (ELEVEN).**
+
+### PUBLISHED (four items)
+
+**1. OLDER-BUT-POPULAR, AND OVERDUE FOR A SPECIFIC REASON: `10.1056/nejmoa2212663` — CLOVERS, NEJM, 21 JAN 2023,
+THREE YEARS ELEVEN MONTHS OLD, 329 CITATIONS (Europe PMC citedByCount, not a publisher figure).**
+**THE REASON TO RUN IT: ON 3 DECEMBER THIS BRIEF PUBLISHED A GDF15 BIOMARKER ITEM BUILT ON FOUR COHORTS, ONE OF
+WHICH WAS CLOVERS (595 septic shock patients) — AND THIS ARCHIVE HAS NEVER ONCE REPORTED WHAT CLOVERS FOUND. A
+trial can be used as a DATA SOURCE here for three weeks without its result being on the page.**
+**1,563 patients, 60 US centres, randomised within 4 h of sepsis-induced hypotension refractory to 1–3 L.
+SEPARATION WAS LARGE: difference of medians −2,134 mL (−2,318 to −1,949) over 24 h, plus earlier/more
+prevalent/longer vasopressor use. RESULT: 14.0% vs 14.9%, estimated difference −0.9 pp (−4.4 to +2.6), P=0.61.**
+**THE HONEST READING IS NOT "restrictive is as good as liberal": it is that WITHIN THE RANGE THESE CLINICIANS
+WERE WILLING TO RANDOMISE, AFTER THE FIRST 1–3 L, THE FLUID-VERSUS-PRESSOR QUESTION DOES NOT DETERMINE 90-DAY
+SURVIVAL. It did not test no fluid vs lots of fluid.**
+**FRAME FOR THE PRESSOR LITERATURE: 13 Nov VASSPR (vasopressin threshold) and 20 Dec ATHOS-3 post-hoc ask WHICH
+PRESSOR AND WHEN; CLOVERS ASKS WHETHER PRESSOR-VERSUS-FLUID IS THE RIGHT AXIS AT ALL and answers no for 90-day
+mortality. THE DRUG COMPARISONS MAY MATTER WHERE THE FLUID-TIMING ONE DID NOT, BUT NOTHING IN CLOVERS PREDICTS
+THAT THEY WILL.**
+**LIMIT USUALLY GLOSSED: the primary outcome is DEATH BEFORE DISCHARGE HOME BY DAY 90, not death by day 90 — a
+composite of dying and of still being in care.**
+
+**2. `10.3389/fmed.2026.1986703` — PACU DELIRIUM → WARD DELIRIUM, SR/MA, Front Med, firstPub 2 Dec, idate
+18 Dec. Eight databases incl. CNKI/Wanfang/VIP; Hartung-Knapp; agitation-only and inadequate-emergence studies
+EXCLUDED from the primary analysis and kept as narrative. ELEVEN studies, FIVE with extractable 2×2 data.**
+**POOLED CRUDE RR 6.31 (1.39–28.64), I²=88.8%, AND A 95% PREDICTION INTERVAL OF 0.22 TO 183.81 — THE WIDEST THIS
+ARCHIVE HAS RECORDED — AND THE PAPER SAYS IT "LIMIT[S] USE OF THE POOLED RR AS A RISK ESTIMATE IN A PARTICULAR
+CLINICAL SETTING". THE INSTRUMENT USED TO DISOWN THE AUTHORS' OWN HEADLINE NUMBER, WHICH IS WHAT IT IS FOR.**
+(6 Dec praised a nurse-staffing MA for reporting one; 19 Dec criticised a second for omitting it while calling
+its effect robust.)
+**THE ARCHIVE PUBLISHED THE SINGLE-COHORT VERSION ON 7 OCTOBER: `10.1097/eja.0000000000002351`, EJA — 9.1% of
+over-70s screening positive in recovery, ~a quarter progressing, ~4.4-fold adjusted, and the page argued A
+MARKER NEED NOT BE CAUSAL TO BE USEFUL FOR TRIAGE. TODAY PUTS 6.31 AROUND THAT AND THEN ESTABLISHES THE POINT
+ESTIMATE MEANS NOTHING IN A NEW UNIT. BOTH HOLD: the triage argument was about ONE WELL-DESCRIBED COHORT and
+survives; THE POOLED NUMBER WAS NEVER THE THING TO CARRY.**
+**SHARPER THAN THE HETEROGENEITY AND EASY TO MISS: the association "MAY PARTLY REFLECT CONTINUATION OF THE SAME
+DELIRIUM EPISODE" — a patient delirious in recovery still delirious on the ward has not had a second event
+PREDICTED, they have had ONE EVENT OBSERVED TWICE. Episode resolution and delirium-free intervals reported
+inconsistently. THAT IS A DEFINITIONAL LIMITATION, NOT A STATISTICAL ONE, AND NO POOLING FIXES IT.**
+**WHAT SURVIVES FOR PRACTICE IS NOT A NUMBER: NPV 82–98% with SENSITIVITY AS LOW AS 36% → a negative screen is
+reassuring in some units and nearly uninformative in others. "WARD SURVEILLANCE SHOULD CONTINUE EVEN AFTER A
+NEGATIVE PACU ASSESSMENT" is the only recommendation these data support, and the review makes it INSTEAD OF a
+risk multiplier.**
+
+**3. `10.1186/s12873-026-01790-7` — ONSD AFTER CARDIAC ARREST, BMC Emerg Med, firstPub 23 Sept, idate 14 Dec,
+82-DAY GAP. HELD AS A RECORDED LEAD SINCE 14 DECEMBER; DISCHARGED TODAY. 17 studies, 1,157 patients.**
+**OR 8.97 (5.51–14.61), I²=48.7%; AUC 0.82 (0.79–0.86); SENSITIVITY 72% (63–79), SPECIFICITY 81% (71–89).
+DEEKS' FUNNEL PLOT ASYMMETRY TEST SIGNIFICANT AT P=0.01; trim-and-fill left the estimate stable.**
+**AUC 0.82 IS UNUSUALLY GOOD FOR POST-ARREST PROGNOSTICATION AND THAT IS THE REASON FOR SCEPTICISM FIRST: 1 Nov
+reported I-CARE EEG microstates at STANDALONE AUC 0.59 (0.54–0.64) and 16 Dec a brain foundation model vs qEEG.
+A BEDSIDE ULTRASOUND AT 0.82 OUTPERFORMS BOTH.**
+**THE TARGET FOR THE SCEPTICISM IS SUPPLIED BY THE PAPER: 17 studies / 1,157 patients = AN AVERAGE OF 68 EACH,
+exactly the literature in which small-study effects flourish. Reporting Deeks', running trim-and-fill and
+finding stability IS THE CORRECT SEQUENCE; TRIM-AND-FILL IS A WEAK REMEDY AND "REMAINED STABLE" IS NOT A
+REFUTATION OF THE ASYMMETRY.**
+**CLINICAL LIMIT: in post-arrest prognostication the direction that matters is SPECIFICITY, because a false
+prediction of poor outcome can end a life. 81% WITH A LOWER BOUND OF 71% MEANS UP TO THREE IN TEN WHO WOULD
+HAVE RECOVERED ARE FLAGGED. No multimodal guideline would permit it standalone and THE AUTHORS' WORD IS
+"ADJUNCTIVE".** Operator-dependent, 3 mm behind the globe, thresholds vary between studies — **significant in
+every predefined subgroup says nothing about threshold comparability.**
+
+**4. `10.1016/j.bjane.2026.844870` — POTASSIUM THRESHOLD FOR AFACS, Braz J Anesthesiol, firstPub 17 Dec. Five
+studies / 7,786 participants; PRIMARY ANALYSIS RESTRICTED TO TWO FULLY PUBLISHED RCTs / 2,577 participants.**
+**AFACS RR 1.01 (0.90–1.13), p=0.93. TSA EXCEEDED REQUIRED INFORMATION SIZE AND THE Z-CURVE CROSSED THE FUTILITY
+BOUNDARY FOR A 20% RELATIVE EFFECT — SO A 20% EFFECT IS EXCLUDED RATHER THAN MISSED. A RARE THING IN A SMALL
+META-ANALYSIS: A NULL THAT IS SETTLED RATHER THAN MERELY UNPROVEN. That distinction is why this is worth
+reporting on two trials.**
+**L-threshold REDUCED HYPERKALAEMIA, RR 0.68 (0.56–0.82), p<0.0001; DIALYSIS NOT DIFFERENT, RR 0.61 (0.28–1.31).
+SO THE HARM DEMONSTRATED IS BIOCHEMICAL RATHER THAN CLINICAL, AND THE PAPER SAYS EXACTLY THAT.**
+**THE PRACTICE IS NEARLY UNIVERSAL AND ALMOST ENTIRELY UNEXAMINED — topping potassium to 4.5–5.0 by protocol,
+often by nursing staff overnight, on the premise that it prevents AF.**
+**FOURTH ENTRY IN THE POAF THREAD AND THE ONLY NEGATIVE ONE: 14 Nov STS guideline (8 of 15 recs Class IIb) ·
+26 Oct APHRS-vs-STS amiodarone/beta-blocker inversion · 20 Dec prophylactic LAAO. THOSE ARGUE ABOUT WHICH
+INTERVENTION WORKS; THIS IS THE FIRST TO ESTABLISH THAT A WIDELY USED ONE DOES NOT — for the intervention
+NOBODY WAS ARGUING ABOUT.**
+**POOLING ALL FIVE STUDIES AND 7,786 PARTICIPANTS WOULD HAVE PRODUCED A MORE IMPRESSIVE NUMBER FROM WEAKER
+EVIDENCE AND THE AUTHORS DECLINED TO.**
+
+### DEDUPE — FIRST RUN USING `held_check.py`, THEN FOUR GREPS OPENED BY HAND
+
+**All four candidates checked with `held_check.py` (reads ONLY items blocks, so it cannot mistake a note about
+a missing document for a holding): ALL FOUR NOT HELD.**
+**Then the topic greps, opened not counted: CLOVERS → 3 Dec, ONLY AS ONE OF FOUR COHORTS SUPPLYING DATA to the
+GDF15 item, never as a reported result · PACU delirium → 7 OCTOBER AS A PUBLISHED ITEM (hence item 2 is
+reported against it) and the 18 Oct MODEST entry · optic nerve sheath → 15 Dec ureteroscopy POSITIONING trial, a
+different question, and 14 Dec AS THE RECORDED LEAD item 3 discharges · potassium → 18 Dec, unrelated item.**
+
+### VERIFICATION
+
+**`verify_page.py` FAILED ONCE on body line 142 (112 visible chars). The paragraph was packed at 110–112
+throughout, so THE WHOLE PARAGRAPH WAS REWRAPPED AT ~100 rather than the one line patched — the 14/18 Dec
+rule. SECOND RUN PASS. Custom checks: nested emphasis 0 · blockquote list markers 0 · triple asterisks 0.**
+
+**STILL OUTSTANDING:** **AUDIT THE OTHER RUNNING COUNTERS (lag series, retraction count SIX, monitoring thread
+EIGHT, CO2 cluster FOUR, association-vs-prediction run SEVEN, staging readings ELEVEN) — two of two audited were
+wrong** · **IMPLEMENT the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec, with
+`--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER FOR FOUR DAYS** ·
+**MAKE THE BRIEF AND WATCH RUNS CALL `held_check.py` RATHER THAN GREPPING** · **CONSIDER a standing periodic
+duplicate scan (same 797-link pass)** · **WORK THE SEVEN BACKLOG DOCUMENTS** · **TEST the "most variables are
+markers, almost none improve a model containing severity" generalisation against the archive** · **RUN THE
+TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS
+abstracts** · remaining leads: `10.26502/acc.0114`, `10.5863/jppt-25-00122` (neonatal sepsis aminoglycoside vs
+cephalosporin), `10.7717/peerj.22025` (tracheal tube tolerance, 4,629-char abstract),
+`10.1055/a-3027-1091` (stress ulcer prophylaxis alert across 11 hospitals — TIES TO THE SCCM/ASHP GI BLEEDING
+GUIDELINE ON THE BACKLOG), `10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec ·
+**OBTAIN** the CAS 2026 text, the ICH graded recommendations, the critical care cardiology training statement,
+the 2024 HCM guideline, the ESICM shock guidelines, the ESICM pharmacotherapy position paper, the ILCOR CoSTR,
+the two ASA advisory texts, the A&A anaemia advisory, the ELSO/AAST ECMO trauma text · ESC cardiac
+rehabilitation STILL UNREAD (403) · **REWRITE the randomisability claim with all four constraints and test it
+against the nine-document table** · RESOLVE the UVIH 36-vs-39 discrepancy · weak-self-naming FP class · ESC next
+look early January · `lancet` substring admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record`
+wording · European landiolol Delphi consensus.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.** **Pre-coverage backlog: SEE THE LIST OF SEVEN
+IN THE 21 DECEMBER NOTE — carried as a list, not a number.**
