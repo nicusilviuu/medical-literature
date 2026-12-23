@@ -11946,3 +11946,179 @@ LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER c
 bypass and perfusion guideline — both surfaced in today's searches, NEITHER in any items block, dates not yet
 established** · German bronchiectasis `10.1159/000551643` and AUGS `10.1097/spv.0000000000001957` — unreported,
 judged out of subject 19 Dec · ESC cardiac rehabilitation TEXT still unread (403) · OBTAIN list unchanged.
+
+---
+
+## 2026-12-23 — BRIEF: the second total zero fills, the preprint claim dies, and three items from one journal
+
+**SWEEP IS BACK after two empty days: title 136, journal 25, shortfall zero on both; 149 unique (140 MED, 9
+PPR), 25 zero-abstract; filter kept 148; 112 records with abstract >1,300 chars read by title.**
+**THREE OF TODAY'S FOUR ITEMS ARE FROM ONE JOURNAL (*Critical Care*), ALL INDEXED ON THE SAME DATE — what a
+journal's backlog arriving at once looks like, and WORTH NOTING BECAUSE IT MAKES A DAY'S BRIEF LOOK
+THEMATICALLY COHERENT WHEN IT IS REALLY ONE PUBLISHER'S QUEUE.**
+
+### TWELFTH STAGING READING — THE SECOND TOTAL ZERO FILLS COMPLETELY
+
+**22 Dec re-read: MED 0 → 6,721 (+6,721) · PMC 0 → 2,820 (+2,820) · PPR 0 → 1,379 (+1,379). ALL THREE FROM
+NOTHING TO THOUSANDS OVERNIGHT. SECOND TIME A TOTAL ZERO HAS FILLED (20 Dec: MED 0 → 3,743).**
+**TWELVE READINGS, AND THE ONLY SURVIVING STATEMENT IS THE ONE THE EXPERIMENT WAS BUILT TO TEST: A SAME-DAY
+PER-DATE COUNT IS NOT A MEASUREMENT. It can be three quarters too high (PMC, 17 Dec) or ARBITRARILY TOO LOW
+(all three, 22 Dec).**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721.**
+**AND IT KILLS A CLAIM THIS PAGE MADE TWO DAYS AGO. 21 Dec offered PPR as "the one source whose same-day count
+MAY MEAN SOMETHING" on three zero-movement readings; 22 Dec weakened it (everything held still that day);
+TODAY IT IS DEAD OUTRIGHT — PREPRINTS WENT 0 → 1,379. The four earlier zeroes were readings taken on dates
+WHOSE PREPRINTS HAD ALREADY ARRIVED.**
+**THE CLAIM WAS OFFERED TENTATIVELY, WEAKENED ON THE FIRST CONTRARY EVIDENCE AND ABANDONED ON THE SECOND —
+THE CHEAP WAY TO BE WRONG. THE MONTH'S SIX RETRACTIONS WERE ALL CLAIMS ASSERTED FLATLY.**
+**NEW PATTERN RECORDED WITHOUT EXPLANATION: today's same-day counts are MED 4,459 · PMC 0 · PPR 914 — ONE
+SOURCE AT ZERO WHILE ANOTHER HOLDS THOUSANDS, SAME DATE, SAME MINUTE. No account offered; tomorrow's re-read
+says whether PMC fills.**
+**23 Dec baselines: MED 4,459 · PMC 0 · PPR 914.**
+
+### PUBLISHED (four items)
+
+**1. `10.1016/j.chstcc.2026.100328` — ECHO-GUIDED RESUSCITATION IN SEPSIS, SR/MA, CHEST Crit Care, firstPub
+18 Sept, idate 23 Dec — 96-DAY GAP, SECOND LONGEST THIS ARCHIVE HAS MEASURED after the 1,165-day case of
+19 Dec. SIX RCTs, 439 PATIENTS. Pooled RR for 28/30-day mortality 0.72 (0.52–0.99), P=.05, I²=39%, CERTAINTY
+VERY LOW. Lower IV fluid in 24 h, MORE INOTROPE, higher dobutamine.**
+**READ AGAINST YESTERDAY'S CLOVERS AND THE PAIR IS MORE INFORMATIVE THAN EITHER: CLOVERS randomised 1,563 to
+2.1 L LESS FLUID AND MORE VASOPRESSOR for 0.9 pp. TODAY'S SIX TRIALS TOTAL 439 PATIENTS, MADE A SIMILAR
+EARLY-MANAGEMENT CHANGE, AND REPORT A 28% RELATIVE REDUCTION WITH THE UPPER BOUND AT 0.99.**
+**THE HONEST READING IS NOT THAT ECHO WORKS WHERE FLUID RESTRICTION DID NOT: six small trials with a pooled P
+of EXACTLY .05 and VERY LOW GRADE certainty are what a single adequately powered trial routinely overturns.
+439 ACROSS SIX = AVERAGE 73 EACH. The authors say so TWICE and ask for larger trials.**
+**WHAT MAKES THE COMPARISON FAIR: CLOVERS' restrictive arm was A PROTOCOL APPLIED TO EVERYONE; echo-guided
+resuscitation is A PROTOCOL APPLIED TO A MEASUREMENT, so in principle it gives DIFFERENT PATIENTS DIFFERENT
+TREATMENT. That is the promise AND exactly what 439 patients cannot demonstrate. IF PHENOTYPE-DIRECTED
+RESUSCITATION WORKS, ITS TRIALS SHOULD SHOW HETEROGENEITY OF EFFECT BY PHENOTYPE; WHAT THESE SHOW IS AN
+OVERALL RISK RATIO.**
+**THE SURROUNDING THREAD: 15 Nov peripheral-perfusion targets · 16 Dec lactate/ScvO2/CO2-gap preprint · 2 Dec
+PEEP-test preload. FOUR APPROACHES TO "WHICH SIGNAL STEERS THE FLUID", AND TODAY IS THE ONLY ONE WITH
+RANDOMISED MORTALITY DATA, AT 439 PATIENTS AND VERY LOW CERTAINTY.**
+
+**2. `10.1186/s13054-026-06438-3` — CEFEPIME vs PIP-TAZO OR MEROPENEM, TWO TARGET TRIAL EMULATIONS, Crit Care,
+firstPub 9 Nov. 14-hospital system, Jan 2023–Dec 2024, propensity-matched. 4,447 PAIRS vs pip-tazo, 1,262 vs
+meropenem. Primary outcome incident hospital-onset delirium/neurotoxicity by ICD-10-CM with a NOT-PRESENT-ON-
+ADMISSION indicator.**
+**RR 0.99 (0.80–1.22), IRD per 100 patient-days 0.00 (−0.13 to 0.13) vs pip-tazo; RR 1.09 (0.75–1.59) vs
+meropenem. No difference in 30-day mortality or LOS. "NEUROTOXICITY RISK ALONE SHOULD NOT GUIDE EMPIRIC
+ANTIBIOTIC SELECTION."**
+**THE ARCHIVE PUBLISHED THE OTHER HALF ON 15 OCTOBER: `10.1001/jamanetworkopen.2026.33017`, JAMA Netw Open
+Bayesian MA, 11,726 CEFEPIME vs 10,882 OTHER β-LACTAMS, **94% POSTERIOR PROBABILITY THAT CEFEPIME INCREASES
+MORTALITY, RISING TO 99% ON PUBLISHED TRIALS ONLY**.**
+**SO THE SIGNAL AND ITS EXPLANATION HAVE COME APART — the week's recurring shape in a new place (19 Dec EEG
+review; 20 Dec ECMO driving pressure). EITHER THE MORTALITY SIGNAL IS CONFOUNDED BY INDICATION (cefepime is
+chosen for different patients) OR ITS MECHANISM IS SOMETHING OTHER THAN NEUROTOXICITY.**
+**LIMITATION THE AUTHORS DO NOT RAISE, AND IT CUTS IN THEIR FAVOUR: ICD-10-CM-coded delirium MISSES A GREAT
+DEAL (yesterday's TELE-CAM found a THIRD of discharged older patients delirious on formal assessment). If
+coding misses equally in both arms the RR survives; IF CEFEPIME PATIENTS ARE WATCHED MORE CLOSELY BECAUSE
+CLINICIANS EXPECT NEUROTOXICITY, THE BIAS RUNS AGAINST THE NULL AND THE TRUE RESULT IS EVEN FLATTER.**
+**TAKE-HOME: cefepime's MORTALITY question is OPEN and the October analysis is the better evidence; cefepime's
+NEUROTOXICITY question AS A REASON TO PICK A DIFFERENT DRUG EMPIRICALLY IS CLOSED by today's paper.**
+
+**3. `10.1186/s13054-026-06384-0` — INTER-CLINICIAN DIAGNOSTIC DISAGREEMENT IN SEPTIC SHOCK, Crit Care,
+firstPub 29 Oct. 2,233 Sepsis-3 patients, 8 hospitals, 2018–2023. Aetiologies in the first 48 ICU h extracted
+BY REGULAR EXPRESSION and compared by COSINE SIMILARITY; disagreement = score < 1. IPTW logistic regression,
+Fine-Gray models, FORMAL MEDIATION ANALYSIS.**
+**213 (9.5%) disagreed; 13.3% academic vs 7.2% community (p<0.001). Effect modification by blood-culture
+positivity OR 2.37 (1.03–5.45, p=0.042); stratified adjusted OR 1.99 (0.98–4.01, p=0.056); LINEAR-PROBABILITY
+DELTA-RISK +16.9 pp (+1.1 to +32.7, p=0.036).**
+**THE AUTHORS SET OUT TO SHOW DISAGREEMENT KILLS BY DELAYING TREATMENT AND THEIR OWN MEDIATION ANALYSIS SAYS
+IT DOES NOT: antibiotic/fluid/vasopressor rates DID NOT DIFFER in the culture-positive subgroup and time to
+each EXPLAINED NONE of the mortality difference. THAT IS THE MOST VALUABLE THING IN THE PAPER.**
+**WHAT IS LEFT IS A PROGNOSTIC MARKER THIS ARCHIVE HAS NOT CARRIED BEFORE: DISAGREEMENT AMONG CLINICIANS AS A
+MEASUREMENT OF THE PATIENT. A patient two teams describe differently is plausibly one whose presentation is
+GENUINELY AMBIGUOUS — mixed shock, occult source, competing cardiac or obstructive cause — AND THAT AMBIGUITY
+IS A PROPERTY OF THE ILLNESS, NOT OF THE CLINICIANS. On that reading the intervention it suggests is NOTHING.**
+**THE ALTERNATIVE READING MATTERS MORE AND THE DATA CANNOT SETTLE IT: if disagreement reflects a communication
+failure, something DOWNSTREAM of the three measured treatments is going wrong — source control, imaging,
+escalation, the decision to re-examine. THE PAPER MEASURED THE THREE THINGS THE SSC BUNDLE NAMES AND FOUND
+THEM EQUAL. EVERYTHING ELSE IN A RESUSCITATION WENT UNMEASURED.**
+**METHOD COMMENT, UNUSUAL AND SLIGHTLY UNCOMFORTABLE: ANY cosine score BELOW 1 counted as disagreement, so
+"septic shock" vs "septic shock, likely urinary" SCORES BELOW 1. DISAGREEMENT HERE INCLUDES ELABORATION, and
+9.5% should be read as TEXTUAL NON-IDENTITY RATHER THAN CLINICAL DISPUTE. The interaction interval 1.03–5.45
+and a stratified OR whose own interval CROSSES ONE at 0.98 are NOT a robust estimate; THE FIGURE TO QUOTE IS
+THE ABSOLUTE +16.9 pp WITH A LOWER BOUND OF 1.1, AND IT IS BARELY CLEAR OF ZERO.**
+**THE ACADEMIC-vs-COMMUNITY SPLIT IS THE ONE FINDING NOBODY SHOULD OVER-READ AND EVERYBODY WILL: disagreement
+was nearly twice as common at the academic centre, WHICH IS WHAT HAPPENS WHEN MORE TEAMS DOCUMENT ON THE SAME
+PATIENT.**
+
+**4. `10.1186/s13054-026-06477-w` — ENVIRONMENTAL SOUND AND LIGHT vs DELIRIUM, Crit Care, firstPub 20 Nov.
+300 ICU patients, up to 7 days, SOUND AND ILLUMINANCE EVERY 5 SECONDS, once-daily CAM-ICU. NCT06294158.**
+**DELIRIUM 64/300 (21.3%). PRESPECIFIED PRIMARY COMPARISON NEGATIVE: mean sound 60.7 vs 59.7 dBA
+(Holm-adjusted p=0.085), illuminance p=0.88. A POST HOC ICU-STRATIFIED ANALYSIS OF SOUND WAS SIGNIFICANT
+(p=0.024) AND THE AUTHORS THEMSELVES CALL THAT "SENSITIVITY TO THE ANALYTIC APPROACH" — A RESEARCHER TELLING
+YOU THEIR OWN POSITIVE RESULT IS FRAGILE.**
+**SECONDARY TIME-DEPENDENT: preceding-day overall sound aHR 1.11 PER dBA (1.04–1.19); time >70 dBA aHR 1.18
+PER 10 MIN/DAY (1.10–1.28); 12 OF 16 SOUND MEASURES SURVIVED CORRECTION. NO LIGHT MEASURE ASSOCIATED WITH
+ANYTHING.**
+**THE SECONDARY ANALYSIS IS A BETTER-DESIGNED QUESTION THAN THE PRIMARY ONE: comparing overall MEAN sound
+between patients THROWS AWAY THE TIME STRUCTURE; relating YESTERDAY'S exposure to TODAY'S delirium with
+time-varying covariates ASKS THE QUESTION A CLINICIAN ACTUALLY HAS.**
+**THE LIGHT RESULT IS THE SURPRISE AND IS STATED AS A NEAR-NULL: "argue[s] against a strong association ... but
+smaller or TIMING-DEPENDENT effects cannot be excluded." ICU LIGHT PROTOCOLS ARE WIDESPREAD AND USUALLY
+JUSTIFIED BY CIRCADIAN REASONING; measured illuminance over 7 days in 300 patients found NOTHING.
+TIMING-DEPENDENT IS THE LIVE POSSIBILITY — a 3 am exposure may matter when a daily mean does not — AND A MEAN
+OVER 24 HOURS CANNOT SEE IT.**
+**FIRST ENVIRONMENTAL ITEM IN THE DELIRIUM THREAD (everything else is pharmacological or monitoring:
+remimazolam, dexmedetomidine, esketamine, processed EEG, burst suppression, transcranial stimulation,
+yesterday's recovery-room screening). SOUND IS MODIFIABLE IN A WAY NONE OF THOSE ARE, WHICH MAKES aHR 1.18 PER
+TEN NOISY MINUTES THE MOST ACTIONABLE NUMBER IN THE THREAD AND THE LEAST PROVEN. The authors are explicit it
+does NOT establish that reducing sound prevents delirium.**
+
+### HELD FOR THE GUIDELINES WATCH, NOT PUBLISHED HERE — BOTH ARE GUIDANCE, NOT RESEARCH
+
+- **`10.1111/anae.70506`** — clinical priorities for AI in anaesthesia, peri-operative care and acute pain,
+  **ENDORSED BY THE ASSOCIATION OF ANAESTHETISTS AND THE RCoA**. 450 in-scope survey suggestions from 149
+  respondents → 41 candidate use cases → 31 anaesthetists prioritising, 28 completing both rounds → 20
+  highest-ranked items → NINE WORKSHOP TOPICS across peri-operative planning, communication/documentation and
+  anaesthesia delivery. **Clinicians prioritised PRE-OPERATIVE PLANNING AND DECISION SUPPORT ABOVE
+  INTRA-OPERATIVE DELIVERY.**
+- **`10.21203/rs.3.rs-12065877/v1`** — **PREPRINT** — international consensus on POCUS-defined haemodynamic
+  phenotypes in septic shock, FIVE-ROUND MODIFIED DELPHI, Dec 2025–Aug 2026, **50 EXPERTS FROM 25 COUNTRIES**,
+  **CONSENSUS ON 61 STATEMENTS** covering EIGHT phenotypes, 56 at ≥95% agreement; framework uses QUALITATIVE
+  VISUALLY ESTIMATED 2-D ULTRASOUND WITHOUT DOPPLER; reported per ACCORD; **requires prospective validation.**
+  **DIRECTLY RELEVANT TO ITEM 1: IT IS THE PHENOTYPE FRAMEWORK WHOSE TRIALS DO NOT YET EXIST.**
+
+### DEDUPE — `held_check.py` FIRST, THEN EIGHT GREPS OPENED BY HAND
+
+**All six candidates (four published, two held) tested with `held_check.py`: ALL NOT HELD.**
+**Greps opened: cefepime → 15 OCTOBER AS A PUBLISHED ITEM (hence item 2 reported against it) and 1 Dec
+cefepime-zidebactam UTI trial, DIFFERENT DRUG AND QUESTION · noise → 5 Nov, 8 and 10 Dec, ALL STATISTICAL
+RATHER THAN ACOUSTIC · echocardiography-guided, diagnostic disagreement, shock aetiology, light exposure →
+NOTHING ANYWHERE IN THE ARCHIVE.**
+
+### VERIFICATION — AND THE REWRAP RULE APPLIED CORRECTLY THIS TIME
+
+**`verify_page.py` FAILED ONCE with TWO problems (body lines 146 and 232, both 112 visible chars). BOTH WHOLE
+PARAGRAPHS WERE READ FIRST AND THEN REWRAPPED AT ~100 — unlike yesterday, where I patched twice blind and the
+over-long count GREW from 139 to 160. Then one nested-emphasis hit: an ITALIC JOURNAL NAME inside a bold span
+(the 17 Dec FLAT RULE), rewritten to plain text. Final: verify_page PASS · nested emphasis 0 · blockquote list
+markers 0 · triple asterisks 0.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec,
+with `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER FOR FIVE
+DAYS** · **WORK THE TEN BACKLOG DOCUMENTS** · **NAME THE MEMBERS of the thematic counters when next cited
+rather than recounting (retraction SIX, monitoring thread, CO2 cluster, association-vs-prediction run)** ·
+**RECORD EVERY LAG-SERIES ENTRY WITH ITS IDENTIFIER — today's 96-day entry is recorded with its DOI, per the
+21/22 Dec rule** · **MAKE THE BRIEF AND WATCH RUNS CALL `held_check.py` RATHER THAN GREPPING** · **CONSIDER a
+standing periodic duplicate scan** · **TEST the "most variables are markers, almost none improve a model
+containing severity" generalisation against the archive** · **RUN THE TILED LAGGED WINDOW in early January** ·
+**DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic
+monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · remaining leads:
+`10.26502/acc.0114`, `10.5863/jppt-25-00122`, `10.7717/peerj.22025`, `10.1055/a-3027-1091`,
+`10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec, and from today the
+`Heart Rhythm` preoperative calcitonin / POAF paper and the `Crit Care` thromboelastography review ·
+**OBTAIN** the CAS 2026 text, the ICH graded recommendations, the critical care cardiology training statement,
+the 2024 HCM guideline, the ESICM shock guidelines, the ESICM pharmacotherapy position paper, the ILCOR CoSTR,
+the two ASA advisory texts, the A&A anaemia advisory, the ELSO/AAST ECMO trauma text · ESC cardiac
+rehabilitation STILL UNREAD (403) · **REWRITE the randomisability claim with all four constraints** · RESOLVE
+the UVIH 36-vs-39 discrepancy · weak-self-naming FP class · ESC next look early January · `lancet` substring
+admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes · SCCM paediatric/neonatal end-of-life
+2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA statements of 20 October · paediatric
+regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record` wording · European landiolol Delphi.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
