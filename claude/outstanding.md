@@ -12122,3 +12122,110 @@ regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record` wording 
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-23 — GUIDELINES WATCH: a CHEST guideline with ZERO STRONG RECOMMENDATIONS, and it falsifies the 18 Dec framework
+
+**pubType route 13–23 Dec: 47 (shortfall 0) → 5; title route 20 (shortfall 0) → 20. TWO records carry today's
+index date: the CHEST guideline (RETURNED BY BOTH ROUTES) and a guideline on the medical management of
+UNDESCENDED TESTES (`10.1111/iju.70752`) — out of subject, not reported.**
+
+### ITEM 1 — `10.1016/j.chest.2026.11.048`, CHEST CLINICAL PRACTICE GUIDELINE, *Chest*, firstPub 22 Dec, idate
+23 Dec — **A ONE-DAY GAP, THE SHORTEST THIS WATCH HAS RECORDED.** Typed `Practice Guideline`, 18 authors, GRADE.
+
+**8 PICO QUESTIONS → 7 RECOMMENDATIONS → **ZERO STRONG**. Three categories: VKA with major bleeding or urgent
+surgery; DOAC with major bleeding or urgent surgery; RESUMPTION after major bleeding.**
+**THE FOUR KEY CONDITIONALS, AND HOW BASIC THEY ARE: (i) VKA + major bleeding → PCC OVER FFP — on any
+physiological reading the obvious answer, AND IT IS CONDITIONAL; (ii) VKA + urgent surgery → reversal with FFP
+or PCC OVER NO REVERSAL — close to a tautology, ALSO CONDITIONAL; (iii) DOAC + major bleeding → reversal over
+none **"WHEN THERE IS POTENTIAL TO LIMIT OR STOP FURTHER BLEEDING"**, a qualifier that quietly concedes the
+hardest judgement in the field (a reversal agent in uncontrollable bleeding buys thrombosis without benefit);
+(iv) **RESUMING anticoagulation after major bleeding OVER NOT RESUMING** — the default after a patient bleeds
+on a blood thinner is to PUT THEM BACK ON IT, and that routinely goes unimplemented.**
+**Closing: "Despite considerable study, conclusive evidence ... is limited."**
+
+**COUNTEREXAMPLE TO THE 18 DECEMBER FRAMEWORK, FIVE DAYS AFTER IT WAS OFFERED.** 18 Dec: "Organisational
+guidance scores zero strong recommendations; common low-risk decisions stall on event rate; rare disease stalls
+on numbers." **TODAY'S DOCUMENT FITS NONE OF THE THREE: it is THERAPEUTIC not organisational; the event rate is
+HIGH (major bleeding on anticoagulants is a high-mortality event); the population is HUGE (tens of millions on
+oral anticoagulants). AND IT SCORED ZERO STRONG ANYWAY.**
+**CANDIDATE REPAIR, OFFERED AS A PROPOSAL TO TEST AND NOT AS A SAVE: a FOURTH mechanism belongs on the list, or
+the first stretches to cover it — **EQUIPOISE DESTROYED BY EMERGENCY**. You cannot randomise an exsanguinating
+patient to no reversal and no ethics committee would approve it, so the decision structure forbids the trial —
+BUT FOR A REASON THAT HAS NOTHING TO DO WITH THE STRUCTURE OF THE CLINICAL DECISION AND EVERYTHING TO DO WITH
+THE URGENCY AROUND IT.**
+**THE TEST IS SPECIFIC AND RUNNABLE AND IS ON THE PAGE: COLLECT GUIDANCE DOCUMENTS COVERING EMERGENCY,
+TIME-CRITICAL INTERVENTIONS AND CHECK WHETHER THEY SYSTEMATICALLY PRODUCE WEAKER GRADE PROFILES THAN NON-URGENT
+DOCUMENTS FROM THE SAME SOCIETIES. If they do, urgency is a constraint in its own right. If not, the framework
+needs something else and today's document stands UNEXPLAINED.**
+
+**THIRD DOCUMENT IN THREE MONTHS ON ANTICOAGULANT REVERSAL, EACH SOCIETY PARTITIONING THE PROBLEM DIFFERENTLY:**
+| document | reported | scoped by |
+|---|---|---|
+| NCS/SCCM focused update, antithrombotic-associated INTRACRANIAL haemorrhage | 28 Sept | **bleeding site** |
+| ISTH SSC, factor concentrates for PERIOPERATIVE bleeding | 10 Oct | **setting** |
+| CHEST, major bleeding and urgent surgery on oral anticoagulants | today | **drug class and scenario** |
+**NONE IS A REVISION OF ANOTHER AND NONE SUPERSEDES ANY. A clinician facing a patient haemorrhaging
+intracranially on apixaban before emergency surgery IS INSIDE ALL THREE AT ONCE, and the archive now holds
+THREE OVERLAPPING, INDEPENDENTLY GRADED ANSWERS WHOSE RECOMMENDATIONS HAVE NEVER BEEN COMPARED. THAT COMPARISON
+IS WORTH DOING AND IS NOT ATTEMPTED — it needs the full recommendation tables and only abstracts are in hand.**
+
+**DELIBERATELY NOT CITED AS A COMPARATOR, AND THE PAGE SAYS SO: the SFAR in-hospital emergency document's
+zero-strong profile. THIS ARCHIVE RECORDS TWO IRRECONCILABLE COUNTS FOR IT (36 and 39 recommendations) AND THE
+DISCREPANCY IS STILL UNRESOLVED (source-notes line ~16245: "BOTH CANNOT BE RIGHT"). Citing it would have built
+a comparison on a number the archive itself disputes.**
+
+### ITEM 2 — `10.1111/anae.70506`, AA + RCoA AI CLINICAL PRIORITIES, *Anaesthesia*, firstPub 22 Dec
+
+**450 in-scope survey suggestions from 149 respondents → 41 candidate use cases → 31 anaesthetists
+prioritising, 28 completing both rounds → 20 highest-ranked → NINE WORKSHOP TOPICS across peri-operative
+planning, communication/documentation, anaesthesia delivery.**
+**A PRIORITY-SETTING EXERCISE, NOT CLINICAL GUIDANCE, reported because TWO NATIONAL SOCIETIES ENDORSED IT.**
+**THE FINDING THAT MATTERS IS THE RANKING AND IT RUNS AGAINST WHERE THE FIELD'S MONEY HAS GONE: CLINICIANS PUT
+PRE-OPERATIVE PLANNING AND DECISION SUPPORT **ABOVE** INTRA-OPERATIVE DELIVERY — above closed-loop control,
+depth-of-anaesthesia algorithms and hypotension prediction, WHICH IS WHERE MOST COMMERCIAL AND ACADEMIC EFFORT
+SITS. This archive has reported that mismatch repeatedly: HPI vs high-MAP target (29 Sept), the measurement
+studies of 14 and 17 Dec, the EEG-delirium SR of 19 Dec. **A PROFESSION ASKED WHERE IT WANTS HELP NAMES THE
+CLINIC, NOT THE THEATRE.**
+**LIMITS GIVEN PLAINLY: 149 respondents, 28 completing both rounds, SELF-SELECTED clinicians interested enough
+in AI to answer a survey about it. NOT representative of UK anaesthesia — read as WHAT THE ENGAGED MINORITY
+ASKED FOR.**
+
+### ITEM 3 — `10.21203/rs.3.rs-12065877/v1`, POCUS HAEMODYNAMIC PHENOTYPES, **PREPRINT, NOT PEER REVIEWED**
+
+**Five-round modified Delphi, Dec 2025–Aug 2026, 50 EXPERTS FROM 25 COUNTRIES, consensus at 80% INCLUDING
+"somewhat agree", reported per ACCORD. CONSENSUS ON 61 STATEMENTS, EIGHT PHENOTYPES, 56 AT ≥95%. NO ENDORSING
+SOCIETY NAMED.**
+**(1) THE DELIBERATE CRUDENESS IS A GOOD DESIGN CHOICE: QUALITATIVE, VISUALLY ESTIMATED 2-D FINDINGS WITHOUT
+DOPPLER — no VTIs, no tissue Doppler, no calculated cardiac output. THAT IS WHAT A NON-CARDIOLOGIST WITH A
+PORTABLE MACHINE AT 3 A.M. CAN ACTUALLY OBTAIN. Fifty experts agreeing to constrain themselves to eyeball
+findings is MORE USEFUL THAN A SOPHISTICATED DOCUMENT NOBODY CAN APPLY.**
+**(2) HONEST CLOSING QUALIFICATIONS: "may coexist and evolve" CONCEDES THE EIGHT CATEGORIES ARE NOT A
+PARTITION; "requires prospective clinical validation" concedes NOTHING HERE IS EVIDENCE. A DELPHI ESTABLISHES
+WHAT EXPERTS AGREE ON, WHICH IS A FACT ABOUT EXPERTS.**
+**(3) THE SHARPEST POINT: THIS MORNING'S BRIEF REPORTED THE META-ANALYSIS THAT WOULD TEST IT — echo-guided
+resuscitation in sepsis, SIX RCTs, 439 PATIENTS, RR 0.72 (0.52–0.99), VERY LOW CERTAINTY. SO THE FRAMEWORK FOR
+PHENOTYPE-DIRECTED RESUSCITATION NOW HAS 61 CONSENSUS STATEMENTS BEHIND IT AND 439 RANDOMISED PATIENTS.**
+**CAUTIONS STATED NOT BURIED: not peer reviewed · no endorsing society · AN 80% THRESHOLD THAT COUNTS "SOMEWHAT
+AGREE" IS PERMISSIVE — 56 of 61 reached 95%, WHICH IS THE FIGURE THAT CARRIES WEIGHT, AND THE FIVE THAT DID NOT
+ARE NOT IDENTIFIED IN THE ABSTRACT.**
+
+### VERIFICATION
+
+**`verify_page.py` FAILED ONCE with two problems (reported body lines 86 and 94; THE RAW LONG LINES WERE 87 AND
+95 — THE OFF-BY-ONE AGAIN, now seen three days running). BOTH BLOCKS READ FIRST, THEN REWRAPPED WHOLE at ~95.
+Final: PASS · nested emphasis 0 · blockquote list markers 0 · triple asterisks 0 · raw over-long 0.**
+**All three items tested with `held_check.py` before drafting: ALL NOT HELD. Seven topic greps opened by hand,
+which is how the NCS/SCCM and ISTH documents were found.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **COMPARE THE RECOMMENDATION TABLES OF THE THREE REVERSAL DOCUMENTS (needs
+full texts — add CHEST `10.1016/j.chest.2026.11.048` to the OBTAIN list)** · **TEST WHETHER EMERGENCY GUIDANCE
+SYSTEMATICALLY CARRIES WEAKER GRADE PROFILES — the runnable test for the 18 Dec framework's repair** ·
+**RESOLVE THE UVIH 36-vs-39 DISCREPANCY — it has now blocked a comparison, so it has a cost** · **WORK THE TEN
+BACKLOG DOCUMENTS** · **IMPLEMENT the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec,
+with `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER FOR FIVE
+DAYS** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline**
+· **RUN THE TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting
+CONTENTLESS abstracts** · German bronchiectasis `10.1159/000551643` and AUGS `10.1097/spv.0000000000001957` —
+unreported, judged out of subject 19 Dec · undescended testes `10.1111/iju.70752` — out of subject, recorded in
+case that judgement is revisited · ESC cardiac rehabilitation TEXT still unread (403) · OBTAIN list otherwise
+unchanged.
