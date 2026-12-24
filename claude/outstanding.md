@@ -12404,3 +12404,128 @@ NCT07309393 ~2028 · `--alias --record` wording · European landiolol Delphi.
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-24 — GUIDELINES WATCH: AN EXPRESSION OF CONCERN ON A DOCUMENT THIS ARCHIVE PUBLISHED AS RESOLVED
+
+**pubType route 14–24 Dec: 65 (shortfall 0); title route 22 (shortfall 0). TWENTY RECORDS CARRY TODAY'S INDEX
+DATE.**
+
+### `10.1161/cir.0000000000001517` — EXPRESSION OF CONCERN, *Circulation*, 23 Dec, idate 24 Dec
+
+**THE LINKAGE IS NOT AN INFERENCE: its index record carries a `commentCorrectionList` entry of type
+`ExpressionOfConcernFor` naming "Circulation. 2026 Dec 14. doi: 10.1161/CIR.0000000000001499" — EXACTLY THE
+RECORD PUBLISHED AS ITEM 1 OF `_guidelines/2026-12-16.md` UNDER THE HEADING "Resolved: the 2026 hypertrophic
+cardiomyopathy record is a reaffirmation".**
+**TIMELINE: guideline record 14 Dec · this watch FLAGGED it 15 Dec · PUBLISHED IT AS RESOLVED 16 Dec · EoC
+published 23 Dec, indexed 24 Dec. NINE DAYS FROM THE RECORD, EIGHT FROM THE RESOLUTION.**
+**WHAT THE NOTICE SAYS IS NOT KNOWN AND NO GUESS IS OFFERED: abstract empty, ahajournals.org a recorded 403
+since 15 Dec, web search returns only the PubMed stub. AN EoC CAN CONCERN CONTENT, DATA, AUTHORSHIP, PROCESS OR
+THE PUBLICATION ITSELF AND THIS ARCHIVE CANNOT DISTINGUISH THEM.**
+**CAUGHT BY THE TITLE ROUTE ONLY — its pubTypes are `['IM','Journal Article','Expression of Concern']`, which
+the pubType route's query DOES NOT ASK FOR. The title route got it because the title contains "Guideline".**
+**BANNER ADDED TO THE 16 DECEMBER PAGE rather than left for a reader to discover.**
+
+### TWO CORRECTIONS TO THE 16 DECEMBER REASONING, BOTH FOUND BY CHASING THIS
+
+**(1) "NOT A REVISION" WAS TOO STRONG. The ACC's own journal-scan page is headed "ACC/AHA Reaffirms HCM
+Guideline With One Addition" and reports the Surveillance Committee found no new evidence warranting changes
+WHILE THE ONE ADDITION CONCERNS CARDIAC MYOSIN INHIBITORS. SO THE REAFFIRMATION READING IS CONFIRMED BY THE
+SOCIETY AND THE "not a revision" CLAUSE IS NOT. Secondary reporting, labelled as such on the page.**
+**(2) THE PUBLICATION-TYPE ARGUMENT WAS AN ARTEFACT OF WHICH DEPOSIT YOU READ. 16 Dec argued that NLM indexers
+withheld `Practice Guideline` from the 2026 record. THE SAME GUIDELINE'S JACC DEPOSIT
+`10.1016/j.jacc.2026.10.060` (firstPub 1 Dec, idate 17 Dec) IS TYPED `['Practice Guideline','Review','Journal
+Article']` AND CARRIES A 1,077-CHARACTER ABSTRACT. THEY ASSIGNED IT IN ONE JOURNAL AND NOT THE OTHER. THE
+WEAKER ARGUMENT IS WITHDRAWN; the ACC's bracketed [Reaffirmed] label — always the stronger one — IS
+UNTOUCHED.**
+**THE JACC DEPOSIT'S `commentCorrectionList` IS EMPTY: THE EoC ATTACHES TO THE CIRCULATION DEPOSIT ONLY, so a
+reader arriving through JACC SEES NO FLAG AT ALL. And the archive DOES NOT HOLD IT.**
+
+### THE JACC DEPOSIT WAS COLLECTED BY THIS WATCH'S OWN ROUTE ON 17 DECEMBER AND THROWN AWAY
+
+**ESTABLISHED WITH THE ROUTE'S EXACT QUERY AND THE FILTER'S OWN CODE, NOT RECONSTRUCTED:**
+- **pubType route's exact query with the DOI ANDed → hitCount 1. IT WAS COLLECTED, inside the window, on a day
+  the watch ran.**
+- **`scope_filter.in_scope(record, JOURNALS_GUIDANCE)` → False. `j am coll cardiol` IS NOT ON THE GUIDANCE
+  JOURNAL LIST and the title MATCHES NONE OF THE 39 TERMS.**
+**THIRD DOCUMENTED INSTANCE THIS MONTH OF THE FILTER DISCARDING A GUIDANCE DOCUMENT THE ROUTES HAD ALREADY
+FETCHED — after German bronchiectasis (19 Dec) and the ICH guideline's term gap (20 Dec).**
+**IT MAKES `j am coll cardiol` A MEASURED CANDIDATE FOR `JOURNALS_GUIDANCE`, FOUND THE RIGHT WAY: BY A DOCUMENT
+THE ARCHIVE DEMONSTRABLY LOST, NOT BY A HUNCH. NO YIELD/PRECISION MEASUREMENT RUN; NOT ADDED TODAY.**
+
+### ALSO PUBLISHED
+
+**`10.1051/ject/2026017` — CONSENSUS ON ELECTRONIC MEDICAL RECORDS AND CARDIOPULMONARY BYPASS, J Extra Corpor
+Technol, 23 Dec. Modified Delphi, 16 key elements, 82 STATEMENTS, 80.4% (n=66) reaching average consensus ≥7.0,
+CONSENSUS NOT ACHIEVED IN 19.5% (n=16).**
+**THE PREMISE IS THE FINDING: PERFUSION IS STILL SUBSTANTIALLY ON PAPER while every other record in the theatre
+is electronic. THE CONSENSUS EXISTS BECAUSE THAT GAP PERSISTED AFTER THE REST OF THE HOSPITAL CLOSED IT.**
+**REPORTING THE NON-CONSENSUS PROPORTION IS WHAT MAKES IT WORTH READING — most Delphi papers report only what
+passed.** Recommendations are about PLUMBING (pump digital outputs, monitor connectivity, security, local
+customisability) and that is appropriate: **a perfusion record that must be TRANSCRIBED from the pump is wrong
+in the way hand transcription is always wrong, and THE PERSON ENTERING THE DATA IS THE PERSON RUNNING THE
+BYPASS.** **NO OUTCOME CLAIM, and the paper does not pretend otherwise.**
+
+**`10.1016/j.jtha.2026.12.005` — ISTH SSC EXPERT CONSENSUS ON MULTIGENE PANEL TESTING FOR THROMBOPHILIA, J
+Thromb Haemost, 23 Dec, typed `Practice Guideline`. Joint communication of the Physiological
+Anticoagulants/Thrombophilia and OMICS subcommittees.**
+**THE ABSTRACT STATES THE PROBLEM IN THE ORDER THAT MATTERS: panels are "increasingly used" and "evidence on
+their clinical use remains limited" — A SOCIETY ACTING BECAUSE A TECHNOLOGY ARRIVED AHEAD OF ANY DEMONSTRATION
+THAT ITS RESULTS CHANGE MANAGEMENT. SAME SEQUENCE AS YESTERDAY'S POCUS PHENOTYPE CONSENSUS AND THE AA/RCoA AI
+PRIORITY EXERCISE: THREE DOCUMENTS IN TWO DAYS RESPONDING TO CAPABILITY OUTRUNNING EVIDENCE.**
+**IN SCOPE BECAUSE thrombophilia testing is ordered after VTE and VTE in this population is a POSTOPERATIVE and
+POST-CRITICAL-ILLNESS event; a panel result changes ANTICOAGULATION DURATION decisions. Same body as the 10 Oct
+factor-concentrate guidance, overlapping the CHEST reversal guideline of 23 Dec.**
+**LIMIT: THE ABSTRACT STATES NO SINGLE CONSENSUS POSITION. NOT CHARACTERISED FROM A TITLE. ON THE OBTAIN LIST.**
+
+**`10.3760/cma.j.cn441530-20261019-00388` — CHINESE EXPERT CONSENSUS ON PERIOPERATIVE MANAGEMENT OF CHRONIC
+CONSTIPATION (2026), firstPub 1 Dec, English abstract. Revision of the 2021 edition, GRADE, 25
+RECOMMENDATIONS, incorporating Rome V, perioperative bowel management, sacral neuromodulation and FMT.**
+**PUBLISHED WITH ITS BOUNDARY STATED RATHER THAN DROPPED SILENTLY: perioperative and graded, but colorectal
+surgery rather than anaesthesia or critical care.**
+**THE INTERESTING PART IS THE TRIGGER: IT WAS REVISED BECAUSE A DIAGNOSTIC CRITERIA SET CHANGED (Rome V), NOT
+BECAUSE NEW TRIALS APPEARED. A DOCUMENT WHOSE UPDATE IS DRIVEN BY A REDEFINITION MAY HAVE UNCHANGED
+RECOMMENDATIONS UNDER NEW LABELS, and the abstract cannot say how many of the 25 are new.**
+**FOUR RELATED CHINESE CONSENSUS DOCUMENTS ON CONSTIPATION/RECTAL PROLAPSE FROM THE SAME JOURNAL ON THE SAME
+INDEX DATE — one journal's guidance backlog arriving at once, the pattern the brief recorded yesterday for a
+different journal.**
+
+### RECORDED AND NOT REPORTED
+
+**IN SUBJECT AND UNREADABLE (ZERO-LENGTH ABSTRACT, NOT CHARACTERISED FROM TITLES, ON THE OBTAIN LIST):**
+`10.3760/cma.j.cn112148-20260529-00359` **redo TAVR for transcatheter valve failure** ·
+`10.3760/cma.j.cn112148-20260625-00417` **hypertension in patients with atrial fibrillation**. Both
+`Consensus Statement`.
+**OUT OF SUBJECT, RECORDED IN CASE REVISITED:** ESGE bariatric-complication guidance · professional-footballer
+cardiac screening · pelvic ultrasound for chronic pelvic pain · pessaries · PARPi adverse events · rabies PEP ·
+skin patch testing · pathogen sequencing laboratories · **an APPRAISAL of the 2026 adult stroke rehabilitation
+guideline — a SECONDARY RECORD of a document this archive HOLDS (13 October), and the 25 November rule was
+applied: the underlying guideline was checked and is held.**
+
+### VERIFICATION — FOUR ITALIC-IN-BOLD SPANS AND A STRAY TRIPLE ASTERISK
+
+**`verify_page.py` failed once on an over-long line (reported 196, raw long line 197 — THE OFF-BY-ONE, FOURTH
+DAY RUNNING); whole paragraph read then rewrapped.**
+**THEN THE CUSTOM CHECKS FOUND **FOUR** NESTED-EMPHASIS SPANS AND ONE `***`, ALL ITALIC JOURNAL NAMES OR A
+QUOTED TITLE INSIDE BOLD — THE 17 DECEMBER FLAT RULE. `verify_page.py` PASSED ALL OF THEM, because it tests
+nested bold inside BLOCKQUOTES only. THIS IS THE CLASS `scan_rendered.py` CAUGHT ON 15 AND 16 DECEMBER, AND THE
+MOST IN ONE PAGE SO FAR. All flattened to plain text; the `***` was a by-product of the first.**
+**Final on both changed pages: verify_page PASS · nested emphasis 0 · triple asterisks 0 · blockquote list
+markers 0 · raw over-long 0.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **OBTAIN the Expression of Concern's text — the single most valuable unread
+document on the list; try ahajournals.org again later, or a library route** · **MEASURE `j am coll cardiol` for
+`JOURNALS_GUIDANCE` (yield and subject precision), then IMPLEMENT it with the three journals accepted 19 Dec
+and the `stroke` TERM measured 20 Dec, `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN
+PENDING WITH THE USER FOR SIX DAYS** · **PUBLISH OR DECIDE the JACC HCM deposit `10.1016/j.jacc.2026.10.060`,
+now known to exist and not held** · **OBTAIN** the ISTH thrombophilia consensus recommendations, the two
+unreadable Chinese cardiology consensuses, the CHEST reversal guideline, the CAS 2026 text, the ICH graded
+recommendations, the critical care cardiology training statement, the 2024 HCM guideline, the ESICM shock
+guidelines, the ESICM pharmacotherapy position paper, the ILCOR CoSTR, the two ASA advisory texts, the A&A
+anaemia advisory, the ELSO/AAST ECMO trauma text · **WORK THE TEN BACKLOG DOCUMENTS** · **COMPARE THE THREE
+ANTICOAGULANT REVERSAL DOCUMENTS' RECOMMENDATION TABLES** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER
+GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January**
+· **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic
+monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · EUROPOCUS (`Eur J Anaesthesiol`) —
+held from the 24 Dec brief sweep, NOT YET TRIAGED · German bronchiectasis `10.1159/000551643`, AUGS
+`10.1097/spv.0000000000001957`, undescended testes `10.1111/iju.70752` — out of subject, recorded · ESC cardiac
+rehabilitation TEXT still unread (403).
