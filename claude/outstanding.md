@@ -12229,3 +12229,178 @@ CONTENTLESS abstracts** · German bronchiectasis `10.1159/000551643` and AUGS `1
 unreported, judged out of subject 19 Dec · undescended testes `10.1111/iju.70752` — out of subject, recorded in
 case that judgement is revisited · ESC cardiac rehabilitation TEXT still unread (403) · OBTAIN list otherwise
 unchanged.
+
+---
+
+## 2026-12-24 — BRIEF: the week's generalisation meets its counterexample, and a merge key that does not key
+
+**CONTAINER REPLACED PARTWAY THROUGH TODAY'S WORK. `medical-literature` WAS GONE; RE-CLONED AT `fb18e09` (the
+23 Dec guidelines commit). NOTHING PUBLISHED IS MISSING — the archive lives on the remote and the remote was
+current. Lost: the day's scratch output and an uncommitted draft.**
+**THE SWEEP WAS RE-RUN RATHER THAN REPORTED FROM MEMORY AND RETURNED EXACTLY THE SAME FIGURES: 199 title / 22
+journal, shortfall zero, 215 DOI-keyed unique, 52 without a DOI, 20 collisions. TWO RUNS OF THE SAME DATE'S
+SWEEP ~25 MINUTES APART AGREEING EXACTLY IS WORTH RECORDING BESIDE THE STAGING SERIES, BECAUSE IT SEPARATES TWO
+THINGS EASILY CONFUSED: THE SWEEP'S OWN OUTPUT IS REPRODUCIBLE WITHIN A SESSION, WHILE THE PER-DATE INDEX
+COUNTS UNDERNEATH IT ARE NOT.**
+
+### A MERGE KEY THAT DOES NOT KEY — 215 "UNIQUE" RECORDS HOLD 195 DISTINCT PAPERS
+
+| measure | today |
+|---|---|
+| title / journal route | 199 / 22, shortfall zero |
+| DOI-keyed "unique" | **215** (144 MED, 52 PMC, 19 PPR) |
+| records with NO DOI | **52, ALL PMC** |
+| title-colliding groups | **20** |
+| records counted twice | **20** |
+| **DISTINCT PAPERS** | **195** |
+
+**The sweep merges the two routes KEYED ON DOI, falling back to the record id when there is none. 52 of 215
+CARRY NO DOI AT ALL, EVERY ONE A PMC DEPOSIT, so a DOI-bearing MED record and a DOI-less PMC deposit OF THE
+SAME PAPER CANNOT COLLIDE. Normalised exact-title matching finds 20 such pairs — including item 3 below,
+deposited in PMC with NO DOI and firstPub 1 Dec and in MED with its DOI and firstPub 22 Dec.**
+**SAME CLASS AS THE 21 DECEMBER DUPLICATE PUBLICATIONS, AND THE CONSEQUENCE IS LARGER: that was two papers
+published twice, caught because `held_check.py` LOWERCASES DOIs. THIS IS A KEY THAT DOES NOT KEY AT ALL, AND IT
+AFFECTS EVERY "N UNIQUE" FIGURE THIS ARCHIVE HAS PUBLISHED. Today's inflation is 20 of 215, ABOUT 9%.**
+**NO FIGURE OFFERED FOR OTHER DAYS — it was not measured on them. THE HONEST STATEMENT IS THAT EVERY PAST
+UNIQUE COUNT IS AN UPPER BOUND RATHER THAN A COUNT.**
+**SECOND DEFECT IN THE SAME RECORDS: 22 OF THE 52 DOI-LESS PMC DEPOSITS CARRY firstPublicationDate EXACTLY
+`2026-01-01` — A PLACEHOLDER, NOT A DATE. ANY LAG CALCULATION FROM A PMC DEPOSIT'S firstPublicationDate IS
+UNSAFE; the lag entries verified on 22 Dec were all MEDLINE records.**
+
+### THIRTEENTH STAGING READING — YESTERDAY'S RECORDED QUESTION ANSWERED
+
+**23 Dec re-read: MED 4,459 → 4,461 (+2) · PMC 0 → 469 (+469) · PPR 914 → 914 (0).**
+**YESTERDAY'S PAGE RECORDED WITHOUT EXPLANATION THAT ONE SOURCE STOOD AT ZERO WHILE ANOTHER HELD THOUSANDS FOR
+THE SAME DATE AT THE SAME MINUTE. THE ANSWER: THE PER-SOURCE ZERO FILLS EXACTLY AS THE WHOLE-DAY ZEROES DID.**
+**CLEAREST DEMONSTRATION IN THIRTEEN READINGS THAT THE THREE COMPONENTS ARE NOT ONE QUANTITY — not because
+they move by different amounts (earlier readings showed that) but because ON A SINGLE DATE THEY MOVED IN THREE
+DIFFERENT WAYS AT ONCE: STATIC, FILLING FROM ZERO, AND UNCHANGED.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2.**
+**24 Dec baselines: MED 5,734 · PMC 1,351 · PPR 768.**
+
+### PUBLISHED (four items)
+
+**1. `10.1016/j.ijnurstu.2026.105779` — NURSING DOCUMENTATION TEMPORAL FEATURES, Int J Nurs Stud, firstPub
+2 Dec. MIMIC-IV n=21,366 → eICU n=42,573 (208 facilities), PRESPECIFIED TEMPORAL SEPARATION between feature
+extraction and outcome ascertainment, progressive XGBoost, composite endpoint within 48 h, AUPRC reported
+alongside AUROC for class imbalance.**
+**AUROC 0.78 → 0.85 (+0.07, P<0.001) · NRI 12.5% · EARLY WARNING LEAD TIME 3 h → 6 h. SHAP top-ten includes
+DOCUMENTATION INTERVAL CHANGES and CONSCIOUSNESS STATUS DESCRIPTION FREQUENCY.**
+**THE COUNTEREXAMPLE TO THE 21 DEC GENERALISATION, AND THE SHAPE IS THE POINT: THE VARIABLE THAT FINALLY
+DELIVERS SEVEN AUROC POINTS IS NOT PHYSIOLOGICAL AT ALL — IT IS THE CHART. A nurse who writes more often, and
+writes about consciousness, IS A NURSE WHO IS WORRIED. THE MODEL HAS LEARNED TO READ THE WORRY.**
+**SO THE GENERALISATION SURVIVES SHARPENED RATHER THAN FAILING: physiological variables add little to
+severity-based models, AND THE THING THAT ADDS A LOT IS A RECORD OF CLINICAL ATTENTION. More useful than the
+claim it replaces.**
+**TWO THINGS MAKE IT TRUSTWORTHY AND BOTH CUT AGAINST ITS HEADLINE: (a) the authors NAME what the features are
+— "documentation and workflow-associated signals RATHER THAN CAUSAL MECHANISMS"; (b) THE NON-EVENT COMPONENT
+OF THE NRI WAS NEGATIVE — a 12.5% NRI bought by catching more true deteriorations AT THE COST OF MORE
+FALSE-POSITIVE HIGH-RISK CLASSIFICATIONS. IN AN EARLY-WARNING SYSTEM THAT IS THE WHOLE ECONOMICS, AND MOST
+PAPERS REPORTING AN NRI DO NOT DECOMPOSE IT.**
+**EXTERNAL RESULT IS EXACTLY WHAT 18 DECEMBER PREDICTED: discrimination survives transport almost intact (0.03
+AUROC units, AUPRC 0.49 [0.45–0.53]) AND THE CALIBRATION DRIFTS, IN THE MEDIUM-TO-HIGH-RISK RANGE — WHERE THE
+ALARMS FIRE. Authors call it "limited evidence of transportability" and ask for LOCAL RECALIBRATION BEFORE
+DEPLOYMENT. TWO PAPERS SIX DAYS APART, BOTH FINDING PROCESS FEATURES TRAVEL IN THEIR RANKING AND NOT IN THEIR
+PROBABILITIES.**
+**UNCOMFORTABLE IMPLICATION, STATED: a model that works partly by reading NURSING BEHAVIOUR will degrade
+whenever documentation practice changes — a new EHR, a new staffing ratio, a new note template. IT IS TRACKING
+A SIGNAL AN ADMINISTRATIVE DECISION CAN ERASE.**
+
+**2. `10.1136/thorax-2026-225533` — SpO2/FiO2 vs PaO2/FiO2, *Thorax*, firstPub 23 Dec, idate 24 Dec. POOLED
+IPD from PRoPERLy II (ERICC, LUNG SAFE, PRoVENT, PRoVENT-iMiC). 2,578 PATIENTS, 77% WITH ARDS. Bland-Altman +
+orthogonal regression.**
+**ALL EQUATIONS SHOWED PROPORTIONAL BIAS: UNDERESTIMATION AT LOW AND OVERESTIMATION AT HIGH P/F — "severity-
+dependent deviations rather than constant error". LIMITS OF AGREEMENT WIDE THROUGHOUT. SYSTEMATIC SHIFT TOWARD
+GREATER ARDS SEVERITY ACROSS ALL EQUATIONS.**
+**MATTERS MORE THAN AN ACCURACY STUDY NORMALLY WOULD BECAUSE THE ESTIMATE IS WRITTEN INTO DEFINITIONS (the 2023
+global ARDS definition admits SpO2/FiO2 precisely to avoid an arterial line).**
+**PROPORTIONAL NOT CONSTANT IS THE FINDING WITH TEETH: a constant bias can be SUBTRACTED. ERROR CHANGING SIGN
+ACROSS THE RANGE MAKES THE SICKEST LOOK SICKER AND THE RECOVERING BETTER THAN THEY ARE — THE EXACT FAILURE MODE
+FOR "LONGITUDINAL TRAJECTORY ASSESSMENT", THE AUTHORS' OWN PHRASE. A PATIENT FOLLOWED ON AN ESTIMATED RATIO
+WILL APPEAR TO IMPROVE FASTER THAN THEY ARE IMPROVING.**
+**RECLASSIFICATION DIRECTION IS THE PRACTICAL HEADLINE: grading severity from a probe puts patients in WORSE
+categories — inflating apparent severity in trial enrolment, apparent case mix in audit, and triggering
+severity-banded interventions (proning, NMB, ECMO referral).**
+**LIMIT NOT IN THE ABSTRACT: SpO2 came from CLINICAL MONITORING, and pulse oximetry has its own documented bias
+by skin pigmentation, WHICH WOULD ADD TO EVERYTHING HERE RATHER THAN CANCEL IT.**
+
+**3. `10.1097/cce.0000000000001532` — BETA-LACTAM DOSE ADJUSTMENT IN AKI, Crit Care Explor, firstPub 22 Dec.
+Dutch NICE registry, CKD excluded. 6,545 PATIENTS: 33.0% STANDARD, 67.0% ADJUSTED. Hospital mortality 22.3% vs
+23.4%, NO ASSOCIATION after adjustment; ICU mortality and LOS no difference.**
+**THE TENSION IS REAL AND CORRECTLY STATED BY THE AUTHORS: renal dosing tables exist because beta-lactams
+accumulate and cause seizures and encephalopathy; AGAINST THAT, ICU AKI IS OFTEN TRANSIENT AND THE FIRST 24 h
+OF SEVERE INFECTION IS WHEN UNDERDOSING DOES THE MOST HARM — a patient whose creatinine is rising BECAUSE THEY
+ARE SEPTIC GETS A DOSE REDUCTION FOR A KIDNEY INJURY THE ANTIBIOTIC IS MEANT TO RESOLVE.**
+**REASSURING IN THE DIRECTION NOBODY EXPECTED: the widespread practice of early reduction DOES NOT APPEAR TO
+KILL PEOPLE, which is what the PK literature has been raising for a decade.**
+**BUT A MORTALITY NULL IS THE WEAKEST EVIDENCE HERE AND THE PAPER'S OWN FRAMING SHOWS WHY: the harms on both
+sides are MOSTLY NOT MORTALITY — underdosing causes TREATMENT FAILURE AND RESISTANCE, overdosing causes
+NEUROTOXICITY, NEITHER MEASURED. Notable in the SAME WEEK as the two cefepime target trial emulations (23 Dec)
+that found no neurotoxicity signal: THE ARCHIVE NOW HOLDS A NULL ON DOSE REDUCTION AND A NULL ON
+NEUROTOXICITY, FROM TWO COUNTRIES IN ONE WEEK, BOTH MEASURING THE THING THAT IS EASIEST TO COUNT.**
+**DESIGN LIMIT: exposure classified standard-vs-adjusted against a PREDEFINED STANDARD DAILY DOSE from registry
+data in the first 24 h, so A PATIENT CORRECTLY DOSED FOR GENUINELY LOW CLEARANCE AND ONE WRONGLY REDUCED FOR A
+TRANSIENT CREATININE RISE ARE IN THE SAME GROUP. The question the authors call unanswered — OPTIMAL TIMING —
+IS NOT ONE THIS DESIGN CAN ANSWER, and they do not claim it is.**
+
+**4. `10.1186/s13054-026-06375-1` — RESUSCITATIVE THORACOTOMY FOR COMBAT TCA, Crit Care, firstPub 6 Oct, idate
+24 Dec — 79-DAY GAP. Role 2/3 field hospitals, eastern Ukraine. 406 MALE COMBAT CASUALTIES WITH TCA; 59 (14.5%)
+RT per ATLS, 347 (85.5%) closed-chest CPR. ALL PRESENTED WITH SIGNS OF LIFE. Penetrating cardiac wounds 55.9%.**
+**TIME-TO-CARE GRADIENT DOMINATES EVERYTHING: SURVIVAL 85.3% WITHIN 10 MIN, 11.6% WITHIN 30, 3.1% WITHIN 60 —
+A FACTOR OF TWENTY-SEVEN ACROSS FIFTY MINUTES. WHATEVER IS DONE ON ARRIVAL, THE EVACUATION INTERVAL IS DOING
+MOST OF THE WORK.**
+**3-DAY SURVIVAL 10/21 (48%) vs 8/96 (8.3%), p<0.0001 — BUT THOSE DENOMINATORS ARE *OF THOSE WHO SURVIVED THE
+INITIAL RESUSCITATION*, and the initial-survival comparison ITSELF (36% vs 27.7%) WAS NOT SIGNIFICANT. THE
+LARGE SIGNIFICANT DIFFERENCE SITS DOWNSTREAM OF A NON-SIGNIFICANT ONE, IN GROUPS OF 21 AND 96.**
+**ARITHMETIC PROBLEM IN THE ABSTRACT, FLAGGED NOT QUOTED PAST: initial survival for RT is given as "21/59 (36%
+[95% CI 0.5162, 0.7543])". 21/59 = 35.6%, AND A 95% CI OF 0.52–0.75 CANNOT BELONG TO A PROPORTION OF 0.36. ONE
+OF THE THREE NUMBERS IS WRONG AND THE ABSTRACT ALONE CANNOT SAY WHICH. THE INTERVAL IS NOT REPRODUCED ON THE
+PAGE.**
+**WHAT IT IS GOOD FOR IS NOT A COMPARISON OF TECHNIQUES: it is a DESCRIPTION of traumatic cardiac arrest in a
+high-intensity war, by the surgeons doing it, with HONEST SELECTION (all had signs of life — NOT the
+"thoracotomy for everybody" literature). The authors' conclusion is a claim ABOUT SYSTEMS rather than about an
+operation.**
+**RELATED AND STILL HELD, NOT PUBLISHED: the TETRiS national service evaluation of traumatic emergency
+thoracotomy, queued from the 29 October sweep and STILL UNSENT.**
+
+### DEDUPE — `held_check.py` FIRST, THEN EIGHT GREPS OPENED BY HAND
+
+**All four tested with `held_check.py`: NOT HELD.** Greps opened: beta-lactam → 25 Aug, 5 Oct, 10 Nov, PROSE
+ONLY · thoracotomy → 9 Sep PROSE, 29 Oct A QUEUED AND STILL-UNSENT LEAD (TETRiS) · early warning → 13 NOVEMBER
+AS A PUBLISHED ITEM, the NEWS-1 TRIPS pilot (Hour-1 bundle triggered at NEWS-2 ≥ 5; 13 of 14 progression
+criteria met; BUNDLE COMPLIANCE 56.1%; no significant mortality difference, 3.9% vs 9.2%, ARD 5.3% [−1.6 to
+12.1]) — **WHICH IS THE TRIAL OF ACTING ON A WARNING THAT ITEM 1'S MODEL WOULD FEED** · SpO2/FiO2, SF ratio,
+nursing documentation, renal dose → NOTHING ANYWHERE.
+
+### VERIFICATION
+
+**`verify_page.py` PASS FIRST TIME — the first clean first pass in six days. Custom checks: nested emphasis 0 ·
+blockquote list markers 0 · triple asterisks 0 · raw over-long 0.**
+
+**STILL OUTSTANDING:** **FIX THE MERGE KEY — key on DOI **or normalised title**, and report distinct papers
+rather than DOI-keyed records; then decide whether to restate past unique counts as upper bounds** ·
+**NEVER TAKE A LAG FROM A PMC DEPOSIT'S firstPublicationDate (22 of today's 52 were `2026-01-01`)** ·
+**IMPLEMENT the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec, with `--recall-test`
+before and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER FOR SIX DAYS** · **SEND OR DROP
+THE TETRiS LEAD, queued since 29 October** · **COMPARE THE RECOMMENDATION TABLES OF THE THREE ANTICOAGULANT
+REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **WORK THE TEN
+BACKLOG DOCUMENTS** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY (it has now blocked a comparison)** · **NAME THE
+MEMBERS of the thematic counters when next cited** · **RUN THE TILED LAGGED WINDOW in early January** ·
+**DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic
+monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · leads: `10.26502/acc.0114`,
+`10.5863/jppt-25-00122`, `10.7717/peerj.22025`, `10.1055/a-3027-1091`, `10.21203/rs.3.rs-11663446/v1`, the
+eight Curr Opin / BMC Pulm Med leads of 14 Dec, the Heart Rhythm calcitonin/POAF paper and the Crit Care
+thromboelastography review of 23 Dec, and from today EUROPOCUS (`Eur J Anaesthesiol`) and the Chinese
+perioperative constipation expert consensus — BOTH GUIDANCE, HELD FOR THE WATCH · **OBTAIN** the CHEST
+reversal guideline, the CAS 2026 text, the ICH graded recommendations, the critical care cardiology training
+statement, the 2024 HCM guideline, the ESICM shock guidelines, the ESICM pharmacotherapy position paper, the
+ILCOR CoSTR, the two ASA advisory texts, the A&A anaemia advisory, the ELSO/AAST ECMO trauma text · ESC
+cardiac rehabilitation STILL UNREAD (403) · **REWRITE the randomisability claim with all four constraints** ·
+weak-self-naming FP class · ESC next look early January · `lancet` substring admits Lancet Oncology · HAS note
+de cadrage on acute aortic syndromes · SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion ·
+the twelve revised/reaffirmed ASA statements of 20 October · paediatric regional anaesthesia RFE gap ·
+NCT07309393 ~2028 · `--alias --record` wording · European landiolol Delphi.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
