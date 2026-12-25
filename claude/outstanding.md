@@ -12529,3 +12529,157 @@ monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · EUR
 held from the 24 Dec brief sweep, NOT YET TRIAGED · German bronchiectasis `10.1159/000551643`, AUGS
 `10.1097/spv.0000000000001957`, undescended testes `10.1111/iju.70752` — out of subject, recorded · ESC cardiac
 rehabilitation TEXT still unread (403).
+
+---
+
+## 2026-12-25 — BRIEF: the compression device costs the longest pause and eighteen trials say it does not help
+
+**SWEEP: title 160, journal 27, shortfall zero on both. MERGED WITH THE FIXED KEY (DOI or normalised title) —
+175 DISTINCT PAPERS; OLD DOI-ONLY KEY ALSO 175; OVERCOUNT AVOIDED 0. 158 MED, 17 PPR, **ZERO PMC**. NO
+DOI-LESS RECORDS. 23 zero-abstract. Filter kept 174; 138 records with abstract >1,300 read by title.**
+**THE FIX CHANGED NOTHING AND THAT IS THE CORRECT RESULT, NOT A DISAPPOINTMENT: yesterday's duplication came
+ENTIRELY from PMC deposits without DOIs and TODAY'S SWEEP CONTAINS NO PMC RECORDS AT ALL, so there was no
+exposure to correct. A CORRECTNESS FIX THAT IS INERT ON A DAY WITH NO EXPOSURE IS EVIDENCE IT WAS AIMED AT THE
+RIGHT THING — and it confirms the inflation is NOT A CONSTANT to subtract from past counts but A QUANTITY THAT
+VARIES WITH HOW MANY PMC DEPOSITS A DAY CARRIES. Consistent with today's same-day PMC count of 12.**
+
+### FOURTEENTH STAGING READING — THE OLD PMC PATTERN RETURNS
+
+**24 Dec re-read: MED 5,734 → 5,734 (0) · PMC 1,351 → 592 (−759, −56.2%) · PPR 768 → 768 (0).**
+**MED AND PPR HELD EXACTLY; PMC LOST 56% OF ITSELF. That is the OLD PMC pattern (the 10–75% falls of the first
+eight readings) RETURNING AFTER THREE READINGS IN WHICH PMC INSTEAD *GAINED* — from zero to 224, to 469, to
+2,820.**
+**SO THE PMC COMPONENT IS NOW DOCUMENTED MOVING IN BOTH DIRECTIONS AT LARGE MAGNITUDE, AND NOTHING VISIBLE FROM
+HERE PREDICTS WHICH. It has fallen by three quarters and risen from nothing to thousands, ON DATES A DAY
+APART.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0.**
+**25 Dec baselines: MED 5,126 · PMC 12 · PPR 940.**
+
+### PUBLISHED (three sections, five papers)
+
+**1. TWO CPR PAPERS INDEXED TODAY THAT MAKE AN ARGUMENT NEITHER MAKES ALONE.**
+**`10.1016/j.annemergmed.2026.09.027` — Ann Emerg Med, firstPub 23 Dec. VIDEO REVIEW REGISTRY, single ED,
+Jan 2018–Dec 2024, every interruption ≥3 s. 2,372 INTERRUPTIONS, 330 PATIENTS, median age 78.**
+**Baseline pulse/rhythm-check pause 10.2 s. +1 intervention 14.7 s (RoM 1.44) · +2 17.2 s (1.68) · +3 20.7 s
+(2.03). **MECHANICAL DEVICE PLACEMENT/ADJUSTMENT WAS THE LONGEST OF ANY INTERVENTION — mean 17.7 s, RoM 1.76 —
+AND SIGNIFICANTLY LONGER THAN ALL OTHERS ON PAIRWISE COMPARISON.** ULTRASOUND WAS THE MOST COMMON ADDITIONAL
+INTERVENTION, 32.5% OF ALL INTERRUPTIONS, mean 14.2 s.**
+**`10.3390/jcdd13120658` — JCDD, firstPub 11 Dec. PROSPERO SR/MA, 8 databases to 1 Mar 2026, powered devices
+analysed SEPARATELY from manually operated ones. 18 RANDOMISED COMPARISONS / 18,094 PARTICIPANTS; 10 POWERED-
+DEVICE TRIALS / 13,766.**
+**POWERED DEVICES: favourable neurological outcome RR 0.79 (0.54–1.14) · ROSC 1.02 (0.92–1.13) · short-term
+survival 0.91 (0.78–1.07), **−6.9 SURVIVORS PER 1000 (−17.9 to +5.9)**. All strategies combined similarly
+neutral. "Does not support routine use of powered mechanical compression."**
+**TOGETHER: A MECHANISM AND AN OUTCOME. The video study measures WHAT THE DEVICE COSTS (the longest pause of
+any intervention); the meta-analysis measures WHAT IT BUYS (nothing, on 13,766 randomised patients). NEITHER
+CITES THE OTHER AND NEITHER NEEDS TO. A DEVICE INTENDED TO IMPROVE COMPRESSION QUALITY IS, AT THE MOMENT OF ITS
+DEPLOYMENT, THE SINGLE LARGEST INTERRUPTION TO COMPRESSIONS IN THE RESUSCITATION.**
+**DIRECTION OF THE POINT ESTIMATES HANDLED CAREFULLY ON THE PAGE: RR 0.79 (0.54–1.14) and −6.9/1000 POINT
+TOWARD HARM BUT ARE NOT EVIDENCE OF HARM — "A NULL WHOSE POINT ESTIMATES DO NOT FAVOUR THE DEVICE", which is a
+weaker statement than a reader wants to make.**
+**WIDEST-REACH FINDING IS NOT ABOUT THE DEVICE: ONE PAUSE IN THREE CONTAINED AN ECHO (32.5%, mean 14.2 s). The
+23 Dec brief reported six RCTs / 439 patients suggesting echo-guided resuscitation may reduce mortality in
+SEPSIS. DIFFERENT SETTINGS AND THE PAGE SAYS SO — nobody is doing compressions in those septic patients — BUT
+THE COST SIDE OF POCUS IN ARREST IS NOW MEASURED, IN SECONDS OFF THE CHEST.**
+**LIMITS: single ED, 330 patients over 7 years, interventions chosen by the treating team; THE ASSOCIATION
+BETWEEN NUMBER OF INTERVENTIONS AND PAUSE LENGTH IS CLOSE TO ARITHMETIC. THE VALUE IS IN THE RANKING, NOT THE
+REGRESSION.**
+
+**2. TWO LACTATE-KINETICS STUDIES, AND EACH REPORTS THE ANALYSIS THAT UNDOES IT.**
+**`10.1016/j.aucc.2026.101740` — Aust Crit Care, firstPub 24 Dec. OHCA with initially shockable rhythm, two
+health services 2014–2024. 390 PATIENTS, 141 DEATHS (36.2%), MEDIAN NINE LACTATE MEASUREMENTS. Lactate AUC0-24
+by trapezoidal integration.**
+**aOR 1.94 (1.07–3.58) per SD **WHILE ADMISSION LACTATE WAS NOT ASSOCIATED**; ROC AUC 0.759 vs 0.714, **p=0.061
+(NOT SIGNIFICANT)**; Δdeviance 19.43, p<0.001. CIRCULATORY vs NEUROLOGICAL DEATH: RRR 4.06 vs 1.11.**
+**THE LIMITING SENTENCE IS THE SENSITIVITY ANALYSIS: EXCLUDING EIGHT PATIENTS WHO DIED WITHIN 24 h DROPS THE
+ALL-CAUSE aOR TO 1.40 (0.75–2.61, p=0.290). EIGHT DEATHS OF 141 WERE CARRYING THE PRIMARY RESULT — what happens
+when an exposure INTEGRATED OVER 24 h is measured in patients WHO DID NOT SURVIVE THOSE 24 h. The authors RAN
+IT, REPORTED IT AND LET THE ATTENUATION STAND.**
+**WHAT SURVIVES IS THE SPECIFIC CLAIM: circulatory death RRR 2.46 (1.43–4.25) PERSISTED; neurological death was
+NEVER there (1.11). AND TWO THIRDS OF DEATHS IN THIS COHORT WERE NEUROLOGICAL — SO IT IS A MARKER THAT SPEAKS
+TO A THIRD OF THE PROBLEM.**
+**`10.3390/jcdd13120625` — JCDD, firstPub 25 Nov. Critically ill PULMONARY HYPERTENSION patients surviving to
+repeat testing: PUMCH 705 (57 deaths) + MIMIC-IV 440 (106 deaths).**
+**OR per 10 pp: 0.825 (0.783–0.869) PUMCH vs **0.473 (0.400–0.558)** MIMIC-IV — DIFFERING BY NEARLY A FACTOR OF
+TWO. AUROC 0.894 cross-validated, 0.943 internal holdout, **0.776 EXTERNAL**; "IN MIMIC-IV, MORTALITY WAS
+UNDERESTIMATED, AND WITHIN-COHORT RECALIBRATION REDUCED THE BRIER SCORE FROM 0.204 TO 0.152."**
+**AN EXPOSURE WHOSE EFFECT PER UNIT DIFFERS THAT MUCH BETWEEN TWO COHORTS IS AN EXPOSURE WHOSE UNIT MEANS
+SOMETHING DIFFERENT IN EACH.**
+**FOURTH PAPER IN EIGHT DAYS FINDING A MODEL TRANSPORTS ITS RANKING AND NOT ITS PROBABILITIES — after 18 Dec
+(observation-process), 21 Dec (phosphate trajectories) and 24 Dec (nursing documentation). FOUR GROUPS, FOUR
+FEATURE SETS, ONE RESULT.**
+**AGAINST THE ARCHIVE'S OWN HOLDINGS: 14 DEC REPORTED THE AMIB CIRCULATORY SHOCK GUIDELINES, WHICH MADE LACTATE
+FOR MORTALITY RISK STRATIFICATION AND LACTATE CLEARANCE FOR PROGNOSTICATION **THE ONLY STRONG RECOMMENDATIONS
+IN THEIR TISSUE-PERFUSION DOMAIN**, both on moderate certainty (verified at `_briefs/2026-12-16.md`). AND 30 NOV
+PUBLISHED A LACTATE-KINETICS-AND-PROCALCITONIN STUDY. **NOT A CONTRADICTION — the recommendation is about RISK
+STRATIFICATION, which survives a collapsing adjusted odds ratio better than a treatment claim would.**
+
+**3. `10.21203/rs.3.rs-11403953/v1` — PREPRINT, NOT PEER REVIEWED. "An optimal PaO2/FiO2 threshold to guide
+intubation timing in sepsis-associated acute respiratory failure", MIMIC-IV 1,836 + eICU 959 (1,278 / 358 after
+PSM). THRESHOLD OF 105 mmHg DERIVED IN MIMIC-IV WITH X-TILE USING 28-DAY MORTALITY AS THE ENDPOINT. Post-match
+HRs 0.756 (0.629–0.909) and 0.546 (0.356–0.839).**
+**THE QUESTION IS REAL AND IMPORTANT AND THE DESIGN CANNOT ANSWER IT. **THE EXPOSURE IS NOT TIMING — IT IS THE
+PATIENT'S OXYGENATION AT THE MOMENT OF INTUBATION.** A patient intubated at P/F 60 IS IN THE "DELAYED" GROUP BY
+VIRTUE OF HAVING A P/F OF 60; whether they were intubated LATE or PROMPTLY WHILE ALREADY PROFOUNDLY HYPOXAEMIC
+IS NOT DISTINGUISHED, AND THE SECOND IS AT LEAST AS COMMON. SO THE COMPARISON IS BETWEEN SICKER AND LESS SICK
+PATIENTS AT A SHARED INTERVENTION, AND THE CONCLUSION THAT THE LESS SICK DID BETTER IS CLOSE TO A RESTATEMENT
+OF THE GROUPING. PSM ON MEASURED COVARIATES CANNOT REPAIR AN EXPOSURE THAT *IS* SEVERITY.**
+**THE THRESHOLD COMPOUNDS IT: 105 mmHg WAS CHOSEN BY X-TILE TO MAXIMISE SEPARATION ON THE SAME 28-DAY MORTALITY
+THE PAPER THEN TESTS. The eICU cohort IS a genuine external test of the number — AND THERE THE RCS ANALYSIS DID
+**NOT** CONFIRM NON-LINEARITY (P=0.130), THE PAPER'S OWN EVIDENCE THAT THE SHAPE DID NOT TRANSPORT.**
+**SEQUENCE WORTH NOTICING: YESTERDAY'S *Thorax* PAPER (2,578 patients) ESTABLISHED THAT AN ESTIMATED P/F
+"CANNOT REPLACE DIRECT PaO2/FiO2 MEASUREMENT FOR INDIVIDUAL DIAGNOSTIC AND TREATMENT DECISIONS"; TODAY A
+PREPRINT BUILDS AN INDIVIDUAL DECISION RULE ON P/F. NOT IN CONFLICT (this study used MEASURED arterial values)
+BUT THE SEQUENCE IS THE POINT.**
+**STATED PLAINLY ON THE PAGE: THIS IS NOT EVIDENCE THAT EARLIER INTUBATION SAVES LIVES. Its final sentence
+claims an association between pre-intubation oxygenation and mortality, WHICH IS TRUE AND ALREADY KNOWN. THE
+TITLE'S PROMISE IS NOT DELIVERED BY THE DESIGN.**
+
+### DEDUPE — `held_check.py` FIRST, THEN SEVEN GREPS OPENED BY HAND
+
+**All five tested with `held_check.py`: NOT HELD.** Greps: **lactate clearance / lactate kinetics → 30 NOVEMBER
+AS A PUBLISHED ITEM (`10.7759/cureus.118754`, lactate kinetics and procalcitonin clearance in sepsis) and the
+16 Dec AMIB passage** · chest compression, mechanical compression, LUCAS, lactate burden, intubation timing →
+NOTHING ANYWHERE.
+
+### VERIFICATION — AND A FABRICATED DOI CAUGHT BEFORE PUBLICATION
+
+**`verify_page.py` PASSED FIRST TIME. THEN A SERIOUS ERROR OF MY OWN WAS CAUGHT IN THE METHOD NOTE: I HAD
+WRITTEN A DOI FOR THE TUBELESS-SURGERY RECOMMENDATIONS — `10.3760/cma.j.cn421030-20261001-00306` — THAT I DID
+NOT HAVE. IT WAS INVENTED. The real one, read from the record, is `10.3760/cma.j.cn112139-20260615-00263`.
+CORRECTED BEFORE THE COMMIT, AND RECORDED HERE BECAUSE A PLAUSIBLE-LOOKING FABRICATED IDENTIFIER IS THE WORST
+THING THIS ARCHIVE COULD PUBLISH — it would be indistinguishable from a real one to any reader.**
+**RULE: NEVER WRITE AN IDENTIFIER THAT HAS NOT BEEN READ FROM A RECORD IN THE SAME SESSION. If a DOI is wanted
+for a document, FETCH IT.**
+**Then one nested-emphasis hit (italic journal name inside a bold span, the 17 Dec flat rule), flattened. Two
+raw over-long lines were INSPECTED BEFORE PATCHING and are the two-link lines, whose VISIBLE text is short —
+verify_page correctly passes them. Final: PASS · nested 0 · triple 0 · blockquote markers 0.**
+
+**STILL OUTSTANDING:** **NEVER WRITE AN UNREAD IDENTIFIER (new rule, today)** · **MEASURE `j am coll cardiol`
+for `JOURNALS_GUIDANCE`, then IMPLEMENT it with the three journals accepted 19 Dec and the `stroke` TERM
+measured 20 Dec, `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER
+FOR SEVEN DAYS** · **CONSIDER porting the fixed merge key into `sweep_brief.sh` itself rather than redoing it
+by hand each day** · **OBTAIN the HCM Expression of Concern's text — top of the obtain list** · **PUBLISH OR
+DECIDE the JACC HCM deposit `10.1016/j.jacc.2026.10.060`** · **WORK THE TEN BACKLOG DOCUMENTS** · **COMPARE THE
+THREE ANTICOAGULANT REVERSAL DOCUMENTS' RECOMMENDATION TABLES** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES
+WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early
+January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC
+thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS
+(`Eur J Anaesthesiol`), held from the 24 Dec sweep** · leads: `10.26502/acc.0114`, `10.5863/jppt-25-00122`,
+`10.7717/peerj.22025`, `10.1055/a-3027-1091`, `10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm
+Med leads of 14 Dec, the Heart Rhythm calcitonin/POAF paper, the Crit Care thromboelastography review, TETRiS
+(queued since 29 Oct), and from today the `Respir Care` EIT PEEP-selection study in infants and the
+`Aust Crit Care` financial-toxicity scoping review · **OBTAIN** the ISTH thrombophilia recommendations, the two
+unreadable Chinese cardiology consensuses, the CHEST reversal guideline, the CAS 2026 text, the ICH graded
+recommendations, the critical care cardiology training statement, the 2024 HCM guideline, the ESICM shock
+guidelines, the ESICM pharmacotherapy position paper, the ILCOR CoSTR, the two ASA advisory texts, the A&A
+anaemia advisory, the ELSO/AAST ECMO trauma text · ESC cardiac rehabilitation STILL UNREAD (403) ·
+**REWRITE the randomisability claim with all four constraints** · weak-self-naming FP class · ESC next look
+early January · `lancet` substring admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record`
+wording · European landiolol Delphi.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
