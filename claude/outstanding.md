@@ -12683,3 +12683,116 @@ wording · European landiolol Delphi.
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-25 — GUIDELINES WATCH: a letter indexed eight days before publication, and what chasing it found
+
+**NO NEW GUIDELINE FROM THE TRACKED SOCIETIES.** pubType route 15–25 Dec: 71 (shortfall 0); title route 23
+(shortfall 0). **FOUR records carry today's index date. WHAT TODAY PRODUCED WAS A LETTER, AND THE VALUE WAS IN
+CHASING IT.**
+
+### `10.1016/j.healun.2026.11.024` — A LETTER AGAINST A CONSENSUS THIS ARCHIVE HOLDS
+
+**J Heart Lung Transplant, typed `Letter`, NO ABSTRACT, authors De Luca, Abman, Sanchez-Luna, Singh,
+Ramathanan, Di Nardo, Oei. TITLE IS ITS ARGUMENT: "The importance of neonatal intensive care literature in the
+guidelines for the treatment of neonatal pulmonary hypertension".**
+**NO COMMENT/CORRECTION LINK IN THE INDEX, so the 25 NOVEMBER RULE was applied by TITLE SEARCH. IT FOUND
+`10.1016/j.healun.2026.01.013` — the EPPVDN 2026 consensus on treatment of PH in infants, children and young
+adults, endorsed by AHA, AEPC, EACTS, ESPR, PASCAR, PCS and PICS — HELD, as an item of 5 DECEMBER, WHERE IT
+WAS ITSELF RECORDED AS A RECOVERY "UNRECORDED FOR THREE WEEKS" after its 13 November index date.**
+**THE SEQUENCE: a seven-society consensus indexed 13 Nov · THIS WATCH MISSED IT FOR THREE WEEKS and recovered
+it 5 Dec · SEVEN WEEKS AFTER PUBLICATION A GROUP OF NEONATAL AND PAEDIATRIC INTENSIVISTS WRITES TO SAY ITS
+EVIDENCE BASE CAME FROM THE WRONG LITERATURE. ABMAN AND DE LUCA ARE AMONG THE PEOPLE WHO WOULD KNOW.**
+**WHAT THE LETTER SAYS CANNOT BE READ: typed `Letter`, zero abstract, full text not open access. REPORTED AS
+ITS TITLE STATES IT AND NO FURTHER. On the obtain list beside yesterday's Expression of Concern.**
+**INDEX ODDITY RECORDED WITHOUT EXPLANATION: firstPub 2 JANUARY 2027, INDEXED 25 DECEMBER 2026 — EIGHT DAYS
+BEFORE IT IS PUBLISHED. EVERY LAG THIS ARCHIVE HAS MEASURED HAS BEEN POSITIVE (33 to 1,165 days). THIS IS THE
+FIRST NEGATIVE ONE, recorded with its identifier per the 22 Dec rule: `10.1016/j.healun.2026.11.024`, −8 DAYS.**
+
+### `10.1016/j.resinv.2026.101538` — JRS 2025 GUIDELINE, PH WITH LUNG DISEASE — BOTH ROUTES BLIND
+
+**Japanese Respiratory Society, `Respir Investig`, firstPub 19 Dec, IDATE 20 DEC — INSIDE THE WINDOW, on days
+this watch ran. 13 CLINICAL QUESTIONS. Abstract 1,588 chars. NOT HELD.**
+**ESTABLISHED WITH THE ROUTE'S OWN QUERY AND THE FILTER'S OWN CODE:**
+- **pubTypes `['Journal Article']` ALONE → the pubType route's exact query with the DOI ANDed RETURNS ZERO. IT
+  WAS NEVER COLLECTED.**
+- **`Respir Investig` NOT on JOURNALS_GUIDANCE and NO TERM MATCH → `in_scope` False. The title route could not
+  reach it either.**
+**SO BOTH ROUTES WERE BLIND AT ONCE, FOR TWO INDEPENDENT REASONS. FOURTH ROUTE FAILURE OF THE MONTH: German
+bronchiectasis 19 Dec (collected, filtered out) · ICH guideline 20 Dec (collected by neither) · JACC HCM
+deposit 24 Dec (collected, filtered out) · TODAY. SECOND DOCUMENT NEITHER ROUTE COULD SEE, AND THE FIRST FOUND
+BY A SEARCH RUN FOR A DIFFERENT PURPOSE.**
+**THAT IS WHAT TODAY'S SECONDARY-RECORD CHASE ACTUALLY BOUGHT: on 21 Dec the rule pointed at a held document
+and came back clean; TODAY IT POINTED AT A HELD DOCUMENT AGAIN AND THE SEARCH RUN TO CONFIRM THAT TURNED UP A
+GUIDELINE THE ARCHIVE HAD MISSED FIVE DAYS EARLIER. THE RULE'S VALUE WAS NOT IN WHAT THE LETTER POINTED AT BUT
+IN THE LOOKING.**
+**SUBSTANCE: the guideline ABANDONS THE GROUP CLASSIFICATION AS THE ORGANISING PRINCIPLE — "PH with lung
+disease is not confined to Group 3"; mild lung involvement in Group 1 worsens prognosis; CTD-ILD-associated PH
+may behave like Group 1 despite substantial lung involvement. A NATIONAL SOCIETY RESTRUCTURING A CLASSIFICATION
+RATHER THAN UPDATING RECOMMENDATIONS INSIDE IT IS UNUSUAL. The 13 Clinical Questions are NOT in the abstract.**
+
+### `10.1016/j.healun.2026.07.026` — EPPVDN SPORTS AND EXERCISE CONSENSUS — BACKLOG ELEVEN
+
+**Same network as two documents the archive holds. Typed `Practice Guideline`, abstract 1,287, in a journal
+that IS ON THE GUIDANCE LIST — SO BOTH ROUTES COULD SEE IT. INDEXED 30 JULY 2026; THIS WATCH'S FIRST ENTRY IS
+28 AUGUST 2026. TWENTY-NINE DAYS BEFORE COVERAGE. THE ONE REASON NO ROUTE CHANGE FIXES.**
+**ELEVENTH ENTRY ON THE PRE-COVERAGE BACKLOG, which went from seven to ten on its first audit (22 Dec). A LIST
+THAT GROWS WHEN CHECKED IS DOING ITS JOB; A NUMBER WOULD HAVE STAYED AT TEN.**
+
+### `10.3760/cma.j.cn112139-20260615-00263` — TUBELESS SURGERY RECOMMENDATIONS (2027 ed.)
+
+**National Center for Respiratory Medicine, China, with a multidisciplinary panel; `Zhonghua Wai Ke Za Zhi`,
+firstPub and idate 25 Dec. Held from this morning's BRIEF sweep for this watch because it is guidance.**
+**DEFINITION: "avoidance of routine tracheal intubation and PRESERVATION OF SPONTANEOUS VENTILATION", via
+REGIONAL NERVE BLOCKS + INTRAVENOUS ANAESTHESIA, under "strict patient selection and adequate emergency
+preparedness". Claims less airway injury, less VILI, less sore throat. Framed as ERAS. Outlines TECHNICAL
+REQUIREMENTS, QUALITY CONTROL AND TEAM-BUILDING.**
+**MOST DIRECTLY IN-SUBJECT GUIDANCE THIS WATCH HAS SEEN IN SEVERAL DAYS. A national centre writing technical
+requirements and quality control IS WHAT STANDARDISATION LOOKS LIKE BEFORE THE RANDOMISED EVIDENCE EXISTS.**
+**THE FAILURE MODE IS THE UNPLANNED CONVERSION — a patient who must be intubated IN THE LATERAL POSITION,
+MID-PROCEDURE, WITH AN OPEN CHEST. A DOCUMENT THAT NAMES EMERGENCY PREPAREDNESS AS A PREREQUISITE RATHER THAN
+A COMPLICATION IS WRITTEN BY PEOPLE WHO HAVE MET THAT.**
+**CAREFUL ABOUT THE ERAS FRAMING: A TRACHEAL TUBE IN A PATIENT WHO NEEDS ONE IS NOT AN UNNECESSARY CATHETER
+INTERVENTION. THE WHOLE QUESTION IS THE SELECTION AND THE ABSTRACT DOES NOT GIVE THE CRITERIA. OBTAIN LIST.**
+
+### RECORDED AND NOT REPORTED
+
+Brazilian autism spectrum disorder recommendations — out of subject · TWO `J Emerg Nurs` documents typed
+`Practice Guideline` with ZERO-LENGTH ABSTRACTS (climate change and the emergency nurse; safe discharge from
+the ED) — out of subject, NEITHER CHARACTERISED FROM ITS TITLE.
+**THE ONE SOCIETY-SEARCH LEAD WAS CHECKED RATHER THAN ASSUMED: the SFAR/SFCTCV/SPLF/SFMU guidelines for adult
+pleural fluid effusion in critical care ARE HELD, item of `_guidelines/2026-10-05.md`.**
+
+### VERIFICATION — AND THE JOINING FAULT AGAIN
+
+**`verify_page.py` failed twice (reported 59 and 104; RAW long lines 60 and 105 — THE OFF-BY-ONE, FIFTH DAY
+RUNNING). Both paragraphs READ FIRST then rewrapped whole.**
+**THEN ONE NESTED-EMPHASIS HIT (italic title inside bold); FLATTENING IT RE-BROKE THE PAGE because the
+replacement JOINED LINES — line 14 went to 130 chars. SAME FAULT AS 22 DECEMBER. Fixed by READING lines 12–17
+and rewriting the whole paragraph. TWICE-RECORDED NOW: A FLATTENING EDIT MUST PRESERVE THE LINE STRUCTURE, OR
+THE PARAGRAPH MUST BE REWRITTEN WHOLE.**
+**Final: PASS · nested 0 · triple 0 · blockquote markers 0 · raw over-long 0.**
+**EVERY IDENTIFIER ON THE PAGE WAS READ FROM A RECORD IN THIS SESSION — the rule adopted in this morning's
+brief after a DOI was invented and caught there.**
+
+### A HARNESS NOTE WORTH RECORDING
+
+**THE COMMIT CALL FOR THIS ENTRY WAS REFUSED THREE TIMES with "This is not a judgement against Bash. Repeat the
+identical Bash call once now." THE ARCHIVE RECORDS TWO EARLIER OCCURRENCES (17 and 18 Dec) WHERE REPEATING
+SUCCEEDED. IT DID NOT HERE. Verified between attempts that NOTHING HAD RUN (the note was not appended and the
+entry file was still untracked), then SPLIT THE WORK INTO SMALL CALLS instead of looping on a very long one.
+RULE: AFTER TWO IDENTICAL REPEATS ARE REFUSED, STOP REPEATING, CHECK WHAT RAN, AND BREAK THE CALL UP.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **OBTAIN the letter's text, the HCM Expression of Concern (top of the list),
+the JRS guideline's 13 Clinical Questions, and the tubeless selection criteria** · **MEASURE `respir investig`
+AND `j am coll cardiol` for `JOURNALS_GUIDANCE`, then IMPLEMENT with the three journals accepted 19 Dec and
+the `stroke` TERM measured 20 Dec, `--recall-test` before and after — STILL NOT DONE; THE QUESTION HAS BEEN
+PENDING WITH THE USER FOR SEVEN DAYS** · **NOTE THAT THE JRS CASE IS NOT FIXED BY A JOURNAL ADDITION ALONE:
+its pubTypes are `['Journal Article']`, so the pubType route still would not collect it; only the TITLE route's
+journal clause would reach it** · **PUBLISH OR DECIDE the JACC HCM deposit** · **WORK THE ELEVEN BACKLOG
+DOCUMENTS** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE
+CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in
+early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the
+EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE
+EUROPOCUS** · German bronchiectasis, AUGS, undescended testes, the two Chinese cardiology consensuses with zero
+abstracts, the two J Emerg Nurs documents — recorded, out of subject or unreadable · ESC cardiac rehabilitation
+STILL UNREAD (403).
