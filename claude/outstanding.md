@@ -12796,3 +12796,160 @@ EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion g
 EUROPOCUS** · German bronchiectasis, AUGS, undescended testes, the two Chinese cardiology consensuses with zero
 abstracts, the two J Emerg Nurs documents — recorded, out of subject or unreadable · ESC cardiac rehabilitation
 STILL UNREAD (403).
+
+---
+
+## 2026-12-26 — BRIEF: the smallest sweep ever run, the first all-preprint brief, and a one-observation claim falsified
+
+**SWEEP: title 9, journal 0, shortfall zero on both. ALL NINE ARE PREPRINTS (Research Square, all firstPub
+25 Dec). ZERO MED, ZERO PMC. SAME-DAY MED COUNT 0.**
+**SMALLEST SWEEP THIS ARCHIVE HAS RECORDED (previous minimum 70 unique, 14 Dec) AND THE FIRST DAY ON WHICH EVERY
+CANDIDATE WAS A PREPRINT.** Seven of nine in scope; four published; the two excluded are a breast-cancer
+recurrence study and a lung-cancer imaging model.
+**A BRIEF COMPOSED ENTIRELY OF NON-PEER-REVIEWED WORK IS A DIFFERENT OBJECT FROM THE USUAL ONE, AND SAYING SO IS
+PART OF PUBLISHING IT: the label is in every heading, in the item list, AND IN AN OPENING STATEMENT BEFORE ITEM
+1. The alternative was to publish nothing, and the standing rule is that a day's check is recorded either way.**
+**Merge keyed on DOI or normalised title (the 25 Dec fix): NO DUPLICATION TO CORRECT.**
+
+### FIFTEENTH STAGING READING — AND A ONE-OBSERVATION CLAIM OF MINE FALSIFIED
+
+**25 Dec re-read: MED 5,126 → 5,332 (+206) · PMC 12 → 12 (0) · PPR 940 → 940 (0).**
+**ON 24 DECEMBER THIS PAGE WROTE, of a per-source count standing at zero while another held thousands: "THE
+ANSWER IS THAT THE PER-SOURCE ZERO FILLS EXACTLY AS THE WHOLE-DAY ZEROES DID." THAT WAS A FLAT CLAIM FROM A
+SINGLE OBSERVATION. TODAY FALSIFIES IT: PMC's same-day count for 25 Dec was 12 and IT IS STILL 12.**
+**ONE PER-SOURCE NEAR-ZERO FILLED (23 Dec, 0 → 469). ONE DID NOT (25 Dec, 12 → 12). THAT IS THE WHOLE EVIDENCE
+BASE AND IT SUPPORTS NOTHING.**
+**THE FAULT IS WORTH NAMING BECAUSE THIS ARCHIVE HAS A RULE AGAINST IT: 14 Dec recorded "the cost of
+generalising from two observations"; THIS WAS A GENERALISATION FROM ONE, WRITTEN AS AN ANSWER RATHER THAN AS A
+HYPOTHESIS, AND IT LASTED TWO DAYS. THE CLAIMS THAT HAVE SURVIVED THIS MONTH ARE THE ONES OFFERED WITH THE TEST
+THAT WOULD KILL THEM ATTACHED.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206.**
+**26 Dec baselines: MED 0 · PMC 4 · PPR 331. SAME-DAY MED ZERO FOR THE THIRD TIME (20, 22, 26 Dec); NO MECHANISM
+OFFERED, AND BOTH PREVIOUS WHOLE-DAY ZEROES FILLED OVERNIGHT.**
+
+### PUBLISHED (four items, ALL PREPRINTS)
+
+**1. `10.21203/rs.3.rs-12098542/v1` — CRT vs SUBLINGUAL MICROVASCULAR FLOW IN SEPTIC SHOCK. Single-centre
+prospective longitudinal; CRT and MFI by INCIDENT DARK-FIELD IMAGING measured CONCURRENTLY at 0, 1, 6, 12, 24 h.
+55 PATIENTS, 271 PAIRED OBSERVATIONS, 28-day mortality 29.1%. ChiCTR2500112174.**
+**ρ = −0.220 (−0.351 to −0.083); NO significant correlation between their CONCURRENT CHANGES at any of the four
+intervals; CATEGORICAL AGREEMENT 52.4%, **κ = 0.025 (−0.085 to 0.136)**; κ stayed −0.107 to 0.141 across all
+assessments. **AMONG OBSERVATIONS WITH NORMAL CRT, 47.2% (101/214) HAD ABNORMAL MFI. DISCORDANCE AT LEAST ONCE
+IN 52 OF 55 PATIENTS (94.5%).** MAP and NE dose did NOT improve model fit.**
+**A κ OF 0.025 IS AGREEMENT AT CHANCE — same patients, same moments, concordant answers 52.4% of the time,
+WHICH A COIN WOULD ALSO MANAGE. THE BEDSIDE NUMBER IS THE 47.2%: a clinician reassured by a brisk refill in a
+septic patient is WRONG ABOUT THE MICROCIRCULATION ONE TIME IN TWO.**
+**THE ARCHIVE HOLDS THE TRIAL-LEVEL COUNTERPART: 15 NOVEMBER published `10.1016/j.jcrc.2026.155829`, an SR/MA of
+RANDOMISED TRIALS of resuscitation strategies incorporating PERIPHERAL PERFUSION TARGETS in septic shock — i.e.
+trials that resuscitate to CRT. TODAY'S STUDY SAYS THE THING THOSE TRIALS TARGET DOES NOT TRACK THE THING THEY
+ARE ASSUMED TO BE IMPROVING.**
+**BOTH CAN BE TRUE AND THE RECONCILIATION IS THE INTERESTING PART: CRT CAN BE A GOOD RESUSCITATION TARGET
+WITHOUT BEING A MEASURE OF MICROVASCULAR FLOW — it may work because it integrates cardiac output, skin
+perfusion and vasomotor tone into something that correlates with outcome. THE TRIALS TESTED WHETHER TARGETING IT
+HELPS; THIS STUDY TESTS WHETHER IT MEASURES WHAT PEOPLE SAY IT MEASURES. ONLY THE SECOND IS ANSWERED HERE, IN
+THE NEGATIVE.**
+**SECOND DISCORDANCE PAPER IN TEN DAYS: 16 Dec reported a preprint finding lactate, ScvO2 and the
+venous-arterial CO2 gap discordant. TWO INDEPENDENT GROUPS, TEN DAYS APART, BOTH FINDING THE PERFUSION MARKERS
+OF SEPTIC SHOCK DO NOT AGREE WITH ONE ANOTHER.**
+**LIMITS: single centre, 55 patients, preprint. The MAP/NE null is reported AS a null — with 271 observations it
+is NOT POWERED to exclude a modest contribution from either.**
+
+**2. `10.21203/rs.3.rs-12128979/v1` — ARDS WITH AND WITHOUT COMMON RISK FACTORS ON VV-ECMO. Single centre
+2009–2022, consecutive adults; TWO INVESTIGATORS INDEPENDENTLY ADJUDICATED AETIOLOGY from the complete work-up,
+disagreements by consensus. 801 PATIENTS: 697 (87%) CRF+, 104 (13%) CRF−.**
+**CRF− aetiologies: immune-mediated 34%, malignancy 19%, drug-induced 9.6%, **38% IDIOPATHIC**. More
+immunocompromised (47% vs 18%), LESS prone positioning before ECMO (62% vs 80%), symptom-to-diagnosis 11 [4–30]
+vs 5 [2–8] days. MORTALITY 67% vs 43%; aHR 1.47 (1.11–1.95), and **1.63 (1.21–2.19) AFTER EXCLUDING
+SARS-CoV-2** (n=285, all in CRF+).**
+**THE NUMBER THAT SHOULD CHANGE PRACTICE IS THE 7.7%: despite near-universal CT and lower respiratory sampling,
+IMMUNOLOGICAL, HISTOLOGICAL AND CYTOLOGICAL INVESTIGATIONS CONTRIBUTED TO THE FINAL DIAGNOSIS IN ONLY 22%, 27%
+AND 7.7% OF CRF− PATIENTS. Not useless — MUCH LESS PRODUCTIVE THAN THE EFFORT SUGGESTS, and 38% still end with
+no diagnosis.**
+**THE MORTALITY GAP SURVIVES THE OBVIOUS OBJECTION: a 2009–2022 cohort contains 285 COVID patients, all CRF+,
+and COVID ARDS on ECMO had relatively good survival — EXCLUDING THEM STRENGTHENS THE ASSOCIATION (1.47 → 1.63).
+THE RIGHT SENSITIVITY ANALYSIS, AND IT WAS RUN.**
+**MECHANISM IS PROBABLY TIME AND THE PAPER SUPPLIES THE NUMBER: 11 DAYS vs 5 means these patients arrive at ECMO
+LATER, HAVING BEEN INVESTIGATED RATHER THAN TREATED, BECAUSE THERE WAS NOTHING OBVIOUS TO TREAT. The lower
+pre-ECMO proning rate points the same way.**
+**WHAT IT CANNOT ESTABLISH IS WHETHER THE PHENOTYPE OR THE DELAY IS THE PROBLEM — 43% had a named
+treatable-or-semi-treatable cause found. The conclusion ASKS FOR systematic multidisciplinary strategies rather
+than claiming they work.**
+
+**3. `10.21203/rs.3.rs-12114290/v1` — FUROSEMIDE 20 vs 40 mg, TARGET TRIAL EMULATION, MIMIC-IV v3.1 2008–2022.
+9,617 PATIENTS (8,331 at 20 mg, 1,286 at 40 mg); 7,208 OUTCOMES CLASSIFIED. Treatment-overlap + inverse
+probability of OBSERVATION weights. SUBSEQUENT CARE UNRESTRICTED.**
+**Response ≥600 mL/6 h: 73.01% vs 78.91%, DIFFERENCE 5.90 pp (2.96–8.72). Mean output +230 mL (180–277). Repeat
+dosing similar. 24-h HYPOKALAEMIA 12.40% vs 16.36%, DIFFERENCE 3.96 pp (1.44–6.20).**
+**SIX MORE RESPONSES AND FOUR MORE HYPOKALAEMIAS PER HUNDRED — NEARLY THE SAME MAGNITUDE IN OPPOSITE DIRECTIONS,
+WHICH IS THE USEFUL FORM OF THE RESULT: THE DOSE CHOICE TRADES A DIURESIS YOU WANTED FOR AN ELECTROLYTE PROBLEM
+YOU WILL HAVE TO FIX.**
+**THE SENTENCE THAT DEFINES ITS HONESTY: "EXTREME ASSUMPTIONS FOR 1,077 UNRESOLVED OUTCOMES COULD REVERSE THE
+RESPONSE DIFFERENCE." VERY FEW PAPERS TELL YOU THE CONDITIONS UNDER WHICH THEIR RESULT DISAPPEARS.**
+**"SUBSEQUENT CARE WAS UNRESTRICTED" — everything after the first dose is outside the comparison. This estimates
+the effect of an INITIAL DOSE CHOICE UNDER REAL SUBSEQUENT CARE: the clinically relevant question AND the one
+most exposed to confounding by indication.**
+**UNDER-NOTICED FINDING: "BOTH CREATININE TESTING AND DETECTED RISES WERE MORE FREQUENT AFTER 40 mg." TESTING AND
+DETECTION MOVE TOGETHER — the observation-process problem this archive has reported FOUR TIMES this month, most
+recently 24 Dec (nursing documentation, +0.07 AUROC). A RISE DETECTED MORE OFTEN BECAUSE IT IS LOOKED FOR MORE
+OFTEN IS NOT A RISE THAT HAPPENS MORE OFTEN, AND THIS PAPER REPORTS BOTH QUANTITIES RATHER THAN CONFLATING
+THEM.**
+
+**4. `10.21203/rs.3.rs-11842511/v1` — ESKETAMINE-BASED OPIOID-SPARING INDUCTION, RCT. Single centre, PATIENT-
+AND ASSESSOR-BLINDED, ASA I–II, DAY-CASE HYSTEROSCOPY. 222 randomised, 215 analysed. ChiCTR2500105868.**
+**CONTROL: propofol 1.5–2 mg/kg + REMIFENTANIL 1 µg/kg. ESKETAMINE ARM: esketamine 0.2 mg/kg + propofol
+1.5–2 mg/kg + REMIFENTANIL 0.5 µg/kg.**
+**Induction hypotension 31.5% vs 61.7%, RR 0.51 (0.37–0.70); maintenance 42.6% vs 67.3%, RR 0.63 (0.49–0.82);
+EPHEDRINE 19.4% vs 69.2%; ATROPINE 5.6% vs 26.2%; lower pain at all time points; rescue analgesia 9.3% vs 26.2%;
+QoR-15 138.5 vs 131.0. No severe adverse events.**
+**THE EFFECT IS LARGE, THE TRIAL IS PROPERLY BLINDED AND RANDOMISED, AND THE CONCLUSION ATTRIBUTES IT TO THE
+WRONG NUMBER OF INTERVENTIONS: THE ESKETAMINE ARM RECEIVED ESKETAMINE **AND HALF THE REMIFENTANIL**.
+REMIFENTANIL AT 1 µg/kg IS ITSELF A MAJOR CAUSE OF INDUCTION HYPOTENSION, SO HALVING IT WOULD BE EXPECTED TO
+REDUCE HYPOTENSION ON ITS OWN, AND THIS DESIGN CANNOT SEPARATE THAT FROM ESKETAMINE'S SYMPATHOMIMETIC EFFECT.**
+**THE PAPER'S OWN TITLE SAYS "OPIOID-SPARING", WHICH IS ACCURATE AND IS THE FINDING. THE READING TO AVOID IS
+"ESKETAMINE HALVES INDUCTION HYPOTENSION."**
+**CONTROL-ARM EVENT RATE WORTH PAUSING ON: 61.7% IN ASA I–II DAY-CASE PATIENTS, a consequence of the composite
+definition (>20% MAP fall OR MAP <65) AND of 1 µg/kg remifentanil in healthy outpatients. 69.2% OF CONTROL
+PATIENTS NEEDED A VASOPRESSOR FOR AN ELECTIVE DAY-CASE PROCEDURE — ITSELF THE FINDING THE TRIAL HALF-REPORTS.**
+**DIRECT COMPARISON WITH WHAT THE ARCHIVE HOLDS, AND IT FAVOURS THE EARLIER PAPER: 7 DECEMBER published
+`10.1111/anae.70470`, an RCT in adults ≥80 comparing propofol, remimazolam and etomidate — POST-INDUCTION
+HYPOTENSION 39% / 13% / 19%. THAT TRIAL CHANGED ONE VARIABLE AND ATTRIBUTED ITS EFFECT TO THAT VARIABLE. THIS
+ONE CHANGED TWO. BOTH HALVED HYPOTENSION; ONLY ONE CAN SAY WHAT HALVED IT.**
+
+### DEDUPE — `held_check.py` FIRST, THEN EIGHT GREPS OPENED BY HAND
+
+**All four tested: NOT HELD.** capillary refill → **15 NOVEMBER AS A PUBLISHED ITEM** (peripheral perfusion
+targets SR/MA) · induction hypotension → **7 DECEMBER AS A PUBLISHED ITEM** (propofol/remimazolam/etomidate in
+≥80s) · esketamine → 12 Dec, a DIFFERENT question (POD prevention) · sublingual → 16 Nov, PROSE only ·
+microvascular flow, furosemide, loop diuretic, "without a common risk factor" → NOTHING ANYWHERE.
+
+### VERIFICATION
+
+**`verify_page.py` failed once (reported body line 17; the raw long lines were 16 and 18 — THE OFF-BY-ONE,
+SIXTH DAY RUNNING). THE WHOLE BLOCKQUOTE WAS READ FIRST AND REWRAPPED AT ~95 rather than patched. SECOND RUN
+PASS. Custom checks: nested emphasis 0 · blockquote list markers 0 · triple asterisks 0 · raw over-long 0 —
+all clean on the first pass this time.**
+**EVERY IDENTIFIER ON THE PAGE WAS READ FROM A RECORD IN THIS SESSION.**
+
+**STILL OUTSTANDING:** **MEASURE `respir investig` AND `j am coll cardiol` for `JOURNALS_GUIDANCE`, then
+IMPLEMENT with the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec, `--recall-test` before
+and after — STILL NOT DONE; THE QUESTION HAS BEEN PENDING WITH THE USER FOR EIGHT DAYS** · **PORT THE FIXED
+MERGE KEY INTO `sweep_brief.sh`** · **OBTAIN the HCM Expression of Concern, the neonatal PH letter, the JRS 13
+Clinical Questions, the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **PUBLISH OR
+DECIDE the JACC HCM deposit** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER
+EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE
+TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS
+abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion
+guideline** · **TRIAGE EUROPOCUS** · leads: `10.26502/acc.0114`, `10.5863/jppt-25-00122`, `10.7717/peerj.22025`,
+`10.1055/a-3027-1091`, `10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec, the
+Heart Rhythm calcitonin/POAF paper, the Crit Care thromboelastography review, TETRiS (queued since 29 Oct), the
+`Respir Care` EIT PEEP study, the `Aust Crit Care` financial-toxicity review, and from today the anaemia/AKI,
+geriatric-assessment and dexmedetomidine-shivering preprints · ESC cardiac rehabilitation STILL UNREAD (403) ·
+**REWRITE the randomisability claim with all four constraints** · weak-self-naming FP class · ESC next look
+early January · `lancet` substring admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record`
+wording · European landiolol Delphi.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
