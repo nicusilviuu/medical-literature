@@ -12953,3 +12953,130 @@ wording · European landiolol Delphi.
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-26 — GUIDELINES WATCH: the overdue journal measurement, run — and the holdings test has a second blind spot
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.** pubType route 16–26 Dec: 64 (shortfall 0); title route 20
+(shortfall 0); **NOT ONE RECORD IN EITHER RAW SET CARRIES TODAY'S INDEX DATE**, matching this morning's same-day
+MED count of 0. **SO THE DAY WENT ON THE MEASUREMENT OUTSTANDING SINCE 19 DECEMBER.**
+
+### THE TWO CANDIDATE JOURNALS, MEASURED OVER THE WATCH'S WHOLE LIFETIME (28 Aug – 26 Dec, 121 days)
+
+**Title route's EXACT title-phrase block crossed with each journal; ALL 19 RETURNED RECORDS READ.**
+
+| journal | records / 121 d | guidance docs | held | UNHELD guidance |
+|---|---|---|---|---|
+| *J Am Coll Cardiol* | **16** | ~11 | **6** | **5** |
+| *Respir Investig* | **3** | 2 | **1** | **1** |
+
+**JACC costs about ONE RECORD A WEEK and FIVE OF SIXTEEN ARE NOT GUIDANCE AT ALL** — a lipid cohort study, an
+editorial, a commentary ("Does This Guideline Travel?"), and TWO PAPERS ON LARGE LANGUAGE MODELS in
+guideline-directed therapy. Its guidance is heavily CARDIOLOGY-PREVENTION (lipid-lowering, exercise
+prescriptions, nutrition), at the edge of subject or outside it.
+***Respir Investig* COSTS THREE RECORDS IN FOUR MONTHS**, two of them JRS guidelines, one a letter on "the value
+of simplicity in clinical practice guidelines". NEGLIGIBLE COST; SMALL, ADJACENT GAIN.
+
+### THE FINDING LARGER THAN THE RESULT — `held_check.py` HAS A SECOND BLIND SPOT OF THE SAME SHAPE
+
+**TESTED BY DOI WITH `held_check.py`: EIGHT OF NINE "NOT HELD". TESTED BY NORMALISED TITLE AGAINST EVERY ITEMS
+BLOCK: SIX OF SIXTEEN HELD. THE DIFFERENCE IS CO-PUBLICATION.**
+| document | held under | reads as, under the JACC DOI |
+|---|---|---|
+| 2026 perioperative cardiovascular management guideline | *Circulation* deposit, 30 Sept | **not held** |
+| 2026 primary prevention guideline | *Circulation* deposit, 11 Dec | **not held** |
+| 2026 HCM guideline | *Circulation* deposit, 16 Dec | **not held** |
+**THE ARCHIVE ALREADY KNEW GUIDANCE IS DEPOSITED ACROSS JOURNALS — the EACTS/STS/AATS tMCS guideline was found on
+24 Dec to sit in FOUR journals — BUT HAD NOT FOLLOWED THAT THROUGH TO THE HOLDINGS TEST IT BUILT THREE DAYS
+EARLIER.**
+**`held_check.py`, written 21 Dec to stop the archive reading its own NOTES as holdings, ANSWERS "IS THIS
+IDENTIFIER HELD" WHEN THE QUESTION THAT MATTERS IS "IS THIS DOCUMENT HELD". MEASURED TODAY, THE GAP BETWEEN
+THOSE TWO QUESTIONS IS THE DIFFERENCE BETWEEN EIGHT MISSING DOCUMENTS AND TWO. IT NEEDS A TITLE MODE, AND UNTIL
+IT HAS ONE EVERY CO-PUBLISHED GUIDANCE DOCUMENT WILL READ AS A GAP.**
+**THIS SHARPENS THE 24 DECEMBER FINDING RATHER THAN UNDOING IT: the JACC HCM deposit WAS genuinely discarded by
+the scope filter (established with the filter's own code, and that stands) — BUT THE DOCUMENT WAS NEVER MISSING,
+because its Circulation deposit was published here on 16 Dec. WHAT THE FILTER COST WAS THE SECOND DEPOSIT, NOT
+THE GUIDELINE. The 24 Dec page said the deposit was not held: TRUE OF THE DEPOSIT, MISLEADING ABOUT THE
+DOCUMENT.**
+
+### TWO DOCUMENTS THE MEASUREMENT ACTUALLY RECOVERED
+
+**1. `10.1016/j.jacc.2026.11.127` — ACC SCIENTIFIC STATEMENT, PHARMACOLOGIC MANAGEMENT OF MYOCARDIAL INFARCTION,
+firstPub 17 Dec, idate 18 Dec. Typed `['Review','Journal Article']` — **NOT `Practice Guideline`**, which is why
+no route reached it. NOT HELD.**
+**The phrase marking it as a 2026 document is "TRANSITION FROM FIXED REGIMENS TOWARD INDIVIDUALIZED CARE", and
+the drug list shows what that means: BETA-BLOCKER THERAPY GUIDED BY EJECTION FRACTION AND CLINICAL STABILITY
+rather than given to everyone, plus SGLT2 INHIBITORS, GLP-1 RECEPTOR AGONISTS AND COLCHICINE alongside the
+classical post-infarction drugs.**
+**TWO ITEMS BELONG TO THIS WATCH DIRECTLY: BLOOD TRANSFUSION STRATEGIES and PROCEDURAL ANTICOAGULATION.**
+**WHAT STOPS IT BEING A GUIDELINE IS ITS OWN TYPE: a scientific statement with "practical consensus
+recommendations", NO classes or levels in the abstract — and the evidence gaps it names (antithrombotic
+selection and duration, cardiometabolic timing, under-represented populations) ARE THE GAPS THAT WOULD PREVENT
+GRADING. OBTAIN LIST.**
+
+**2. `10.1016/j.resinv.2026.101542` — JRS GUIDELINE FOR DRUG-INDUCED LUNG DISEASE, firstPub 19 Nov, IDATE 20 NOV
+— THIRTY-SIX DAYS BEFORE THIS WATCH FOUND IT. Typed `['Journal Article']`. NOT HELD.**
+**THIS ARCHIVE NEEDED IT YESTERDAY AND DID NOT HAVE IT: the 25 Dec brief reported 801 VV-ECMO patients in which
+DRUG-INDUCED LUNG INJURY WAS 9.6% OF THE ARDS CASES WITH NO COMMON RISK FACTOR, with immunology/histology/
+cytology contributing to diagnosis in 22%/27%/7.7%. HERE IS A NATIONAL SOCIETY'S GUIDANCE ON EXACTLY THAT
+DIAGNOSIS, PUBLISHED FIVE WEEKS EARLIER AND NOT HELD.**
+**THE CLINICALLY DECISIVE SENTENCE IS ABOUT EXCLUSION, NOT DETECTION: diagnosis "requires careful exclusion of
+other causes, especially respiratory infections, heart failure, and progression of the underlying disease" — SO
+DLI IS A DIAGNOSIS OF EXCLUSION, AND THE ECMO COHORT'S 38% IDIOPATHIC FRACTION IS WHAT THAT LOOKS LIKE WHEN THE
+EXCLUSION CANNOT BE COMPLETED.**
+**CAUSATIVE AGENTS ARE WHERE CRITICAL CARE MEETS ONCOLOGY: IMMUNE CHECKPOINT INHIBITORS and MOLECULAR TARGETED
+DRUGS alongside anticancer, antimicrobial and antirheumatic agents. A patient arriving in an ICU with bilateral
+infiltrates on a checkpoint inhibitor NOW HAS A NAMED PATHWAY: STOP THE DRUG, GLUCOCORTICOIDS BY SEVERITY,
+RESPIRATORY SUPPORT. DAD is the phenotype that matters (severe failure, poor response, fibrosis, high
+mortality).**
+**LIMIT: an abstract summarising a guideline — NO grading system named, NO thresholds. OBTAIN LIST beside the JRS
+PH guideline published here yesterday.**
+
+### A SENTENCE WRITTEN TWO DAYS AGO IS NO LONGER TRUE
+
+**24 Dec said of the JACC HCM deposit: "the Expression of Concern attaches to the Circulation deposit only, so a
+reader arriving through JACC sees no flag at all." TRUE WHEN WRITTEN, NOW FALSE.**
+**`10.1016/j.jacc.2026.12.020` was firstPub 23 Dec and INDEXED 25 DECEMBER — THE DAY AFTER THAT PAGE. Its index
+record carries an `Erratum for` link naming `J Am Coll Cardiol. 2026 Dec 14;88(24S):e4093-e4172. doi:
+10.1016/j.jacc.2026.10.060`. BOTH DEPOSITS ARE NOW FLAGGED. A NOTICE SAYING SO WAS ADDED TO THE 24 DEC PAGE.**
+**AND THE SAME LESSON TWICE ON ONE PAIR OF DOCUMENTS: the Circulation notice is typed `Expression of Concern`,
+the JACC notice `Published Erratum` — THE SAME NOTICE, TWO DEPOSITS, TWO PUBLICATION TYPES, exactly as the
+guideline itself is `Review` in one journal and `Practice Guideline` in the other. PUBLICATION TYPE IS A
+PROPERTY OF THE DEPOSIT, NOT OF THE DOCUMENT.**
+
+### DECISIONS, AND WHAT IS NOT DECIDED
+
+- **`respir investig`: ACCEPT for the title route's COLLECTION clause.** 3 records / 121 days, two national
+  guidelines, one unheld. **COST NOTHING, GAIN ONE DOCUMENT A QUARTER. IT DOES NOT FIX THE pubType ROUTE** —
+  both JRS guidelines are typed `['Journal Article']` alone.
+- **`j am coll cardiol`: ACCEPT, WITH THE COST STATED.** 16 records, 5 not guidance, much of the guidance at the
+  edge of subject. **THE CASE IS NOT VOLUME BUT CO-PUBLICATION: a journal carrying AHA and ACC guidelines in
+  parallel with Circulation IS A SECOND CHANCE AT EVERY DOCUMENT IN THAT SERIES, and a second chance is worth
+  five commentaries a quarter.**
+- **NOTHING IMPLEMENTED. `scope_filter.py` and `guidance_title.sh` UNCHANGED; the recall test NOT RUN. THE
+  MEASUREMENT IS WHAT WAS OUTSTANDING; THE EDIT IS A SEPARATE DECISION AND REMAINS PENDING WITH THE USER —
+  EIGHT DAYS.**
+
+### VERIFICATION — THE WHOLE FILE WAS REFLOWED RATHER THAN PATCHED
+
+**`verify_page.py` reported SIX over-long lines. After five days of patch-then-rebreak (22 and 25 Dec both saw a
+flattening edit JOIN lines and re-break the page), THE WHOLE FILE WAS REFLOWED PROGRAMMATICALLY to ≤95 chars for
+prose and blockquote lines, leaving front matter, headings, tables, list items, link lines and the `<em>` method
+note untouched. SECOND RUN PASS, AND ALL THREE CUSTOM CHECKS CLEAN (nested 0, blockquote list markers 0, triple
+asterisks 0, raw over-long 0).**
+**RULE: WHEN A PAGE REPORTS MORE THAN TWO OVER-LONG LINES, REFLOW THE FILE — DO NOT PATCH LINE BY LINE.**
+**Every identifier on the page was read from a record in this session.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **ADD A TITLE MODE TO `held_check.py` — today's measurement shows the DOI mode
+alone overstates gaps by a factor of four on co-published guidance** · **IMPLEMENT `respir investig` and
+`j am coll cardiol` with the three journals accepted 19 Dec and the `stroke` TERM measured 20 Dec,
+`--recall-test` before and after — THE MEASUREMENT IS NOW DONE AND ONLY THE EDIT REMAINS; PENDING WITH THE USER
+EIGHT DAYS** · **OBTAIN the ACC MI statement, the JRS drug-induced lung disease guideline, the JRS PH guideline's
+13 Clinical Questions, the HCM Expression of Concern, the neonatal PH letter, the tubeless selection criteria** ·
+**WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other unheld JACC guidance documents (lipid-lowering
+strategies `10.1016/j.jacc.2026.10.067`, exercise prescriptions `10.1016/j.jacc.2026.09.008`, resistant
+hypertension pathway `10.1016/j.jacc.2026.08.028`) — all cardiology-prevention, subject boundary not yet
+ruled** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES
+WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early
+January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC
+thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC
+cardiac rehabilitation STILL UNREAD (403).
