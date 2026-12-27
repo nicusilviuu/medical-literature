@@ -13246,3 +13246,94 @@ wording · European landiolol Delphi.
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-27 — GUIDELINES WATCH: WHO HAS PUBLISHED SEPSIS GUIDELINES, AND THE HOLDINGS TEST CANNOT SEE THEM
+
+**pubType route 17–27 Dec: 65 (shortfall 0); title route 20 (shortfall 0). FOUR records carry today's index
+date — ONE IN SUBJECT, THREE NOT.**
+
+### `WHO guidelines on the clinical management of sepsis` — PMID 43239918, NO DOI
+
+**World Health Organization, Geneva. SERIES: "WHO Guidelines Approved by the Guidelines Review Committee".
+ISBN 9789240127425. Year 2026. INDEXED 27 DEC. Typed `['Practice Guideline','Review']`. NO DOI, NO JOURNAL, NO
+AUTHOR LIST — THE RECORD IS A MONOGRAPH, NOT A JOURNAL ARTICLE. `bookOrReportDetails` read from the record.**
+**FOUND BY THE pubType ROUTE ONLY; the title route cannot see it BECAUSE IT HAS NO JOURNAL and so matches no
+entry on the guidance journal list.**
+**SCOPE: adults AND children; "health workers and health service managers across diverse settings, INCLUDING
+PRIMARY CARE, emergency services, hospital wards and critical care units"; FIRST 48 HOURS of inpatient care;
+APPLICABLE IRRESPECTIVE OF PATHOGEN. Domains: IV fluid resuscitation, blood transfusion strategies,
+fluid-responsiveness monitoring, vasopressor therapy, adjunctive treatments, blood cultures.**
+**THREE NAMED RECOMMENDATIONS: AVOID HYDROXYETHYL STARCH · NORADRENALINE OVER DOPAMINE (adults, septic shock,
+inadequate fluid response) · "THE APPROPRIATE USE OF CORTICOSTEROIDS".**
+**THE MOST STRIKING THING IS HOW FEW THERE ARE AND HOW OLD THEY ARE: starch settled since 2012, noradrenaline
+over dopamine since 2010, and "appropriate use of corticosteroids" IS NOT A RECOMMENDATION IN THE USUAL SENSE —
+IT IS A POINTER TO A SECTION. A READER EXPECTING WHO TO ARBITRATE THE OPEN QUESTIONS WILL NOT FIND THEM
+ARBITRATED.**
+**THAT IS NOT A CRITICISM ONCE YOU READ WHO IT IS FOR. THE ARCHIVE HOLDS SIX SSC DOCUMENTS (2026 adult and
+paediatric guidelines 1 Sept · hospitalist highlights 23 Oct · German Sepsis Society comparison AND
+persistent-hypoperfusion critique 10 Nov · dissenting opinion in the 13 Oct brief). SECONDARY REPORTING PUTS THE
+2026 ADULT SSC AT 129 STATEMENTS, 46 NEW (labelled as secondary on the page; the SSC abstract was NOT re-read
+today). **WHERE SSC TELLS AN ICU WHAT TO DO IN 129 STATEMENTS, WHO TELLS A DISTRICT HOSPITAL WHAT NOT TO DO IN
+THREE.****
+**THE DELIBERATE OMISSION IS THE MOST CONSEQUENTIAL EDITORIAL CHOICE: SPECIFIC ANTIMICROBIAL REGIMENS ARE NOT
+ADDRESSED, because of "individual patient characteristics and local antimicrobial resistance patterns". A SEPSIS
+GUIDELINE THAT NAMES NO ANTIBIOTIC IS A DEPARTURE FROM THE ENTIRE HOUR-1-BUNDLE TRADITION — AND AN ADMISSION
+THAT THE MOST TIME-CRITICAL INTERVENTION IN SEPSIS CANNOT BE SPECIFIED GLOBALLY. A SUBSTANTIVE POSITION, NOT A
+GAP.**
+**IT ANSWERS A QUESTION THIS ARCHIVE RECORDED TEN DAYS AGO: the 17 Dec brief held
+`10.1016/j.jcrc.2026.155865`, "What constitutes a low-resource setting in the 2026 Surviving Sepsis Campaign
+guidelines?" WHO'S DOCUMENT IS WRITTEN FROM THE OTHER END OF THAT QUESTION — equity and resource use in its
+closing sentence, and an assumed setting with "LIMITED STAFFING AND DIAGNOSTIC CAPACITY".**
+**WHAT CANNOT BE ASSESSED: the recommendation set itself. NO GRADING SYSTEM NAMED, NO RECOMMENDATION COUNT, NO
+EVIDENCE CERTAINTY. This watch has spent the month counting grade profiles (CHEST 7 with none strong; AMIB 6
+strong of 26) AND FOR THIS DOCUMENT NONE OF IT IS IN REACH. TOP OF THE OBTAIN LIST.**
+
+### TWO METHODOLOGICAL NOTES
+
+**(1) A WEB SEARCH CANNOT CONFIRM THE PUBLICATION THE INDEX REPORTS.** Searching returns a **JANUARY 2024 WHO
+ANNOUNCEMENT THAT IT WAS DEVELOPING** global sepsis guidance — matching this document's scope — AND NOTHING
+CONFIRMING THE FINAL GUIDELINE HAS APPEARED. **THE INDEX RECORD IS THE PRIMARY EVIDENCE AND IT IS STRONG: an
+ISBN, a named publisher, and MEMBERSHIP OF THE SERIES THAT MARKS PASSAGE THROUGH WHO'S GUIDELINES REVIEW
+COMMITTEE. THE ABSENCE OF SECONDARY CONFIRMATION IS REPORTED AS ABSENCE AND NOT TREATED AS EVIDENCE AGAINST THE
+RECORD** — which is the failure mode this archive has on file in the OPPOSITE direction.
+
+**(2) `held_check.py` CANNOT TEST THIS DOCUMENT AT ALL — IT HAS NO DOI. Dedupe was done by NORMALISED TITLE
+against every items block, the method that exposed the co-publication problem yesterday. THIRD BLIND SPOT IN
+SEVEN DAYS:**
+| found | blind spot | cost |
+|---|---|---|
+| 21 Dec | grepping whole files counts a note about an ABSENT document as a holding | four wrong "already held" claims |
+| 26 Dec | matching ONE deposit's DOI misses the same document under ANOTHER's | eight gaps reported where two existed |
+| **27 Dec** | **matching DOIs cannot address a document that HAS none** | **WHO guidance untestable** |
+**NONE OF THE THREE IS A CODING ERROR; EACH IS THE TOOL ANSWERING A NARROWER QUESTION THAN THE ONE BEING ASKED.
+IT ANSWERS "IS THIS IDENTIFIER IN AN ITEMS BLOCK"; THE WATCH NEEDS "IS THIS DOCUMENT HELD". REMEDY FOR BOTH THE
+SECOND AND THIRD: MATCH ON NORMALISED TITLE AS WELL AS IDENTIFIER, AND ACCEPT A PMID OR ISBN WHERE NO DOI
+EXISTS. ESTABLISHED BY MEASUREMENT ON TWO CONSECUTIVE DAYS; RECORDED, NOT IMPLEMENTED.**
+
+### RECORDED AND NOT REPORTED
+
+Three further records carry today's index date, NONE in subject: a guide to home environments for aging with
+vision loss (`10.1016/j.apmr.2026.10.015`, `Practice Guideline`, ZERO abstract) · operative hysteroscopy
+guidelines from the French college (`10.1016/j.ejogrb.2026.115608`) · a menopausal hormone therapy position
+statement from the Italian Society of Gynecology of the Third Age (`10.1016/j.ejogrb.2026.115607`). **All
+recorded with identifiers so they are dedupe-visible; none characterised beyond title and type.**
+
+### VERIFICATION — THE NEW TOOL USED FOR THE FIRST TIME ON A WATCH PAGE
+
+**`reflow_page.py`, added this morning, took raw lines over 111 from NINETEEN to THREE (111 lines differ) and
+`verify_page.py` PASSED. THE THREE REMAINING ARE TABLE ROWS, WHICH THE TOOL DELIBERATELY LEAVES ALONE AND WHICH
+`verify_page.py` EXEMPTS — CHECKED RATHER THAN ASSUMED. Custom checks: nested emphasis 0, blockquote list
+markers 0, triple asterisks 0.**
+**Every identifier on the page was read from a record in this session.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **OBTAIN THE WHO SEPSIS GUIDELINE FULL TEXT — now top of the list; it is a WHO
+publication rather than a journal article, so try who.int and the ISBN** · **GIVE `held_check.py` A TITLE MODE
+AND PMID/ISBN SUPPORT** · **IMPLEMENT the five accepted journals and the `stroke` TERM, `--recall-test` before
+and after — ALL MEASUREMENTS DONE; PENDING WITH THE USER NINE DAYS** · **WORK THE ELEVEN BACKLOG DOCUMENTS** ·
+**OBTAIN the ACC MI statement, the two JRS guidelines, the HCM Expression of Concern, the neonatal PH letter,
+the tubeless selection criteria, the ISTH thrombophilia recommendations, the CHEST reversal guideline** ·
+**DECIDE the three other unheld JACC guidance documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL
+DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39
+DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER
+counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP
+CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD (403).
