@@ -13080,3 +13080,169 @@ WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN TH
 January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC
 thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC
 cardiac rehabilitation STILL UNREAD (403).
+
+---
+
+## 2026-12-27 — BRIEF: four large RCTs of high-dose protein pool to RR 1.07 for death, and a MEDLINE zero that did not fill
+
+**SWEEP: title 67, journal 15, shortfall zero on both. 72 DISTINCT PAPERS (fixed key agrees with the old
+DOI-only key; overcount avoided 0). ALL 72 MEDLINE — zero PMC, zero preprints. ONE record with no DOI.
+14 zero-abstract. Filter kept all 72; 54 records with abstract >1,300 read by title.**
+
+### SIXTEENTH STAGING READING — A WHOLE-SOURCE MEDLINE ZERO THAT DID NOT FILL
+
+**26 Dec re-read: MED 0 → 0 (0) · PMC 4 → 1 (−3) · PPR 331 → 331 (0).**
+**ON 20 DEC A SAME-DAY MED ZERO BECAME 3,743 OVERNIGHT; ON 22 DEC ANOTHER BECAME 6,721. TODAY THE THIRD ONE
+STAYED AT ZERO, and PMC went DOWN rather than up.**
+**SO: WHOLE-SOURCE ZEROES — TWO FILLED, ONE NOT. PER-SOURCE NEAR-ZEROES — ONE FILLED (23 Dec, 0→469), ONE
+UNCHANGED (25 Dec, 12→12), ONE SHRUNK (26 Dec, 4→1).**
+**YESTERDAY THIS PAGE WITHDREW A CLAIM MADE ON 24 DECEMBER FROM A SINGLE OBSERVATION. TODAY'S READING IS THE
+REASON THAT WITHDRAWAL WAS RIGHT RATHER THAN MERELY CAUTIOUS. NO MECHANISM OFFERED FOR ANY OF IT.**
+**THE WEEKDAY EXPLANATION IS AVAILABLE AND IS NOT ADOPTED: the archive RETRACTED exactly that inference on
+20 December, when a Sunday MED zero was explained by the weekend and falsified next morning. 26 and 27 Dec are
+a Saturday and a Sunday AND NOTHING FOLLOWS FROM THAT WITHOUT MEASUREMENT.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206, 0.**
+**27 Dec baselines: MED 1,934 · PMC 3 · PPR 75.**
+
+### PUBLISHED (four items, three landing against documents the archive already holds)
+
+**1. `10.1016/j.jcrc.2026.155871` — HIGH-DOSE PROTEIN META-ANALYSIS, J Crit Care, firstPub 25 Dec, idate 27 Dec.
+INCLUSION THRESHOLD: RANDOMISED TRIALS OF ≥500 ADULT CRITICALLY ILL PATIENTS. FOUR TRIALS, 6,133 PATIENTS
+(3,040 vs 3,093).**
+**MORTALITY 895/3040 (29.4%) vs 851/3093 (27.5%), RR 1.07 (1.04–1.10), **I² = 0%**, p = 0.007. SENSITIVITY
+EXCLUDING THE ONLY SINGLE-CENTRE RCT: RR 1.07 (1.02–1.12), I²=0%, p=0.03; confirmed again when adding RCTs
+>200.**
+**THE DESIGN CHOICE GIVES IT ITS WEIGHT: the ≥500 threshold EXCLUDES THE SMALL POSITIVE TRIALS THAT HAVE DRIVEN
+PROTEIN RECOMMENDATIONS FOR TWO DECADES, so the pooled estimate CANNOT BE A SMALL-STUDY ARTEFACT. AN I² OF ZERO
+ACROSS FOUR LARGE TRIALS IS UNUSUAL ENOUGH TO STATE TWICE: THE TRIALS AGREE.**
+**THE EFFECT IS SMALL IN ABSOLUTE TERMS: 1.9 pp, NNH ≈ 50. THE INTERVAL LOOKS PRECISE BECAUSE THE DENOMINATOR IS
+LARGE, NOT BECAUSE THE EFFECT IS BIG. WHAT MAKES IT CONSEQUENTIAL IS THE DIRECTION: A SUPPORTIVE THERAPY GIVEN
+ON THE ASSUMPTION THAT MORE IS BETTER, AND FOUR LARGE TRIALS SAY MORE IS WORSE.**
+**MECHANISM NOT IN THE ABSTRACT AND NOT CLAIMED. AKI AND RRT WERE EXTRACTED BUT NOT REPORTED IN THE ABSTRACT —
+FIRST THING TO LOOK FOR IN THE FULL TEXT.**
+**FIRST PROTEIN-NUTRITION ITEM THIS ARCHIVE HAS CARRIED, AND IT ARRIVES AS A NEGATIVE. The 15 Dec SFAR nutrition
+recommendations and the 30 Sept perioperative/critical-care nutrition document are both held; NEITHER IS
+RECONSIDERED BY 6,133 PATIENTS ON ITS OWN, but a recommendation to give MORE protein is now a recommendation
+AGAINST FOUR LARGE RANDOMISED TRIALS.**
+
+**2. `10.1016/j.jclinane.2026.112419` — HIP FRACTURE ORIF BY ANAESTHESIA TYPE, J Clin Anesth, firstPub 26 Dec.
+ACS-NSQIP 2010–2022. 155,677 PATIENTS: SPINAL 35,574 (22.9%), GENERAL 120,103 (77.1%). Multivariable Cox.**
+**NO 30-DAY MORTALITY DIFFERENCE (P = 0.12). Adjusted: reoperation HR 0.83 (0.79–0.87) · **DVT HR 0.57
+(0.52–0.63)** · **STROKE HR 0.55 (0.48–0.63)** · MI HR 0.89 (0.82–0.96). PE no difference (P=0.64).**
+**THE ARCHIVE PUBLISHED THE FRAMING RECOMMENDATIONS TWELVE DAYS AGO AND THE COMPARISON CUTS BOTH WAYS. ICAROS
+(`10.1111/anae.70465`, 15 Dec): pooled RCTs in 9,749 patients gave AKI OR 0.54, PNEUMONIA 0.56, **DVT OR 0.26
+(0.14–0.48)**, blood loss −109 mL, four on HIGH-CERTAINTY evidence. **MORTALITY APPEARED ONLY IN THE
+OBSERVATIONAL ARM — 1.4 MILLION PATIENTS, 30-DAY OR 0.93 (0.88–0.98) — AND THE 15 DEC PAGE CALLED THAT "WHAT
+RESIDUAL CONFOUNDING LOOKS LIKE AT THAT SAMPLE SIZE."**
+**TODAY'S INDEPENDENT 155,677-PATIENT OBSERVATIONAL COHORT DOES NOT REPRODUCE THE MORTALITY FINDING: P = 0.12.
+THAT IS THE USEFUL RESULT — IT SUPPORTS THE READING THAT THE 1.4-MILLION SIGNAL WAS AN ARTEFACT OF POOLING
+RATHER THAN A REAL EFFECT THE TRIALS WERE TOO SMALL TO FIND. THE 15 DEC SCEPTICISM HAS BEEN TESTED AGAINST NEW
+DATA AND HELD.**
+**ON DVT THE DISCREPANCY RUNS THE SURPRISING WAY: RANDOMISED OR 0.26 vs OBSERVATIONAL HR 0.57 — THE RANDOMISED
+ESTIMATE IS MORE THAN TWICE AS LARGE, THE REVERSE OF THE USUAL PATTERN. Caution on both: 9,749 patients give a
+wide interval, and thromboprophylaxis practice 2010–2022 changed enormously.**
+**THE STROKE FINDING IS NEW AND TO BE TREATED MOST SCEPTICALLY: HR 0.55 is not an outcome the randomised
+evidence addresses, and stroke after hip fracture is STRONGLY CONFOUNDED BY THE REASON A PATIENT GOT GENERAL
+ANAESTHESIA — AF, prior cerebrovascular disease, inability to cooperate with a block. The paper adjusts for ASA,
+heart failure and renal failure; IT CANNOT ADJUST FOR THE JUDGEMENT THAT PUT A PATIENT UNDER GA.**
+
+**3. `10.1016/j.jclinane.2026.112421` — INTERMITTENT THETA-BURST STIMULATION AND POSTOPERATIVE DELIRIUM, RCT,
+J Clin Anesth, firstPub 26 Dec. SINGLE-CENTRE, PATIENT- AND OUTCOME-ASSESSOR-BLINDED, SHAM-CONTROLLED. iTBS to
+the DLPFC BOTH BEFORE INDUCTION AND 30 MIN AFTER EXTUBATION. 152 ELDERLY PATIENTS, major non-cardiac surgery.
+PRESPECIFIED CAUSAL MEDIATION for sleep and pain.**
+**POD 6.6% (active) vs 23.7% (sham), RR 0.3, P = 0.007. Pain and sleep quality improved (P<0.05). MEDIATION:
+EFFECT PRIMARILY VIA IMPROVED SLEEP QUALITY, pain a complementary mediator. NO difference in POD duration or
+LOS.**
+**THE ARCHIVE HOLDS THE TRIAL THAT MAKES THIS HARD TO TAKE AT FACE VALUE: 18 OCTOBER published MODEST, an RCT of
+transcranial ELECTRICAL stimulation for POD, recorded here as "NULL ON BOTH PRIMARY COMPARISONS, AND THE
+CONCLUSION LEADS WITH A SUBGROUP", with the primary comparison resting on SIX EVENTS AGAINST SIX.**
+**DIFFERENT MODALITY (magnetic vs electrical) SO NOT A DIRECT REPLICATION FAILURE — but close enough that RR 0.3
+in 152 patients against a null in a larger trial of the neighbouring technique IS A RESULT TO HOLD AT ARM'S
+LENGTH. TEN EVENTS AGAINST EIGHTEEN IS WHAT 6.6% AND 23.7% MEAN AT THESE GROUP SIZES, and single-centre
+neuromodulation trials with double-digit event counts have a long history of not replicating.**
+**THE MEDIATION ANALYSIS IS THE MOST INTERESTING PART AND ALSO THE WEAKEST: a mechanistic claim derived from the
+SAME 152 patients that produced the effect. CAUSAL MEDIATION REQUIRES ASSUMPTIONS ABOUT UNMEASURED CONFOUNDING
+OF THE MEDIATOR-OUTCOME RELATIONSHIP THAT NO TRIAL OF THIS SIZE CAN SUPPORT.**
+**WHAT IS GENUINELY USEFUL IS THE TARGET RATHER THAN THE TECHNIQUE: SLEEP AND PAIN. The 23 Dec brief reported a
+300-patient study finding ENVIRONMENTAL SOUND associated with next-day delirium at aHR 1.18 per ten noisy
+minutes. TWO STUDIES IN FOUR DAYS POINTING AT SLEEP IS A BETTER REASON TO LOOK AT SLEEP THAN EITHER ALONE — AND
+NEITHER ESTABLISHES THAT IMPROVING IT PREVENTS DELIRIUM.**
+
+**4. `10.1053/j.jvca.2026.11.036` — INHALATIONAL vs INTRAVENOUS ANAESTHESIA FOR ADULT HEART VALVE SURGERY, SR/MA,
+JVCA, firstPub 27 NOV, idate 27 DEC — 30-DAY GAP. Maintenance throughout surgery INCLUDING CPB. 14 RCTs, 1,838
+PATIENTS. GRADE.**
+**MORTALITY 2.3% vs 2.1%, RR 1.06 (0.66–1.70), p=0.71, I²=0%. SVT RR 0.93 (0.54–1.59). TROPONIN SMD −0.41
+(p=0.10) and CK-MB SMD −0.56 (p=0.08) FAVOURED VOLATILE BUT DID NOT REACH SIGNIFICANCE. No difference in
+ventilation duration, ICU or hospital LOS. CERTAINTY MODERATE TO VERY LOW.**
+**THE VOLATILE CARDIOPROTECTION HYPOTHESIS IS ONE OF CARDIAC ANAESTHESIA'S LONGEST-RUNNING QUESTIONS AND THIS IS
+ITS VALVE-SURGERY ANSWER: NOTHING. THE BIOMARKER RESULTS ARE THE INTERESTING RESIDUE — THE SHAPE OF A REAL BUT
+SMALL MYOCARDIAL-PROTECTION EFFECT THAT DOES NOT TRANSLATE INTO OUTCOMES, which is this archive's recurring
+finding in a different domain.**
+**SITS BESIDE 18 DECEMBER'S `10.1097/ALN.0000000000006547` (TIVA vs volatile and mortality after surgery
+generally, with trial sequential analysis). TODAY RESTRICTS THE SAME QUESTION TO VALVE SURGERY WITH BYPASS — THE
+POPULATION WHERE THE CARDIOPROTECTION ARGUMENT IS STRONGEST — AND FINDS THE SAME NULL.**
+**HONEST LIMIT FROM ITS OWN NUMBERS: 2.3% vs 2.1% IN 1,838 PATIENTS IS ABOUT 40 DEATHS; AN INTERVAL OF 0.66–1.70
+EXCLUDES NOTHING A CLINICIAN WOULD CARE ABOUT. NOT A DEMONSTRATION OF EQUIVALENCE SO MUCH AS AN ABSENCE OF
+EVIDENCE OF DIFFERENCE — "supports clinical equivalence" IS A STRONGER CLAIM THAN 40 EVENTS CAN CARRY, and the
+GRADE range (moderate to very low) IS THE MORE ACCURATE SUMMARY.**
+
+### HELD FOR THE GUIDELINES WATCH — AND IT IS A LARGE ONE
+
+**`WHO guidelines on the clinical management of sepsis`, typed `['Practice Guideline','Review']`, FULL ABSTRACT,
+**NO DOI**, firstPub `2026-01-01` — THE PLACEHOLDER THIS ARCHIVE RECORDED ON 24 DECEMBER AS MAKING SUCH DEPOSITS
+UNSAFE FOR LAG CALCULATION. Source shows as MED with NO journal abbreviation.**
+**Content: early clinical management of adults AND children, first 48 hours of inpatient care, applicable
+irrespective of pathogen; covers IV fluid resuscitation, transfusion strategies, fluid-responsiveness
+monitoring, vasopressors, adjunctive treatments and blood cultures. NAMED RECOMMENDATIONS: AVOID HYDROXYETHYL
+STARCH; NORADRENALINE OVER DOPAMINE in adults with septic shock and inadequate fluid response; appropriate use
+of corticosteroids. SPECIFIC ANTIMICROBIAL REGIMENS DELIBERATELY NOT ADDRESSED, given local resistance
+patterns.**
+
+### DEDUPE — `held_check.py`, THEN EIGHT GREPS OPENED BY HAND
+
+**All four tested: NOT HELD** (the tool matches identifiers only, and yesterday's watch recorded that it
+overstates gaps on CO-PUBLISHED guidance — which does not affect today's four single-deposit papers).
+**protein → NO ITEM ANYWHERE, so item 1 is the first on protein nutrition** · hip fracture → **ICAROS, in the
+GUIDELINES entry of 15 Dec** · transcranial → **MODEST, 18 OCTOBER** · volatile / total intravenous →
+**the Anesthesiology TSA of 18 DECEMBER** · "EFFORT" hits were the English word, not the trial · theta burst →
+nothing.
+
+### VERIFICATION — AND A NEW TOOL FOR THE REWRAP PROBLEM
+
+**`verify_page.py` reported FIVE over-long lines. Per the rule adopted yesterday (more than two → reflow, do not
+patch), AND BECAUSE THE PATCHING FAULT HAS NOW COST TWO PAGES (22 and 25 Dec, where a flattening edit JOINED
+LINES and a 89-char line became 130), A TOOL WAS WRITTEN RATHER THAN A SIXTH HAND REFLOW:
+`claude/tools/reflow_page.py`.**
+**IT TOUCHES ONLY ORDINARY PROSE PARAGRAPHS AND RUNS OF `> ` BLOCKQUOTE LINES. IT LEAVES ALONE, BY DESIGN: the
+YAML front matter in full (its long `summary:` is a single value), headings, table rows, list items, lines
+starting with `[` (the link lines, whose VISIBLE text is short), and the `<em>` method note. IT CANNOT CREATE
+THE BLOCKQUOTE-LIST-MARKER FAULT because it never emits a line starting with a list marker or `#`.**
+**Run on today's page: raw lines over 111 went 5 → 0, 212 lines differ, FRONT MATTER AND TABLE ROWS CONFIRMED
+INTACT AFTERWARDS. verify_page PASS; nested emphasis 0; blockquote list markers 0; triple asterisks 0.**
+**Every identifier on the page was read from a record in this session.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the five accepted journals (`asaio j`, `trauma surg acute care open`,
+`stroke`, `respir investig`, `j am coll cardiol`) and the `stroke` TERM, `--recall-test` before and after — THE
+MEASUREMENTS ARE ALL DONE AND ONLY THE EDIT REMAINS; PENDING WITH THE USER NINE DAYS** · **ADD A TITLE MODE TO
+`held_check.py`** · **OBTAIN the WHO sepsis guideline text, the ACC MI statement, the JRS drug-induced lung
+disease and PH guidelines, the HCM Expression of Concern, the neonatal PH letter, the tubeless selection
+criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other unheld JACC guidance documents** ·
+**PORT THE FIXED MERGE KEY INTO `sweep_brief.sh`** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** ·
+**TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** ·
+**RUN THE TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS
+abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion
+guideline** · **TRIAGE EUROPOCUS** · leads: `10.26502/acc.0114`, `10.5863/jppt-25-00122`, `10.7717/peerj.22025`,
+`10.1055/a-3027-1091`, `10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec, the
+Heart Rhythm calcitonin/POAF paper, the Crit Care thromboelastography review, TETRiS, the Respir Care EIT PEEP
+study, the Aust Crit Care financial-toxicity review, the three anaemia/geriatric/shivering preprints of 26 Dec,
+and from today the SOFA-2 reclassification study, the colchicine readmission study, the PrismaLung+ ECCO2R
+evaluation and the pump-controlled retrograde trial-off study · ESC cardiac rehabilitation STILL UNREAD (403) ·
+**REWRITE the randomisability claim with all four constraints** · weak-self-naming FP class · ESC next look
+early January · `lancet` substring admits Lancet Oncology · HAS note de cadrage on acute aortic syndromes ·
+SCCM paediatric/neonatal end-of-life 2026 · SCARTD Delphi proportion · the twelve revised/reaffirmed ASA
+statements of 20 October · paediatric regional anaesthesia RFE gap · NCT07309393 ~2028 · `--alias --record`
+wording · European landiolol Delphi.
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
