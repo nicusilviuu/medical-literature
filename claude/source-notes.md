@@ -17313,3 +17313,30 @@ RUN PASS.**
 **Method note rewritten before publishing: the draft carried placeholder text where the captured leads belong.
 FOUR REAL DOIs now named on the page. A placeholder that survives to publication is indistinguishable from a
 fabrication, which is why the method note is re-read last every day.**
+
+## 28 December 2026 — WHO publications: the repository API is the route
+
+**Obtaining the WHO sepsis guideline (PMID 43239918, no DOI) tested four routes and only one worked.**
+
+| Route | Result |
+|---|---|
+| `www.who.int/publications/i/item/<isbn>` | **HTTP 000 — no response at all** |
+| `www.ncbi.nlm.nih.gov/books/NBK626385` | **HTTP 200 serving a reCAPTCHA browser check — NEW BLOCK** |
+| `iris.who.int/discover?query=...` (HTML) | HTTP 200, empty JavaScript DSpace shell, no content |
+| **`iris.who.int/server/api/...` (DSpace REST)** | **WORKED — search, bundles, bitstream, 4.7 MB PDF** |
+
+**THE BOOKSHELF BLOCK MATTERS BEYOND THIS DOCUMENT: Europe PMC's `fullTextUrlList` NAMED that URL as "Free".
+A RECORD CAN REPORT A DOCUMENT AS FREELY AVAILABLE AND THE NAMED ROUTE CAN STILL REFUSE AN AUTOMATED READER.**
+**Check the Europe PMC core record's `fullTextUrlList` first, but do not trust its availability flag.**
+
+**THE WORKING RECIPE FOR A WHO PUBLICATION:**
+1. `GET https://iris.who.int/server/api/discover/search/objects?query=<title words>&size=5`
+   → read `_embedded.searchResult._embedded.objects[].  _embedded.indexableObject.{name,uuid}`
+2. `GET https://iris.who.int/server/api/core/items/<uuid>/bundles` → take the `ORIGINAL` bundle's uuid
+3. `GET https://iris.who.int/server/api/core/bundles/<uuid>/bitstreams` → take `_links.content.href`
+4. `curl -L -o out.pdf <that href>` then `pdftotext -layout` (pdftotext IS present in this container)
+
+**ALSO LEARNED: A WHO DOCUMENT CARRIES TWO ISBNs — electronic and print — AND MEDLINE MAY INDEX THE PRINT ONE.**
+The sepsis guideline's record carries 9789240127425; the title page gives 978-92-4-012741-8 (electronic) and
+978-92-4-012742-5 (print). **A one-digit ISBN mismatch between a record and a file is two editions, not two
+documents — do not treat it as an error.**

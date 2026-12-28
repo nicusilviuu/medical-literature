@@ -13477,3 +13477,109 @@ study · ESC cardiac rehabilitation STILL UNREAD (403).
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-28 — GUIDELINES WATCH: NOTHING NEW, SO THE OBTAIN LIST WAS CLEARED — THE WHO SEPSIS GRADE PROFILE
+
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES. pubType route 18–28 Dec: 46 (shortfall 0); title route 17
+(shortfall 0); **NOT ONE RECORD IN EITHER RAW SET CARRIES TODAY'S INDEX DATE**, matching the zero same-day MED
+count this morning's brief found on its own routes. SO THE DAY WENT ON THE OBTAIN LIST.**
+
+### THE WHO SEPSIS GUIDELINE, READ — ALL THREE OF YESTERDAY'S UNANSWERABLE QUESTIONS ANSWERED
+
+**Yesterday's page said three things could not be checked: the grading system was not named, the recommendation
+count was not given, no evidence certainty was reported. ALL THREE ANSWERED TODAY FROM THE DOCUMENT ITSELF.
+Developed with the WHO handbook for guideline development by a multidisciplinary GDG; CERTAINTY ASSESSED WITH
+GRADE.**
+
+**SIXTEEN RECOMMENDATIONS. COUNTED MECHANICALLY FROM THE EXTRACTED TEXT, NOT BY HAND:**
+**2 STRONG (both moderate certainty) · 14 CONDITIONAL (3 moderate, 9 low, 2 very low) · ZERO HIGH CERTAINTY.**
+| domain | recommendation | grade |
+|---|---|---|
+| IV fluids | **against** hydroxyethyl starch, adults and children | **STRONG, moderate** |
+| IV fluids | against albumin+crystalloid vs crystalloid alone, adults | Conditional, low |
+| IV fluids | balanced crystalloids rather than 0.9% saline, over-12s | Conditional, moderate |
+| Blood products | restrictive rather than liberal transfusion | Conditional, low |
+| Fluid monitoring | lactic acid monitoring | Conditional, moderate |
+| Fluid monitoring | capillary refill time monitoring | Conditional, low |
+| Fluid monitoring | passive leg raise, adults | Conditional, VERY LOW |
+| Vasopressors | earlier rather than later, adults | Conditional, low |
+| Vasopressors | **noradrenaline rather than dopamine** first, adults | **STRONG, moderate** |
+| Vasopressors | noradrenaline rather than adrenaline first, adults | Conditional, VERY LOW |
+| Vasopressors | LOWER rather than higher MAP target | Conditional, moderate |
+| Corticosteroids | administer in adults | Conditional, low |
+| Corticosteroids | administer in children where fluids have NOT restored circulation | Conditional, low |
+| Corticosteroids | **against** administering in children where fluids HAVE | Conditional, low |
+| Vitamin C | **against** IV vitamin C, adults and children | Conditional, low |
+| Blood cultures | use blood cultures in suspected sepsis | Conditional, low |
+
+**YESTERDAY'S INFERENCE FROM THE ABSTRACT ALONE IS CONFIRMED IN THE STRONGEST AVAILABLE FORM: THE ONLY TWO
+STRONG RECOMMENDATIONS IN THE DOCUMENT ARE STARCH AND DOPAMINE — THE TWO SETTLED SINCE 2012 AND 2010.
+EVERYTHING IN SEPSIS CARE DECIDED SINCE 2012 IS CONDITIONAL. NOT A CRITICISM OF WHO; A MEASUREMENT OF THE
+FIELD, AND THE CLEANEST STATEMENT OF ITS STATE THIS ARCHIVE HAS RECORDED.**
+
+**THE CORTICOSTEROID TRIPLET IS THE MOST INTERESTING CONSTRUCTION IN THE DOCUMENT: suggested in adults;
+suggested in children whose circulation fluids have NOT restored; suggested AGAINST in children whose
+circulation fluids HAVE — ALL THREE CONDITIONAL ON LOW CERTAINTY. THE SAME BODY OF EVIDENCE, SPLIT BY FLUID
+RESPONSE, POINTING IN OPPOSITE DIRECTIONS AT THE SAME DRUG. A guideline that can divide a population on a
+bedside observation and reverse its advice is doing something more useful than a single hedged statement, and
+THE UNIFORM LOW CERTAINTY IS THE HONEST COST OF IT.**
+
+**FOUR OF THE SIXTEEN BEAR DIRECTLY ON PAPERS PUBLISHED HERE IN THE PAST FORTNIGHT:**
+- **CAPILLARY REFILL TIME monitoring, conditional/low — AND THE 26 DEC BRIEF PUBLISHED A PREPRINT FINDING
+  DISCORDANCE BETWEEN CRT AND SUBLINGUAL MICROVASCULAR FLOW AT **κ 0.025**, agreement indistinguishable from
+  chance between the bedside measure WHO suggests and the microcirculatory variable it is taken to represent.**
+- **LACTATE monitoring, conditional/moderate — two lactate studies here on 25 Dec.**
+- **EARLIER vs LATER VASOPRESSORS, conditional/low — the CLOVERS question, reported here 22 and 23 Dec.**
+- **LOWER MAP TARGET, conditional/moderate.**
+**WHO'S CONDITIONAL GRADES AND THIS ARCHIVE'S RECENT READING AGREE ABOUT WHERE THE UNCERTAINTY IS.**
+
+**A COMPANION DOCUMENT NOT HELD, FOUND BY READING THIS ONE: three fluid recommendations CROSS-REFER TO THE
+"WHO guideline on fluid management of acutely ill children (2025)" for the paediatric equivalent, including a
+conditional recommendation to ADD 5% DEXTROSE to crystalloid. GREP OF EVERY ENTRY RETURNS NOTHING. ADDED TO THE
+OBTAIN LIST AS A DIRECT CONSEQUENCE.**
+
+### YESTERDAY'S OPEN QUESTION RESOLVED — IN FAVOUR OF THE RECORD
+
+**Yesterday: no web search could confirm the publication; only a Jan 2024 WHO announcement that the guidance was
+being DEVELOPED; the absence was stated AS ABSENCE rather than as evidence against the record. **THE DOCUMENT
+EXISTS, IS DATED 2026, CARRIES A CC BY-NC-SA 3.0 IGO LICENCE AND A SUGGESTED CITATION. THE INDEX RECORD WAS
+RIGHT AND THE SEARCH WAS NOT EVIDENCE.** That restraint is now vindicated rather than merely cautious.**
+**THE ISBN DISCREPANCY IS EXPLAINED AND WOULD HAVE LOOKED LIKE AN ERROR: the record carries 9789240127425; the
+TITLE PAGE gives **978-92-4-012741-8 (ELECTRONIC)** and **978-92-4-012742-5 (PRINT)**. MEDLINE INDEXED THE PRINT
+ISBN AND THE FILE IS NAMED FOR THE ELECTRONIC ONE. **A ONE-DIGIT ISBN MISMATCH BETWEEN A RECORD AND A FILE IS
+TWO EDITIONS, NOT TWO DOCUMENTS.****
+
+### THREE ROUTE FINDINGS — WRITTEN TO `claude/source-notes.md`, NOT JUST THE PAGE
+
+| route | result |
+|---|---|
+| `www.who.int/publications/i/item/<isbn>` | **HTTP 000 — NO RESPONSE AT ALL** |
+| `www.ncbi.nlm.nih.gov/books/NBK626385` | **HTTP 200 SERVING A reCAPTCHA BROWSER CHECK — NEW BLOCK** |
+| `iris.who.int/discover?query=` (HTML) | HTTP 200, EMPTY JAVASCRIPT DSPACE SHELL |
+| **`iris.who.int/server/api/...` (DSpace REST)** | **WORKED — search → bundles → bitstream → 4.7 MB PDF** |
+**THE BOOKSHELF BLOCK MATTERS BEYOND THIS DOCUMENT, BECAUSE EUROPE PMC'S `fullTextUrlList` NAMED THAT URL AS
+"Free": **A RECORD CAN REPORT A DOCUMENT AS FREELY AVAILABLE AND THE NAMED ROUTE CAN STILL REFUSE AN AUTOMATED
+READER.** Check `fullTextUrlList` first, BUT DO NOT TRUST ITS AVAILABILITY FLAG. The four-step DSpace recipe is
+now in source-notes, with the note that `pdftotext` IS present in this container.**
+
+### VERIFICATION
+**`reflow_page.py` took raw lines over 111 from THREE to ONE; `verify_page.py` PASS. THE ONE REMAINING IS THE
+LINK LINE, WHOSE VISIBLE TEXT IS "Read the guideline" — the exempt case the tool leaves alone BY DESIGN, CHECKED
+RATHER THAN ASSUMED. Custom checks: nested 0, blockquote list markers 0, triple asterisks 0. All 24 table rows
+intact. THIRD DAY OF reflow_page.py AND NO HAND PATCHING ON ANY OF THEM.**
+**Every identifier and every grade on the page was read from the document in this session.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **OBTAIN the WHO guideline on fluid management of acutely ill children (2025) —
+NEW TODAY, cross-referenced three times by the sepsis guideline; try the DSpace recipe** · **GIVE
+`held_check.py` A TITLE MODE AND PMID/ISBN SUPPORT (three blind spots in seven days, and the WHO document is the
+one that cannot be tested at all)** · **IMPLEMENT the five accepted journals and the `stroke` TERM,
+`--recall-test` either side — ALL MEASUREMENTS DONE; PENDING WITH THE USER TEN DAYS** · **COMPARE WHO'S 16
+RECOMMENDATIONS WITH THE 2026 SSC's — the archive now holds both, and the grade profiles are the comparison**
+· **OBTAIN the ACC MI statement, the two JRS guidelines, the HCM Expression of Concern, the neonatal PH letter,
+the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other unheld JACC
+guidance documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY
+GUIDANCE CARRIES WEAKER GRADE PROFILES — WHO's 2-of-16 strong is now a data point for this** · **RESOLVE THE
+UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** ·
+**CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the
+EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD
+(403).
