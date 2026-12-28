@@ -13337,3 +13337,143 @@ DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES**
 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CONSIDER
 counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP
 CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD (403).
+
+---
+
+## 2026-12-28 — BRIEF: A ZERO-DAY ON BOTH ROUTES, AND THE THIRD SOFA-2 PAPER CONFIRMS 26 NOVEMBER'S PREDICTION
+
+**TODAY'S SWEEP RETURNED ZERO ON BOTH ROUTES — title 0, journal 0, same-day MED 0. THE WINDOW WAS WIDENED to
+FIRST_IDATE 2026-12-26 TO 2026-12-28: 76 records, shortfall zero; filter kept all 76; **71 NOT ALREADY ITEMS**;
+56 with abstract >1,300 read by title. THE PAGE SAYS THIS IN ITS FIRST PARAGRAPH — it is not today's
+literature but the part of three days' literature the archive had not reached.**
+
+### SEVENTEENTH STAGING READING
+**27 Dec re-read: MED 1,934 → 2,019 (+85) · PMC 3 → 2 (−1) · PPR 75 → 75 (0).**
+**MED grew by 85 on a day that already held 1,934 — ORDINARY FILLING, NOT A ZERO THAT FILLED.**
+**PMC SHRANK FOR THE THIRD CONSECUTIVE READING (26 Dec 4→1, today 3→2) — THE LONGEST RUN OF SAME-DIRECTION
+MOVEMENT ANY SOURCE HAS PRODUCED IN THIS SERIES.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206, 0, +85.**
+**TODAY IS THE FOURTH SAME-DAY MED ZERO. Of the three before: TWO FILLED COMPLETELY (20 Dec → 3,743; 22 Dec →
+6,721), ONE DID NOT (26 Dec). NO PREDICTION OFFERED ABOUT THIS ONE.**
+**28 Dec baselines: MED 0 · PMC 3 · PPR 63.**
+
+### PUBLISHED (four items, three with precedent here)
+
+**1. `10.1016/j.jcrc.2026.155870` — SOFA-2 RECLASSIFICATION IN AKI, J Crit Care, firstPub 26 Dec. MIMIC-IV
+37,472 + eICU 47,761 = **85,233 PATIENTS**. AKI within 48 h of ICU admission.**
+**RECLASSIFIED 36.1% / 20.8%, UPGRADES 30.2% / 14.2%. ICU-mortality ΔAUC **0.0170 (0.0102–0.0238)** and
+**0.0151 (0.0105–0.0197)**. Upgrading vs unchanged: adjusted ICU-mortality OR **1.94 (1.74–2.17)** and **1.42
+(1.27–1.58)**. NRI 0.0384 / 0.0577 (reverse comparison).**
+**THE THIRD SOFA-2 PAPER THIS ARCHIVE HAS CARRIED AND THE FIRST CHECKABLE AGAINST THE OTHERS. 2 NOV:
+age-stratified single-centre, older sepsis patients. 26 NOV: 79,801 older critically ill patients across two
+databases, recorded in these words — "wins by 0.019 of AUROC at p below 0.001, WHICH IS WHAT A SAMPLE THAT SIZE
+DOES TO ANY REAL DIFFERENCE HOWEVER SMALL" (figure READ FROM THAT PAGE, not recalled).**
+**TODAY: SAME COMPARISON, SAME TWO DATABASES, RESTRICTED TO AKI → 0.0170 and 0.0151. THREE ESTIMATES IN THREE
+POPULATIONS, ALL BETWEEN 0.015 AND 0.019, ALL SIGNIFICANT, ALL CLINICALLY NEGLIGIBLE. **THE 26 NOVEMBER
+SCEPTICISM WAS A PREDICTION ABOUT WHAT THE NEXT MEASUREMENT WOULD LOOK LIKE, AND THE NEXT MEASUREMENT LOOKS
+EXACTLY LIKE THAT.** A RECLASSIFICATION AFFECTING A THIRD OF PATIENTS BUYS TWO HUNDREDTHS OF DISCRIMINATION.**
+**THE GENUINELY NEW FINDING IS THE LAST CLAUSE OF THE RESULTS: **HOSPITAL-MORTALITY DISCRIMINATION DECLINED IN
+THE eICU STAGE 3 AKI AND RRT SUBGROUPS.** SOFA-2's RENAL COMPONENT IS THE PART OF THE REVISION AIMED AT THESE
+PATIENTS, AND IN THESE PATIENTS THE REVISED SCORE DISCRIMINATES WORSE THAN THE ONE IT REPLACES. The component
+analysis agrees: substituting the SOFA-2 renal component into SOFA-1 REDUCED AUC in MIMIC-IV and RAISED it in
+eICU — A COMPONENT THAT DOES NOT BEHAVE CONSISTENTLY ACROSS TWO DATASETS.**
+**THE ODDS RATIOS ARE THE PART MOST LIKELY TO BE MISREAD: adjusted for EXACT SOFA-1 scores they say the
+reclassification carries information the old score did not — but a reclassification identifying a higher-risk
+group while improving discrimination by 0.017 IS IDENTIFYING PATIENTS WHO WERE MOSTLY IDENTIFIABLE ALREADY.
+**CARRY THE ΔAUC, NOT THE ODDS RATIO.** Recorded three times now.**
+
+**2. `10.1136/archdischild-2026-331605` — BEDSIDE SCREENING vs ORGAN DYSFUNCTION SCORES IN PAEDIATRIC
+COMMUNITY-ACQUIRED SEPSIS, Arch Dis Child, firstPub 25 Dec. SENTINEL study, 11 EDs in Australia and New
+Zealand, 2021–2023, **6,232 CHILDREN** aged 0 to <18 with suspected sepsis.**
+**MORTALITY RAN FROM **1.3% UNDER SIRS CRITERIA TO 12.2% UNDER PHOENIX CRITERIA — IN THE SAME POPULATION. A
+FACTOR OF NINE, AND NOTHING ABOUT THE CHILDREN CHANGED, ONLY WHICH DEFINITION WAS APPLIED.** AUROC 0.75 (pSOFA)
+and 0.73 (Phoenix) for in-hospital mortality. **NO INDIVIDUAL TOOL OPTIMISED ALL PREDICTIVE CHARACTERISTICS
+SIMULTANEOUSLY.****
+**THE CLEANEST DEMONSTRATION AVAILABLE OF SOMETHING THIS ARCHIVE KEEPS CIRCLING: **A SEPSIS COHORT IS A
+CONSTRUCT OF ITS INCLUSION CRITERIA, AND PAPERS REPORTING SEPSIS MORTALITY ARE NOT COMPARABLE UNLESS THEY USED
+THE SAME SCREEN.****
+**AUROC 0.75 AND 0.73 ARE MODEST FOR A MORTALITY MODEL — higher PPV is bought with sensitivity, and a screen
+that catches fewer children catches sicker ones BY CONSTRUCTION.**
+**LANDS DIRECTLY BESIDE YESTERDAY'S GUIDELINES ENTRY: THE WHO SEPSIS GUIDELINES ARE WRITTEN FOR "health workers
+and health service managers across diverse settings, INCLUDING PRIMARY CARE" — THE BEDSIDE-SCREENING END OF
+EXACTLY THIS TRADE-OFF. THIS PAPER MEASURES WHAT THAT END COSTS: broader populations, lower event rates, worse
+discrimination. **WHO'S CHOICE OF AUDIENCE AND THIS PAPER'S FINDING ARE THE SAME FACT SEEN FROM TWO
+DIRECTIONS**, and neither document cites the other.**
+**THE ARCHIVE'S FIRST ITEM MENTIONING THE PHOENIX CRITERIA — grep returns nothing anywhere — which is worth
+recording for a watch carrying paediatric sepsis material since September.**
+
+**3. `10.1016/j.athoracsur.2026.12.011` — COLCHICINE PRESCRIPTION AND 90-DAY READMISSION AFTER CARDIAC SURGERY,
+Ann Thorac Surg, firstPub 26 Dec. Medicare ≥65, 2016–2019, MedPAR + Part D, excluding pre-existing AF,
+pericarditis, gout and in-hospital deaths. Fine-Gray with death as competing risk. **183,160 PATIENTS.**
+**ONLY 2,880 (1.6%) RECEIVED COLCHICINE within 14 days of discharge** — 868 (30.1%) with new AF, 653 (22.7%)
+with new pericarditis. Matched cohort n=17,229: 90-day readmission **SHR 0.88 (0.80–0.97), p=0.013**; AF
+subgroup 0.76, pericarditis 0.80. **NO DIFFERENCE IN TWO-YEAR SURVIVAL.****
+**SEVEN WEEKS OF ARC, COMPLETED TODAY. 10 NOV: meta-analysis of NINE RCTs, colchicine CUT POSTOPERATIVE AF BY
+~30%. 16 NOV: COP-AF SUBSTUDY, 2,947 MASKED PATIENTS, COLCHICINE DOES NOT PREVENT PERIOPERATIVE KIDNEY INJURY —
+a clean null on the safety question most likely to deter prescribers. **EFFICACY ESTABLISHED, MAIN SAFETY WORRY
+ADDRESSED, AND NOW THE UPTAKE: 1.6%.****
+**THE EFFECT ESTIMATE IS THE LESS INTERESTING HALF: a 12% relative reduction from a NON-RANDOMISED comparison of
+the 1.6% who got the drug against the 98.4% who did not IS EXACTLY WHERE CONFOUNDING BY INDICATION LIVES, and
+the absence of any two-year survival difference is consistent with EITHER a real readmission effect OR NONE.**
+**WHAT CANNOT BE CONFOUNDED AWAY IS THE DENOMINATOR: even among patients with new in-hospital AF or pericarditis
+— THE PRECISE INDICATIONS THE RCTs SUPPORT — colchicine reached a small minority (those two groups together are
+1,521 of the 2,880, out of 183,160 operated on). **AN INTERVENTION WITH RANDOMISED SUPPORT FOR THE COMMONEST
+COMPLICATION OF CARDIAC SURGERY IS PRESCRIBED TO ABOUT ONE PATIENT IN SIXTY.****
+
+**4. `10.1136/bmjopen-2026-123129` — GUIDELINE CONCORDANCE OF LLMs IN CRITICAL CARE: RAG vs STANDARD GENERATIVE,
+BMJ Open, firstPub 26 Dec. Cross-sectional, three trials per model, BLINDED DUAL-RATER RUBRIC, 80 vignettes (61
+standard, **19 ADVERSARIAL**) across ARDS lung-protective ventilation (16), ARDS protocols/adjuncts (41),
+VV-ECMO (17), nutrition (6); grounded in ATS, ESICM, ELSO, ESPEN, ASPEN, SSC and in ARDSNet, FACTT, PROSEVA.
+**960 EVALUATIONS.****
+**OpenEvidence 95.0% (93.3–96.6) · Perplexity 88.1% · ChatGPT 81.9% · Gemini 72.5%, p<0.01. Gap widest in ARDS
+ventilation (89.5% vs 63.7%). **CITATION ABSENCE/HALLUCINATION = 23% OF ERRORS, ALMOST EXCLUSIVELY IN NON-RAG
+MODELS.** ICC 0.70, intertrial CV <0.10. At 2 months the worst vignettes improved (65.7–76.6%, p<0.01), BUT
+OPENEVIDENCE DECLINED 22.0 POINTS (DESCRIPTIVE; **p=0.32**) WHILE GEMINI IMPROVED 12.1 (p<0.01).**
+**THE RANKING WILL BE QUOTED; THE CITATION FINDING IS WHAT MATTERS — a statement about PROVENANCE rather than
+medical knowledge, and the one finding that generalises beyond the four systems tested.**
+**THE LIMITATION THE PAPER DOES NOT STATE IS ITS OWN CLOCK, AND IT IS SEVERE: **PLATFORMS QUERIED NOVEMBER 2025,
+NAMED AS ChatGPT-5.1 AND Gemini 3 Pro — A THIRTEEN-MONTH GAP BETWEEN MEASUREMENT AND PUBLICATION IN A FIELD
+WHOSE SYSTEMS ARE REPLACED ON A SCALE OF MONTHS. A READER IN DECEMBER 2026 CANNOT USE THIS RANKING TO CHOOSE A
+TOOL.** The rubric, vignette design and citation-error methodology SURVIVE that obsolescence; THE PERCENTAGES DO
+NOT.**
+**AND THE CONCLUSION'S HEADLINE CAUTION RESTS ON A RESULT THE PAPER COULD NOT DISTINGUISH FROM NOISE:
+"temporal instability in RAG performance" IS DRAWN FROM A 22-POINT DECLINE THE ABSTRACT ITSELF LABELS
+DESCRIPTIVE AT p = 0.32. **THE HONEST READING IS THAT THE STUDY CANNOT TELL WHETHER RAG PERFORMANCE IS UNSTABLE,
+WHICH IS DIFFERENT FROM HAVING SHOWN THAT IT IS.****
+**THE DESIGN FEATURE WORTH BORROWING IS THE ADVERSARIAL FRACTION: 19 OF 80 BUILT TO MISLEAD — that, rather than
+the headline concordance, distinguishes an evaluation of whether a system KNOWS guidelines from one of whether
+it can be TALKED OUT OF THEM.**
+
+### WHAT WAS NOT DONE
+**THE OLDER-BUT-POPULAR SLOT HAS NOT BEEN FILLED SINCE MENDS2 ON 12 DECEMBER — SIXTEEN DAYS. A ZERO-DAY IS THE
+OBVIOUS OCCASION FOR IT AND IT WAS NOT TAKEN; the widened window produced four well-anchored items and the slot
+was left. **RECORDED AS A DATE RATHER THAN A COUNT, because this archive carried that figure wrongly for three
+days in December by counting instead of dating.****
+
+### VERIFICATION
+**`reflow_page.py` (added yesterday) took raw lines over 111 from SEVEN to ZERO; `verify_page.py` PASS; custom
+checks nested 0, blockquote list markers 0, triple asterisks 0; front matter and all 13 table rows confirmed
+intact. SECOND DAY OF USE AND NO HAND PATCHING AT ALL EITHER DAY.**
+**Every identifier on the page was read from a record in this session.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the five accepted journals and the `stroke` TERM, `--recall-test` either side
+— ALL MEASUREMENTS DONE; PENDING WITH THE USER TEN DAYS** · **GIVE `held_check.py` A TITLE MODE AND PMID/ISBN
+SUPPORT (three blind spots in seven days)** · **FILL THE OLDER-BUT-POPULAR SLOT — last was MENDS2, 12 Dec** ·
+**OBTAIN the WHO sepsis guideline full text, the ACC MI statement, the two JRS guidelines, the HCM Expression of
+Concern, the neonatal PH letter, the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** ·
+**PORT THE FIXED MERGE KEY INTO `sweep_brief.sh`** · **DECIDE the three other unheld JACC guidance documents** ·
+**COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE
+PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** ·
+**DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic
+monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · leads:
+`10.26502/acc.0114`, `10.5863/jppt-25-00122`, `10.7717/peerj.22025`, `10.1055/a-3027-1091`,
+`10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec, the Heart Rhythm
+calcitonin/POAF paper, the Crit Care thromboelastography review, TETRiS, the Respir Care EIT PEEP study, the
+Aust Crit Care financial-toxicity review, the 26 Dec preprints, and from the widened window the PrismaLung+
+ECCO2R evaluation, the pump-controlled retrograde trial-off study, the HIT platelet/leukocyte study, the
+sulfamethoxazole TDM study, the acetylcholinesterase-inhibitor sepsis meta-analysis and the RV-function/delirium
+study · ESC cardiac rehabilitation STILL UNREAD (403).
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
