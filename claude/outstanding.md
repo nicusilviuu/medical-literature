@@ -13737,3 +13737,113 @@ ESC cardiac rehabilitation STILL UNREAD (403).
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+## 2026-12-29 — GUIDELINES WATCH: 43 RECOMMENDATIONS ON TRANSPLANT VACCINATION, AND THE FILTER WOULD HAVE BINNED IT
+
+**pubType route 19–29 Dec: 46 (shortfall 0); title route 14 (shortfall 0). THREE records carry today's index
+date — TWO DOCUMENTS once the EPPVDN duplicate across routes is collapsed. **THE EPPVDN STATEMENT WAS FOUND BY
+BOTH ROUTES; THE ESCMID GUIDELINE BY THE pubType ROUTE ALONE**, for the reason in the method note.**
+
+### 1. `10.3389/ti.2026.17959` — ESCMID/ESOT GUIDELINES ON VACCINATION OF ADULT SOLID ORGAN TRANSPLANT RECIPIENTS
+
+**Transpl Int, firstPub 14 Dec, idate 29 Dec (15-DAY GAP). Typed `['IM','Practice Guideline','Review','Journal
+Article']`. ESCMID in collaboration with ESOT; multidisciplinary panel (ID, clinical microbiology,
+transplantation, immunocompromised vaccination, methodology).**
+**24 VACCINES assessed via predefined PICO questions. Embase + MEDLINE + Cochrane. TWO REVIEWERS INDEPENDENTLY
+SCREENED. **Data extraction, risk-of-bias and GRADE certainty PERFORMED BY ONE REVIEWER AND VALIDATED BY
+ANOTHER.** Evidence-to-decision frameworks; ANONYMOUS VOTING, **80% AGREEMENT REQUIRED**. **43 RECOMMENDATIONS
+CONCERNING 24 VACCINES.****
+**43 ACROSS 24 IS A LITTLE UNDER TWO PER VACCINE, AND THE ABSTRACT GIVES THE COUNT WITHOUT THE GRADE SPLIT — so
+this watch can record HOW MANY recommendations exist but NOT HOW MANY ARE STRONG, the OPPOSITE of yesterday's
+position with the WHO sepsis guideline, where the grades were countable from the full text.**
+**THE NUMBER TO NOTE INSTEAD IS THE CONSENSUS THRESHOLD: **80% BY ANONYMOUS VOTING** — a demanding bar, because
+A DISSENTING FIFTH SINKS A RECOMMENDATION AND NO ONE HAS TO OWN THE DISSENT. (Panel mechanics recorded here
+before: the 71-member ICAROS Delphi, 15 Dec.)**
+**ONE METHODOLOGICAL ASYMMETRY, STATED IN THE ABSTRACT AND WORTH READING RATHER THAN SKIMMING: SCREENING WAS
+DUAL-INDEPENDENT; EXTRACTION, RISK-OF-BIAS AND GRADE WERE SINGLE-REVIEWER WITH VALIDATION. DIFFERENT STANDARDS,
+AND **THE WEAKER ONE IS APPLIED TO THE STEPS WHERE JUDGEMENT BITES HARDEST.** The authors DISCLOSED it, which is
+why it can be noted at all — but a guideline that dual-screens and single-extracts HAS PUT ITS REDUNDANCY AT THE
+CHEAPEST STAGE.**
+**SUBSTANTIVE FINDINGS ARE ABOUT TIMING AND DOSE RATHER THAN WHICH VACCINES TO GIVE — the useful shape for a
+clinician. Immunogenicity rises with REPEATED DOSES (COVID-19, hep B), ADJUVANTED FORMULATIONS (hep B,
+influenza, RSV), ADDITIONAL BOOSTERS, and WAITING 6–12 MONTHS AFTER TRANSPLANTATION — **the last trades
+protection against the period of deepest immunosuppression, and the abstract DOES NOT SAY how that trade was
+resolved for a recipient facing a transmission season inside those months.****
+**TWO HONEST LIMITS, BOTH MATTERING: "LIMITED DATA ARE AVAILABLE ABOUT VACCINE RESPONSE PERSISTENCE TO GUIDE
+BOOSTER INTERVALS" = THE SCHEDULES ARE EXTRAPOLATED RATHER THAN MEASURED. And "did not report more frequent
+serious transplant-related adverse events … BUT MONITORING WAS NOT STANDARDIZED" IS AN ABSENCE-OF-EVIDENCE
+STATEMENT ABOUT REJECTION RISK — THE FEAR THAT ACTUALLY SUPPRESSES VACCINATION IN THIS POPULATION.**
+**THE LIVE-VACCINE EXTRAPOLATION IS THE SINGLE CLAIM MOST WORTH FLAGGING: MEASLES DATA FROM **PAEDIATRIC LIVER**
+TRANSPLANT RECIPIENTS EXTENDED TO "CAREFULLY SELECTED NONIMMUNE **ADULT** SOTrs" — CROSSING FROM CHILDREN TO
+ADULTS AND FROM LIVER TO SOLID ORGANS GENERALLY, on safety data from the narrower group. EXPLICITLY FRAMED AS AN
+EXTRAPOLATION AND BOUNDED BY "carefully selected", SO THE GUIDELINE IS NOT HIDING WHAT IT IS DOING — but this
+recommendation RESTS ON A DIFFERENT KIND OF EVIDENCE FROM THE REST.**
+**THE AMERICAN COUNTERPART IS HELD AND THE COMPARISON IS NOW AVAILABLE: 14 OCTOBER published "Vaccination and
+safe living strategies for solid organ transplant candidates and recipients: Guidelines from the American
+Society of Transplantation Infectious Diseases Community of Practice" (`10.1016/j.ajt.2026.07.033`, published
+22 AUGUST 2026) — identifier and date READ FROM THAT ENTRY, NOT RECALLED. **TWO CONTINENTS' SOCIETIES ON THE SAME
+QUESTION, FOUR MONTHS APART, BOTH HELD HERE.** THIRD SUCH PAIR OPEN: SSC vs German Sepsis Society (10 Nov); the
+three anticoagulant-reversal documents; and now this. **RECORDED AS AVAILABLE RATHER THAN ASSERTED, because the
+recommendations HAVE NOT BEEN READ SIDE BY SIDE.****
+
+### 2. `10.1016/j.healun.2026.01.014` — EPPVDN 2026 CONSENSUS ON LEFT ATRIAL HYPERTENSION AND POSTCAPILLARY PH
+
+**JHLT, firstPub 22 Dec, idate 29 Dec. ENDORSED BY AEPC, EACTS, ESPR, ISHLT, PASCAR, PCS AND PICS. Found by this
+morning's literature sweep and HELD for this watch because it is a consensus statement rather than research.**
+**THIRD EPPVDN 2026 CONSENSUS STATEMENT IN TWENTY-FOUR DAYS: treatment consensus 5 DEC, sports and supervised
+exercise 25 DEC, and now this. **A NETWORK PUBLISHING THREE CONSENSUS STATEMENTS IN UNDER A MONTH IS EITHER
+COMPLETING A PLANNED SERIES OR CLEARING A BACKLOG, AND THE ARCHIVE CANNOT YET TELL WHICH — A FOURTH WOULD SETTLE
+IT.** Worth keeping as a question.**
+**THE CLINICALLY LOAD-BEARING SENTENCE: DIASTOLIC LV DYSFUNCTION IS "ESPECIALLY UNDER-RECOGNIZED AND FREQUENTLY
+MISDIAGNOSED, DELAYING APPROPRIATE TREATMENT" — a statement about DIAGNOSTIC PRACTICE rather than therapy, and it
+matters here because **POSTCAPILLARY PH MISREAD AS PRECAPILLARY INVITES PULMONARY VASODILATOR THERAPY INTO A LEFT
+ATRIUM THAT CANNOT ACCEPT THE EXTRA FLOW.** The abstract DOES NOT quantify the misdiagnosis rate or name a
+diagnostic threshold — that is where the full text would need reading.**
+**NO GRADING ANYWHERE IN THE ABSTRACT: no recommendation count, no certainty assessment, no voting procedure. It
+goes with the consensus statements this watch records as UNQUANTIFIABLE FROM THE ABSTRACT ALONE rather than with
+the guidelines it can count.**
+**Causes listed: congenital/acquired mitral and aortic valve disease, left atrial disease including OBSTRUCTED
+COR TRIATRIATUM SINISTER, pulmonary vein disease, forms of HYPOPLASTIC LEFT HEART, and LV dysfunction.**
+
+### THE METHOD NOTE — THE FILTER WOULD HAVE THROWN THE ESCMID GUIDELINE AWAY
+
+**TESTED WITH THE FILTER'S OWN CODE, NOT INFERRED. `JOURNALS_GUIDANCE` holds **30 ENTRIES**, of which EXACTLY ONE
+is transplant-related (`j heart lung transplant`). **`Transpl Int` IS NOT AMONG THEM, THE TITLE CARRIES NO TERM
+ON THE LIST, AND `scope_filter.in_scope` RETURNS `False` FOR THIS RECORD.** `guidance_sweep.sh` DOES NOT ITSELF
+APPLY THE FILTER, WHICH IS WHY THE RECORD REACHED THE PAGE.**
+| date | document | route | filter verdict |
+|---|---|---|---|
+| 24 Dec | JACC HCM deposit | pubType | **discarded** |
+| 25 Dec | JRS PH guideline | neither route saw it | n/a |
+| 26 Dec | JACC guidance, five documents | title phrase block | **journal absent** |
+| **29 Dec** | **ESCMID/ESOT vaccination guideline** | **pubType** | **WOULD HAVE DISCARDED** |
+**FOURTH INSTANCE OF THE LOSS CLASS AND **THE FIRST CAUGHT BEFORE THE DOCUMENT WAS LOST** — because of a method
+change made 24 DECEMBER and repeated every day since: **THIS WATCH READS THE RAW COLLECTED SET FOR TODAY'S INDEX
+DATE, NOT THE FILTERED SET.** HAD THE FILTER BEEN APPLIED, A 43-RECOMMENDATION GUIDELINE FROM TWO EUROPEAN
+SOCIETIES WOULD HAVE BEEN DISCARDED FOR THE JOURNAL IT WAS PUBLISHED IN.**
+**THAT IS AN ARGUMENT ABOUT THE FILTER AND THIS WATCH HAS NOW MADE IT FOUR TIMES WITH FOUR DIFFERENT DOCUMENTS.
+RECORDED RATHER THAN ACTED ON, like the five journals accepted 19 and 26 Dec and the `stroke` term measured
+20 Dec — NONE IMPLEMENTED, because the implementation is a decision that REMAINS PENDING.**
+**`transpl int` IS NOT ADDED TO THE CANDIDATE LIST TODAY EITHER, AND NO MEASUREMENT OF ITS YIELD HAS BEEN MADE;
+it is NAMED AS A CANDIDATE ON THE STRENGTH OF ONE DOCUMENT, WHICH IS EXPLICITLY NOT THE STANDARD THIS ARCHIVE SET
+ITSELF ON 9 DECEMBER when it required a term to demonstrate YIELD AND SUBJECT PRECISION BEFORE ADMISSION.**
+
+### VERIFICATION
+**`reflow_page.py` took raw lines over 111 from ELEVEN to ZERO (142 lines differ); `verify_page.py` PASS; custom
+checks nested 0, blockquote list markers 0, triple asterisks 0; 6 table rows and 2 items entries intact. FIFTH
+DAY OF THE TOOL, NO HAND PATCHING ON ANY OF THEM.**
+**Every identifier on the page was read from a record or from the cited archive entry in this session.**
+
+**GUIDELINES-SIDE OUTSTANDING:** **COMPARE THE ESCMID/ESOT AND AST VACCINATION RECOMMENDATIONS — new today, and
+both documents are held** · **MEASURE `transpl int`'s YIELD before proposing it** · **WATCH FOR A FOURTH EPPVDN
+2026 STATEMENT — it would settle whether this is a planned series or a backlog** · **OBTAIN the WHO guideline on
+fluid management of acutely ill children (2025), the ACC MI statement, the two JRS guidelines, the HCM Expression
+of Concern, the neonatal PH letter, the tubeless selection criteria** · **GIVE `held_check.py` A TITLE MODE AND
+PMID/ISBN SUPPORT** · **IMPLEMENT the five accepted journals and the `stroke` TERM — ALL MEASUREMENTS DONE;
+PENDING WITH THE USER ELEVEN DAYS** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **COMPARE WHO'S 16 RECOMMENDATIONS
+WITH THE 2026 SSC's** · **DECIDE the three other unheld JACC guidance documents** · **COMPARE THE THREE
+ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** ·
+**RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** · **DECIDE
+`mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic monitoring
+consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac
+rehabilitation STILL UNREAD (403).
