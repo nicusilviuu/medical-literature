@@ -13583,3 +13583,157 @@ UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early January** 
 **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC thoracic monitoring consensus and the
 EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD
 (403).
+
+---
+
+## 2026-12-29 — BRIEF: THE LARGEST DAY ON RECORD, AND THE MECHANISM BEHIND YESTERDAY'S GRADE PROFILE
+
+**SWEEP: title 229, journal 15, shortfall zero on both. **241 DISTINCT PAPERS — THE LARGEST SINGLE DAY THIS
+ARCHIVE HAS RECORDED.** Old DOI-only key 243; **FIXED KEY COLLAPSED 2 PAIRS — THE FIRST NON-ZERO WORK THE
+24 DECEMBER MERGE FIX HAS DONE.** 237 MED, 4 PPR, 0 PMC. 1 no-DOI, 30 zero-abstract. Filter kept 240/241; 179
+with abstract >1,500 read by title.**
+**ON THE MERGE FIX: built 24 Dec after the DOI-only key reported 215 unique holding 195 distinct; on 25 Dec it
+changed NOTHING because that sweep had no PMC records, reported then as THE CORRECT OUTCOME rather than a
+vindication. **A FIX THAT DOES NOTHING ON THE DAYS IT HAS NOTHING TO DO IS BEHAVING CORRECTLY, AND TODAY IS THE
+FIRST DAY THAT CAN BE SAID WITH A NON-ZERO NUMBER.****
+
+### EIGHTEENTH STAGING READING — THE FOURTH ZERO FILLED, AND FILLED DIFFERENTLY
+**28 Dec re-read: MED 0 → 607 (+607) · PMC 3 → 3 (0) · PPR 63 → 63 (0).**
+**20 DEC'S ZERO BECAME 3,743 AND 22 DEC'S BECAME 6,721; YESTERDAY'S BECAME 607 — AN ORDER OF MAGNITUDE LESS.
+**SO "ZEROES FILL" WAS NEVER ONE BEHAVIOUR. RECORD NOW: THREE FILLED, ONE NOT (26 Dec), FILLS SPANNING 607 TO
+6,721.** NO MECHANISM OFFERED.**
+**THE PMC SHRINKAGE RUN ENDED AT THREE: yesterday recorded 4→1 then 3→2 as the longest same-direction run in the
+series; TODAY PMC HELD AT 3. RECORDED BECAUSE YESTERDAY'S OBSERVATION WOULD OTHERWISE LOOK ABANDONED.**
+**MED SERIES: +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206, 0, +85, +607.**
+**29 Dec baselines: MED 5,853 · PMC 0 · PPR 677.**
+
+### PUBLISHED
+
+**1. `10.3389/fmed.2026.1908906` — GLOBAL SEPTIC SHOCK INTERVENTIONAL TRIALS, Trialtrove descriptive analysis,
+Front Med, firstPub 11 Dec, idate 29 Dec (18-DAY GAP). Cutoff 3 Oct 2025. **695 ELIGIBLE TRIALS.****
+**ONLY **115 COMPLETED TRIALS WITH ASCERTAINABLE PRIMARY EFFICACY OUTCOMES**; 67 of those (58.3%) "positive" —
+AND THE ABSTRACT ITSELF SAYS THIS "should not be interpreted as evidence that a corresponding proportion of
+interventions provided clinically meaningful benefit" (THAT SENTENCE IS DOING REAL WORK AND IS THE ONE MOST
+LIKELY TO BE DROPPED WHEN THE FIGURE IS QUOTED). **ACROSS ALL 695, ONLY 32 (4.6%) DOCUMENTED ANY BIOMARKER IN
+PRESPECIFIED PATIENT-SELECTION OR STRATIFICATION CRITERIA.** CRP/TNF, where used, served as ENDPOINTS NOT
+SELECTION CRITERIA.**
+**YESTERDAY THIS ARCHIVE COUNTED THE WHO SEPSIS GUIDELINE: 16 RECOMMENDATIONS, 2 STRONG, **ZERO HIGH-CERTAINTY
+EVIDENCE**. THIS PAPER IS THE MECHANISM. A FIELD WITH 695 REGISTERED TRIALS, ASCERTAINABLE PRIMARY OUTCOMES FOR
+115, AND A PRESPECIFIED BIOMARKER IN 32 CANNOT PRODUCE HIGH-CERTAINTY EVIDENCE — NOT BECAUSE THE TRIALS ARE
+SMALL BUT BECAUSE THEY ENROL UNDIFFERENTIATED POPULATIONS AND THEIR OUTCOMES ARE NOT RELIABLY RECOVERABLE. THE
+TWO DOCUMENTS WERE FOUND A DAY APART AND NEITHER KNOWS ABOUT THE OTHER.**
+**THE 4.6% IS THE NUMBER TO CARRY. Septic shock is the paradigm SYNDROME rather than disease — the
+12.2%-vs-1.3% paediatric spread published here YESTERDAY is the same point from the DEFINITIONAL end — and a
+trial that enrols a syndrome without stratifying it is AVERAGING ACROSS PATIENTS WHO DO NOT SHARE A MECHANISM.**
+**LIMITATION THAT BOUNDS THE CLAIM: TRIALTROVE IS A COMMERCIAL TRIAL-INTELLIGENCE PRODUCT, and "ascertainable
+primary efficacy outcome" IS ITS ASCERTAINMENT, NOT PUBLICATION STATUS. So 115/695 is PARTLY A STATEMENT ABOUT
+WHAT TRIALTROVE RECORDS; the honest reading is that primary outcomes are hard to recover FROM THE REGISTRY
+INFRASTRUCTURE — weaker but still consequential. **THE 4.6% IS LESS VULNERABLE, because prespecified selection
+criteria are a REGISTRATION-TIME FIELD.****
+
+**2. `10.3389/fmed.2026.1978897` — FIRST-24-H TIME-WEIGHTED AVERAGE LACTATE IN SEPSIS, two-database cohort,
+Front Med, firstPub 11 Dec. MIMIC-IV derivation (1,706), eICU-CRD external comparison (984). ≥3 lactate
+measurements on day 1; TWA by trapezoidal integration; 24-h LANDMARK.**
+**Fully adjusted mortality **HR 1.111 per 1 mmol/L (1.027–1.202), P=0.009**; standardised 30-day risk difference
+**1.9 pp (0.3–3.5)**. **PROPORTIONAL-HAZARDS ASSUMPTION NOT MET (P=0.021)**; interval HRs **1.139 (1.050–1.237)
+days 1–7** and **1.074 (0.982–1.173) THEREAFTER — NOT SIGNIFICANT AFTER THE FIRST WEEK.** AKI: MIMIC
+cause-specific **1.187 (0.993–1.419) — CROSSES 1** vs Fine-Gray **1.205 (1.007–1.442) — BARELY EXCLUDES IT**;
+eICU both significant (1.197 and 1.144). **AUTHORS CALL IT "AN EXTERNAL COMPARISON RATHER THAN FORMAL
+VALIDATION" because ascertainment differed.**
+**YESTERDAY'S WATCH RECORDED WHO SUGGESTING LACTATE MONITORING ON **MODERATE** CERTAINTY — THE HIGHEST ANY
+MONITORING RECOMMENDATION IN THAT DOCUMENT RECEIVED. THIS IS WHAT THE UNDERLYING ASSOCIATION LOOKS LIKE MEASURED
+CAREFULLY: 1.9 PERCENTAGE POINTS PER mmol/L, AND NOT SIGNIFICANT AFTER WEEK ONE.**
+**THE HONESTY IS THE REASON TO PUBLISH IT: THREE DISCLOSURES THAT EACH WEAKEN THE PAPER'S OWN HEADLINE AND EACH
+WOULD HAVE BEEN EASY TO OMIT. **THE INTERVAL ESTIMATES ARE THE FINDING — FIRST-DAY LACTATE BURDEN PREDICTS EARLY
+DEATH AND STOPS PREDICTING** — biologically unsurprising and ALMOST NEVER REPORTED, because a 30-day-averaged
+hazard ratio conceals it.**
+**A FINDING THAT DEPENDS ON WHICH COMPETING-RISK ESTIMATOR IS USED AND REVERSES BETWEEN DATABASES IS NOT YET
+ESTABLISHED, and the abstract's closing sentence CONCEDES EXACTLY THAT.**
+**BEDSIDE CONTENT IS SMALL AND SAID SO: HR 1.111 per mmol/L means TWA 2 vs TWA 4 is ABOUT FOUR PERCENTAGE POINTS
+of 30-day mortality — real, modest, CONSISTENT WITH LACTATE AS A MARKER OF ILLNESS RATHER THAN A TARGET.**
+
+**3. `10.1111/anae.70507` — PROPOFOL IN WASTEWATER, Anaesthesia, firstPub 28 Dec. FIVE CONSECUTIVE WEEKDAYS,
+FOUR SITES across a large Australian tertiary hospital (ED, theatre suite, ICU drainage) PLUS influent to
+Melbourne Water's Western Treatment Plant. GC-MS/MS, NATIVE PROPOFOL ONLY, NOT METABOLITES.**
+**DETECTED AT QUANTIFIABLE CONCENTRATIONS IN **ALL** HOSPITAL SAMPLES, median **14–39 µg/L**; **HIGHEST MEDIAN AT
+THE SITE NEAR THE EMERGENCY DEPARTMENT**; municipal influent **2 µg/L**. Authors claim DETECTION AND RELEASE,
+**NOT HARM** — "the ecological significance of the detected concentrations remains uncertain".**
+**THIS ARCHIVE SPENT 29 SEPT – 1 OCT ESTABLISHING THE ENVIRONMENTAL CASE AGAINST VOLATILE ANAESTHESIA
+(Anesthesiology on sevoflurane emissions 29 Sept; hospital-level emissions 30 Sept; 1 OCT: **"greenhouse gas
+emissions come overwhelmingly from the volatile agent itself"**, READ FROM THAT PAGE NOT RECALLED). **THAT IS THE
+ARGUMENT FOR SWITCHING TO TIVA, AND THIS PAPER MEASURES THE BILL FOR DOING SO IN A DIFFERENT CURRENCY.**
+**THE COMPARISON THE TWO LITERATURES INVITE CANNOT ACTUALLY BE MADE, AND SAYING SO IS MORE USEFUL THAN MAKING IT
+BADLY: GREENHOUSE WARMING POTENTIAL AND AQUATIC PHARMACEUTICAL LOAD ARE NOT COMMENSURABLE — THERE IS NO EXCHANGE
+RATE BETWEEN A KILOGRAM OF CO2-EQUIVALENT AND A MICROGRAM PER LITRE OF PROPOFOL IN AN ESTUARY. ANYONE USING THIS
+PAPER TO ARGUE AGAINST TIVA IS GOING BEYOND IT, AND SO IS ANYONE USING THE OCTOBER PAPERS TO ARGUE THAT TIVA IS
+ENVIRONMENTALLY FREE.**
+**TWO DETAILS WORTH MORE THAN THE HEADLINE: (a) THE HIGHEST MEDIAN WAS AT THE **ED, NOT THEATRES** — pointing at
+PROCEDURAL SEDATION and DISPOSAL OF UNUSED DRUG rather than excretion, and the methods name inappropriate
+disposal as one of three candidate routes; (b) MUNICIPAL INFLUENT 2 µg/L AGAINST 14–39 IN THE HOSPITAL, roughly
+AN ORDER OF MAGNITUDE OF DILUTION, WHICH BOUNDS HOW MUCH OF THIS IS A HOSPITAL PROBLEM RATHER THAN A CATCHMENT
+ONE. THE ASSAY MEASURED NATIVE PROPOFOL ONLY, SO REGENERATION FROM CONJUGATES — one of the authors' own three
+routes — IS OUTSIDE WHAT THESE NUMBERS CAPTURE.**
+**FIRST WASTEWATER ITEM IN THE ARCHIVE (grep returns nothing).**
+
+**4. `10.1371/journal.pdig.0001886` — CAUSAL EFFECT OF PROLONGED CRRT ON ICU MORTALITY, PLOS Digit Health,
+firstPub 28 Dec. Prolongation = continuation BEYOND conventional discontinuation criteria based on URINE OUTPUT
+thresholds. **CALIBRATED-UNDERSAMPLED DOUBLE MACHINE LEARNING** for imbalanced treatment assignment; E-values and
+robustness values; X-learner for conditional effects.**
+**ATE POINT ESTIMATES VARIED IN DIRECTION AND MAGNITUDE ACROSS THRESHOLDS, HORIZONS AND SPECIFICATIONS, AND
+**ALL 90 BOOTSTRAP CONFIDENCE INTERVALS INCLUDED ZERO.** "The available data do not establish whether CRRT
+prolongation increases or decreases mortality." CATEs reported as **"exploratory, hypothesis-generating"** and
+EXPLICITLY NOT READY to inform discontinuation decisions.**
+**NINETY INTERVALS, EVERY ONE CONTAINING ZERO, REPORTED AS THE FINDING RATHER THAN MINED FOR THE ONE THAT DID
+NOT. THIS ARCHIVE SPENT THE AUTUMN CRITICISING THE OPPOSITE BEHAVIOUR — 18 OCTOBER RECORDED A NEUROMODULATION
+TRIAL WHOSE "CONCLUSION LEADS WITH A SUBGROUP" AFTER A NULL PRIMARY COMPARISON — AND **THE CONTRAST IS WHY THIS
+BELONGS IN THE BRIEF.** A pipeline capable of producing a positive result from almost any dataset was pointed at
+a real question and RETURNED NOTHING, and the authors WROTE THAT DOWN.**
+**THE QUESTION IS GOOD AND THE NULL IS INFORMATIVE ABOUT THE METHOD: WHEN TO STOP DIALYSIS IS GENUINELY
+UNSETTLED AND THE TRIAL LITERATURE HAS CONCENTRATED ALMOST ENTIRELY ON WHEN TO START. An effect undetectable
+across 90 specifications is EITHER SMALL, OR HETEROGENEOUS ENOUGH TO CANCEL, OR CONFOUNDED PAST RECOVERY BY THE
+INDICATION.**
+**INTRINSIC LIMITATION NOT ESCAPED: PROLONGING DIALYSIS PAST A URINE-OUTPUT THRESHOLD IS A CLINICAL JUDGEMENT
+ABOUT A PATIENT WHO IS NOT RECOVERING, and no amount of machine learning on retrospective data separates the
+decision from the reason for it. **E-VALUES QUANTIFY HOW STRONG AN UNMEASURED CONFOUNDER WOULD NEED TO BE; THEY
+DO NOT ESTABLISH THAT NONE EXISTS.** A well-executed demonstration THAT THE QUESTION NEEDS A TRIAL — a real
+contribution and ALSO THE LEAST CITABLE KIND.**
+
+### HELD FOR THE GUIDELINES WATCH
+**`10.1016/j.healun.2026.01.014` — 2026 EPPVDN CONSENSUS STATEMENT on LEFT ATRIAL HYPERTENSION AND POSTCAPILLARY
+PULMONARY HYPERTENSION in infants, children and young adults with congenital and acquired heart disease, JHLT,
+firstPub 22 Dec. **ENDORSED BY AEPC, EACTS, ESPR, ISHLT, PASCAR, PCS AND PICS.** A CONSENSUS STATEMENT, NOT
+RESEARCH. **THIRD EPPVDN 2026 DOCUMENT THIS ARCHIVE WILL HAVE CARRIED** — after the TREATMENT consensus of
+5 DEC and the SPORTS AND EXERCISE consensus of 25 DEC. Abstract names DIASTOLIC LV DYSFUNCTION as "especially
+under-recognised and frequently misdiagnosed".**
+
+### VERIFICATION
+**`reflow_page.py` took raw lines over 111 from FIFTEEN to ZERO (215 lines differ); `verify_page.py` PASS; custom
+checks nested 0, blockquote list markers 0, triple asterisks 0; front matter and all 16 table rows intact.
+FOURTH DAY OF THE TOOL, NO HAND PATCHING ON ANY OF THEM, AND TODAY'S FIFTEEN WOULD HAVE BEEN THE WORST PATCHING
+SESSION OF THE MONTH.**
+**Every identifier on the page was read from a record in this session.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the five accepted journals and the `stroke` TERM, `--recall-test` either side
+— ALL MEASUREMENTS DONE; PENDING WITH THE USER ELEVEN DAYS** · **GIVE `held_check.py` A TITLE MODE AND PMID/ISBN
+SUPPORT** · **FILL THE OLDER-BUT-POPULAR SLOT — last was MENDS2, 12 Dec** · **OBTAIN the WHO guideline on fluid
+management of acutely ill children (2025), the ACC MI statement, the two JRS guidelines, the HCM Expression of
+Concern, the neonatal PH letter, the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** ·
+**PORT THE FIXED MERGE KEY INTO `sweep_brief.sh` — IT DID REAL WORK TODAY, WHICH STRENGTHENS THE CASE** ·
+**COMPARE WHO'S 16 RECOMMENDATIONS WITH THE 2026 SSC's** · **DECIDE the three other unheld JACC guidance
+documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES
+WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW in early
+January** · **DECIDE `mol genet metab`** · **CONSIDER counting CONTENTLESS abstracts** · **CHECK the EACTAIC
+thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** ·
+leads: `10.26502/acc.0114`, `10.5863/jppt-25-00122`, `10.7717/peerj.22025`, `10.1055/a-3027-1091`,
+`10.21203/rs.3.rs-11663446/v1`, the eight Curr Opin / BMC Pulm Med leads of 14 Dec, the Heart Rhythm
+calcitonin/POAF paper, the Crit Care thromboelastography review, TETRiS, the Respir Care EIT PEEP study, the
+Aust Crit Care financial-toxicity review, the 26 Dec preprints, the PrismaLung+ ECCO2R evaluation, the
+pump-controlled retrograde trial-off study, the HIT platelet/leukocyte study, the sulfamethoxazole TDM study,
+the acetylcholinesterase-inhibitor sepsis meta-analysis, the RV-function/delirium study, and FROM TODAY the
+sevoflurane-during-normothermic-machine-perfusion porcine study (`10.1213/ane.0000000000008488`), PRACRRT, the
+plasma-fibrinogen sepsis meta-analysis, the RAAS-inhibitor sepsis cohort and the early-SOFA-trajectory study ·
+ESC cardiac rehabilitation STILL UNREAD (403).
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
