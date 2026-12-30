@@ -17340,3 +17340,25 @@ A RECORD CAN REPORT A DOCUMENT AS FREELY AVAILABLE AND THE NAMED ROUTE CAN STILL
 The sepsis guideline's record carries 9789240127425; the title page gives 978-92-4-012741-8 (electronic) and
 978-92-4-012742-5 (print). **A one-digit ISBN mismatch between a record and a file is two editions, not two
 documents — do not treat it as an error.**
+
+## A future `firstPublicationDate` is a journal issue dated ahead, not an error (found 2026-12-30)
+
+The ASFA apheresis white paper (`10.1002/jca.70194`) was indexed on 30 December 2026 carrying
+`firstPublicationDate: 2027-02-01` — **33 days in the future.** This is distinct from the `2026-01-01`
+placeholder recorded earlier, which is a *missing* date rendered as the year's start. A February 2027 date is a
+journal issue dated ahead of its appearance, which is ordinary publishing practice.
+
+**Consequence: `firstPublicationDate` cannot be used as a bound on when a document became readable, in either
+direction.** The same day's collection also held a document indexed 170 days after publication
+(`10.55730/1300-0144.6412`, first published 2026-07-13), so the span within one day's ten records was 203 days.
+
+## Read a per-society acronym count only with a publication-type restriction (found 2026-12-30)
+
+The per-society Europe PMC deposit sweep returned `STS` **26** and `ASA` **50** for 24–30 December, the two
+largest counts of twelve societies by a wide margin. **Both collapse to exactly zero** when the same query is
+restricted to `PUB_TYPE:"Practice Guideline" OR "Consensus Statement" OR "Guideline"`.
+
+`ASA` matches acetylsalicylic acid and the ASA physical status classification; `STS` matches soft tissue sarcoma
+and sodium thiosulfate. The unrestricted count is not a weaker signal than the restricted one — it is a
+different quantity, and reading it as society output would have reported two silent societies as the week's most
+prolific.

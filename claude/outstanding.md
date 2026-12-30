@@ -14003,3 +14003,98 @@ Chest familial pulmonary fibrosis working group document · ESC cardiac rehabili
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+---
+
+## 2026-12-30 — GUIDELINES: NOTHING NEW, AND THE FIRST DAY THE FILTER DISCARDED EVERYTHING CORRECTLY
+
+**ROUTES: pubType 10, title 0, SHORTFALL ZERO ON BOTH. All four French sites 200 (SFAR, SRLF, SPILF, SFMU).
+Per-society Europe PMC deposits 24–30 Dec: SFAR 0, SRLF 0, SPILF 0, ESICM 0, ESPEN 0, SCCM 0, IACTS 0, ESRA 0,
+ESAIC 1, EACTS 3, **STS 26, ASA 50**.**
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.**
+
+### THE TEN, ALL OUT OF SUBJECT
+**alopecia areata psychosocial (Actas Dermosifiliogr) · ACG checkpoint-inhibitor GI/hepatic/pancreatic toxicity
+(Am J Gastroenterol) · Turkish type 1 diabetes (Turk J Med Sci) · cervical cancer screening in
+immunocompromised women (Gynecol Obstet Fertil Senol) · Chinese primary myelofibrosis · Chinese polycythemia
+vera (both Zhonghua Xue Ye Xue Za Zhi) · ASFA apheresis disaster preparedness (J Clin Apher) · IC25 athlete ECG
+criteria (Br J Sports Med) · endurance training in world-class athletes (Int J Sports Physiol Perform) ·
+2026 KLCA-NCC Korea HCC (J Liver Cancer).**
+**THE ASFA WHITE PAPER WAS READ RATHER THAN GLANCED AT** — therapeutic plasma exchange IS an ICU therapy, so the
+document could plausibly have been in scope. **IT IS NOT: the abstract is SERVICE CONTINUITY — "rapid
+communication with key healthcare facility and supply chain personnel", manoeuvres "during supply shortages",
+"proactive measures to ensure apheresis staff availability", from the ASFA Disaster Preparedness Committee
+"almost 7 years after the COVID-19 pandemic began". **A DOCUMENT ABOUT KEEPING A SERVICE RUNNING DURING A
+DISASTER IS NOT A DOCUMENT ABOUT WHEN TO EXCHANGE PLASMA.** The exclusion was decided BY READING IT.**
+
+### THE FINDING: `scope_filter` DISCARDED 10 OF 10 AND EVERY DISCARD IS CORRECT
+**FIRST DAY SINCE THE 24 DECEMBER METHOD CHANGE (read the RAW collected set, not the filtered set) THAT THE RAW
+SET **CONFIRMED** THE FILTER INSTEAD OF CATCHING IT.** The four-instance loss table (24 Dec JACC HCM deposit
+discarded · 25 Dec JRS PH guideline seen by neither route · 26 Dec JACC five documents, journal absent · 29 Dec
+ESCMID/ESOT vaccination guideline would have been discarded) is UNCHANGED at four.
+**THE METHOD CHANGE COST NOTHING TODAY AND FOUND NOTHING — WHICH IS EXACTLY WHAT A CHECK IS SUPPOSED TO DO ON
+MOST DAYS, AND IS THE HONEST COUNTERWEIGHT TO FOUR DAYS OF ARGUING THE JOURNAL LIST IS TOO NARROW.**
+**PUBLISHED AS SUCH: "A FILTER THAT DISCARDS TEN OUT-OF-SUBJECT DOCUMENTS IS DOING ITS JOB. The case for
+widening the journal list rests on the four days above, NOT on a claim that the filter is generally wrong, and
+today is recorded SO THAT CASE IS NOT OVERSTATED."**
+
+### MEASUREMENT 1 — STS AND ASA ARE FALSE-POSITIVE GENERATORS, NOW MEASURED
+**`STS` 26 and `ASA` 50 for the week — the two largest per-society counts by far. **BOTH COLLAPSE TO EXACTLY
+ZERO when the same query is restricted to PUB_TYPE "Practice Guideline" OR "Consensus Statement" OR "Guideline".****
+**`ASA` matches ACETYLSALICYLIC ACID and the ASA PHYSICAL STATUS classification; `STS` matches SOFT TISSUE
+SARCOMA and SODIUM THIOSULFATE.** **A READER OF THE RAW PER-SOCIETY COUNTS WOULD HAVE CONCLUDED THOSE TWO
+SOCIETIES WERE THE WEEK'S MOST PROLIFIC. THEY PUBLISHED NOTHING.**
+**RULE ADOPTED, NARROW ON PURPOSE: READ A PER-SOCIETY ACRONYM COUNT ONLY WITH THE PUBLICATION-TYPE RESTRICTION
+APPLIED. The unrestricted count is NOT A WEAKER SIGNAL, IT IS A DIFFERENT QUANTITY.**
+
+### MEASUREMENT 2 — INDEX LAG SPANNED 203 DAYS IN ONE DAY'S COLLECTION
+**+170 d (firstPub 2026-07-13, Turkish diabetes) · +90 d ×2 (2026-10-01, both Chinese guidelines) · 0–2 d ×6 ·
+**−33 d (firstPub 2027-02-01, ASFA apheresis)**. Span 203 days, ONE FUTURE-DATED.**
+**THE ARCHIVE HAS RECORDED `2026-01-01` PLACEHOLDERS BEFORE — a MISSING date rendered as the year's start.
+**A DATE IN FEBRUARY 2027 IS A DIFFERENT ARTEFACT: A JOURNAL ISSUE DATED AHEAD OF ITS APPEARANCE**, ordinary
+publishing practice, NOT an error — but it means **`firstPublicationDate` CANNOT BE USED AS A BOUND ON WHEN A
+DOCUMENT BECAME READABLE, IN EITHER DIRECTION.** TO SOURCE-NOTES.**
+**AND THE 170-DAY LAG IS THE REASON THIS WATCH READS AN INDEX DATE RATHER THAN A PUBLICATION DATE: **had it
+filtered on publication date the July document would have been INVISIBLE; had it treated today's index date as a
+publication date it would have reported a JULY document as NEW. Neither happened, because the two are kept
+separate.****
+
+### THREE THINGS CHECKED THAT TURNED OUT TO BE NOTHING — RECORDED BECAUSE EACH LOOKED LIKE A FINDING
+1. **SFAR's page carried `2027` TWICE and SFMU's SEVEN TIMES.** On sites that publish dated recommendations that
+   looks like forthcoming guidance. **BOTH OPENED: SFAR's is a MEMBERSHIP-RENEWAL LINK
+   (`devenir-membre-de-la-sfar-2027`), SFMU's are MASTERCLASS TRAINING EVENTS. NEITHER IS A DOCUMENT.**
+2. **SFAR lists `Recommandations de bonne pratique relatives aux démarches anticipées en vue de don d'organes et
+   de tissus`, WHICH THIS ARCHIVE HAS NEVER COVERED — a grep returns NOTHING. **SURROUNDING PAGE CONTEXT DATES
+   IT 2024.** SO IT IS A BACKLOG DOCUMENT, NOT A NEW ONE — **AND THE DISTINCTION IS THE WHOLE POINT: AN
+   UNCOVERED DOCUMENT AND A NEW DOCUMENT LOOK IDENTICAL IN A GREP AND ARE ENTIRELY DIFFERENT FINDINGS.****
+3. **The `ECBU` document at the top of SFAR's list IS ALREADY HELD, in `_guidelines/2026-10-11.md`.**
+
+### HELD AND CONFIRMED HELD
+**EACTS 3 records: two reviews mentioning the society + **the EPPVDN left-atrial-hypertension statement
+published here YESTERDAY** (`10.1016/j.healun.2026.01.014`) — **`held_check.py` CONFIRMS: HELD in
+`_guidelines/2026-12-29.md`.** The single ESAIC record is a CLINICAL TRIAL PROTOCOL (norepinephrine vs standard
+BP management) — research, belongs to the brief.**
+**A web search surfaced THREE ESICM documents, ALL THREE ALREADY HELD: human-centred care consensus (24 Nov,
+10 Dec) · SCCM/ESICM refractory septic shock criteria (12 Nov, 10 Dec) · circulatory shock and haemodynamic
+monitoring guidelines (6 Dec, 21 Dec).**
+
+### PAGE CHECKS
+**reflow 8 → 2 over-long. **BOTH RESIDUALS CHECKED, NOT ASSUMED:** line 17 is a TABLE ROW (exempt); line 146 is
+the `<em>` OPENER at 112 raw chars whose VISIBLE length is 108 after the 4 markup characters — which is why
+`verify_page.py` PASSED it. Nested 0, triple 0, blockquote markers 0, 24 table rows, `items: []` present.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the five journals and the `stroke` TERM — THIRTEENTH DAY PENDING** ·
+**ADD THE PUBLICATION-TYPE RESTRICTION TO THE PER-SOCIETY SWEEP so STS/ASA stop producing phantom counts** ·
+**FIX `reflow_page.py`'s DOCSTRING (and consider skipping whole `<em>` blocks)** · **GIVE `held_check.py` A TITLE
+MODE AND PMID/ISBN SUPPORT** · **PORT THE FIXED MERGE KEY INTO `sweep_brief.sh`** · **OBTAIN SFAR's 2024
+ORGAN-DONATION RBP — newly identified backlog item** · **COMPARE THE ESCMID/ESOT AND AST VACCINATION
+RECOMMENDATIONS** · **MEASURE `transpl int`'s YIELD — STILL NOT ON THE CANDIDATE LIST, SECOND DAY** · **WATCH
+FOR A FOURTH EPPVDN 2026 STATEMENT** · **FILL THE OLDER-BUT-POPULAR SLOT — last was MENDS2, 12 Dec** ·
+**COMPARE WHO'S 16 RECOMMENDATIONS WITH THE 2026 SSC's** · **OBTAIN the WHO fluid-management-in-children
+guideline (2025), the ACC MI statement, the two JRS guidelines, the HCM Expression of Concern, the neonatal PH
+letter, the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other
+unheld JACC guidance documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER
+EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED
+LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CHECK the EACTAIC thoracic monitoring
+consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac
+rehabilitation STILL UNREAD (403).
