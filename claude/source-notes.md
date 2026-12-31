@@ -17388,3 +17388,45 @@ Safety in Kids cohort, returned three guidelines hits that were all the ordinary
 can mask neural injury", "masking of neural injury during needle placement".
 
 Both would have been reported as precedent by a count alone. Open the hits.
+
+## `scope_filter.in_scope` matches title terms by word boundary and journals by bare substring (found 2026-12-31)
+
+The two halves of the function use different matching rules:
+
+```
+for term in TERMS:
+    if re.search(r"\b" + re.escape(term) + r"\b", t):   # word boundary
+        return True
+j = journal.lower()
+return any(x in j for x in journals)                    # bare substring
+```
+
+**Consequence, verified against the real thirty-entry `JOURNALS_GUIDANCE` rather than assumed:**
+
+| Entry | Also admits |
+| --- | --- |
+| `lancet` | Lancet Oncol, Lancet Neurol, Lancet Respir Med, Lancet Infect Dis, Lancet Haematol, Lancet Digit Health |
+| `jama` | JAMA Dermatol, JAMA Pediatr, and every other JAMA specialty title |
+| `chest` | Chest Surg Clin N Am |
+| `circulation` | Circulation Res |
+| `eur heart j` | Eur Heart J Suppl |
+
+On 31 December this admitted a diffuse glioma resectability consensus in *Lancet Oncol* — no title term matched
+it; `lancet` matched `lancet oncol` — while the same filter discarded an ESOT consensus on immunosuppression
+after kidney transplantation, an HRS statement on AI in atrial fibrillation, and an Utstein consensus on
+emergency medical dispatch.
+
+**So the loss class recorded on 24, 26 and 29 December is only half the problem, and the remedy proposed on
+those days (a wider journal list) would worsen the other half.** The fix is to change the journal test to a
+word-boundary or exact match in the same edit that adds any journal, and to run `--recall-test` either side.
+
+## `transpl int` yield: 11 guidance records in 2026 (measured 2026-12-31)
+
+`JOURNAL:"Transpl Int"` restricted to the three guidance publication types across FIRST_IDATE 2026-01-01 to
+2026-12-31 returns **11**. Four are on death determination and donation after circulatory death — a unified
+definition of death (1 Sep), normothermic regional perfusion in controlled DCD (22 Jul), standards for
+controlled DCD (4 Jun), global agreement on controlled DCD (28 May) — which is intensive care practice rather
+than transplant surgery.
+
+This is the strongest measured case among the journal candidates. It is still not added, pending the
+word-boundary fix above and a recall test.

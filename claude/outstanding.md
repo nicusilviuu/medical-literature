@@ -14263,3 +14263,155 @@ and the pelvic-ring shock-index study · ESC cardiac rehabilitation STILL UNREAD
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+---
+
+## 2026-12-31 — GUIDELINES: THE JOURNAL LIST IS TOO NARROW *AND* TOO LOOSE, AND ONE LINE OF THE FILTER'S CODE EXPLAINS BOTH
+
+**ROUTES: pubType 4, title 1, shortfall zero on both. **FOUR GENUINE GUIDANCE DOCUMENTS — the first non-empty
+guidelines day since 29 Dec.****
+
+### THE FINDING: `in_scope` USES TWO DIFFERENT MATCHING RULES
+**`scope_filter.py --list guidance` KEPT **1 OF 4**, AND THE ONE IT KEPT IS THE ONLY ONE CLEARLY OUT OF SUBJECT:**
+
+| Document | Journal | Filter |
+| --- | --- | --- |
+| ESOT consensus, immunosuppression after kidney transplantation | Transpl Int | **DISCARDED** |
+| HRS scientific statement, AI in atrial fibrillation | Heart Rhythm | **DISCARDED** |
+| Utstein consensus, emergency medical dispatch services | J Glob Health | **DISCARDED** |
+| **RANO resect consensus, resectability in diffuse gliomas** | **Lancet Oncol** | **KEPT** |
+
+**YESTERDAY THIS WATCH PUBLISHED THAT THE FILTER DISCARDED TEN AND EVERY DISCARD WAS CORRECT, AND WARNED AGAINST
+OVERSTATING THE WIDENING CASE. **TODAY THE SAME FILTER KEPT THE WRONG ONE OF FOUR AND DROPPED THREE IN OR NEAR
+SUBJECT. BOTH OBSERVATIONS STAND AND NEITHER CANCELS THE OTHER.****
+
+**MECHANISM ESTABLISHED FROM THE CODE, NOT INFERRED:**
+```
+for term in TERMS:
+    if re.search(r"\b" + re.escape(term) + r"\b", t):   <-- WORD BOUNDARY
+        return True
+j = journal.lower()
+return any(x in j for x in journals)                    <-- BARE SUBSTRING
+```
+**NO TITLE TERM MATCHES THE GLIOMA PAPER (checked: matching-terms list is EMPTY). **IT WAS ADMITTED BECAUSE
+`lancet` IS ONE OF THE THIRTY ENTRIES AND `lancet` IS A SUBSTRING OF `lancet oncol`.** `in_scope` called
+DIRECTLY ON THE REAL RECORD returns True.**
+
+**OVER-MATCH TABLE, PRODUCED BY TESTING AGAINST THE REAL LIST (not written from memory):**
+| Entry | Also admits |
+| --- | --- |
+| `lancet` | Lancet Oncol, Lancet Neurol, Lancet Respir Med, Lancet Infect Dis, Lancet Haematol, Lancet Digit Health |
+| `jama` | JAMA Dermatol, JAMA Pediatr, every other JAMA specialty title |
+| `chest` | Chest Surg Clin N Am |
+| `circulation` | Circulation Res |
+| `eur heart j` | Eur Heart J Suppl |
+
+**SOME ARE DEFENSIBLE (Lancet Respir Med, Circulation Res). **Lancet Oncol, Lancet Haematol, Lancet Digit
+Health, JAMA Dermatol, JAMA Pediatr ARE NOT** — and today one of them carried a NEURO-ONCOLOGY document past a
+filter that was simultaneously discarding a TRANSPLANT GUIDANCE DOCUMENT FROM TWO EUROPEAN SOCIETIES.**
+**THIS REFRAMES THE COMPLAINT MADE FOUR TIMES (24, 26, 29 Dec, today). **THE REMEDY WAS AIMED AT THE WRONG
+THING: THE LIST IS TOO NARROW IN ONE DIRECTION AND TOO LOOSE IN THE OTHER, BECAUSE THE TWO HALVES OF `in_scope`
+USE DIFFERENT MATCHING RULES — AND A WIDER LIST OF SUBSTRINGS WOULD MAKE THE LOOSENESS WORSE WHILE FIXING THE
+NARROWNESS.****
+**RECORDED, NOT FIXED: changing `in` to a word-boundary/exact match is a ONE-LINE EDIT, and the 9 DECEMBER
+STANDARD requires `--recall-test` before and after. THAT MEASUREMENT HAS NOT BEEN RUN, SO THE EDIT HAS NOT BEEN
+MADE.**
+
+### PUBLISHED — FOUR ITEMS
+
+**1. `10.3389/ti.2026.17344` — ESOT EXPERT CONSENSUS, IMMUNOSUPPRESSION AFTER KIDNEY TRANSPLANTATION, Transpl
+Int, firstPub 23 Dec. GRADE-informed; four domains (induction / maintenance / minimisation / troubleshooting).
+**THE ABSTRACT GIVES NO COUNTS AT ALL — no recommendation count, no grade split, no voting threshold. THIRD
+GUIDANCE DOCUMENT IN FIVE DAYS WHOSE ABSTRACT STATES ITS METHODOLOGY AND WITHHOLDS ITS ARITHMETIC** (WHO sepsis
+gave neither until full text on 28 Dec; ESCMID/ESOT gave 43 recommendations but no grade split on 29 Dec).**
+**ONE PHRASE READ CLOSELY: **"recommendations were formulated through EXPERT CONSENSUS, INFORMED BY assessment
+of the certainty of the available evidence" IS NOT THE SAME CLAIM AS "recommendations were GRADED."** A
+consensus informed by a certainty assessment, and a recommendation whose strength FOLLOWS from it, are different
+procedures. **Titled *Expert Consensus*, not *Clinical Practice Guideline* — and this archive holds an ESOT
+document from 18 SEPT titled a clinical practice guideline, SO THE SOCIETY USES BOTH LABELS DELIBERATELY.****
+
+**2. `10.1093/eurheartj/ehag970` — TOP 10 SEX-SPECIFIC EVIDENCE GAPS IN CARDIOVASCULAR GUIDELINES, Eur Heart J,
+firstPub 31 Dec, **SAME-DAY INDEXING**. Typed `['IM','Journal Article']`.**
+**"current European Society of Cardiology (ESC) guidelines REMAIN LARGELY SEX-NEUTRAL, with limited translation
+of available evidence into clinical recommendations." **A SOCIETY'S OWN JOURNAL PUBLISHING A NAMED AUDIT OF THAT
+SOCIETY'S GUIDELINES.** Ten gaps with priority actions attached; "a PARADIGM SHIFT from sex-neutral to
+sex-informed cardiovascular medicine."**
+**MOST RELEVANT GAP FOR THIS ARCHIVE: **"absence of sex-specific pharmacological data and dosing guidance" — a
+statement about DRUGS GIVEN BY WEIGHT AND TITRATED TO EFFECT, which is most of perioperative and critical care
+medicine. NO GUIDANCE THIS ARCHIVE HAS PUBLISHED IN FOUR MONTHS CARRIES SEX-SPECIFIC DOSING, and a reader can
+check that against the archive.****
+**JUXTAPOSITION WITH YESTERDAY'S BRIEF, STATED WITHOUT OVER-READING: yesterday's lead was the MASK brain MRI
+follow-up whose ENTIRE finding was sex-differentiated (effects "driven primarily by effects in females",
+opposite-direction white matter associations by sex). **TODAY A REVIEW SAYS CARDIOVASCULAR GUIDELINES DO NOT
+INCORPORATE SEX AT ALL. ONE DOCUMENT PRODUCING SEX-SPECIFIC EVIDENCE AND ANOTHER REPORTING THAT GUIDELINES DO
+NOT ABSORB IT, ONE DAY APART.** A COINCIDENCE OF INDEXING, NOT A CAUSAL CLAIM.**
+**ROUTE FINDING: **EUROPE PMC TYPES THIS AS A PLAIN `Journal Article`, SO THE pubType ROUTE COULD NOT REACH IT,
+STRUCTURALLY. THE TITLE ROUTE RETURNED EXACTLY ONE RECORD TODAY AND IT IS THIS ONE.** The title route returned
+ZERO on 29 Dec and ZERO on 30 Dec; **TODAY IT EARNED ITS PLACE BY FINDING THE ONE DOCUMENT THE OTHER ROUTE WAS
+INCAPABLE OF FINDING.****
+
+**3. `10.7189/jogh.16.03048` — EMERGENCY MEDICAL DISPATCH SERVICES, **UTSTEIN CONSENSUS MEETING**, J Glob
+Health, firstPub 30 Dec. Typed `['discussion','Consensus Statement','Journal Article']`.**
+**IN THIS ARCHIVE'S SUBJECT AND THE FILTER DISCARDED IT: **the chain of survival IS resuscitation, and
+`resuscitation` is BOTH a title term AND a journal on the guidance list — but the document is in J Glob Health,
+on neither, and its title carries no listed term.****
+**UTSTEIN CONSENSUS MEETINGS ARE THE MECHANISM BY WHICH RESUSCITATION RESEARCH STANDARDISED ITS REPORTING
+DEFINITIONS, SO A DOCUMENT FROM ONE IS A STANDARDS DOCUMENT EVEN WHERE THE JOURNAL LABELS IT A VIEWPOINT.**
+LMIC focus; "little research, guidance, or tools available"; output is "the major gaps" + "priority action
+points".**
+
+**4. `10.1016/j.hrthm.2026.09.003` — HRS SCIENTIFIC STATEMENT, AI IN THE JOURNEY OF A PATIENT WITH AF, Heart
+Rhythm. **`firstPublicationDate: 2027-08-01` — 213 DAYS IN THE FUTURE**, indexed today with a complete
+2,154-char abstract. Typed `['Practice Guideline','Journal Article']`.**
+**YESTERDAY'S SOURCE NOTE (firstPublicationDate cannot bound readability in either direction, written after a
+33-day-ahead apheresis white paper) **COVERS A 213-DAY CASE THE VERY NEXT DAY — THE FIRST TIME ONE OF THESE
+NOTES HAS BEEN TESTED THE DAY AFTER IT WAS WRITTEN.****
+**HONEST PART IS THE LIST OF WHAT IS NOT ESTABLISHED: **"gaps in prospective outcome data"** is central — every
+application described (sinus-rhythm ECG screening, digital biomarkers, procedural planning, PFA registry
+surveillance) IS A CAPABILITY CLAIM. Also "limited generalizability", "interpretability and bias", and
+**"emerging agentic AI systems introduces additional considerations related to oversight and reliability"**.
+**CONSISTENT WITH THE 28 DEC MEASUREMENT: four LLM platforms against guideline concordance, best 95.0%, worst
+72.5%, citation absence/hallucination 23% of errors.****
+
+### THE `transpl int` MEASUREMENT IS COMPLETE — DEFERRED TWICE, NOW RUN
+**Deferred 29 Dec and 30 Dec on the stated grounds that ONE DOCUMENT IS NOT A MEASUREMENT. **A SECOND ESOT
+DOCUMENT IN THREE DAYS IS GROUNDS TO RUN THE MEASUREMENT, NOT TO SKIP IT.****
+**`JOURNAL:"Transpl Int"` + the three guidance PUB_TYPEs over ALL OF 2026: **hitCount 11**, all eleven read:**
+23 Dec ESOT immunosuppression · 14 Dec ESCMID/ESOT vaccination · 18 Sep ESOT prevention CPG · **1 Sep
+foundations for consensus on a UNIFIED DEFINITION OF DEATH** · 30 Jul cognitive impairment in older kidney
+candidates · **22 Jul NORMOTHERMIC REGIONAL PERFUSION in controlled DCD** · 8 Jun core outcome measure for
+cancer · **4 Jun STANDARDS FOR CONTROLLED DCD** · **28 May GLOBAL AGREEMENT ON CONTROLLED DCD** · 8 May ELPAT
+mental health specialists · 20 Apr ESOT position paper on AI in transplantation.
+**ELEVEN GUIDANCE DOCUMENTS IN A YEAR, AND **FOUR ARE ON DEATH DETERMINATION AND DONATION AFTER CIRCULATORY
+DEATH — WHICH IS INTENSIVE CARE PRACTICE, NOT TRANSPLANT SURGERY.** A unified definition of death, standards for
+controlled DCD, global agreement on controlled DCD, and NRP ARE DOCUMENTS AN ICU ACTS ON.**
+**STRONGEST OF THE SIX JOURNAL CANDIDATES THIS ARCHIVE HOLDS. **STILL NOT ADDED**, because (a) the 9 Dec
+standard requires `--recall-test` either side and (b) **TODAY'S FINDING IS THAT THE MATCHING RULE IS THE DEFECT
+RATHER THAN THE CONTENTS — ADDING `transpl int` TO A SUBSTRING-MATCHED LIST WOULD ADMIT IT AND WOULD ALSO BE THE
+WRONG SHAPE OF FIX.****
+
+### FLAT RULE BREACHED AGAIN — SECOND TIME IN THREE DAYS, verify_page PASSED AGAIN
+**After reflow, `verify_page.py` PASS; custom checks found **THREE NESTED-EMPHASIS VIOLATIONS AND TWO TRIPLE
+ASTERISKS** — italicised journal names inside bold spans, **INCLUDING ONE INSIDE A TABLE CELL (`***Lancet
+Oncol***`)**. All flattened. **RECORDED ON THE PAGE ITSELF, as on 30 Dec.****
+**Final: over-long non-table 0 (two residuals both TABLE ROWS, exempt), nested 0, triple 0, blockquote markers
+0, line-initial numbered markers 0, 26 table rows, 4 items.**
+**THE LINE-INITIAL-MARKER CHECK ADDED THIS MORNING RAN AGAIN AND RETURNED ZERO — SECOND RUN, STILL CLEAN.**
+
+**STILL OUTSTANDING — THE STANDING QUESTION NOW HAS THREE PARTS:** **(1) IMPLEMENT the five journals accepted
+19 Dec and the `stroke` TERM · (2) CHANGE THE JOURNAL TEST FROM SUBSTRING TO WORD-BOUNDARY MATCH · (3) ADD
+`transpl int`, MEASURED TODAY AT 11 GUIDANCE RECORDS — ALL THREE BELONG IN THE SAME EDIT AND THE SAME
+`--recall-test`. FOURTEENTH DAY PENDING.** · **FIX `reflow_page.py`: docstring wrong twice, and guard output
+lines against list markers / skip whole `<em>` blocks** · **ADD THE PUBLICATION-TYPE RESTRICTION TO THE
+PER-SOCIETY SWEEP (STS/ASA phantom counts)** · **GIVE `held_check.py` A TITLE MODE AND PMID/ISBN SUPPORT** ·
+**PORT THE FIXED MERGE KEY INTO `sweep_brief.sh`** · **OBTAIN SFAR's 2024 ORGAN-DONATION RBP** · **COMPARE THE
+ESCMID/ESOT AND AST VACCINATION RECOMMENDATIONS** · **NOW ALSO: READ THE FOUR Transpl Int DCD/DEATH DOCUMENTS —
+they are in subject and unheld** · **WATCH FOR A FOURTH EPPVDN 2026 STATEMENT** · **FILL THE OLDER-BUT-POPULAR
+SLOT — last was MENDS2, 12 Dec** · **COMPARE WHO'S 16 RECOMMENDATIONS WITH THE 2026 SSC's** · **OBTAIN the WHO
+fluid-management-in-children guideline (2025), the ACC MI statement, the two JRS guidelines, the HCM Expression
+of Concern, the neonatal PH letter, the tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** ·
+**DECIDE the three other unheld JACC guidance documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL
+DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39
+DISCREPANCY** · **RUN THE TILED LAGGED WINDOW — DUE NOW, IT IS JANUARY TOMORROW** · **DECIDE `mol genet
+metab`** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion
+guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD (403).
