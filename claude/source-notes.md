@@ -17362,3 +17362,29 @@ restricted to `PUB_TYPE:"Practice Guideline" OR "Consensus Statement" OR "Guidel
 and sodium thiosulfate. The unrestricted count is not a weaker signal than the restricted one — it is a
 different quantity, and reading it as society output would have reported two silent societies as the week's most
 prolific.
+
+## `reflow_page.py` can create an ordered-list-marker fault (found 2026-12-31)
+
+The tool's docstring claims it "cannot emit a line starting with a list marker or `#`, so it cannot create the
+blockquote-list-marker fault". **That claim is too strong.** `SKIP_PREFIXES` guards which lines are *reflowed*;
+it does not guard what the *output* lines begin with. On 31 December the reflow wrapped a sentence so that
+`226.` began a line inside the `<em>` method note, and `verify_page.py` failed the page because Kramdown reads
+`226. ` as an ordered-list marker and ends the paragraph there.
+
+**Fix applied to the page: rewrite the sentence so the digits cannot land at a line break** ("the fixed key's
+226 distinct papers"), not a hand patch of the wrapped line.
+
+**Fourth custom check now run before publication:** `^\s*\d+[.)]\s` over every body line. The other three
+(over-long lines, blockquote list markers, nested emphasis) would not have caught this.
+
+This is the second inaccuracy in this tool's docstring in two days — on 30 December it was found to skip only
+the first line of a multi-line `<em>` block, not the block.
+
+## A four-letter acronym grep needs its hits opened before they are called precedent (found 2026-12-31)
+
+Two days running, a precedent grep returned a substring coincidence. On 30 December `factor XI` matched
+**factor XIII** in a perioperative bleeding document. On 31 December `MASK`, searched for the Mayo Anesthesia
+Safety in Kids cohort, returned three guidelines hits that were all the ordinary English verb — "deeper sedation
+can mask neural injury", "masking of neural injury during needle placement".
+
+Both would have been reported as precedent by a count alone. Open the hits.

@@ -14098,3 +14098,168 @@ EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-3
 LAGGED WINDOW in early January** · **DECIDE `mol genet metab`** · **CHECK the EACTAIC thoracic monitoring
 consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · ESC cardiac
 rehabilitation STILL UNREAD (403).
+
+---
+
+## 2026-12-31 — BRIEF: THE 27 DECEMBER PROTEIN FINDING DOES NOT SURVIVE; PMC LOST 656 RECORDS; AND `reflow_page.py` CREATED A FAULT FOR THE FIRST TIME
+
+**SWEEP: title 208, journal 45, shortfall zero on both. Old DOI key 237; **FIXED KEY 226 — 11 OVERCOUNTS
+AVOIDED** (16 yesterday). 123 MED, **86 PMC**, 17 PPR. **89 NO-DOI. 118 OF 226 ZERO-ABSTRACT — HIGHEST
+PROPORTION RECORDED.** Filter kept 224; 87 with abstract >1,500 read.**
+**MOST PMC-HEAVY DAY THIS ARCHIVE HAS COLLECTED. **TWO CONSECUTIVE DAYS OF SUBSTANTIAL WORK BY THE 24 DEC MERGE
+FIX, AFTER A MONTH IN WHICH IT MOSTLY DID NONE.** A PMC-HEAVY DAY IS A ZERO-ABSTRACT-HEAVY DAY.**
+
+### TWENTIETH STAGING READING — PMC LOST 656 RECORDS OVERNIGHT
+**30 Dec re-read: MED 5,670 → 5,670 (0) · **PMC 1,449 → 793 (−656, a 45% REDUCTION)** · PPR 883 → 883 (0).**
+**EVERY PRIOR PMC MOVEMENT WAS EITHER A FILL FROM ZERO (0→469 on 23 Dec, 0→907 on 30 Dec) OR A SINGLE-DIGIT
+SHRINK (4→1, 3→2, then holding at 3). **A LOSS OF 656 IS TWO ORDERS OF MAGNITUDE LARGER THAN ANY SHRINK
+PREVIOUSLY SEEN.****
+**HONEST CONSEQUENCE, PUBLISHED: the 28 Dec "PMC shrinkage run" description IS NOW INADEQUATE. **A RUN OF
+SINGLE-DIGIT SHRINKS AND A 656-RECORD LOSS ARE NOT THE SAME PHENOMENON, AND TREATING THEM AS ONE SERIES WOULD BE
+THE SAME ERROR THIS ARCHIVE MADE WITH THE WHOLE-DAY ZEROES AND WITHDREW ON 26 DECEMBER.** NO MECHANISM CLAIMED,
+NONE GUESSED AT.**
+**MED SERIES (20): +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206, 0, +85, +607, −7, 0.**
+**31 Dec baselines: MED 3,691 · PMC 6,226 · PPR 2,004 — **FIRST READING WHERE PMC EXCEEDS MED**, and the largest
+same-day preprint figure recorded.**
+
+### PUBLISHED
+
+**1. `10.1016/j.clnu.2026.106886` — TRIAL-ARM-LEVEL ACHIEVED PROTEIN DELIVERY, SR + NETWORK META-ANALYSIS,
+Clin Nutr, firstPub 19 Dec. **24 TRIALS, 11,687 CRITICALLY ILL ADULTS.** RoB 2 + CINeMA. PROSPERO
+CRD42023412422. Trials required ≥72 h dose contrast.**
+**vs the 1.2–<1.5 g/kg/day reference: **<1.0 OR 0.86 (0.70–1.07) · 1.0–<1.2 OR 0.92 (0.71–1.20) · ≥1.5 OR 0.87
+(0.65–1.15)**. HIGHER vs LOWER ASSIGNED STRATEGY: **OR 1.06 (0.98–1.16)**. "Certainty was LOW for two ICU stay
+contrasts and VERY LOW for TEN contrasts."**
+**THE FINDING IS THE COMPARISON WITH 27 DECEMBER. That page published, QUOTED BACK FROM IT TODAY RATHER THAN
+RECALLED: 895/3040 (29.4%) vs 851/3093 (27.5%), **"a risk ratio of 1.07 with an interval from 1.04 to 1.10 and
+an I-squared of zero"**, 4 trials / 6,133 patients.**
+**TODAY: **OR 1.06, interval 0.98–1.16, from 24 TRIALS AND 11,687 PATIENTS.** THE POINT ESTIMATES AGREE ALMOST
+EXACTLY; THE INTERVALS DO NOT, AND **THE DIRECTION OF THE DISAGREEMENT IS THE INFORMATIVE PART: NEARLY TWICE THE
+PATIENTS AND SIX TIMES THE TRIALS PRODUCED A *WIDER* INTERVAL AROUND THE SAME CENTRE, WHICH IS THE PATTERN THAT
+SAYS THE NARROWER INTERVAL WAS THE LESS TRUSTWORTHY ONE** — adding data does not normally widen an interval
+unless the earlier one was too narrow. **AN ABSOLUTE DIFFERENCE OF 1.9 POINTS IN ~6,000 PATIENTS DOES NOT
+SUPPORT AN INTERVAL AS TIGHT AS 1.04–1.10, AND THIS ARCHIVE QUOTED IT WITHOUT REMARKING ON IT.****
+**PUBLISHED AS A CORRECTION TO THAT ENTRY'S EMPHASIS: **"THE DIRECTION OF THE PROTEIN SIGNAL HAS SURVIVED, ITS
+STATISTICAL SIGNIFICANCE HAS NOT."****
+**GUIDELINE CONNECTION, EXACT: 13 DEC published a society cap of **0.9 g/kg/day in the stabilised critically ill
+patient** (read back from that page). **THAT CAP FALLS INSIDE THIS ANALYSIS'S `<1.0` CATEGORY, OR 0.86
+(0.70–1.07) — THE LOWEST POINT ESTIMATE OF THE THREE AND STILL NOT SIGNIFICANT. THE GUIDANCE AND THE EVIDENCE
+POINT THE SAME WAY AND NEITHER CAN CARRY THE CLAIM.****
+**THE VENTILATION RESULT IS EXEMPLARY SELF-UNDERCUTTING: −2.21 days (−3.72 to −0.71, BH-adjusted P=0.0476), then
+**"linked through a SINGLE parenteral amino acid trial"**, **"the comparison was ENTIRELY INDIRECT"**, and in
+four matched trials −2.36 days but **"the confidence interval widened to include zero (−7.75 to 3.04)"**.
+**A SINGLE-TRIAL LINK, AN ENTIRELY INDIRECT COMPARISON, AND AN ADJUSTED P OF 0.0476 IS THREE REASONS NOT TO ACT
+ON IT, ALL DISCLOSED.****
+
+**2. `10.1016/j.bja.2026.11.022` — EARLY-LIFE ANAESTHESIA AND BRAIN STRUCTURE ON MRI, **MAYO ANESTHESIA SAFETY
+IN KIDS (MASK) FOLLOW-UP**, Br J Anaesth, firstPub 30 Dec. Olmsted County MN births 1994–2007; single/multiple/
+no exposure before age 3 yr, matched by age and sex; voxel-wise cortical thickness, local white matter volumes,
+FA, ADC. **295 INDIVIDUALS, mean age 18.6 (sd 3.4), 56% male.****
+**STRONGEST PART IS THE DOSE-RESPONSE: "Increasing numbers of anaesthesia exposures were associated with
+INCREASING alterations" — thinner cortices along lateral convexities, thicker at inferior surface, lower FA and
+ADC in frontal grey matter, higher FA and lower ADC in deep white matter.**
+**WEAKEST PART IS THE INTERPRETATION STACKED ON TOP, AND THE ABSTRACT SHOWS THE JOINS: "LIKELY REPRESENTING
+exaggerated female sex-typed brain tissue characteristics" and "LIKELY REPRESENTING reduced sexual dimorphism in
+both sexes" ARE INFERENCES, NOT FINDINGS. The underlying observation is **OPPOSITE-DIRECTION white matter volume
+associations by sex (smaller in males, larger in females)** — **AND OPPOSITE-DIRECTION EFFECTS BY SEX IN A
+VOXEL-WISE ANALYSIS IS ALSO THE SHAPE NOISE TAKES.** The abstract does not say how multiplicity was handled.**
+**WHAT IS MISSING IS THE OUTCOME THE COHORT EXISTS TO MEASURE: **MASK's purpose was NEUROBEHAVIOURAL outcomes
+and this report gives STRUCTURE WITH NO BEHAVIOURAL CORRELATE. A THINNER CORTEX ALONG THE LATERAL CONVEXITY IS A
+FINDING ABOUT AN IMAGE, NOT ABOUT A CHILD.** Not a criticism — imaging and behaviour are separate papers — but
+the reason it changes no clinical decision today.**
+**METHOD NOTE: **FIRST MASK ITEM IN THE ARCHIVE. A grep for `MASK` returns THREE guidelines hits AND ALL THREE
+ARE THE ORDINARY ENGLISH VERB** ("deeper sedation can mask neural injury", "masking of neural injury during
+needle placement"). **SECOND DAY RUNNING THAT A PRECEDENT GREP RETURNED A SUBSTRING COINCIDENCE**, after
+yesterday's `factor XI` matching **factor XIII**. **RULE WRITTEN DOWN: A FOUR-LETTER ACRONYM GREP NEEDS ITS HITS
+OPENED BEFORE THEY ARE CALLED PRECEDENT.****
+
+**3. `10.1016/j.bja.2026.11.025` — PNEUMOPERITONEUM PRESSURE-GUIDED vs EIT-TITRATED PEEP, MULTICENTRE RANDOMISED
+NON-INFERIORITY TRIAL, Br J Anaesth, firstPub 30 Dec. Age ≥60, elective laparoscopic surgery, pneumoperitoneum
+≥2 h. THREE ARMS: fixed PEEP 5 cmH2O / PEEP set NUMERICALLY TO THE PNEUMOPERITONEUM PRESSURE / EIT-titrated.
+**354 randomised, 347 analysed. NON-INFERIORITY MARGIN 15 PERCENTAGE POINTS.****
+**HYPOXAEMIA: **33.9% fixed (40/118) · 13.0% pneumoperitoneum-guided (15/115) · 11.4% EIT (13/114)**. RISK
+DIFFERENCE pneumoperitoneum vs EIT **1.6 points, 95% UPPER CL 9.6%** — non-inferiority MET. PPCs **20.3% /
+12.2% / 8.8%**. Both individualised arms: HIGHER dynamic compliance, LOWER driving pressure than fixed.**
+**CHECK THE MARGIN ARITHMETIC BEFORE ACTING: **A 15-POINT MARGIN AGAINST A COMPARATOR WITH AN 11.4% EVENT RATE
+WOULD HAVE PERMITTED NON-INFERIORITY HAD THE SIMPLE METHOD MORE THAN DOUBLED THE HYPOXAEMIA.** The observed
+result is far better than the margin allowed, BUT **9.6 POINTS ON AN 11.4% BASELINE STILL PERMITS CLOSE TO A
+DOUBLING** — so the trial establishes NOT MUCH WORSE, not equivalent.**
+**THE COMPARISON THAT DOES THE CLINICAL WORK WAS NOT THE PRIMARY ENDPOINT: **FIXED PEEP 33.9% vs 13.0% AND
+11.4% — A ~21-POINT GAP, FAR LARGER THAN THE GAP BETWEEN THE TWO INDIVIDUALISED METHODS. THE DECISION WORTH
+MAKING IS TO STOP USING FIXED PEEP IN PROLONGED LAPAROSCOPY IN OLDER ADULTS; WHICH INDIVIDUALISED METHOD IS THE
+SMALLER QUESTION.****
+**CONNECTS TO YESTERDAY'S LEAD EXACTLY: both arms moved DYNAMIC COMPLIANCE UP and DRIVING PRESSURE DOWN, and
+yesterday's Chest review named **a U-shaped relationship between lung inflation and compliance with DRIVING
+PRESSURE the key determinant on an overall J-shaped association**. **THIS TRIAL MOVED BOTH QUANTITIES IN THE
+DIRECTION THE REVIEW'S CURVES PREDICT AND REPORTS THE OUTCOMES THAT WENT WITH THEM.****
+**ARCHIVE CONTRAST, ROLE REVERSED: 24 NOV reported a trial where **"electrical impedance tomography showed no
+difference in ventilation distribution and no difference"** (read back from that page) — EIT AS THE MEASURING
+INSTRUMENT FINDING NOTHING. **TODAY EIT IS THE REFERENCE STANDARD A CHEAPER METHOD HAD TO MATCH.****
+
+**4. `10.1016/j.thromres.2026.109945` — 2026 AHA/ACC vs 2019 ESC PE CLASSIFICATIONS, Thromb Res, firstPub
+24 Dec. **TYPED `['Letter','IM']` — A LETTER, WEIGHTED ACCORDINGLY AND SAID SO ON THE PAGE.** **2,473 adult ICU
+admissions with acute PE from 181 US hospitals in eICU.** RV imaging unavailable so ESC intermediate risk NOT
+subclassified. In-hospital mortality 10.8%.**
+**THE DESIGN IS THE WHOLE ARGUMENT: AHA/ACC with its respiratory modifier vs modified ESC alone **AUC 0.7920 vs
+0.7437, P = 1.48 × 10⁻⁶** — real and strongly significant AS THOSE EARLIER STUDIES FRAMED IT. **THEN THE SAME
+VENTILATION VARIABLE WAS ADDED TO BOTH: 0.8179 vs 0.8117, P = 0.400** (graded respiratory support P = 0.262).
+**THE NEWER CLASSIFICATION WAS NOT BETTER AT CLASSIFYING; IT WAS CARRYING A VARIABLE THE OLDER ONE DID NOT
+HAVE.****
+**GENERALISABLE LESSON PUBLISHED: **A GUIDELINE COMPARISON WHICH DOES NOT EQUALISE INPUTS IS MEASURING THE
+INPUTS.** AND THE LIMITATION STATED RATHER THAN LEFT IMPLIED: **the three guideline pairs open in this archive
+(WHO vs SSC 2026, ESCMID/ESOT vs AST, the three reversal documents) CANNOT BE SETTLED THE WAY THIS LETTER
+SETTLES ITS PAIR**, because reading recommendations side by side does not equalise inputs.**
+**THE CLINICALLY USABLE NUMBER IS DAMNING FOR THE CATEGORY: within ONE ESC intermediate-risk stratum (1,093
+admissions) mortality ran **5.6% (neither) · 8.8% (hypoperfusion alone) · 28.6% (VENTILATION alone) · 40.7%
+(both)** — **A MORE THAN SEVENFOLD RANGE INSIDE ONE RISK CLASS.** Ventilation **OR 6.29 (3.94–10.04)**,
+hypoperfusion OR 1.69 (1.06–2.67). **A RISK CATEGORY CONTAINING BOTH A 5.6% AND A 40.7% SUBGROUP IS NOT
+STRATIFYING RISK, WHATEVER ITS WHOLE-COHORT DISCRIMINATION SAYS.****
+**TWO LIMITS STATED AND ONE NOT: the authors say RV imaging was unavailable, so **THE ESC CLASSIFICATION WAS
+TESTED WITHOUT THE SUBCLASSIFICATION THAT IS ITS DISTINGUISHING FEATURE** — which cuts against ESC and they say
+so. **NOT ADDRESSED: INVASIVE MECHANICAL VENTILATION IN AN ICU COHORT IS PARTLY A CONSEQUENCE OF THE SEVERITY IT
+IS BEING USED TO PREDICT; A VARIABLE MARKING PATIENTS ALREADY IN EXTREMIS IMPROVES DISCRIMINATION WITHOUT
+IMPROVING ANY DECISION.****
+**FIRST AHA/ACC **PULMONARY EMBOLISM** ITEM: the `AHA/ACC` grep returns the HYPERTROPHIC CARDIOMYOPATHY thread
+of 16, 21 and 24 Dec — a different guideline. **THE 2026 AHA/ACC PE CLASSIFICATION ITSELF IS NOT HELD HERE.****
+
+### `reflow_page.py` CREATED A FAULT FOR THE FIRST TIME — AND verify_page.py CAUGHT IT
+**AFTER REFLOW, `verify_page.py` **FAILED**: "paragraph continuation line opens an ordered-list marker:
+'226. scope_filter.py kept 224...' — Kramdown ends the paragraph there". **THE REFLOW HAD PLACED THE NUMBER 226
+FOLLOWED BY A FULL STOP AT THE START OF A LINE IN THE METHOD NOTE.****
+**THE TOOL'S DOCSTRING CLAIMS IT "cannot emit a line starting with a list marker or `#`, so it cannot create the
+blockquote-list-marker fault". **A WRAPPED SENTENCE CAN PUT A BARE NUMBER AT A LINE START, SO THAT CLAIM IS TOO
+STRONG.** SKIP_PREFIXES guards which lines are *reflowed*; it does not guard what the *output* lines begin
+with.**
+**SECOND DOCSTRING INACCURACY IN TWO DAYS (yesterday: it only skips the FIRST `<em>` line, not the block), AND
+**THE FIRST FAULT THE TOOL HAS CREATED RATHER THAN REMOVED.** RECORDED ON THE PAGE ITSELF, NOT ONLY HERE.**
+**FIXED BY REWRITING THE SENTENCE to keep the digits away from the line break ("the fixed key's 226 distinct
+papers"), NOT by hand-patching the line. Re-reflowed, PASS.**
+**A FOURTH CUSTOM CHECK ADDED THIS RUN: **line-initial ordered-list markers (`^\s*\d+[.)]\s`) over every body
+line.** Returned ZERO after the fix. **THIS IS THE CHECK THAT WOULD HAVE CAUGHT TODAY'S FAULT WITHOUT
+verify_page.py, AND YESTERDAY'S THREE CHECKS WOULD NOT HAVE.****
+**Final page: over-long 0, nested 0, triple 0, blockquote markers 0, line-initial numbered markers 0, 16 table
+rows, 4 items.**
+
+**STILL OUTSTANDING:** **IMPLEMENT the five accepted journals and the `stroke` TERM — ALL MEASUREMENTS DONE;
+FOURTEENTH DAY PENDING** · **FIX `reflow_page.py`: the docstring (TWICE WRONG) and ideally guard output lines
+against list markers and skip whole `<em>` blocks** · **ADD THE LINE-INITIAL-MARKER CHECK TO THE STANDING SET** ·
+**ADD THE PUBLICATION-TYPE RESTRICTION TO THE PER-SOCIETY SWEEP (STS/ASA phantom counts)** · **GIVE
+`held_check.py` A TITLE MODE AND PMID/ISBN SUPPORT** · **PORT THE FIXED MERGE KEY INTO `sweep_brief.sh` — 16
+then 11 overcounts on consecutive days** · **OBTAIN SFAR's 2024 ORGAN-DONATION RBP** · **COMPARE THE ESCMID/ESOT
+AND AST VACCINATION RECOMMENDATIONS** · **MEASURE `transpl int`'s YIELD** · **WATCH FOR A FOURTH EPPVDN 2026
+STATEMENT** · **FILL THE OLDER-BUT-POPULAR SLOT — last was MENDS2, 12 Dec** · **COMPARE WHO'S 16 RECOMMENDATIONS
+WITH THE 2026 SSC's** · **OBTAIN the WHO fluid-management-in-children guideline (2025), the ACC MI statement, the
+two JRS guidelines, the HCM Expression of Concern, the neonatal PH letter, the tubeless selection criteria** ·
+**WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other unheld JACC guidance documents** · **COMPARE THE
+THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES** ·
+**RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW — NOW DUE, IT IS EARLY JANUARY
+TOMORROW** · **DECIDE `mol genet metab`** · **CHECK the EACTAIC thoracic monitoring consensus and the
+EACTS/EACTAIC/EBCP CPB perfusion guideline** · **TRIAGE EUROPOCUS** · leads: the standing list, plus FROM TODAY
+the methadone-in-OSA cardiac surgery study, the lactate-to-fibrinogen ratio preprint, the IV acetaminophen and
+postoperative delirium preprint, the amoxicillin precision-dosing preprint, the target-trial-emulation
+methods preprint, the remimazolam vs propofol delirium RCT, the propofol vs sevoflurane glioma feasibility RCT,
+and the pelvic-ring shock-index study · ESC cardiac rehabilitation STILL UNREAD (403).
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
