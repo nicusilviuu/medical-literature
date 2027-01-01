@@ -17466,3 +17466,34 @@ custom nested-emphasis check caught all of them.
 
 Three occurrences from one construction is a writing rule rather than a tooling problem. **Inside a bold span,
 write the journal name plain.**
+
+## Guidance documents are ~0.05% of indexed records, so a zero day is ordinary (measured 2027-01-01)
+
+Guidance-typed records per index date across 19 December to 1 January, read in one pass: **7, 0, 0, 7, 2, 19, 4,
+0, 4, 4, 2, 11, 4, 0** — mean about 4.6 a day, against daily totals of 331 to 11,048. **Four of fourteen days
+are zero.**
+
+So a day on which both guidance routes return zero needs no explanation beyond the base rate. Verify the zero
+(query the index date unrestricted, then restricted) rather than explaining it.
+
+## A single reading per day cannot characterise source occupancy — tile the window (found 2027-01-01)
+
+PMC occupancy by lag, read in one pass on 1 January: **4,452 · 4,279 · 737 · 851 · 0 · 0 · 0 · 0 · 569 · 431 ·
+2,804 · 255 · 217 · 1,242** (lags 0 to 13). Zero at lags 4–7, non-zero on both sides. **No rule of the form "PMC
+empties with age" survives that shape.**
+
+The four zero lags are index dates 25–28 December, which are also the four thinnest days in the window (6,257,
+331, 2,091, 670). **One pass cannot separate "PMC empties by day four" from "those dates received almost
+nothing."**
+
+**That is why twenty-one daily readings produced a muddle: one reading per day measures one date at one lag,
+which confounds a date's age with what that date received.** PMC had been recorded as filling from zero, as
+shrinking in single digits, as holding, and as losing 656 and 1,902 on consecutive days, with the description
+repeatedly withdrawn or qualified — those observations were taken at different lags on dates of very different
+volume and were never comparable.
+
+MEDLINE, by contrast, has a clean shape: **1,874 at lag 0, 4,765 at lag 1, 5,670 at lag 2, 5,846 at lag 3**,
+then steady. It fills over about three days.
+
+**Next step, recorded as a design and not yet run: repeat the tiled window from a second vantage point about a
+week later, reading the same dates at larger lags. One pass does not make a series.**

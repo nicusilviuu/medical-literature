@@ -14590,3 +14590,103 @@ the neonatal sepsis early-warning external validation · ESC cardiac rehabilitat
 `respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
 `intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
 **DO NOT RECONCILE the brief query's terms with the filter's.**
+
+---
+
+## 2027-01-01 — GUIDELINES: BOTH ROUTES ZERO, VERIFIED IN THREE STEPS; AND THE TILED LAGGED WINDOW IS RUN
+
+**ROUTES: pubType 0, title 0, shortfall zero on both. All four French sites 200 (SFAR, SRLF, SPILF, SFMU).**
+**NO NEW GUIDELINES FROM TRACKED SOCIETIES.**
+
+### THE ZERO WAS VERIFIED, NOT RECORDED — THREE STEPS
+**A zero from a route is EITHER A CLAIM ABOUT THE WORLD OR A CLAIM ABOUT THE QUERY, and the two were separated
+before either was published:**
+1. **Index date 2027-01-01 unrestricted: **6,852 records**. The date is not empty.**
+2. **Same date restricted to the three guidance PUB_TYPEs: **0**. Not one of 6,852.**
+3. **Source composition: **MED 1,874 · PMC 4,452 · PPR 526**.**
+**HYPOTHESIS TESTED AND REJECTED: publication type is a property of the DEPOSIT, and today's brief established
+1 Jan records are heavily PMC — so a PMC-dominated batch with no MEDLINE records would carry no MEDLINE-assigned
+types. **BUT 1,874 MEDLINE RECORDS ARE PRESENT, AN ORDINARY LAG-ZERO SHARE. THE COMPOSITION DOES NOT EXPLAIN THE
+ZERO.** RECORDED AS TESTED AND FAILED RATHER THAN QUIETLY DROPPED.**
+
+### THE TILED LAGGED WINDOW — OUTSTANDING SINCE DECEMBER, RUN TODAY
+**Run today because both routes returning zero meant NOTHING ELSE WAS COMPETING FOR THE RUN. Every index date
+19 Dec – 1 Jan, ONE PASS, ONE VANTAGE POINT, four queries per date (total / MED / PMC / guidance-typed) = 56
+queries. EVERY FIGURE RETURNED IN THIS SESSION, none carried forward.**
+
+| Date | Lag | Total | MED | PMC | Guid |
+| --- | --- | --- | --- | --- | --- |
+| 12-19 | 13 | 5,955 | 3,932 | 1,242 | 7 |
+| 12-20 | 12 | 3,672 | 3,260 | 217 | 0 |
+| 12-21 | 11 | 782 | 156 | 255 | 0 |
+| 12-22 | 10 | 10,902 | 6,721 | 2,804 | 7 |
+| 12-23 | 9 | 5,788 | 4,451 | 431 | 2 |
+| 12-24 | 8 | 7,053 | 5,719 | 569 | **19** |
+| 12-25 | 7 | 6,257 | 5,320 | **0** | 4 |
+| 12-26 | 6 | 331 | **0** | **0** | 0 |
+| 12-27 | 5 | 2,091 | 2,016 | **0** | 4 |
+| 12-28 | 4 | 670 | 607 | **0** | 4 |
+| 12-29 | 3 | 7,374 | 5,846 | 851 | 2 |
+| 12-30 | 2 | 7,290 | 5,670 | 737 | 11 |
+| 12-31 | 1 | 11,048 | 4,765 | 4,279 | 4 |
+| 01-01 | 0 | 6,852 | 1,874 | 4,452 | **0** |
+
+**(1) TODAY'S ZERO IS ORDINARY. Guidance series: 7,0,0,7,2,19,4,0,4,4,2,11,4,0. **MEAN ≈ 4.6/day; FOUR OF
+FOURTEEN DAYS ARE ZERO. GUIDANCE IS ~0.05% OF INDEXED RECORDS.** At that base rate a zero day needs no
+explanation beyond it — **BETTER TO PUBLISH THAN "NOTHING FOUND", BECAUSE IT IS CHECKABLE AND IT SETS THE BAR
+FOR WHEN A ZERO WOULD BE WORTH REMARKING ON.** 24 Dec's 19 is the peak.**
+**(2) MEDLINE FILLS OVER ~THREE DAYS, AND THE WINDOW SHOWS THE CURVE RATHER THAN A POINT: **1,874 (lag 0) →
+4,765 (1) → 5,670 (2) → 5,846 (3)**, reaching the level it holds at lags 8–13. **THE 21 DAILY MED CHANGES ARE
+ONE-STEP DIFFERENCES FROM WHICH THE SHAPE WAS NEVER RECOVERABLE. ONE PASS GIVES IT DIRECTLY.****
+**(3) THE PMC FINDING IS THAT THE PREVIOUS DESCRIPTION WAS WRONG. PMC by lag: **4,452 · 4,279 · 737 · 851 · 0 ·
+0 · 0 · 0 · 569 · 431 · 2,804 · 255 · 217 · 1,242**. HIGH at lags 0–1, AN ORDER OF MAGNITUDE LOWER at 2–3, ZERO
+at 4–7, NON-ZERO AGAIN at 8–13. **ZERO IN THE MIDDLE AND NON-ZERO ON BOTH SIDES IS NOT A DECAY CURVE, AND NO
+RULE OF THE FORM "PMC EMPTIES WITH AGE" SURVIVES IT.****
+**THE FOUR ZERO LAGS ARE 25–28 DEC, AND THE TOTAL COLUMN SHOWS THOSE ARE THE FOUR THINNEST DAYS IN THE WINDOW
+(6,257 / 331 / 2,091 / 670 against 5,000–11,000). **SO THE TILED WINDOW CANNOT SEPARATE "PMC EMPTIES BY DAY
+FOUR" FROM "THOSE DATES RECEIVED ALMOST NOTHING."****
+**THAT INABILITY IS ITSELF THE RESULT AND IT IS WHY THE DAILY READINGS PRODUCED A MUDDLE: **A SINGLE READING PER
+DAY MEASURES ONE DATE AT ONE LAG, WHICH CONFOUNDS HOW OLD A DATE IS WITH WHAT THAT DATE RECEIVED.** The archive
+has recorded PMC filling from zero (0→469, 0→907), shrinking in single digits (4→1, 3→2), holding at 3, and
+losing 656 then 1,902 — AND HAS REPEATEDLY HAD TO WITHDRAW OR QUALIFY THE DESCRIPTION. **THE WINDOW SHOWS WHY:
+THOSE OBSERVATIONS WERE TAKEN AT DIFFERENT LAGS ON DATES OF WILDLY DIFFERENT VOLUME AND WERE NEVER COMPARABLE
+TO EACH OTHER.****
+**ALL THAT CAN BE SAID FROM ONE PASS: **PMC OCCUPANCY IS NOT A FUNCTION OF LAG ALONE.** DESIGN RECORDED, NOT
+RUN: **REPEAT THE TILED WINDOW FROM A SECOND VANTAGE POINT IN ~A WEEK, READING THE SAME DATES AT LARGER LAGS —
+THE ONLY WAY TO SEPARATE LAG FROM DATE VOLUME. ONE PASS DOES NOT MAKE A SERIES.****
+
+### THE PUBLICATION-TYPE RESTRICTION DID ITS FIRST REAL WORK
+**Per-society sweep 26 Dec – 1 Jan WITH the restriction adopted 30 Dec: SFAR, SRLF, SPILF, ESAIC, ESICM, ESPEN,
+SCCM, IACTS, ESRA all **0** · **STS 0** · **ASA 0** · EACTS 1 · ESCMID 1 · ESOT 2.**
+**ON 30 DEC THE UNRESTRICTED STS AND ASA QUERIES RETURNED **26 AND 50** — the two largest of twelve societies —
+and the restriction collapsed both to zero. **TODAY IT WAS APPLIED AS THE STANDING METHOD FOR THE FIRST TIME AND
+BOTH RETURNED ZERO AGAIN. A RULE ADOPTED FROM ONE MEASUREMENT HAS NOW BEHAVED THE SAME WAY ON A SECOND
+OCCASION.****
+**ALL FOUR NON-ZERO RECORDS ARE HELD AND `held_check.py` RETURNED **EXIT 0 — THE FIRST CLEAN EXIT OF THIS
+RUN**: EPPVDN `10.1016/j.healun.2026.01.014` (29 Dec) · ESOT immunosuppression `10.3389/ti.2026.17344` (31 Dec)
+· ESCMID/ESOT vaccination `10.3389/ti.2026.17959` (29 Dec).**
+**SITE DETAIL CHECKED SO IT IS NOT LATER MISTAKEN FOR A SIGNAL: SFAR returned 461,622 bytes today against
+461,626 yesterday. **A FOUR-BYTE DIFFERENCE IS NOT A DOCUMENT.****
+
+### PAGE CHECKS — CLEAN ON THE FIRST PASS, FIRST TIME IN FOUR DAYS
+**reflow 1 → 0 over-long; verify PASS; **nested 0 ON THE FIRST TRY**, triple 0, blockquote markers 0,
+line-initial numbered markers 0, 24 table rows, `items: []` present. **THE WRITING RULE ADOPTED THIS MORNING (a
+journal name inside a bold span is written plain) IS WHY — three consecutive days had needed a flattening pass
+and today did not.****
+
+**STILL OUTSTANDING — THE STANDING QUESTION, FIFTEENTH DAY, THREE PARTS:** **(1) the five journals accepted
+19 Dec + the `stroke` TERM · (2) CHANGE THE JOURNAL TEST FROM SUBSTRING TO WORD-BOUNDARY MATCH (31 Dec
+established this is the defect behind four loss-class instances) · (3) ADD `transpl int` (measured 31 Dec at 11
+guidance records) — ALL THREE IN ONE EDIT AND ONE `--recall-test`.**
+**REMOVED TODAY: THE TILED LAGGED WINDOW, RUN ABOVE. ADDED: REPEAT IT FROM A SECOND VANTAGE POINT IN ~A WEEK.**
+**Also: FIX `reflow_page.py` (docstring wrong twice; guard output lines against list markers; skip whole `<em>`
+blocks) · GIVE `held_check.py` A TITLE MODE AND PMID/ISBN SUPPORT · PORT THE FIXED MERGE KEY INTO
+`sweep_brief.sh` · READ THE FOUR Transpl Int DCD/DEATH DOCUMENTS · OBTAIN SFAR's 2024 ORGAN-DONATION RBP ·
+COMPARE THE ESCMID/ESOT AND AST VACCINATION RECOMMENDATIONS · WATCH FOR A FOURTH EPPVDN 2026 STATEMENT · FILL
+THE OLDER-BUT-POPULAR SLOT (last MENDS2, 12 Dec) · COMPARE WHO'S 16 RECOMMENDATIONS WITH THE 2026 SSC's ·
+OBTAIN the WHO fluid-management-in-children guideline (2025), the ACC MI statement, the two JRS guidelines, the
+HCM Expression of Concern, the neonatal PH letter, the tubeless selection criteria · WORK THE ELEVEN BACKLOG
+DOCUMENTS · DECIDE the three other unheld JACC guidance documents · COMPARE THE THREE ANTICOAGULANT REVERSAL
+DOCUMENTS · TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES · RESOLVE THE UVIH 36-vs-39
+DISCREPANCY · DECIDE `mol genet metab` · CHECK the EACTAIC thoracic monitoring consensus and the
+EACTS/EACTAIC/EBCP CPB perfusion guideline · TRIAGE EUROPOCUS · ESC cardiac rehabilitation STILL UNREAD (403).
