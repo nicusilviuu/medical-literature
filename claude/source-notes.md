@@ -17430,3 +17430,39 @@ than transplant surgery.
 
 This is the strongest measured case among the journal candidates. It is still not added, pending the
 word-boundary fix above and a recall test.
+
+## On 1 January the PMC placeholder date is indistinguishable from today — measure it (found 2027-01-01)
+
+PMC deposits often carry a placeholder `firstPublicationDate` of 1 January. On 1 January that placeholder cannot
+be told from a real publication date by inspection, so it was measured instead.
+
+Of 133 records collected on index date 2027-01-01: **39 carried `2026-01-01`** and **28 carried `2027-01-01`** —
+just over half the day's collection on a 1 January placeholder from one year or the other.
+
+**Of the 28 dated 2027-01-01: all 28 are PMC deposits, all 28 carry no DOI, and none is from MEDLINE.** That is
+the placeholder's signature. A genuine new-year publication run would be spread across sources and would mostly
+carry DOIs.
+
+## A DOI prefix does not identify a journal — journals change publisher (found 2027-01-01)
+
+A record carried journal metadata for *Annals of Intensive Care* (ISSN 2110-5820, NLM ID 101562873) with the DOI
+`10.1016/j.aicoj.2026.100216` — an Elsevier prefix, where this journal has always been Springer
+(`10.1186/s13613-`). Resolving the DOI through doi.org lands on
+`linkinghub.elsevier.com/retrieve/pii/S2110582026002517`, and that PII is built from the journal's own ISSN.
+
+***Annals of Intensive Care* has moved from Springer to Elsevier**, and `aicoj` is its Elsevier journal code.
+Both metadata fields were correct.
+
+**Consequence: this archive's access routes are organised partly by publisher, so any Springer-based route for
+this title is now stale.** When a DOI prefix and journal metadata disagree, resolve the DOI before citing
+either — do not publish around the contradiction.
+
+## A journal name inside a bold span is written plain (adopted 2027-01-01)
+
+Three pre-publication breaches of the flat rule in four days, all from one construction: an italicised journal
+name inside a `**…**` span (30 December, *Journal of Critical Care* and *ASAIO Journal*; 31 December, three
+including one in a table cell; 1 January, *Annals of Intensive Care*). `verify_page.py` passed all of them; the
+custom nested-emphasis check caught all of them.
+
+Three occurrences from one construction is a writing rule rather than a tooling problem. **Inside a bold span,
+write the journal name plain.**

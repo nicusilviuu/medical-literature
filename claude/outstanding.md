@@ -14415,3 +14415,178 @@ DOCUMENTS** · **TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES**
 DISCREPANCY** · **RUN THE TILED LAGGED WINDOW — DUE NOW, IT IS JANUARY TOMORROW** · **DECIDE `mol genet
 metab`** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion
 guideline** · **TRIAGE EUROPOCUS** · ESC cardiac rehabilitation STILL UNREAD (403).
+
+---
+
+## 2027-01-01 — BRIEF: THE SAME NULL AT 3.4× THE SIZE; THE 1 JANUARY PLACEHOLDER MEASURED; MED AND PMC MOVED IN OPPOSITE DIRECTIONS
+
+**SWEEP: title 131, **journal 7** (lowest in a long while), shortfall zero on both. Old DOI key 135; FIXED KEY
+133 — only 2 overcounts avoided (16 then 11 on the two previous days). 46 MED, **79 PMC**, 8 PPR. **80 NO-DOI,
+82 of 133 ZERO-ABSTRACT.** **FILTER KEPT 133 OF 133 — NOTHING DISCARDED**, after two days of filter findings.
+47 readable.**
+**THE THIN JOURNAL ROUTE IS **NOT** EXPLAINED BY THE DATE ON THE PAGE — the archive retracted a weekday
+explanation on 20 DEC and has declined to adopt one since.**
+
+### THE 1 JANUARY PLACEHOLDER, MEASURED RATHER THAN ASSUMED
+**Today is THE ONE DAY OF THE YEAR when the PMC `2026-01-01`-style placeholder CANNOT BE TOLD FROM A REAL
+PUBLICATION DATE BY INSPECTION. So it was measured.**
+**firstPublicationDate distribution over the merged set: **2026-01-01 → 39** · **2027-01-01 → 28** ·
+2026-12-31 → 20 · 2026-12-26 → 6 · 2026-12-16 → 5.**
+**OF THE 28 DATED 2027-01-01: **ALL 28 ARE PMC. ALL 28 HAVE NO DOI. ZERO ARE MEDLINE.** TWENTY-EIGHT OUT OF
+TWENTY-EIGHT ON BOTH CRITERIA IS THE PLACEHOLDER'S SIGNATURE, matching the 2026-01-01 group exactly in kind.
+**A GENUINE NEW-YEAR PUBLICATION RUN WOULD BE SPREAD ACROSS SOURCES AND WOULD MOSTLY CARRY DOIs.****
+**67 OF 133 RECORDS — JUST OVER HALF THE DAY'S COLLECTION — CARRY A 1 JANUARY PLACEHOLDER FROM ONE YEAR OR THE
+OTHER. PUBLISHED SO A FUTURE RUN READING THAT PAGE DOES NOT MISTAKE 2027-01-01 FOR A PUBLICATION DATE.**
+
+### TWENTY-FIRST STAGING READING — THE TWO SOURCES MOVED IN OPPOSITE DIRECTIONS
+**31 Dec re-read: **MED 3,691 → 4,765 (+1,074)** · **PMC 6,226 → 4,324 (−1,902)** · PPR 2,004 → 2,004 (0).**
+**FIRST READING IN WHICH THE TWO SOURCES MOVED IN OPPOSITE DIRECTIONS AT LARGE MAGNITUDE ON ONE DATE. AND PMC
+HAS NOW LOST RECORDS ON TWO CONSECUTIVE READINGS — 656 on the 30 Dec date, 1,902 on the 31 Dec date.**
+**ARITHMETIC STATED, MECHANISM NOT GUESSED: **THE PMC LOSS EXCEEDS THE MED GAIN BY 828.** Reclassification from
+one source to the other is the obvious hypothesis AND THESE NUMBERS DO NOT BALANCE, so it is recorded as TWO
+OBSERVATIONS OF OPPOSITE SIGN ON ONE DATE AND NOTHING MORE. (26 Dec: a claim built from one observation was
+withdrawn.)**
+**MED SERIES (21): +1, 0, −19, −1, −16, −1, −841, 0, +3,743, 0, 0, +6,721, +2, 0, +206, 0, +85, +607, −7, 0,
++1,074.**
+**1 Jan baselines: MED 1,874 · PMC 4,408 · PPR 526.**
+
+### PUBLISHED
+
+**1. `10.1097/aln.0000000000006570` — PERIPHERAL NERVE BLOCKS AND MORTALITY/CARDIAC OUTCOMES AFTER HIP FRACTURE
+SURGERY, Anesthesiology, firstPub 30 Dec. **EPIC COSMOS, 324 US HEALTH SYSTEMS, 525,038 INPATIENT HIP FRACTURE
+ADMISSIONS 2013–2026.** PNB in 37,329 (7.1%), mean age 77.9, 66.2% female. Propensity weighting with SITE
+INDICATORS and block-selection covariates. **NEGATIVE CONTROLS: new cancer diagnosis, cataract surgery within
+1 yr.****
+**NOT associated with mortality at ANY horizon: **30-day OR 0.94 (0.87–1.02) p=0.11** · 90-day 0.94 (0.87–1.02)
+· 1-yr 0.93 (0.86–1.01) p=0.08. NOT associated with 30-day MACE (OR 1.01, 0.92–1.12). Troponin-monitored
+cohort: troponin elevation OR 0.87 (0.70–1.08), 30-day MACE 0.98 (0.83–1.16). **BUT 30-day mortality OR 0.75
+(0.64–0.88)** with both negative controls null (cancer 0.97 [0.70–1.35]; cataract 1.34 [0.74–2.44]).**
+**THE REPLICATION IS THE HEADLINE: **27 DEC published "155,677 hip fractures, and the mortality signal does not
+reappear", quoting "There was no significant difference in 30-day mortality between groups (P = 0.12)" and
+calling that the useful result — READ BACK FROM THAT PAGE TODAY. TODAY AN INDEPENDENT COHORT 3.4× LARGER RETURNS
+p = 0.11.** Different dataset, different exposure (anaesthesia type there, PNB here). **TWO LARGE OBSERVATIONAL
+COHORTS FIVE DAYS APART DECLINING TO FIND A MORTALITY EFFECT IN HIP FRACTURE ANAESTHESIA — THE INDIVIDUAL NULLS
+ARE EACH EASY TO DISMISS AND THE PAIR IS NOT.****
+**THE SUBTLE POINT, GOT RIGHT: **NEGATIVE CONTROLS RETURNING NULL MAKES THE SUBGROUP FINDING HARDER TO DISMISS
+AS GENERIC CONFOUNDING, NOT EASIER** — if unmeasured frailty/health-seeking drove OR 0.75 it should also have
+driven an association with new cancer diagnosis, and it did not.**
+**BUT THE NEGATIVE CONTROLS ADDRESS THE WRONG CONFOUNDER: **THE TROPONIN-MONITORED COHORT IS DEFINED BY SOMEBODY
+HAVING ORDERED A TROPONIN — A CLINICAL DECISION TAKEN WHEN A CLINICIAN IS WORRIED. NEGATIVE CONTROLS TEST
+CONFOUNDING THAT ACTS ON EVERYONE; THEY DO NOT TEST SELECTION INTO BEING MONITORED.** Also: **the cataract
+control's OR 1.34 (0.74–2.44) IS NOT A REASSURING NULL BUT AN UNINFORMATIVE ONE.****
+**The two-centre study this was built to test reported lower odds of myocardial injury; **525,038 PATIENTS DID
+NOT REPRODUCE IT.****
+
+**2. `10.21037/cdt-2026-0404` — HPI-GUIDED HAEMODYNAMIC MANAGEMENT, SR + META-ANALYSIS OF RCTs, Cardiovasc Diagn
+Ther, firstPub 18 Nov. **19 TRIALS, 20 REPORTS.** REML random-effects, **HARTUNG-KNAPP CIs AND PREDICTION
+INTERVALS**; cardiac-surgery trial excluded from exposure analyses because its window included ICU.**
+**TWA-MAP <65: **MD −0.18 mmHg (−0.27 to −0.09), I²=80%, PREDICTION INTERVAL −0.48 TO +0.12.** AUT: MD −75.38
+mmHg·min (−120.66 to −30.10), I²=87%, **PREDICTION INTERVAL −235.34 TO +84.58.** Certainty MODERATE for TWA-MAP,
+LOW for AUT. **CONVENTIONALLY DEFINED AKI NOT SIGNIFICANTLY REDUCED (7 trials, 1,497 participants).****
+**READ THE EFFECT SIZE BEFORE THE P-VALUE: **0.18 mmHg IS LESS THAN A FIFTH OF ONE MILLIMETRE OF MERCURY,
+AVERAGED ACROSS AN OPERATION. A STATISTICALLY DETECTABLE DIFFERENCE OF THAT MAGNITUDE IS NOT A CLINICAL
+DIFFERENCE.****
+**THE PREDICTION INTERVALS ARE WHY THIS IS AN ITEM: **A CONFIDENCE INTERVAL DESCRIBES WHERE THE POOLED MEAN
+LIES; A PREDICTION INTERVAL DESCRIBES WHAT THE NEXT TRIAL WOULD FIND, AND BOTH OF THESE INCLUDE ZERO** — the
+authors say so, alongside I² of 80% and 87%. **THAT COMBINATION SAYS THE POOLED EFFECT IS NOT PORTABLE TO A NEW
+SETTING, WHICH IS EXACTLY THE CLAIM A CLINICIAN MUST EVALUATE BEFORE BUYING THE MONITOR.****
+**THIS ARCHIVE REACHED THE SAME CONCLUSION ON 29 SEPT FROM A SINGLE STUDY, TITLED (read back today) **"The
+Hypotension Prediction Index was tested against the threshold it actually fires at — and did not win."** A
+19-TRIAL SYNTHESIS NOW AGREES. **RECORDED BECAUSE THIS ARCHIVE'S EARLIER CONCLUSIONS SHOULD BE CHECKED AGAINST
+LATER EVIDENCE IN BOTH DIRECTIONS, AND THIS ONE SURVIVED — UNLIKE THE 27 DEC PROTEIN FINDING, WHICH YESTERDAY'S
+NETWORK META-ANALYSIS DID NOT SUPPORT.****
+
+**3. `10.21203/rs.3.rs-11827529/v1` — INADEQUATE RESPIRATORY COMPENSATION FOR METABOLIC ACIDOSIS AND IN-HOSPITAL
+MORTALITY IN AKI, **PREPRINT (Research Square), NOT PEER REVIEWED**, firstPub 31 Dec. MIMIC-IV v3.1 + eICU.
+Creatinine-defined AKI within 48 h of ICU admission, bicarbonate <22, pH <7.40, **WITHOUT VENTILATORY SUPPORT AT
+THAT GAS**. **WINTER GAP = measured PaCO2 − (1.5 × bicarbonate + 8).** **3,265 patients (1,007 MIMIC-IV; 2,258
+eICU across 165 hospitals).****
+**1,548 (47.4%) had concomitant respiratory acidosis; **33.5% died vs 22.6%**. Adjusted: MIMIC-IV OR 1.51
+(1.01–2.24), eICU 1.76 (1.38–2.26), **POOLED 1.74 (1.47–2.07)**. **DOSE-RESPONSE: each 5 mmHg above expected
+PaCO2, OR 1.25 (1.17–1.33).** Propensity weighting 1.52 (1.30–1.77), matching 1.54 (1.22–1.95). **E-VALUE
+1.97.** **ATTENUATED in MIMIC-IV with weighting/matching and IN GCS >8: OR 1.29 (0.98–1.69).** MAKE-30 OR 1.73
+(1.46–2.05); intubation within 48 h SHR 1.48 (1.32–1.67).**
+**THE GCS SUBGROUP IS THE MOST INFORMATIVE NUMBER AND THE AUTHORS PUT IT IN THE ABSTRACT: **RESTRICT TO GCS >8 —
+AWAKE ENOUGH TO PROTECT AN AIRWAY AND DRIVE VENTILATION — AND THE ASSOCIATION FALLS FROM 1.74 TO 1.29 WITH AN
+INTERVAL CROSSING ONE.** In a NON-VENTILATED patient, a PaCO2 above Winter's prediction means the respiratory
+system ISN'T DOING WHAT ACIDOSIS DEMANDS, and the commonest reasons are DEPRESSED CONSCIOUS LEVEL or FAILING
+RESPIRATORY MUSCLES. **THE WINTER GAP MAY BE MEASURING OBTUNDATION AS MUCH AS ACID-BASE PHYSIOLOGY.****
+**E-VALUE 1.97 SAYS A CONFOUNDER NEEDS ~2-FOLD ASSOCIATIONS WITH BOTH EXPOSURE AND DEATH. **DEPRESSED
+CONSCIOUSNESS IN AKI PLAUSIBLY CLEARS THAT BAR, AND THE GCS ATTENUATION IS DIRECT EVIDENCE SOMETHING OF THAT
+SHAPE IS OPERATING.****
+**WHAT SURVIVES: THE DOSE-RESPONSE AND THE TWO-DATABASE CONCORDANCE (1.51 and 1.76 in direction despite eICU's
+165 hospitals). **A MARKER THAT PREDICTS INTUBATION IS DOING SOMETHING REAL EVEN IF WHAT IT MARKS IS IMPENDING
+RESPIRATORY FAILURE RATHER THAN ACID-BASE DERANGEMENT.****
+**AGAINST THE 30 DEC U/J REVIEW, WHICH NAMED pH AND STRONG ION DIFFERENCE AS U-SHAPED WITH MORTALITY IN AKI:
+**THIS PAPER IS ABOUT THE ROUTE BY WHICH A GIVEN pH IS ARRIVED AT RATHER THAN THE pH ITSELF — TWO PATIENTS WITH
+IDENTICAL pH AND DIFFERENT WINTER GAPS ARE IN DIFFERENT PHYSIOLOGICAL POSITIONS. A REFINEMENT OF THE CURVE
+RATHER THAN ANOTHER POINT ON IT.****
+**FIRST WINTER'S-FORMULA ITEM IN THE ARCHIVE — the `Winter` grep returns NOTHING.**
+**PREPRINT AND REPORTED AS ONE: multiple imputation, hospital-clustered errors, propensity weighting AND
+matching, E-values, prespecified subgroups — **MORE THOROUGH THAN MANY PUBLISHED PAPERS THIS ARCHIVE HAS
+CARRIED, AND NONE OF THAT IS PEER REVIEW.****
+
+**4. `10.1016/j.aicoj.2026.100216` — TEMPORAL AND EXTERNAL VALIDATION OF A DEEP-LEARNING EARLY WARNING SYSTEM
+(MAES), **Annals of Intensive Care**, firstPub 1 Dec. Severance (temporal) + Gangnam Severance (external),
+Republic of Korea, 2018–2022. **591,650 ADMISSIONS; 5,879 deterioration events.** Compared with NEWS, MEWS,
+SOFA.**
+**AUROC **0.9207 (0.9172–0.9239)** for CDE within 6 h. **WITHIN THE OPTIMAL ALARM RANGE OF 3–10 ALERTS/DAY/100
+PATIENTS: MAES SENSITIVITY 0.5404–0.7380** vs NEWS 0.4027–0.5110, MEWS 0.3533, SOFA 0.3768–0.4943. Across 17
+comorbidities: **highest in HIV (0.9488), LOWEST IN MYOCARDIAL INFARCTION (0.8358)**. "Prospective studies are
+needed to confirm its effect on clinical outcomes."**
+**DO THE ARITHMETIC THE AUROC HIDES: **5,879 / 591,650 = 0.99%. AT A 1% EVENT RATE AN AUROC OF 0.92 IS
+COMPATIBLE WITH A SYSTEM THAT IS WRONG MOST OF THE TIMES IT FIRES, because the statistic is indifferent to how
+many negatives sit under each positive. THE HEADLINE NUMBER IS NOT THE DEPLOYABLE ONE.****
+**THE DEPLOYABLE ONE IS IN THE SAME ABSTRACT AND THE AUTHORS CHOSE TO REPORT IT — WHICH IS WHY THIS IS AN ITEM:
+**AT A WORKABLE ALERT BURDEN MAES CATCHES 54–74% OF DETERIORATIONS.** A real improvement on NEWS (40–51%) and
+MEWS (35%), AND ALSO A STATEMENT THAT **A QUARTER TO A HALF OF DETERIORATIONS ARE MISSED AT ANY TOLERABLE ALARM
+RATE.** A ward nurse reading 0.9207 and one reading "catches two-thirds, at one alert per ten patients per day"
+ARE BEING TOLD VERY DIFFERENT THINGS BY THE SAME STUDY.**
+**LOWEST AUROC IS IN MYOCARDIAL INFARCTION — AMONG THE DETERIORATIONS A WARD SYSTEM MOST NEEDS TO CATCH.**
+**THIRD DOCUMENT IN FOUR DAYS REPORTING THAT THE VALIDATION IS RETROSPECTIVE: yesterday's HRS AI statement
+("gaps in prospective outcome data") and the 28 DEC LLM guideline-concordance study (95.0% best, 72.5% worst).**
+
+### A JOURNAL CHANGED PUBLISHER, AND THE DOI PREFIX SAID SO — CHASED, NOT PUBLISHED AROUND
+**Item 4's record carried a CONTRADICTION: journal metadata said Annals of Intensive Care (**ISSN 2110-5820, NLM
+ID 101562873**) while the DOI was `10.1016/j.aicoj...` — **an ELSEVIER prefix, where this journal has always
+been SPRINGER (`10.1186/s13613-`)**. ONE OF THE TWO FIELDS HAD TO BE WRONG.**
+**NEITHER IS. **Resolving the DOI through doi.org lands on `linkinghub.elsevier.com/retrieve/pii/S2110582026002517`
+— AND THAT PII IS BUILT FROM ISSN 2110-5820, THE JOURNAL'S OWN. ANNALS OF INTENSIVE CARE HAS MOVED FROM SPRINGER
+TO ELSEVIER**, and `aicoj` is its new Elsevier journal code. Re-queried Europe PMC by DOI: 1 hit, same record,
+pmid 43261334.**
+**PRACTICAL CONSEQUENCE → SOURCE-NOTES: **A DOI PREFIX DOES NOT IDENTIFY A JOURNAL, BECAUSE JOURNALS CHANGE
+PUBLISHER — AND THIS ARCHIVE'S ACCESS ROUTES ARE ORGANISED PARTLY BY PUBLISHER, SO ANY SPRINGER-BASED ROUTE FOR
+THIS TITLE IS NOW STALE.** THE PAPER WAS NOT CITED UNTIL THE CONTRADICTION WAS RESOLVED.**
+
+### FLAT RULE: THIRD OCCURRENCE IN FOUR DAYS, ONE CONSTRUCTION
+**`verify_page.py` PASS; custom checks found **ONE nested span and ONE triple asterisk** — `***Annals of
+Intensive Care* has moved...**`, AN ITALICISED JOURNAL NAME OPENING A BOLD SPAN. **SAME CAUSE AS 30 DEC
+(Journal of Critical Care, ASAIO Journal) AND 31 DEC (Lancet Oncol in a table cell, and two more).****
+**THREE OCCURRENCES IN FOUR DAYS FROM ONE CONSTRUCTION IS A **WRITING RULE**, NOT A TOOLING PROBLEM: **A JOURNAL
+NAME INSIDE A BOLD SPAN IS WRITTEN PLAIN.** Recorded on the page itself.**
+**Final: over-long non-table 0, nested 0, triple 0, blockquote markers 0, line-initial numbered markers 0 (third
+run of the new check, still clean), 23 table rows, 4 items.**
+
+**STILL OUTSTANDING — THE STANDING QUESTION HAS THREE PARTS:** **(1) the five journals accepted 19 Dec + the
+`stroke` TERM · (2) CHANGE THE JOURNAL TEST FROM SUBSTRING TO WORD-BOUNDARY MATCH · (3) ADD `transpl int`
+(measured 31 Dec at 11 guidance records) — ALL THREE IN THE SAME EDIT AND THE SAME `--recall-test`. FIFTEENTH
+DAY PENDING.** · **RUN THE TILED LAGGED WINDOW — DUE NOW, IT IS JANUARY** · **FIX `reflow_page.py`: docstring
+wrong twice; guard output lines against list markers; skip whole `<em>` blocks** · **ADD THE PUBLICATION-TYPE
+RESTRICTION TO THE PER-SOCIETY SWEEP** · **GIVE `held_check.py` A TITLE MODE AND PMID/ISBN SUPPORT** · **PORT
+THE FIXED MERGE KEY INTO `sweep_brief.sh`** · **READ THE FOUR Transpl Int DCD/DEATH DOCUMENTS** · **OBTAIN
+SFAR's 2024 ORGAN-DONATION RBP** · **COMPARE THE ESCMID/ESOT AND AST VACCINATION RECOMMENDATIONS** · **WATCH FOR
+A FOURTH EPPVDN 2026 STATEMENT** · **FILL THE OLDER-BUT-POPULAR SLOT — last was MENDS2, 12 Dec** · **COMPARE
+WHO'S 16 RECOMMENDATIONS WITH THE 2026 SSC's** · **OBTAIN the WHO fluid-management-in-children guideline (2025),
+the ACC MI statement, the two JRS guidelines, the HCM Expression of Concern, the neonatal PH letter, the
+tubeless selection criteria** · **WORK THE ELEVEN BACKLOG DOCUMENTS** · **DECIDE the three other unheld JACC
+guidance documents** · **COMPARE THE THREE ANTICOAGULANT REVERSAL DOCUMENTS** · **TEST WHETHER EMERGENCY
+GUIDANCE CARRIES WEAKER GRADE PROFILES** · **RESOLVE THE UVIH 36-vs-39 DISCREPANCY** · **DECIDE `mol genet
+metab`** · **CHECK the EACTAIC thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion
+guideline** · **TRIAGE EUROPOCUS** · leads: the standing list, plus FROM TODAY the biomarker-based sepsis
+stratification review, the SIMPLE shock framework, the opioid-free anaesthesia/delirium RCT, the SEPSIS-AML
+study, the sepsis-induced coagulopathy subphenotype preprint, the ciprofol vs propofol transsphenoidal RCT, and
+the neonatal sepsis early-warning external validation · ESC cardiac rehabilitation STILL UNREAD (403).
+**MEASURED AND REJECTED: nutrition/burns terms (9 Dec) · `standards` (11 Dec) · positional classifier rule ·
+`respiration`, `j trauma acute care surg`, `ann am thorac soc` (19 Dec) · `intracerebral`, `subarachnoid`,
+`intracranial`, `neurocritical`, `haemorrhage`, `traumatic brain injury`, `hemorrhage` (20 Dec).**
+**DO NOT RECONCILE the brief query's terms with the filter's.**
