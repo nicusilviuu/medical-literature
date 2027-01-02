@@ -17497,3 +17497,31 @@ then steady. It fills over about three days.
 
 **Next step, recorded as a design and not yet run: repeat the tiled window from a second vantage point about a
 week later, reading the same dates at larger lags. One pass does not make a series.**
+
+## Reading many dates once each cannot show a fill curve — the 1 January MEDLINE claim was wrong (2027-01-02)
+
+On 1 January a tiled window over fourteen index dates was read as showing that MEDLINE "fills over about three
+days" (1,874 / 4,765 / 5,670 / 5,846 at lags 0 to 3). Re-read a day later: **1 January holds 2,182, not the
+~4,765 the curve predicted, and 31 and 30 December hold 4,765 and 5,670 — unchanged to the record, one lag
+later each.**
+
+**Those four values were four dates' settled occupancies ordered by lag, not a trajectory.** Each index date
+reaches its own level, mostly by lag 1, and then stops.
+
+The same page had already named this confound for PMC — "a single reading per day measures one date at one lag,
+which confounds how old a date is with what that date received" — and then committed it for MEDLINE one section
+earlier. **A cross-sectional pass over many dates is subject to the identical confound; only re-reading the
+same date at two lags separates age from volume.**
+
+What two readings support: **movement is concentrated at the transition from lag 0 to lag 1, and dates at lag 2
+and beyond are close to static in both sources** (PMC: 31 December −4, 30 December −28). Both large PMC losses
+previously recorded, of 656 and 1,902, were on the most recent date at the time of reading.
+
+## A quote read back from a grep window can end mid-parenthetical (found 2027-01-02)
+
+`verify_page.py` failed with "parens unbalanced: 23 '(' vs 22 ')'". The cause was a quotation taken from an
+earlier entry via a fixed-width grep window that cut inside a parenthesis: `"discrimination for in-hospital
+mortality (AUROC 0.75 and 0.73"`.
+
+**Check that a read-back quotation closes its own brackets before publishing it**, and prefer restating the
+figures to quoting a fragment that cannot close them.

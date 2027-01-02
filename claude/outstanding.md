@@ -14690,3 +14690,88 @@ DOCUMENTS · DECIDE the three other unheld JACC guidance documents · COMPARE TH
 DOCUMENTS · TEST WHETHER EMERGENCY GUIDANCE CARRIES WEAKER GRADE PROFILES · RESOLVE THE UVIH 36-vs-39
 DISCREPANCY · DECIDE `mol genet metab` · CHECK the EACTAIC thoracic monitoring consensus and the
 EACTS/EACTAIC/EBCP CPB perfusion guideline · TRIAGE EUROPOCUS · ESC cardiac rehabilitation STILL UNREAD (403).
+
+---
+
+## 2027-01-02 — BRIEF: A SCORE WITH AN UNSPECIFIED DENOMINATOR, AND A CORRECTION TO YESTERDAY'S PAGE
+
+**Routes: title 103, journal 32, shortfall zero on both. Old key 130 vs fixed 128 = 2 overcounts avoided.
+Sources MED 110 · PMC 10 · PPR 8. No-DOI 10. Zero-abstract 42/128. Filter kept 128/128. Abstract>1500: 68.**
+**A MEDLINE-DOMINATED DAY — THE MIRROR OF THE LAST THREE — and no-DOI fell from 89 and 80 to 10.**
+
+### PUBLISHED
+1. **SOFA-2 kidney domain, weight denominator — `10.1016/j.jcrc.2026.155877`, *J Crit Care*.** **THE KIDNEY
+DOMAIN NORMALISES URINE OUTPUT TO BODY WEIGHT BUT DOES NOT SPECIFY WHICH WEIGHT.** 30,110 MIMIC-IV + 37,165
+eICU (145 hospitals). **Exact agreement ABW vs IBW 77.39% and 78.52% — ONE STAY IN FIVE SCORED DIFFERENTLY.**
+**Prevalence difference for kidney score ≥2: 11.55 (11.18–11.93) and 11.33 (10.64–12.04) pp**;
+selection-standardised 10.82 and 10.35. **DIFFERENCE INCREASED ACROSS BMI CATEGORIES AND REVERSED IN
+UNDERWEIGHT PATIENTS — the arithmetic's own prediction, which is why it is hard to call artefact.**
+**ANCHOR: 28 Dec published SOFA-2 vs SOFA-1 in 85,233 AKI patients, MIMIC-IV 37,472 + eICU 47,761, ΔAUC 0.0170
+and 0.0151, "discrimination FELL in stage 3 AKI and dialysis subgroups."** **HYPOTHESIS OFFERED AS A
+HYPOTHESIS, NOT A CONCLUSION: if implementations silently differ in denominator then "SOFA-2 kidney-domain
+performance" IS NOT ONE QUANTITY, and a discrimination estimate in severe AKI averages over implementations
+that disagree about a fifth of patients.** Authors' own narrower recommendation: report the weight definition.
+2. **TRAUMOX2 1-year follow-up — `10.1016/j.bja.2026.11.024`, *BJA*.** 1,508 adults, restrictive (SpO2 94%) vs
+liberal (12–15 L/min or FiO2 0.6–1.0) for 8 h. **1-yr mortality 12.3% restrictive vs 10.4% liberal, RISK
+DIFFERENCE 1.67 (−1.26 to 4.61), P=0.26.** **READ THE DIRECTION BEFORE THE P-VALUE: THE POINT ESTIMATE FAVOURS
+LIBERAL, AND THE TRIAL CANNOT EXCLUDE A 4.6-POINT ABSOLUTE EXCESS OF DEATH FROM RESTRICTING.**
+**ANCHOR: 30 Dec's Chest review said PaO2 has "a broad-based U-J relationship with mortality though the nadir
+varies significantly across different populations." A BROAD-BASED RELATIONSHIP IS FLAT OVER A WIDE MIDDLE, AND
+A TRIAL COMPARING TWO POINTS INSIDE THE FLAT REGION FINDS NOTHING — WHICHEVER TWO POINTS IT PICKS.**
+**ASCERTAINMENT ASYMMETRY STATED: mortality 94.2%, GOSE 78.2% — more than a fifth have NO functional outcome in
+a follow-up whose distinctive contribution IS functional outcome.** First TRAUMOX item.
+3. **Paediatric early warning scores — `10.1097/cce.0000000000001539`, *Crit Care Explor*.** 89,999 PED
+attendances, 1,292 ICU admissions (1.4%), seven Australian PEWS (3 hybrid, 4 triggering). **TRIGGERING:
+SENSITIVITY 0.19–0.26, SPECIFICITY 0.97–0.98 — FOUR CHILDREN IN FIVE WHO REACH ICU DO NOT TRIP THE SCORE FOUR
+JURISDICTIONS USE.** Hybrid 0.58–0.67 / 0.72–0.74. **AUROC univariate 0.59–0.73; MULTIVARIABLE ADJUSTED FOR
+TRIAGE CATEGORY 0.79–0.82 — AND TRIAGE CATEGORY IS ASSIGNED BY A CLINICIAN, so much of the adjusted
+discrimination belongs to a human judgement made BEFORE any score was calculated.**
+**TWO ANCHORS: yesterday's MAES had AUROC 0.9207 but usable sensitivity "0.5404-0.7380" — TODAY'S HYBRID SCORES
+MANAGE 0.58–0.67. TWO CONSECUTIVE DAYS, ONE DEEP-LEARNING AND SEVEN THRESHOLD SYSTEMS, SAME REGION ONCE THE
+NUMBER THAT MATTERS IS READ. And 31 Dec's AHA/ACC-vs-ESC letter showed the advantage vanished once the same
+ventilation variable was added to both — A COMPARISON THAT DOES NOT EQUALISE INPUTS MEASURES THE INPUTS.**
+First PEWS item (28 Dec's paediatric sepsis scores were a different instrument, AUROC 0.75 and 0.73).
+4. **Hypothermic vs normothermic CPB — `10.1053/j.jvca.2026.11.043`, *JCVA*.** **77 RCTs, n=7,344 — BUT 66
+CONDUCTED BEFORE 2006 AND 65 AT HIGH RISK OF BIAS (86% and 84%).** All major morbidity/mortality low to very
+low certainty. **THE SINGLE MODERATE-CERTAINTY RESULT IN 77 TRIALS IS A HARM: transfusion RR 1.29 (1.13–1.47).
+THE BEST-SUPPORTED EFFECT OF COOLING DURING BYPASS IS THAT IT MAKES PEOPLE BLEED.** CPB +5.4 min, ventilation
++1.60 h. **"COGNITIVE OUTCOMES WERE POORLY REPORTED AND INADEQUATE FOR QUANTITATIVE SYNTHESIS" — THE OUTCOME
+THE INTERVENTION EXISTS FOR. THAT IS AN ABSENCE OF MEASUREMENT, NOT A NULL RESULT, AND THE TWO MUST NOT BE
+CONFUSED.** **Bears on the OUTSTANDING EACTS/EACTAIC/EBCP CPB PERFUSION GUIDELINE: a perfusion guideline
+resting on a temperature literature 86% pre-2006 is worth reading with that in view.**
+
+### THE CORRECTION — YESTERDAY'S MEDLINE FILL CURVE DOES NOT EXIST
+**Yesterday's page claimed "MEDLINE fills over about three days, and the tiled window shows the curve rather
+than a point on it" (1,874 / 4,765 / 5,670 / 5,846 at lags 0–3). TESTED OUT OF SAMPLE TODAY AND WRONG.**
+
+| Date | Lag today | MED today | MED when last read | Change |
+| --- | --- | --- | --- | --- |
+| 01-02 | 0 | 2,530 | — | — |
+| 01-01 | 1 | **2,182** | 1,874 at lag 0 | **+308** |
+| 12-31 | 2 | **4,765** | 4,765 at lag 1 | **0** |
+| 12-30 | 3 | **5,670** | 5,670 at lag 2 | **0** |
+
+**THE CURVE PREDICTED 1 JAN WOULD REACH ~4,765 AT LAG 1. IT REACHED 2,182. AND 31 DEC AND 30 DEC DID NOT MOVE
+AT ALL — THE SAME FIGURES TO THE RECORD, ONE LAG LATER EACH.**
+**SO THE FOUR VALUES WERE FOUR DIFFERENT DATES' SETTLED OCCUPANCIES, ORDERED BY LAG AND MISTAKEN FOR A
+TRAJECTORY. Each date reaches its own level and then stops.**
+**THE ERROR IS THE EXACT ONE YESTERDAY'S ENTRY IDENTIFIED ONE SECTION EARLIER: "a single reading per day
+measures one date at one lag, which confounds how old a date is with what that date received." READING FOURTEEN
+DATES ONCE EACH CONFOUNDS THE SAME TWO THINGS — AND THE ENTRY ASSERTED A MED CURVE FROM PRECISELY THAT DESIGN
+WHILE NAMING THE CONFOUND FOR PMC.**
+**PMC TODAY AGREES: 31 Dec 4,275 vs 4,279 (−4); 30 Dec 709 vs 737 (−28) — BOTH FROZEN. Movement confined to the
+most recent date: 1 Jan 4,452 → 3,404 (−1,048). AND THE TWO BIG LOSSES RECORDED (−656, −1,902) WERE BOTH ON THE
+MOST RECENT DATE AT THE TIME OF READING.**
+**WHAT TWO POINTS SUPPORT, STATED AS TWO POINTS: MOVEMENT IS CONCENTRATED AT LAG 0→1, AND DATES AT LAG 2+ ARE
+CLOSE TO STATIC IN BOTH SOURCES. More testable than either "PMC empties with age" or "MEDLINE fills over three
+days". YESTERDAY'S PROPOSED DESIGN (repeat in a week) WAS RIGHT IN KIND AND TOO SLOW: ONE DAY BROKE THE CLAIM.**
+
+### PAGE CHECKS
+**verify_page.py FAILED ONCE AND CAUGHT A REAL FAULT: "parens unbalanced: 23 '(' vs 22 ')'" — A READ-BACK QUOTE
+ENDED MID-PARENTHETICAL (`"...mortality (AUROC 0.75 and 0.73"`), because the grep window truncated inside the
+parenthesis. FIXED BY REWRITING THE SENTENCE TO STATE THE FIGURES WITHOUT THE TRUNCATED QUOTE.**
+**NEW RULE: A QUOTE READ BACK FROM A GREP WINDOW CAN END MID-PARENTHETICAL — CHECK THE QUOTE CLOSES ITS OWN
+BRACKETS BEFORE PUBLISHING.** First heredoc anchor missed because the earlier reflow had re-wrapped the lines;
+fixed by reading the file with sed FIRST and anchoring on the wrapped text, which is the standing remedy.
+**Nested 0, triple 0, blockquote markers 0, numbered markers 0 — all clean; second consecutive day the flat
+rule needed no flattening pass.**
