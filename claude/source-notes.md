@@ -17525,3 +17525,22 @@ mortality (AUROC 0.75 and 0.73"`.
 
 **Check that a read-back quotation closes its own brackets before publishing it**, and prefer restating the
 figures to quoting a fragment that cannot close them.
+
+## Guidance-typed counts are fixed at the index date — a count read on the day needs no correction (2027-01-02)
+
+Eight index dates, at lags 1 to 14, were re-read and compared against the count recorded for each on this site:
+**1 January 0, 31 December 4, 30 December 11, 29 December 2, 28 December 4, 24 December 19, 22 December 7, 19
+December 7 — change zero on every one.**
+
+**Guidance-typed records do not accrete to an index date after the fact.** A guidance count read at lag 0 can be
+published without a later correction, which is how every count in this archive was taken.
+
+The result holds even on a date still filling: **1 January gained 308 MEDLINE records between two consecutive
+readings and not one of them was guidance-typed.** So this is a property of the count, not an artefact of a
+quiet date.
+
+## A small byte-count delta on a society page carries no signal (three readings, 2027-01-02)
+
+SFAR's recommendations page: **461,626 bytes on 31 December, 461,622 on 1 January, 461,609 on 2 January.** The
+count drifts downward by small amounts day to day. **Only a change of a different order is worth opening the
+page for.** Two readings cannot distinguish drift from a change; three can.

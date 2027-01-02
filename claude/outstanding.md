@@ -14775,3 +14775,87 @@ BRACKETS BEFORE PUBLISHING.** First heredoc anchor missed because the earlier re
 fixed by reading the file with sed FIRST and anchoring on the wrapped text, which is the standing remedy.
 **Nested 0, triple 0, blockquote markers 0, numbered markers 0 — all clean; second consecutive day the flat
 rule needed no flattening pass.**
+
+---
+
+## 2027-01-02 — GUIDELINES: GUIDANCE COUNTS ARE FIXED AT THE INDEX DATE (8 DATES RE-READ, CHANGE ZERO)
+
+**Routes: pubType 3, title 0, shortfall zero on both. All four French sites 200. NO NEW GUIDELINES.**
+
+### THE THREE DOCUMENTS, READ RAW BEFORE THE FILTER (standing practice since 26 Dec)
+1. Hepatitis B testing/treatment, Pakistan 2026 — *J Pak Med Assoc* — hepatology
+2. Telehealth shoulder-pain assessment, modified Delphi — *J Orthop Sports Phys Ther* — musculoskeletal
+3. 2026 EU-US ACL Rehabilitation Consensus (ESSKA-AOSSM-AASPT) Part I — *JOSPT Open* — sports orthopaedics
+**ALL THREE OUT OF SUBJECT. FILTER DISCARDED 3/3 AND EVERY DISCARD IS CORRECT — SECOND DAY THE RAW-SET READING
+CONFIRMED THE FILTER RATHER THAN CATCHING A LOSS (first was 30 Dec at 10/10). The practice continues because
+the defect is two-sided and established, NOT because the filter errs daily.**
+**TODAY'S 3 IS ALSO THE FIRST PROSPECTIVE CHECK OF YESTERDAY'S BASE RATE (mean ~4.6/day, four zeroes in
+fourteen): 3 SITS SQUARELY INSIDE IT. One confirming observation, not a validated rate.**
+
+### THE TEST THAT MATTERED: DO GUIDANCE COUNTS ACCRETE AFTER THE INDEX DATE?
+**EVERY GUIDANCE COUNT IN THIS ARCHIVE WAS READ AT LAG 0 AND NONE HAD EVER BEEN RE-READ. If guidance records
+accrete, then "2 of 7,374" etc. WERE UNDERCOUNTS WHEN PUBLISHED, and yesterday's headline zero for 1 January
+WOULD HAVE BEEN AN ARTEFACT OF READING TOO EARLY.**
+
+| Date | Lag | GUID now | GUID as recorded | Change |
+| --- | --- | --- | --- | --- |
+| 01-01 | 1 | **0** | 0 | **0** |
+| 12-31 | 2 | 4 | 4 | **0** |
+| 12-30 | 3 | 11 | 11 | **0** |
+| 12-29 | 4 | 2 | 2 | **0** |
+| 12-28 | 5 | 4 | 4 | **0** |
+| 12-24 | 9 | 19 | 19 | **0** |
+| 12-22 | 11 | 7 | 7 | **0** |
+| 12-19 | 14 | 7 | 7 | **0** |
+
+**CHANGE ZERO ON ALL EIGHT, LAGS 1–14. GUIDANCE-TYPED RECORDS DO NOT ACCRETE TO AN INDEX DATE. A COUNT READ ON
+THE DAY NEEDS NO LATER CORRECTION, AND YESTERDAY'S PUBLISHED ZERO FOR 1 JANUARY STANDS.**
+**STRONGER THAN A TABLE OF UNCHANGED NUMBERS LOOKS: today's brief measured 1 JANUARY GAINING 308 MEDLINE
+RECORDS between yesterday's reading and today's (1,874 → 2,182), AND THOSE 308 CONTAIN NOT ONE GUIDANCE-TYPED
+DOCUMENT. THE COUNT HOLDS FIXED EVEN ON A DATE STILL ACCRUING RECORDS — a property of the count, not a
+coincidence of a quiet date.**
+
+### WHAT SURVIVED AND WHAT DID NOT — THE METHODOLOGICAL SPINE
+**Yesterday's tiled window produced TWO claims.**
+**FAILED: the MEDLINE three-day fill curve. Retracted in today's brief — inferred from fourteen dates each
+measured ONCE, ordered by lag; broke on its first out-of-sample test (1 Jan reached 2,182 vs a predicted
+~4,765; 31 and 30 Dec had not moved at all).**
+**SURVIVED: the base rate (3 today vs mean 4.6, four zeroes in fourteen) AND the stability above (8 dates,
+change zero).**
+**THE RULE, BOUGHT WITH A RETRACTION: THE SURVIVING CLAIMS COMPARE THE SAME QUANTITY MEASURED THE SAME WAY
+TWICE; THE FAILED ONE INFERRED A TRAJECTORY ACROSS QUANTITIES MEASURED ONCE EACH. A CROSS-SECTIONAL PASS IS
+USEFUL FOR DESCRIBING WHAT IS THERE AND UNSAFE FOR DESCRIBING HOW IT GOT THERE.**
+
+### SFAR BYTE COUNT — THREE READINGS NOW
+**461,626 (31 Dec) → 461,622 (1 Jan) → 461,609 (2 Jan).** Yesterday's note said "a four-byte difference is not a
+document." **A THIRD READING, 13 BYTES DOWN, GIVES THE STRONGER STATEMENT: THE PAGE'S BYTE COUNT DRIFTS BY SMALL
+AMOUNTS DAY TO DAY, SO A SMALL DELTA CARRIES NO SIGNAL AT ALL — only a change of a different order is worth
+opening the page for. TWO READINGS COULD ONLY GUESS; THREE SETTLE IT.**
+
+### SOCIETIES
+**Restricted sweep, 27 Dec – 2 Jan, sixteen societies: EACTS 1, ESCMID 1, ESOT 2, ALL OTHERS 0 — the same four
+records as yesterday, all confirmed held yesterday with held_check.py exit 0. STS AND ASA ZERO FOR THE SECOND
+CONSECUTIVE DAY under the restriction that collapsed their phantom 26 and 50.**
+
+### PAGE CHECKS
+**verify_page PASS. Nested 0, triple 0, blockquote markers 0, numbered markers 0, parens balanced (1/1). Five
+lines over 111 are front matter (title, summary) and three table rows — BOTH EXEMPT, so the PASS is correct;
+my ad-hoc check mis-indexed because splitting on `---` counts front matter as body. NOT A FAULT. Third
+consecutive day the flat rule needed no flattening pass.**
+
+**STILL OUTSTANDING — THE STANDING QUESTION, SIXTEENTH DAY, THREE PARTS UNCHANGED:** **(1) five journals +
+`stroke` TERM · (2) SUBSTRING → WORD-BOUNDARY JOURNAL MATCH · (3) `transpl int` — ONE EDIT, ONE `--recall-test`
+EITHER SIDE.**
+**Today adds nothing to the list and removes nothing. The tiled window's proposed successor (a second vantage
+point in a week) IS NOW PARTLY SUPERSEDED — today's re-reading answered the narrower question directly and did
+not need a week.**
+**Unchanged: fix reflow_page.py · held_check.py title mode + PMID/ISBN · port the merge key into
+sweep_brief.sh · the four Transpl Int DCD/death documents · SFAR 2024 organ-donation RBP · ESCMID/ESOT vs AST
+vaccination · a fourth EPPVDN 2026 statement · the older-but-popular slot (last MENDS2, 12 Dec) · WHO's 16 vs
+the 2026 SSC's · WHO fluid management in children (2025), the ACC MI statement, the two JRS guidelines, the HCM
+Expression of Concern, the neonatal PH letter, the tubeless selection criteria · the eleven backlog documents ·
+the three other unheld JACC guidance documents · the three anticoagulant-reversal documents · whether emergency
+guidance carries weaker grade profiles · the UVIH 36-vs-39 discrepancy · `mol genet metab` · the EACTAIC
+thoracic monitoring consensus and the EACTS/EACTAIC/EBCP CPB perfusion guideline (NOW WITH ADDED REASON: today's
+brief found the bypass temperature literature is 86% pre-2006 and 84% high risk of bias) · EUROPOCUS · ESC
+cardiac rehabilitation STILL UNREAD (403).
